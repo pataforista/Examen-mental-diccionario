@@ -43,7 +43,13 @@
       "context": "afectividad"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "AFF_025",
+      "canonical_name": "Labilidad afectiva",
+      "reason": "La incontinencia afectiva implica incapacidad de contención motora/expresiva (frecuente en síndromes pseudobulbares o frontales); la labilidad afectiva designa oscilaciones emocionales rápidas más amplias."
+    }
+  ],
   "alerts": [
     {
       "type": "neurological_note",
@@ -56,10 +62,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "MB24.4",
-      "label": "Emotional lability"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "45690001",
       "preferred_term": "Emotional incontinence (finding)"

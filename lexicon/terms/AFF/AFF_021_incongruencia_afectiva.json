@@ -83,7 +83,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB24.64",
+      "label": "Inappropriate affect"
     },
     "snomed_ct": {
       "concept_id": "28707001"

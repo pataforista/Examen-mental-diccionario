@@ -62,3 +62,16 @@
 - Fusión `AFF_008` (*Ansiedad afectiva*) → `AFF_007` (*Ansiedad*, MB24.3); distribución final `106/109/58/5/3/7` (288 términos).
 - Correcciones CIE-11 verificadas: `AFF_006` → `MB24.2`, `AFF_010` → `MB24.62`, `AFF_012` → `MB24.B`, `AFF_015` → `MB24.61`.
 - `AFF_012`: exclusión en texto libre `Culpa adaptativa` sin `term_id` pendiente de vinculación o limpieza en próxima pasada.
+
+## Lote 4B (`AFF_019`–`AFF_036`, Commit N + Commit O)
+
+- **Distribución `risk_weight` 0..5 sin cambios:** `106 / 109 / 58 / 5 / 3 / 7` (288 términos). `AFF_027` Manía se mantiene en `w=2` (coherente con `AFF_013` Depresión y `AFF_023` Ira; no se reabre `AFF_023`).
+- **Verificación `AFF_026` Llaneza afectiva vs `AFF_010` Aplanamiento afectivo:** verificados lado a lado — constructos distintos (`AFF_026` = variante expresiva cultural/temperamental normal, `w=0`, respuesta apropiada ante alta carga emocional; `AFF_010` = signo negativo patológico nuclear de esquizofrenia, `w=1`, `MB24.62`). `AFF_026` se conserva y firma.
+- **Alertas bloqueantes añadidas en `w=2`:** `AFF_027` (psicosis, agitación, conductas de riesgo, causa médica/tóxica), `AFF_031` (diferencial médico obligatorio: SCA/arritmias, TEP, hipertiroidismo, hipoglucemia, feocromocitoma, sustancias), `AFF_034` (pasividad afectiva / primer rango de Schneider).
+- **CIE-11 (11 ajustes):** `AFF_021 → MB24.64`, `AFF_024 → MB24.C`, `AFF_025 → MB24.63`, `AFF_028 → MB24.A`, `AFF_031 → MB23.H`, `AFF_035 → MB24.5`, `AFF_036 → MB24.8`; vaciados `AFF_019` (`6A61` Bipolar II), `AFF_027` (`6A60` Bipolar I), `AFF_020` (estado subumbral sin código `MB24` específico; `MB24.5` reservado a `AFF_035`) y `AFF_022` (`MB24.4` era *Apathy*; en CIE-11 cae bajo `MB24.63` asignado a `AFF_025`).
+- **Pendientes anotados para próxima pasada de taxonomía / CIE-11:**
+  - `AFF_027` Manía (al igual que `AFF_013` Depresión): tensión entre `term_kind: "síntoma"` y un `core` que describe el cuadro sindrómico completo; decidir en próxima pasada si reclasificar a `síndrome` o reformular `core` como estado afectivo.
+  - `AFF_031` (`MB23.H`): verificar directamente contra CIE-11 MMS en próxima pasada CIE-11.
+  - `AFF_030` Perplejidad (`MB24.Y`), `AFF_032` Raptus (`MB24.Z`) y `AFF_033` Rigidez afectiva (`MB24.Z`): códigos residuales/dudosos a revisar en próxima pasada CIE-11 (perplejidad posiblemente cognitiva/experiencial, raptus conductual, rigidez afectiva `MB24.6x`).
+  - `AFF_007` Ansiedad (firmado en 4A): recíproca pendiente con `AFF_031` Pánico (`AFF_007 → AFF_031`), no aplicada en Commit N para preservar la trazabilidad de firma de 4A sin re-firmar en Commit O.
+

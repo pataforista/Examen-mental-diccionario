@@ -72,7 +72,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB24.A",
+      "label": "Fear"
     },
     "snomed_ct": {
       "concept_id": "1402001"

@@ -78,13 +78,16 @@
       "reason": "La euforia es un estado afectivo de bienestar que puede ser normal; la manía implica patología con impacto funcional."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Evaluar síntomas psicóticos, agitación o desorganización conductual, conductas de riesgo (financiero, sexual o heteroagresión) e indicación de hospitalización; descartar causa médica o tóxica (estimulantes, corticoides, hipertiroidismo)."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "6A60"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "13746004"
     }

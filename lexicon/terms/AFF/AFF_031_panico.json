@@ -66,14 +66,25 @@
       "term_id": "",
       "canonical_name": "Crisis autonómica médica",
       "reason": "Descartar causas médicas (arritmias, hipoglucemia, feocromocitoma) antes de codificar como pánico."
+    },
+    {
+      "term_id": "AFF_007",
+      "canonical_name": "Ansiedad",
+      "reason": "El pánico es una crisis paroxística y discreta que alcanza su pico en minutos; la ansiedad es un estado de aprensión y preocupación más sostenido."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Descartar urgencia médica antes de codificar como pánico primario: síndrome coronario agudo o arritmias, tromboembolismo pulmonar, hipertiroidismo, hipoglucemia, feocromocitoma e intoxicación o abstinencia de sustancias."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "6B00"
+      "code": "MB23.H",
+      "label": "Panic attack"
     },
     "snomed_ct": {
       "concept_id": "225624000"

@@ -60,13 +60,20 @@
       "context": ""
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "AFF_023",
+      "canonical_name": "Ira",
+      "reason": "La irritabilidad es una disposición o umbral reducido sostenido; la ira es un pico afectivo agudo de enojo con impulso de descarga o confrontación."
+    }
+  ],
   "alerts": [],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB24.C",
+      "label": "Irritability"
     },
     "snomed_ct": {
       "concept_id": "55929007"

@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T18:17:38.777Z",
+  "generated_at": "2026-11-29T20:01:02.849Z",
   "total_terms": 288,
   "terms": [
     {
@@ -1755,15 +1755,18 @@
           "term_id": "AFF_027",
           "canonical_name": "Manía",
           "reason": "La manía es más severa, con psicosis posible y deterioro marcado; la hipomanía no alcanza ese umbral."
+        },
+        {
+          "term_id": "AFF_016",
+          "canonical_name": "Euforia",
+          "reason": "La hipomanía es un episodio (≥ 4 días) con aumento de energía y actividad; la euforia puede ser pasiva o secundaria a patología orgánica sin hiperactividad."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "6A61"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "13404009"
         }
@@ -1843,15 +1846,18 @@
           "term_id": "AFF_017",
           "canonical_name": "Eutimia",
           "reason": "La hipotimia implica descenso clínicamente significativo; la eutimia está en rango normativo."
+        },
+        {
+          "term_id": "AFF_013",
+          "canonical_name": "Depresión",
+          "reason": "La hipotimia es un descenso leve/subumbral con funcionalidad parcialmente preservada; la depresión alcanza el umbral sindrómico en intensidad, número de síntomas y duración."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.5"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -1942,7 +1948,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB24.64",
+          "label": "Inappropriate affect"
         },
         "snomed_ct": {
           "concept_id": "28707001"
@@ -1996,7 +2003,13 @@
           "context": "afectividad"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "AFF_025",
+          "canonical_name": "Labilidad afectiva",
+          "reason": "La incontinencia afectiva implica incapacidad de contención motora/expresiva (frecuente en síndromes pseudobulbares o frontales); la labilidad afectiva designa oscilaciones emocionales rápidas más amplias."
+        }
+      ],
       "alerts": [
         {
           "type": "neurological_note",
@@ -2009,10 +2022,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB24.4",
-          "label": "Emotional lability"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "45690001",
           "preferred_term": "Emotional incontinence (finding)"
@@ -2243,13 +2253,20 @@
           "context": ""
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "AFF_023",
+          "canonical_name": "Ira",
+          "reason": "La irritabilidad es una disposición o umbral reducido sostenido; la ira es un pico afectivo agudo de enojo con impulso de descarga o confrontación."
+        }
+      ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB24.C",
+          "label": "Irritability"
         },
         "snomed_ct": {
           "concept_id": "55929007"
@@ -2327,9 +2344,14 @@
           "reason": "El afecto fugaz implica emociones intensas pero breves (segundos); la labilidad implica oscilaciones sostenidas."
         },
         {
-          "term_id": "",
-          "canonical_name": "Incontinencia afectiva pseudobulbar",
-          "reason": "La pseudobulbar tiene base neurológica (ACV, EM); la labilidad afectiva es más amplia y psiquiátrica."
+          "term_id": "AFF_022",
+          "canonical_name": "Incontinencia afectiva",
+          "reason": "La incontinencia afectiva suele tener base neurológica (síndrome pseudobulbar, ACV, EM) con incapacidad para contener el llanto o la risa; la labilidad afectiva es una oscilación emocional rápida más amplia."
+        },
+        {
+          "term_id": "AFF_021",
+          "canonical_name": "Incongruencia afectiva",
+          "reason": "La labilidad implica oscilaciones rápidas en intensidad o valencia; la incongruencia implica discordancia cualitativa entre afecto expresado y contenido del pensamiento o contexto."
         }
       ],
       "alerts": [],
@@ -2337,7 +2359,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.4"
+          "code": "MB24.63",
+          "label": "Labile affect"
         },
         "snomed_ct": {
           "concept_id": "18963009"
@@ -2506,13 +2529,16 @@
           "reason": "La euforia es un estado afectivo de bienestar que puede ser normal; la manía implica patología con impacto funcional."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Evaluar síntomas psicóticos, agitación o desorganización conductual, conductas de riesgo (financiero, sexual o heteroagresión) e indicación de hospitalización; descartar causa médica o tóxica (estimulantes, corticoides, hipertiroidismo)."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "6A60"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "13746004"
         }
@@ -2594,7 +2620,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB24.A",
+          "label": "Fear"
         },
         "snomed_ct": {
           "concept_id": "1402001"
@@ -2746,14 +2773,25 @@
           "term_id": "",
           "canonical_name": "Crisis autonómica médica",
           "reason": "Descartar causas médicas (arritmias, hipoglucemia, feocromocitoma) antes de codificar como pánico."
+        },
+        {
+          "term_id": "AFF_007",
+          "canonical_name": "Ansiedad",
+          "reason": "El pánico es una crisis paroxística y discreta que alcanza su pico en minutos; la ansiedad es un estado de aprensión y preocupación más sostenido."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Descartar urgencia médica antes de codificar como pánico primario: síndrome coronario agudo o arritmias, tromboembolismo pulmonar, hipertiroidismo, hipoglucemia, feocromocitoma e intoxicación o abstinencia de sustancias."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "6B00"
+          "code": "MB23.H",
+          "label": "Panic attack"
         },
         "snomed_ct": {
           "concept_id": "225624000"
@@ -2991,11 +3029,16 @@
       "exclusions": [
         {
           "term_id": "",
-          "canonical_name": "Depersonalización afectiva",
+          "canonical_name": "Despersonalización afectiva",
           "reason": "En la despersonalización las emociones se sienten 'apagadas' o 'como de otro'; en los sentimientos impuestos se sienten como activamente introducidos."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "diagnostic_error",
+          "message": "Fenómeno de pasividad afectiva (síntoma de primer rango de Schneider): evaluar síndrome psicótico activo, otros fenómenos de pasividad del pensamiento o la voluntad y riesgo conductual."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -3021,7 +3064,7 @@
           "malestar subjetivo asociado"
         ],
         "subjective_marker": "Refiere dolor mental, melancolía o vacío emocional sostenido.",
-        "behavioral_marker": "Disminución de interés and energía, enlentecimiento, cambios de sueño/apetito."
+        "behavioral_marker": "Disminución de interés y energía, enlentecimiento, cambios de sueño/apetito."
       },
       "operationalization": {
         "detectable_by": [
@@ -3071,6 +3114,16 @@
           "canonical_name": "Labilidad afectiva",
           "reason": "La labilidad implica fluctuaciones rápidas; aquí el ánimo es estable y bajo.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "AFF_013",
+          "canonical_name": "Depresión",
+          "reason": "El ánimo depresivo es el síntoma afectivo elemental (tristeza persistente); la depresión designa el cuadro sintomático completo con dimensiones cognitivas, somáticas y conductuales."
+        },
+        {
+          "term_id": "AFF_020",
+          "canonical_name": "Hipotimia",
+          "reason": "La hipotimia describe un descenso leve y subumbral del tono afectivo con funcionalidad parcialmente preservada; el ánimo depresivo refiere el síntoma elemental de tristeza patológica."
         }
       ],
       "alerts": [
@@ -3114,7 +3167,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "mappings": {}
+      "mappings": {
+        "cie11": {
+          "code": "MB24.5",
+          "label": "Depressed mood"
+        }
+      }
     },
     {
       "term_id": "AFF_036",
@@ -3174,6 +3232,21 @@
           "canonical_name": "Labilidad afectiva",
           "reason": "El ánimo elevado es sostenido; la labilidad es fluctuante.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "AFF_019",
+          "canonical_name": "Hipomanía",
+          "reason": "El ánimo elevado es el síntoma elemental de tono afectivo; la hipomanía es un estado episódico (≥ 4 días) con aumento de energía y actividad."
+        },
+        {
+          "term_id": "AFF_027",
+          "canonical_name": "Manía",
+          "reason": "El ánimo elevado es un síntoma elemental; la manía constituye el cuadro sindrómico completo con hiperactividad, grandiosidad y deterioro funcional."
+        },
+        {
+          "term_id": "AFF_016",
+          "canonical_name": "Euforia",
+          "reason": "La euforia enfatiza bienestar excesivo desconectado del contexto (incluso pasivo u orgánico); el ánimo elevado describe el tono afectivo sostenido expansivo o irritable."
         }
       ],
       "alerts": [
@@ -3216,7 +3289,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "mappings": {}
+      "mappings": {
+        "cie11": {
+          "code": "MB24.8",
+          "label": "Elevated mood"
+        }
+      }
     },
     {
       "term_id": "AKT_001",

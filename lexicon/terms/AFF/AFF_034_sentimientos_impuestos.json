@@ -63,11 +63,16 @@
   "exclusions": [
     {
       "term_id": "",
-      "canonical_name": "Depersonalización afectiva",
+      "canonical_name": "Despersonalización afectiva",
       "reason": "En la despersonalización las emociones se sienten 'apagadas' o 'como de otro'; en los sentimientos impuestos se sienten como activamente introducidos."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "diagnostic_error",
+      "message": "Fenómeno de pasividad afectiva (síntoma de primer rango de Schneider): evaluar síndrome psicótico activo, otros fenómenos de pasividad del pensamiento o la voluntad y riesgo conductual."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {

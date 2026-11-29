@@ -12,7 +12,7 @@
       "malestar subjetivo asociado"
     ],
     "subjective_marker": "Refiere dolor mental, melancolía o vacío emocional sostenido.",
-    "behavioral_marker": "Disminución de interés and energía, enlentecimiento, cambios de sueño/apetito."
+    "behavioral_marker": "Disminución de interés y energía, enlentecimiento, cambios de sueño/apetito."
   },
   "operationalization": {
     "detectable_by": [
@@ -62,6 +62,16 @@
       "canonical_name": "Labilidad afectiva",
       "reason": "La labilidad implica fluctuaciones rápidas; aquí el ánimo es estable y bajo.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "AFF_013",
+      "canonical_name": "Depresión",
+      "reason": "El ánimo depresivo es el síntoma afectivo elemental (tristeza persistente); la depresión designa el cuadro sintomático completo con dimensiones cognitivas, somáticas y conductuales."
+    },
+    {
+      "term_id": "AFF_020",
+      "canonical_name": "Hipotimia",
+      "reason": "La hipotimia describe un descenso leve y subumbral del tono afectivo con funcionalidad parcialmente preservada; el ánimo depresivo refiere el síntoma elemental de tristeza patológica."
     }
   ],
   "alerts": [
@@ -105,5 +115,10 @@
       "psicopatologia_clasica"
     ]
   },
-  "mappings": {}
+  "mappings": {
+    "cie11": {
+      "code": "MB24.5",
+      "label": "Depressed mood"
+    }
+  }
 }
