@@ -78,5 +78,12 @@
       "psiquiatria_clinica"
     ]
   },
-  "status": "active"
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "36c54db3c485fedc",
+    "notes": "Lote 7A emd-y9e (CNS_* + COG_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+  }
 }

@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (144)
+## Casos pendientes (129)
 
-### Resto (144)
+### Resto (129)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -54,23 +54,8 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | CAT_003 · Mitmachen y Mitgehen <!-- k:2192692fa0 --> | Sin revisar · riesgo 2/5 |  |
 | CAT_004 · Mutismo catatónico <!-- k:febcb8c9c3 --> | Sin revisar · riesgo 2/5 |  |
 | CAT_005 · Obediencia automática <!-- k:1f5ea09541 --> | Sin revisar · riesgo 2/5 |  |
-| CNS_001 · Anergia <!-- k:3eb6e9d50a --> | Sin revisar · riesgo 1/5 |  |
-| CNS_003 · Estado crepuscular <!-- k:4c5727ad45 --> | Sin revisar · riesgo 2/5 |  |
-| CNS_004 · Estados oniroides o de trastorno hipnagógico patológico <!-- k:6e74c3e3c3 --> | Sin revisar · riesgo 1/5 |  |
-| CNS_005 · Estupor psiquiátrico <!-- k:37029bfd2a --> | Sin revisar · riesgo 2/5 |  |
-| CNS_006 · Lentitud del Pensamiento (Bradipsiquia) <!-- k:8e73edfc48 --> | Sin revisar · riesgo 1/5 |  |
-| CNS_007 · Letargo <!-- k:29fdf8b7e0 --> | Sin revisar · riesgo 1/5 |  |
-| CNS_008 · Moria <!-- k:45724a902e --> | Sin revisar · riesgo 1/5 |  |
-| CNS_009 · Síncope <!-- k:ffbc5d05ad --> | Sin revisar · riesgo 2/5 |  |
-| CNS_010 · Trance <!-- k:4e04167687 --> | Sin revisar · riesgo 0/5 |  |
 | CNT_001 · Idea sobrevalorada <!-- k:a498fe403b --> | Sin revisar · riesgo 0/5 |  |
 | CNT_002 · Obsesión <!-- k:4f2a1518a1 --> | Sin revisar · riesgo 0/5 |  |
-| COG_001 · Atención y concentración <!-- k:0fa1c3f5ec --> | Sin revisar · riesgo 1/5 |  |
-| COG_002 · Confabulación <!-- k:d3e90fa4ed --> | Sin revisar · riesgo 1/5 |  |
-| COG_003 · Memoria de trabajo <!-- k:3860fbbe2c --> | Sin revisar · riesgo 1/5 |  |
-| COG_004 · Orientación <!-- k:e60229bb37 --> | Sin revisar · riesgo 1/5 |  |
-| COG_005 · Pensamiento abstracto/concreto <!-- k:786c04c56c --> | Sin revisar · riesgo 1/5 |  |
-| COG_006 · Déficit intelectual <!-- k:b6d5588a70 --> | Sin revisar · riesgo 1/5 |  |
 | HIS_001 · Folie à deux <!-- k:f58f21e53c --> | Sin revisar · riesgo 2/5 |  |
 | HIS_002 · Moral insanity <!-- k:d2c1433289 --> | Sin revisar · riesgo 0/5 |  |
 | HIS_003 · Dipsomanía <!-- k:56811e01b3 --> | Sin revisar · riesgo 0/5 |  |
@@ -174,6 +159,21 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · COG_006 · Déficit intelectual: Sin revisar · riesgo 1/5
+- 2026-11-29 · COG_005 · Pensamiento abstracto/concreto: Sin revisar · riesgo 1/5
+- 2026-11-29 · COG_004 · Orientación: Sin revisar · riesgo 1/5
+- 2026-11-29 · COG_003 · Memoria de trabajo: Sin revisar · riesgo 1/5
+- 2026-11-29 · COG_002 · Confabulación: Sin revisar · riesgo 1/5
+- 2026-11-29 · COG_001 · Atención y concentración: Sin revisar · riesgo 1/5
+- 2026-11-29 · CNS_010 · Trance: Sin revisar · riesgo 0/5
+- 2026-11-29 · CNS_009 · Síncope: Sin revisar · riesgo 2/5
+- 2026-11-29 · CNS_008 · Moria: Sin revisar · riesgo 1/5
+- 2026-11-29 · CNS_007 · Letargo: Sin revisar · riesgo 1/5
+- 2026-11-29 · CNS_006 · Lentitud del Pensamiento (Bradipsiquia): Sin revisar · riesgo 1/5
+- 2026-11-29 · CNS_005 · Estupor psiquiátrico: Sin revisar · riesgo 2/5
+- 2026-11-29 · CNS_004 · Estados oniroides o de trastorno hipnagógico patológico: Sin revisar · riesgo 1/5
+- 2026-11-29 · CNS_003 · Estado crepuscular: Sin revisar · riesgo 2/5
+- 2026-11-29 · CNS_001 · Anergia: Sin revisar · riesgo 1/5
 - 2026-11-29 · SPE_012 · Afasia: Sin revisar · riesgo 1/5
 - 2026-11-29 · SPE_011 · Verbigeración: Sin revisar · riesgo 0/5
 - 2026-11-29 · SPE_010 · Presión de habla: Sin revisar · riesgo 0/5
