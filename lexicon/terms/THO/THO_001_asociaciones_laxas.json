@@ -45,7 +45,13 @@
   ],
   "granularity": "atomic",
   "risk_weight": 0,
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "THO_007",
+      "canonical_name": "Incoherencia",
+      "reason": "En las asociaciones laxas aún persisten vínculos remotos o idiosincrásicos entre ideas; en la incoherencia se pierde totalmente la estructura lógica y sintáctica."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",
@@ -71,7 +77,8 @@
   },
   "mappings": {
     "cie11": {
-      "code": "MB20.Z"
+      "code": "MB25.02",
+      "label": "Disorganised thinking"
     }
   }
 }

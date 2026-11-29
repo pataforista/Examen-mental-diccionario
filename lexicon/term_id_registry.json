@@ -1237,10 +1237,6 @@
       "path": "lexicon/terms/THO/THO_004_circunstancialidad.json"
     },
     {
-      "term_id": "THO_005",
-      "path": "lexicon/terms/THO/THO_005_ensalada_de_palabras.json"
-    },
-    {
       "term_id": "THO_006",
       "path": "lexicon/terms/THO/THO_006_fuga_de_ideas.json"
     },

@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (188)
+## Casos pendientes (187)
 
-### Resto (188)
+### Resto (187)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -200,7 +200,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | THO_002 · Asociación por consonancia (clang) <!-- k:5f6c7afe07 --> | Sin revisar · riesgo 0/5 |  |
 | THO_003 · Bloqueo del pensamiento <!-- k:ee3fcb0132 --> | Sin revisar · riesgo 0/5 |  |
 | THO_004 · Circunstancialidad <!-- k:d30bc4f0f2 --> | Sin revisar · riesgo 0/5 |  |
-| THO_005 · Ensalada de palabras <!-- k:6a57d0df08 --> | Sin revisar · riesgo 0/5 |  |
 | THO_006 · Fuga de ideas <!-- k:864957d904 --> | Sin revisar · riesgo 0/5 |  |
 | THO_007 · Incoherencia <!-- k:6892fc0367 --> | Sin revisar · riesgo 2/5 |  |
 | THO_008 · Paralogia <!-- k:afdacfe527 --> | Sin revisar · riesgo 1/5 |  |
@@ -218,6 +217,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · THO_005 · Ensalada de palabras: Sin revisar · riesgo 0/5
 - 2026-11-29 · AFF_036 · Ánimo elevado: Sin revisar · riesgo 1/5
 - 2026-11-29 · AFF_035 · Ánimo depresivo: Sin revisar · riesgo 1/5
 - 2026-11-29 · AFF_034 · Sentimientos impuestos: Sin revisar · riesgo 2/5

@@ -37,7 +37,13 @@
       "context": "pensamiento_curso_forma"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "THO_006",
+      "canonical_name": "Fuga de ideas",
+      "reason": "En el clang las asociaciones están guiadas específicamente por rima o sonido; en la fuga de ideas predomina la aceleración del curso con saltos temáticos rápidos."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",
@@ -71,8 +77,6 @@
   },
   "status": "active",
   "mappings": {
-    "cie11": {
-      "code": "MB20.Z"
-    }
+    "cie11": {}
   }
 }

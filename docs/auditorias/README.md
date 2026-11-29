@@ -8,10 +8,10 @@ Cada auditoría reúne un tipo de hallazgo que necesita **criterio clínico**: e
 |---|---:|---:|---:|
 | [Exclusiones (no confundir con)](01-exclusiones.md) | 0 | 0 | 16 |
 | [Codificación CIE-11](02-codificacion-cie11.md) | 0 | 0 | 22 |
-| [Dominios y listas del Integrador](03-dominios.md) | 197 | 1 | 20 |
+| [Dominios y listas del Integrador](03-dominios.md) | 196 | 1 | 23 |
 | [Sinónimos](04-sinonimos.md) | 0 | 0 | 26 |
 | [Redacción clínica](05-redaccion.md) | 73 | 0 | 57 |
 | [Taxonomía y vocabularios](06-taxonomia.md) | 0 | 0 | 19 |
-| [Cobertura de la revisión clínica](07-cobertura-revision.md) | 188 | 0 | 106 |
+| [Cobertura de la revisión clínica](07-cobertura-revision.md) | 187 | 0 | 107 |
 
 Orden sugerido: exclusiones y codificación primero (son errores de contenido), luego dominios y sinónimos (afectan a la búsqueda y al Integrador), y al final redacción y taxonomía. La cobertura de revisión avanza en paralelo.

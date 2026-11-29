@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:02:36.418Z",
-  "total_terms": 288,
+  "generated_at": "2026-11-29T20:10:41.745Z",
+  "total_terms": 287,
   "terms": [
     {
       "term_id": "AFF_001",
@@ -23899,7 +23899,13 @@
       ],
       "granularity": "atomic",
       "risk_weight": 0,
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "THO_007",
+          "canonical_name": "Incoherencia",
+          "reason": "En las asociaciones laxas aún persisten vínculos remotos o idiosincrásicos entre ideas; en la incoherencia se pierde totalmente la estructura lógica y sintáctica."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -23925,7 +23931,8 @@
       },
       "mappings": {
         "cie11": {
-          "code": "MB20.Z"
+          "code": "MB25.02",
+          "label": "Disorganised thinking"
         }
       }
     },
@@ -23968,7 +23975,13 @@
           "context": "pensamiento_curso_forma"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "THO_006",
+          "canonical_name": "Fuga de ideas",
+          "reason": "En el clang las asociaciones están guiadas específicamente por rima o sonido; en la fuga de ideas predomina la aceleración del curso con saltos temáticos rápidos."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -24002,9 +24015,7 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {
-          "code": "MB20.Z"
-        }
+        "cie11": {}
       }
     },
     {
@@ -24019,7 +24030,7 @@
           "frecuencia alta en esquizofrenia"
         ],
         "subjective_marker": "Dice que 'se le borró la mente' o que le 'robaron la idea'.",
-        "behavioral_marker": "Se detiene a mitad de una frase and permanece en silencio, pareciendo perplejo."
+        "behavioral_marker": "Se detiene a mitad de una frase y permanece en silencio, pareciendo perplejo."
       },
       "operationalization": {
         "detectable_by": [
@@ -24080,7 +24091,8 @@
       },
       "mappings": {
         "cie11": {
-          "code": "MB20.Z"
+          "code": "MB25.3",
+          "label": "Thought blocking"
         }
       }
     },
@@ -24184,91 +24196,8 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB20.Z"
-        }
-      }
-    },
-    {
-      "term_id": "THO_005",
-      "canonical_name": "Ensalada de palabras",
-      "term_kind": "síntoma",
-      "definition_clinical": {
-        "core": "Grado extremo de desorganización donde las palabras se emiten sin orden ni sentido gramatical.",
-        "required_features": [
-          "pérdida total de sintaxis",
-          "mezcla de palabras sin vínculo semántico",
-          "ininteligibilidad absoluta"
-        ],
-        "subjective_marker": "No hay reporte subjetivo coherente.",
-        "behavioral_marker": "Emisión de palabras sueltas o fragmentos de frases sin conexión."
-      },
-      "operationalization": {
-        "detectable_by": [
-          "observacion",
-          "entrevista_clinica"
-        ],
-        "time_relation": [
-          "persistente",
-          "episodica"
-        ],
-        "pharmacological_link": false
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-06",
-          "relation": "primary_expression",
-          "context": "desorganizacion_extrema"
-        },
-        {
-          "domain_id": "DOM-05",
-          "relation": "secondary_expression",
-          "context": "organizacion_del_discurso"
-        }
-      ],
-      "examples": [
-        {
-          "type": "observation",
-          "text": "Emisión de palabras sueltas o fragmentos de frases sin ninguna conexión sintáctica ni semántica (“Mesa, azul, perro, saltar, nube, ayer”). Resulta en una ininteligibilidad absoluta del discurso, con pérdida total de la estructura del lenguaje."
-        }
-      ],
-      "version": "1.0.0",
-      "synonyms_and_slang": [
-        {
-          "term": "ensalada de palabras",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "granularity": "atomic",
-      "risk_weight": 0,
-      "exclusions": [],
-      "alerts": [
-        {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
-        }
-      ],
-      "teaching_notes": [
-        "Describir ensalada de palabras con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
-      ],
-      "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
-      ],
-      "status": "active",
-      "provenance": {
-        "phenomenology": [
-          "consenso_editorial"
-        ],
-        "clinical_tradition": [
-          "psicopatologia_clasica"
-        ]
-      },
-      "mappings": {
-        "cie11": {
-          "code": "MB25.03",
-          "label": "Incoherence"
+          "code": "MB25.00",
+          "label": "Circumstantiality"
         }
       }
     },
@@ -24318,7 +24247,23 @@
       ],
       "granularity": "atomic",
       "risk_weight": 0,
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "THO_002",
+          "canonical_name": "Asociación por consonancia (clang)",
+          "reason": "La fuga de ideas es aceleración del pensamiento con asociaciones comprensibles; en el clang el enlace depende únicamente del sonido o la rima."
+        },
+        {
+          "term_id": "SPE_010",
+          "canonical_name": "Presión de habla",
+          "reason": "La fuga de ideas es un trastorno del curso del pensamiento; la presión de habla describe la velocidad y cantidad aumentada de la emisión verbal."
+        },
+        {
+          "term_id": "THO_007",
+          "canonical_name": "Incoherencia",
+          "reason": "En la fuga de ideas se conserva cierta lógica o hilo comprensible pese a la velocidad; en la incoherencia la estructura lógica y sintáctica está rota."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -24362,13 +24307,18 @@
           "term": "word salad",
           "context": "clinical_bilingual",
           "locale": "en"
+        },
+        {
+          "term": "ensalada de palabras",
+          "context": "clínico",
+          "locale": "es"
         }
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Pérdida total de la estructura lógica y sintáctica del pensamiento y lenguaje; el discurso es incomprensible.",
+        "core": "Pérdida total de la estructura lógica y sintáctica del pensamiento y lenguaje; el discurso es incomprensible. Puede manifestarse desde discurso ininteligible hasta ensalada de palabras (emisión de palabras sueltas sin conexión gramatical).",
         "required_features": [
           "ausencia de nexos lógicos entre palabras o frases",
           "desorganización de la sintaxis",
@@ -24416,6 +24366,11 @@
           "domain_id": "DOM-06",
           "relation": "primary_expression",
           "context": "desorganizacion_pensamiento"
+        },
+        {
+          "domain_id": "DOM-05",
+          "relation": "secondary_expression",
+          "context": "organizacion_del_discurso"
         }
       ],
       "exclusions": [
@@ -24424,6 +24379,16 @@
           "canonical_name": "Asociaciones laxas",
           "reason": "En las asociaciones laxas hay vínculos remotos o idiosincrásicos; en la incoherencia el vínculo se ha perdido totalmente.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "THO_008",
+          "canonical_name": "Paralogia",
+          "reason": "En la paralogia se mantiene una estructura formal aparente con premisas o inferencias anómalas; en la incoherencia se pierde la estructura lógica y sintáctica."
+        },
+        {
+          "term_id": "THO_006",
+          "canonical_name": "Fuga de ideas",
+          "reason": "En la fuga de ideas el discurso acelerado mantiene puentes asociativos reconocibles; en la incoherencia el discurso es ininteligible y asintáctico."
         }
       ],
       "alerts": [
@@ -24459,7 +24424,8 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB20.Z"
+          "code": "MB25.03",
+          "label": "Incoherence"
         }
       }
     },
@@ -24526,10 +24492,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB20.Z",
-          "label": "Symptoms or signs involving thought processes"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "191533005",
           "preferred_term": "Paralogia (finding)"
@@ -24718,7 +24681,8 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB20.Z"
+          "code": "MB25.01",
+          "label": "Tangentiality"
         }
       }
     },

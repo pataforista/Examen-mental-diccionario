@@ -44,7 +44,23 @@
   ],
   "granularity": "atomic",
   "risk_weight": 0,
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "THO_002",
+      "canonical_name": "Asociación por consonancia (clang)",
+      "reason": "La fuga de ideas es aceleración del pensamiento con asociaciones comprensibles; en el clang el enlace depende únicamente del sonido o la rima."
+    },
+    {
+      "term_id": "SPE_010",
+      "canonical_name": "Presión de habla",
+      "reason": "La fuga de ideas es un trastorno del curso del pensamiento; la presión de habla describe la velocidad y cantidad aumentada de la emisión verbal."
+    },
+    {
+      "term_id": "THO_007",
+      "canonical_name": "Incoherencia",
+      "reason": "En la fuga de ideas se conserva cierta lógica o hilo comprensible pese a la velocidad; en la incoherencia la estructura lógica y sintáctica está rota."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",

@@ -11,13 +11,18 @@
       "term": "word salad",
       "context": "clinical_bilingual",
       "locale": "en"
+    },
+    {
+      "term": "ensalada de palabras",
+      "context": "clínico",
+      "locale": "es"
     }
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
   "risk_weight": 2,
   "definition_clinical": {
-    "core": "Pérdida total de la estructura lógica y sintáctica del pensamiento y lenguaje; el discurso es incomprensible.",
+    "core": "Pérdida total de la estructura lógica y sintáctica del pensamiento y lenguaje; el discurso es incomprensible. Puede manifestarse desde discurso ininteligible hasta ensalada de palabras (emisión de palabras sueltas sin conexión gramatical).",
     "required_features": [
       "ausencia de nexos lógicos entre palabras o frases",
       "desorganización de la sintaxis",
@@ -65,6 +70,11 @@
       "domain_id": "DOM-06",
       "relation": "primary_expression",
       "context": "desorganizacion_pensamiento"
+    },
+    {
+      "domain_id": "DOM-05",
+      "relation": "secondary_expression",
+      "context": "organizacion_del_discurso"
     }
   ],
   "exclusions": [
@@ -73,6 +83,16 @@
       "canonical_name": "Asociaciones laxas",
       "reason": "En las asociaciones laxas hay vínculos remotos o idiosincrásicos; en la incoherencia el vínculo se ha perdido totalmente.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "THO_008",
+      "canonical_name": "Paralogia",
+      "reason": "En la paralogia se mantiene una estructura formal aparente con premisas o inferencias anómalas; en la incoherencia se pierde la estructura lógica y sintáctica."
+    },
+    {
+      "term_id": "THO_006",
+      "canonical_name": "Fuga de ideas",
+      "reason": "En la fuga de ideas el discurso acelerado mantiene puentes asociativos reconocibles; en la incoherencia el discurso es ininteligible y asintáctico."
     }
   ],
   "alerts": [
@@ -108,7 +128,8 @@
   "status": "active",
   "mappings": {
     "cie11": {
-      "code": "MB20.Z"
+      "code": "MB25.03",
+      "label": "Incoherence"
     }
   }
 }

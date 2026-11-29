@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (197)
+## Casos pendientes (196)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (196)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (195)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -219,7 +219,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | TALD_024 · Ruptura del Pensamiento <!-- k:33d7cd485e --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_002 · Asociación por consonancia (clang) <!-- k:abacbc4d89 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_004 · Circunstancialidad <!-- k:db798d00b4 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| THO_007 · Incoherencia <!-- k:f178eff366 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_008 · Paralogia <!-- k:b16f8b5f6f --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_010 · Tangencialidad <!-- k:dcd794913d --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | VOL_005 · Hiperbulia <!-- k:e60710d770 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -233,6 +232,9 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · DOM-06 · Pensamiento: curso y forma: asociacion_de_ideas: "ensalada_de_palabras" → THO_005 no existe
+- 2026-11-29 · DOM-05 · Habla y lenguaje: lenguaje_simbolico: "ensalada_de_palabras" → THO_005 no existe
+- 2026-11-29 · THO_007 · Incoherencia: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · AFF_008 · Ansiedad afectiva: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-28 · DEL_021 · Ideas sobrevaloradas: expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-28 · DEL_011 · Delirio primario (autóctono): expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

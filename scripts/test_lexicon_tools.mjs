@@ -69,13 +69,13 @@ const expectedRisk = {
 const riskDiffs = Object.entries(expectedRisk).filter(([id, w]) => byId[id]?.risk_weight !== w).map(([id, w]) => `${id}=${byId[id]?.risk_weight} (esperado ${w})`);
 check(riskDiffs.length === 0, "recalibración risk_weight de los 21 términos", riskDiffs.join(", "));
 const dist = [0, 1, 2, 3, 4, 5].map(w => bundle.terms.filter(t => t.risk_weight === w).length);
-check(dist.join("/") === "106/109/58/5/3/7", `distribución risk_weight 0..5 = ${dist.join("/")}`, "esperado 106/109/58/5/3/7");
+check(dist.join("/") === "105/109/58/5/3/7", `distribución risk_weight 0..5 = ${dist.join("/")}`, "esperado 105/109/58/5/3/7");
 
 // 5. Snapshot textual de 15 definiciones críticas (evita cambios accidentales en definition_clinical.core).
 const coreSnapshot = {
   RSK_007: "a097200808f1", RSK_006: "080d09492038", RSK_003: "cd88032a27c4", RSK_008: "e846588367d8", CAT_001: "15642c7c4c33",
   SNM_001: "21f1b94f408f", SER_001: "b2e858570a77", CNS_002: "88eecd53bdc1", MEM_011: "1933ae85b7a9", DEL_009: "f651dd1fee46",
-  PER_010: "9e2b9795ee8c", AFF_013: "14adb682cea3", AFF_027: "2518d52d4315", THO_006: "14beaf3e4b67", THO_007: "798f124624ae"
+  PER_010: "9e2b9795ee8c", AFF_013: "14adb682cea3", AFF_027: "2518d52d4315", THO_006: "14beaf3e4b67", THO_007: "498b208b29e6"
 };
 const coreDiffs = Object.entries(coreSnapshot).filter(([id, h]) => crypto.createHash("sha256").update(byId[id]?.definition_clinical?.core || "").digest("hex").slice(0, 12) !== h).map(([id]) => id);
 check(coreDiffs.length === 0, "snapshot de 15 definiciones críticas (definition_clinical.core)", `cambiaron: ${coreDiffs.join(", ")}`);

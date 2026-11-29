@@ -75,3 +75,11 @@
   - `AFF_030` Perplejidad (`MB24.Y`), `AFF_032` Raptus (`MB24.Z`) y `AFF_033` Rigidez afectiva (`MB24.Z`): códigos residuales/dudosos a revisar en próxima pasada CIE-11 (perplejidad posiblemente cognitiva/experiencial, raptus conductual, rigidez afectiva `MB24.6x`).
   - `AFF_007` Ansiedad (firmado en 4A): recíproca pendiente con `AFF_031` Pánico (`AFF_007 → AFF_031`), no aplicada en Commit N para preservar la trazabilidad de firma de 4A sin re-firmar en Commit O.
 
+## Lote 5A (`THO_*`, Commit P + Commit Q)
+
+- **Fusión `THO_005 → THO_007`:** `THO_005` (*Ensalada de palabras*, `w=0`) retirado a `_deprecated/`; `THO_007` (*Incoherencia*, `w=2`) absorbió el sinónimo `"ensalada de palabras"`, `DOM-05`, `MB25.03` (*Incoherence*) y amplió su `core` para cubrir explícitamente desde discurso ininteligible hasta ensalada de palabras.
+- **Distribución `risk_weight` 0..5 actualizada:** **`105 / 109 / 58 / 5 / 3 / 7`** (**287 términos**), validada en `scripts/test_lexicon_tools.mjs`.
+- **CIE-11 (7 errores `MB20.Z` corregidos):** `THO_001 → MB25.02` (*Disorganised thinking*, código hoja que indexa *loosening of associations*), `THO_003 → MB25.3` (*Thought blocking*), `THO_004 → MB25.00` (*Circumstantiality*), `THO_007 → MB25.03` (*Incoherence*), `THO_010 → MB25.01` (*Tangentiality*); vaciados `THO_002` (clang sin código específico en `MB25`) y `THO_008` (paralogia sin código específico en `MB25`). `THO_009` mantiene `MB21.9` (*Perseveration*, verificado).
+- **Pendiente de `term_kind` (anotado sin tocar):** 7 términos observables del discurso figuran como `síntoma` (`THO_001`, `THO_002`, `THO_004`, `THO_006`, `THO_007`, `THO_008`, `THO_010`); solo `THO_009` figura como `signo`. Evaluar reclasificación a `signo` en próxima pasada de taxonomía.
+
+

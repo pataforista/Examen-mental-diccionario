@@ -10,7 +10,7 @@
       "frecuencia alta en esquizofrenia"
     ],
     "subjective_marker": "Dice que 'se le borró la mente' o que le 'robaron la idea'.",
-    "behavioral_marker": "Se detiene a mitad de una frase and permanece en silencio, pareciendo perplejo."
+    "behavioral_marker": "Se detiene a mitad de una frase y permanece en silencio, pareciendo perplejo."
   },
   "operationalization": {
     "detectable_by": [
@@ -71,7 +71,8 @@
   },
   "mappings": {
     "cie11": {
-      "code": "MB20.Z"
+      "code": "MB25.3",
+      "label": "Thought blocking"
     }
   }
 }
