@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:46:06.915Z",
-  "total_terms": 283,
+  "generated_at": "2026-11-29T20:56:55.255Z",
+  "total_terms": 281,
   "terms": [
     {
       "term_id": "AFF_001",
@@ -3466,9 +3466,19 @@
       ],
       "exclusions": [
         {
-          "term_id": "AKT_001",
-          "canonical_name": "Acatisia",
-          "reason": "Sin exclusiones diferenciales obligatorias documentadas en esta versión."
+          "term_id": "AFF_007",
+          "canonical_name": "Ansiedad",
+          "reason": "La ansiedad es un estado afectivo de aprensión o preocupación; la acatisia es una urgencia motora egodistónica (frecuentemente inducida por fármacos) con incapacidad para permanecer quieto."
+        },
+        {
+          "term_id": "MOT_005",
+          "canonical_name": "Discinesia",
+          "reason": "La discinesia consiste en movimientos involuntarios anormales sin urgencia subjetiva; la acatisia combina inquietud interna penosa con necesidad imperiosa de moverse."
+        },
+        {
+          "term_id": "RSK_001",
+          "canonical_name": "Riesgo autolítico (general)",
+          "reason": "La acatisia severa puede desencadenar desesperación y conductas suicidas impulsivas; diferenciar el riesgo autolítico del cuadro motor para tratar la causa farmacológica sin subir la dosis."
         }
       ],
       "teaching_notes": [
@@ -3488,7 +3498,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "mappings": {}
+      "mappings": {
+        "cie11": {
+          "code": "8A07.1",
+          "label": "Akathisia"
+        }
+      }
     },
     {
       "term_id": "APP_001",
@@ -5577,10 +5592,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A21.0",
-          "label": "Catatonia associated with another mental disorder"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "28151000",
           "preferred_term": "Catatonic stupor (finding)"
@@ -5606,9 +5618,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -5622,6 +5632,16 @@
         },
         {
           "term": "fenómeno del imán",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "mitgehen",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "mitmachen",
           "context": "clínico",
           "locale": "es"
         }
@@ -5660,19 +5680,26 @@
           "term_id": "VOL_004",
           "canonical_name": "Flexibilidad cérea",
           "reason": "En la flexibilidad cérea hay una resistencia plástica inicial; en el Mitmachen la resistencia es nula."
+        },
+        {
+          "term_id": "CAT_005",
+          "canonical_name": "Obediencia automática",
+          "reason": "Mitmachen/Mitgehen son respuestas motoras pasivas ante presión física del examinador; la obediencia automática es el cumplimiento literal e inmediato de órdenes verbales."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Signo catatónico motor: evaluar síndrome catatónico completo (escala Bush-Francis), descartar etiología médica o neurológica y vigilar progresión a catatonia maligna."
+        }
+      ],
       "teaching_notes": [
         "Diferenciar Mitgehen (seguimiento activo pero automático) de Mitmachen (cooperación pasiva).",
         "Es un signo muy específico de catatonia y difícil de simular."
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A21.Z",
-          "label": "Catatonia"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "247895000",
           "preferred_term": "Mitgehen (finding)"
@@ -5737,9 +5764,9 @@
           "context": "lenguaje_comunicacion"
         },
         {
-          "domain_id": "DOM-11",
-          "relation": "associated_symptom",
-          "context": "conducta_motriz"
+          "domain_id": "DOM-05",
+          "relation": "secondary_expression",
+          "context": "produccion_verbal_catatonica"
         }
       ],
       "exclusions": [
@@ -5747,6 +5774,11 @@
           "term_id": "SPE_012",
           "canonical_name": "Afasia",
           "reason": "En la afasia hay un daño en el procesamiento del lenguaje; en el mutismo catatónico hay una inhibición de la voluntad de habla."
+        },
+        {
+          "term_id": "SPE_007",
+          "canonical_name": "Mutismo",
+          "reason": "SPE_007 designa el mutismo de cualquier etiología; CAT_004 especifica el mutismo integrado en un síndrome catatónico con otros signos psicomotores."
         }
       ],
       "alerts": [
@@ -5757,10 +5789,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A21.Z",
-          "label": "Catatonia"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "285640003",
           "preferred_term": "Catatonic mutism (finding)"
@@ -5825,7 +5854,18 @@
           "context": "conducta_motriz"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "VOL_003",
+          "canonical_name": "Ecopraxia",
+          "reason": "La ecopraxia es la imitación automática de movimientos observados; la obediencia automática es el cumplimiento literal e inmediato de órdenes verbales."
+        },
+        {
+          "term_id": "CAT_003",
+          "canonical_name": "Mitmachen y Mitgehen",
+          "reason": "La obediencia automática responde a instrucciones verbales; Mitmachen/Mitgehen ocurren ante manipulación o presión física del examinador."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_critical",
@@ -5838,10 +5878,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A21.Z",
-          "label": "Catatonia"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "247900004",
           "preferred_term": "Automatic obedience (finding)"
@@ -13762,7 +13799,18 @@
           "context": "praxias_visuoconstructivas"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MOT_002",
+          "canonical_name": "Apraxia ideacional",
+          "reason": "La apraxia constructiva compromete el ensamblaje visoespacial; la ideacional altera la secuencia conceptual de actos complejos con objetos."
+        },
+        {
+          "term_id": "MOT_003",
+          "canonical_name": "Apraxia ideomotora",
+          "reason": "La apraxia constructiva afecta dibujos o construcciones espaciales; la ideomotora impide ejecutar gestos a la orden o imitación."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -13836,7 +13884,18 @@
           "context": "psicomotricidad_conacion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MOT_001",
+          "canonical_name": "Apraxia constructiva",
+          "reason": "La apraxia ideacional afecta el plan conceptual de tareas secuenciales; la constructiva altera la organización espacial."
+        },
+        {
+          "term_id": "MOT_003",
+          "canonical_name": "Apraxia ideomotora",
+          "reason": "En la ideacional se pierde la secuencia del acto complejo; en la ideomotora se conserva el plan pero falla la ejecución de gestos simples a la orden."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -13915,7 +13974,18 @@
           "context": "praxias_ideomotoras"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MOT_001",
+          "canonical_name": "Apraxia constructiva",
+          "reason": "La apraxia ideomotora afecta gestos transitivos o intransitivos a la orden; la constructiva afecta el ensamblaje espacial."
+        },
+        {
+          "term_id": "MOT_002",
+          "canonical_name": "Apraxia ideacional",
+          "reason": "En la ideomotora falla la ejecución del gesto simple; en la ideacional se desorganiza la secuencia conceptual completa de una tarea."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -14009,10 +14079,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB40.0",
-          "label": "Catatonia"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "27111005",
           "preferred_term": "Catalepsy (finding)"
@@ -14079,7 +14146,23 @@
           "context": "psicomotricidad_conacion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MOT_006",
+          "canonical_name": "Distonía aguda",
+          "reason": "La discinesia consiste en movimientos repetitivos coreoatetósicos; la distonía aguda produce contracciones musculares sostenidas y posturas torsionales."
+        },
+        {
+          "term_id": "MOT_010",
+          "canonical_name": "Tics",
+          "reason": "Los tics son súbitos, parcialmente suprimibles y precedidos de urgencia premonitoria; la discinesia es involuntaria y carece de urgencia premonitoria."
+        },
+        {
+          "term_id": "AKT_001",
+          "canonical_name": "Acatisia",
+          "reason": "La acatisia se acompaña de inquietud interna egodistónica con necesidad de moverse; la discinesia es un movimiento involuntario sin esa urgencia."
+        }
+      ],
       "alerts": [
         {
           "type": "safety_critical",
@@ -14150,7 +14233,13 @@
           "context": "psicomotricidad_conacion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MOT_005",
+          "canonical_name": "Discinesia",
+          "reason": "La distonía aguda produce contracciones sostenidas dolorosas y posturas anómalas (p. ej. crisis oculógira); la discinesia son movimientos repetitivos fluidos."
+        }
+      ],
       "alerts": [
         {
           "type": "safety_critical",
@@ -14214,6 +14303,16 @@
           "canonical_name": "Ecolalia",
           "reason": "Ecolalia es repetición de lo dicho por otros; estereotipia verbal es repetición de palabras propias.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "MOT_008",
+          "canonical_name": "Manierismos",
+          "reason": "La estereotipia es repetición mecánica sin finalidad aparente; el manierismo es un gesto estilizado o exagerado con propósito o significado para el sujeto."
+        },
+        {
+          "term_id": "MOT_010",
+          "canonical_name": "Tics",
+          "reason": "Las estereotipias son rítmicas, prolongadas y sin urgencia premonitoria; los tics son súbitos, breves y no rítmicos."
         }
       ],
       "alerts": [],
@@ -14284,7 +14383,13 @@
           "context": "psicomotricidad_conacion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MOT_007",
+          "canonical_name": "Estereotipia",
+          "reason": "Los manierismos conservan una intención comunicativa o simbólica idiosincrásica; las estereotipias son repeticiones mecánicas carentes de propósito."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -14304,86 +14409,6 @@
         }
       ],
       "version": "1.1.0",
-      "provenance": {
-        "phenomenology": [
-          "Sims",
-          "Robinson",
-          "Mendez"
-        ],
-        "clinical_tradition": [
-          "psicopatologia_clasica"
-        ]
-      },
-      "status": "active",
-      "mappings": {}
-    },
-    {
-      "term_id": "MOT_009",
-      "canonical_name": "Mitgehen",
-      "synonyms_and_slang": [
-        {
-          "term": "mitgehen",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "term_kind": "signo",
-      "granularity": "atomic",
-      "risk_weight": 0,
-      "definition_clinical": {
-        "core": "Obediencia motora automática extrema ante presión mínima del examinador.",
-        "required_features": [
-          "presencia clínica de mitgehen",
-          "consistencia fenomenológica durante la entrevista",
-          "impacto clínico observable o referido"
-        ],
-        "subjective_marker": null,
-        "behavioral_marker": "Se explora aplicando presión mínima sobre una extremidad; el paciente sigue el movimiento sin resistencia voluntaria."
-      },
-      "operationalization": {
-        "detectable_by": [
-          "entrevista_clinica"
-        ],
-        "time_relation": [
-          "actual"
-        ],
-        "pharmacological_link": false
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-04",
-          "relation": "primary_expression",
-          "context": "psicomotricidad_conacion"
-        }
-      ],
-      "exclusions": [
-        {
-          "term_id": "MOT_009",
-          "canonical_name": "Mitgehen",
-          "reason": "Sin exclusiones diferenciales obligatorias documentadas en esta versión."
-        }
-      ],
-      "alerts": [
-        {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
-        }
-      ],
-      "teaching_notes": [
-        "Describir mitgehen con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
-      ],
-      "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
-      ],
-      "examples": [
-        {
-          "type": "observation",
-          "text": "El examinador toca apenas el antebrazo y lo empuja 1–2 cm; el paciente continúa elevándolo suavemente “siguiendo” el dedo. Cuando se le dice “no permita que le mueva el brazo”, la extremidad aun así acompaña el estímulo leve."
-        }
-      ],
-      "version": "1.0.0",
       "provenance": {
         "phenomenology": [
           "Sims",
@@ -14441,7 +14466,7 @@
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and with integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
         }
       ],
       "teaching_notes": [
@@ -14525,9 +14550,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "6A20"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -14573,9 +14596,19 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-05",
+          "relation": "primary_expression",
+          "context": "pobreza_del_lenguaje"
+        },
+        {
           "domain_id": "DOM-09",
           "relation": "primary_expression",
           "context": ""
+        },
+        {
+          "domain_id": "DOM-06",
+          "relation": "secondary_expression",
+          "context": "pobreza_ideativa"
         }
       ],
       "exclusions": [
@@ -14588,15 +14621,33 @@
           "term_id": "",
           "canonical_name": "Afasia o Mutismo Psicógeno Selectivo",
           "reason": "En la afasia cortical broca se aprecia discurrir con la falla en el polo expresivo sintáctico y lo reportan dolorosamente por la falla focal estricta de base. En este mutismo/pobreza esquizoideo, yace el desapego fundamental y falta del fondo de intercurso de pensamiento o social de ser humano sin el distrés típico en base focal expresiva."
+        },
+        {
+          "term_id": "CNS_006",
+          "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+          "reason": "En la bradipsiquia el pensamiento fluye lento pero puede ser rico en contenido; en la alogia hay reducción masiva de la producción o del contenido ideativo."
+        },
+        {
+          "term_id": "SPE_007",
+          "canonical_name": "Mutismo",
+          "reason": "El mutismo es ausencia total de emisión verbal; la alogia abarca la pobreza cuantitativa o cualitativa del habla y del pensamiento."
+        },
+        {
+          "term_id": "TALD_021",
+          "canonical_name": "Pobreza del habla",
+          "reason": "TALD_021 operacionaliza la reducción cuantitativa de habla en la escala TALD; la alogia integra además la pobreza de contenido y el déficit asociativo negativo."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "diagnostic_error",
+          "message": "Evaluar diagnóstico diferencial con depresión melancólica grave, afasia, sedación farmacológica y deterioro neurocognitivo antes de atribuir a síntoma negativo primario."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "6A20"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "83162002"
         }
@@ -14644,6 +14695,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-02",
+          "relation": "primary_expression",
+          "context": "higiene_y_autocuidado"
+        },
+        {
           "domain_id": "DOM-09",
           "relation": "primary_expression",
           "context": ""
@@ -14656,13 +14712,16 @@
           "reason": "El abandono transitorio en la fase melancólica o ansiosa incapacitante es temporal al ciclo de brote base; en la esquizofrenia esto representa el deterioro deficitario crónico estabilizado que 'corroía/emborronaba' inexorable y silenciosamente la capacidad ejecutiva premórbida previa."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Riesgo elevado de abandono, desnutrición, deshidratación, infecciones médicas y vulnerabilidad social; evaluar capacidad de autocuidado y necesidad de apoyo o protección."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "83015003"
         }
@@ -15180,8 +15239,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "MOT_009",
-          "canonical_name": "Mitgehen",
+          "term_id": "CAT_003",
+          "canonical_name": "Mitmachen y Mitgehen",
           "reason": "En mitgehen la respuesta es al movimiento del examinador; en utilización es al objeto."
         }
       ],
@@ -25334,14 +25393,25 @@
           "term_id": "",
           "canonical_name": "Retardo psicomotor",
           "reason": "El retardo es lentitud generalizada; la abulia es la falla específica en la iniciación/sostenimiento del acto voluntario."
+        },
+        {
+          "term_id": "VOL_006",
+          "canonical_name": "Hipobulia",
+          "reason": "La hipobulia es una disminución parcial de la iniciativa; la abulia designa la pérdida severa o ausencia de capacidad para iniciar y sostener actos voluntarios."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Descartar lesión frontal o subcortical, depresión melancólica grave, catatonia o parkinsonismo; en grados severos vigilar ingesta, hidratación y deterioro funcional grave."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB22.0",
+          "label": "Avolition"
         },
         "snomed_ct": {
           "concept_id": "45785002"
@@ -25407,9 +25477,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "65166005"
         }
@@ -25490,9 +25558,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "24756006"
         }
@@ -25566,15 +25632,33 @@
           "term_id": "NEU_007",
           "canonical_name": "Paratonía (Gegenhalten)",
           "reason": "La paratonía es un negativismo motor donde la resistencia del paciente aumenta en proporción a la fuerza del examinador."
+        },
+        {
+          "term_id": "MOT_004",
+          "canonical_name": "Catalepsia",
+          "reason": "La catalepsia es el mantenimiento pasivo de posturas; la flexibilidad cérea añade la resistencia plástica inicial característica al moldear el miembro."
+        },
+        {
+          "term_id": "CAT_003",
+          "canonical_name": "Mitmachen y Mitgehen",
+          "reason": "En la flexibilidad cérea existe resistencia plástica inicial y mantenimiento postural; en Mitmachen/Mitgehen el miembro cede con presión mínima sin resistencia."
+        },
+        {
+          "term_id": "CAT_002",
+          "canonical_name": "Estupor catatónico",
+          "reason": "El estupor catatónico es la ausencia global de reactividad psicomotora; la flexibilidad cérea es un signo motor específico del tono al moldeamiento pasivo."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Signo patognomónico de catatonia: evaluar síndrome catatónico completo, descartar etiología médica o tóxica y vigilar riesgo de inmovilidad, deshidratación, tromboembolismo y catatonia maligna."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "2808006"
         }
@@ -25650,9 +25734,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -25726,9 +25808,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -25745,6 +25825,11 @@
         },
         {
           "term": "actuación",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "impulsividad patológica",
           "context": "clínico",
           "locale": "es"
         }
@@ -25779,7 +25864,13 @@
           "context": "voluntad_accion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "AFF_032",
+          "canonical_name": "Raptus",
+          "reason": "La impulsividad es una predisposición sostenida a actuar sin planificación; el raptus es una descarga motora o conductual súbita, violenta y explosiva gatillada por un pico afectivo."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_critical",
@@ -25792,10 +25883,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Z",
-          "label": "Symptoms or signs involving volition"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "247859007",
           "preferred_term": "Impulsivity (finding)"
@@ -25819,84 +25907,6 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
-    },
-    {
-      "term_id": "VOL_008",
-      "canonical_name": "Impulsividad patológica",
-      "synonyms_and_slang": [
-        {
-          "term": "falta de control de impulsos",
-          "context": "clínico",
-          "locale": "es"
-        },
-        {
-          "term": "impulsivity",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "term_kind": "signo",
-      "granularity": "atomic",
-      "risk_weight": 2,
-      "definition_clinical": {
-        "core": "Tendencia a actuar de forma rápida, no planeada y frecuente, en respuesta a estímulos internos o externos, sin consideración adecuada de las consecuencias negativas. Falla en el 'freno' volitivo inhibitorio. Presente en TDAH, manía, trastornos de personalidad (Cluster B).",
-        "required_features": [
-          "acción rápida/no planeada",
-          "ausencia de consideración de consecuencias",
-          "falla inhibitoria"
-        ],
-        "subjective_marker": "El paciente refiere 'actué antes de pensar', 'la tensión subía y tuve que hacerlo'.",
-        "behavioral_marker": "Interrupciones constantes, incapacidad de esperar turnos, gastos temerarios, conductas de riesgo súbitas."
-      },
-      "operationalization": {
-        "detectable_by": [],
-        "time_relation": [],
-        "pharmacological_link": false,
-        "computable_markers": [
-          {
-            "marker": "BIS-11",
-            "type": "string",
-            "expected": "alto"
-          },
-          {
-            "marker": "planificacion",
-            "type": "string",
-            "expected": "ausente"
-          },
-          {
-            "marker": "consecuencias",
-            "type": "string",
-            "expected": "ignoradas"
-          }
-        ]
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-04",
-          "relation": "primary_expression",
-          "context": ""
-        }
-      ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Compulsión",
-          "reason": "La compulsión es repetitiva, estereotipada y busca reducir ansiedad; el acto impulsivo es súbito y busca gratificación o descarga inmediata."
-        }
-      ],
-      "alerts": [],
-      "teaching_notes": [],
-      "cognitive_pitfalls": [],
-      "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
-        "snomed_ct": {
-          "concept_id": "87186007"
-        }
-      },
-      "version": "1.0.0",
       "status": "active"
     },
     {
@@ -25963,13 +25973,16 @@
           "reason": "El oposicionismo (ej. trastorno negativista desafiante) tiene intención interpersonal, rebeldía y carga afectiva irritable; el negativismo catatónico es frío, automático y psicomotor."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Signo cardinal de catatonia: vigilar rechazo de ingesta, hidratación y medicación y evaluar causa orgánica o progresión a catatonia maligna."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "34185006"
         }

@@ -38,6 +38,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-02",
+      "relation": "primary_expression",
+      "context": "higiene_y_autocuidado"
+    },
+    {
       "domain_id": "DOM-09",
       "relation": "primary_expression",
       "context": ""
@@ -50,13 +55,16 @@
       "reason": "El abandono transitorio en la fase melancólica o ansiosa incapacitante es temporal al ciclo de brote base; en la esquizofrenia esto representa el deterioro deficitario crónico estabilizado que 'corroía/emborronaba' inexorable y silenciosamente la capacidad ejecutiva premórbida previa."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Riesgo elevado de abandono, desnutrición, deshidratación, infecciones médicas y vulnerabilidad social; evaluar capacidad de autocuidado y necesidad de apoyo o protección."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "83015003"
     }

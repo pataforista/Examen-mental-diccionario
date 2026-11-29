@@ -801,10 +801,6 @@
       "path": "lexicon/terms/MOT/MOT_008_manierismos.json"
     },
     {
-      "term_id": "MOT_009",
-      "path": "lexicon/terms/MOT/MOT_009_mitgehen.json"
-    },
-    {
       "term_id": "MOT_010",
       "path": "lexicon/terms/MOT/MOT_010_tics.json"
     },
@@ -1267,10 +1263,6 @@
     {
       "term_id": "VOL_007",
       "path": "lexicon/terms/VOL/VOL_007_impulsividad.json"
-    },
-    {
-      "term_id": "VOL_008",
-      "path": "lexicon/terms/VOL/VOL_008_impulsividad_patologica.json"
     },
     {
       "term_id": "VOL_009",

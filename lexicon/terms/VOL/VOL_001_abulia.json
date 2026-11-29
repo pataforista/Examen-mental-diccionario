@@ -70,14 +70,25 @@
       "term_id": "",
       "canonical_name": "Retardo psicomotor",
       "reason": "El retardo es lentitud generalizada; la abulia es la falla específica en la iniciación/sostenimiento del acto voluntario."
+    },
+    {
+      "term_id": "VOL_006",
+      "canonical_name": "Hipobulia",
+      "reason": "La hipobulia es una disminución parcial de la iniciativa; la abulia designa la pérdida severa o ausencia de capacidad para iniciar y sostener actos voluntarios."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Descartar lesión frontal o subcortical, depresión melancólica grave, catatonia o parkinsonismo; en grados severos vigilar ingesta, hidratación y deterioro funcional grave."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB22.0",
+      "label": "Avolition"
     },
     "snomed_ct": {
       "concept_id": "45785002"

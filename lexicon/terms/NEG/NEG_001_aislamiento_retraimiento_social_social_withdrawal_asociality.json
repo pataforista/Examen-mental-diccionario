@@ -61,9 +61,7 @@
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "6A20"
-    },
+    "cie11": {},
     "snomed_ct": {}
   },
   "version": "1.0.0",

@@ -37,6 +37,16 @@
       "canonical_name": "Ecolalia",
       "reason": "Ecolalia es repetición de lo dicho por otros; estereotipia verbal es repetición de palabras propias.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "MOT_008",
+      "canonical_name": "Manierismos",
+      "reason": "La estereotipia es repetición mecánica sin finalidad aparente; el manierismo es un gesto estilizado o exagerado con propósito o significado para el sujeto."
+    },
+    {
+      "term_id": "MOT_010",
+      "canonical_name": "Tics",
+      "reason": "Las estereotipias son rítmicas, prolongadas y sin urgencia premonitoria; los tics son súbitos, breves y no rítmicos."
     }
   ],
   "alerts": [],

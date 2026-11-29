@@ -37,7 +37,18 @@
       "context": "conducta_motriz"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "VOL_003",
+      "canonical_name": "Ecopraxia",
+      "reason": "La ecopraxia es la imitación automática de movimientos observados; la obediencia automática es el cumplimiento literal e inmediato de órdenes verbales."
+    },
+    {
+      "term_id": "CAT_003",
+      "canonical_name": "Mitmachen y Mitgehen",
+      "reason": "La obediencia automática responde a instrucciones verbales; Mitmachen/Mitgehen ocurren ante manipulación o presión física del examinador."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_critical",
@@ -50,10 +61,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6A21.Z",
-      "label": "Catatonia"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "247900004",
       "preferred_term": "Automatic obedience (finding)"

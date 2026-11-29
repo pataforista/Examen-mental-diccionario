@@ -39,7 +39,23 @@
       "context": "psicomotricidad_conacion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MOT_006",
+      "canonical_name": "Distonía aguda",
+      "reason": "La discinesia consiste en movimientos repetitivos coreoatetósicos; la distonía aguda produce contracciones musculares sostenidas y posturas torsionales."
+    },
+    {
+      "term_id": "MOT_010",
+      "canonical_name": "Tics",
+      "reason": "Los tics son súbitos, parcialmente suprimibles y precedidos de urgencia premonitoria; la discinesia es involuntaria y carece de urgencia premonitoria."
+    },
+    {
+      "term_id": "AKT_001",
+      "canonical_name": "Acatisia",
+      "reason": "La acatisia se acompaña de inquietud interna egodistónica con necesidad de moverse; la discinesia es un movimiento involuntario sin esa urgencia."
+    }
+  ],
   "alerts": [
     {
       "type": "safety_critical",

@@ -124,6 +124,20 @@
 - **Dominios corregidos:** `DOM-01` añadido en `MEM_001`, `MEM_015`, `MEM_022` (quitando `DOM-11`); `DOM-11` (`primary_expression` erróneo con `context: conciencia_y_alerta`) quitado en `MEM_021`; `DOM-10` añadido en `MEM_028`.
 - **Pendiente de placeholders en texto libre anotado sin tocar:** `MEM_003`, `MEM_008`, `MEM_010`, `MEM_013`, `MEM_020`, `MEM_023`, `MEM_024`, `MEM_026` conservan exclusiones en texto libre para limpieza en pasada posterior.
 
+## Lote 8 (`AKT` + `CAT` + `MOT` + `NEG` + `VOL`, Commit Z + Commit AA)
+
+- **2 fusiones:**
+  - `MOT_009` (*Mitgehen*, `w=0`, autorreferencia) → `CAT_003` (*Mitmachen y Mitgehen*, `w=2`); referencia en `NEU_006` actualizada a `CAT_003`.
+  - `VOL_008` (*Impulsividad patológica*, `w=2`, definición idéntica verificada) → `VOL_007` (*Impulsividad*, `w=2`).
+- **Distribución `risk_weight` 0..5 actualizada:** **`102 / 116 / 48 / 5 / 3 / 7`** (**281 términos**, partiendo de `103/116/49/5/3/7` real tras 7B con `MEM_004` en `w=1`), validada en `scripts/test_lexicon_tools.mjs`.
+- **Bloqueantes resueltos:**
+  - `AKT_001` (*Acatisia*): autorreferencia reemplazada por `AFF_007` (*Ansiedad*), `MOT_005` (*Discinesia*) y `RSK_001` (*Riesgo autolítico*).
+  - 6 alertas específicas añadidas en `w=2`: `CAT_003`, `NEG_002`, `NEG_003`, `VOL_001`, `VOL_004` (+ `excl: CAT_002`), `VOL_009`.
+- **CIE-11 (18 ajustes, incluye `CAT_002`):** `AKT_001 → 8A07.1` (*Akathisia*), `VOL_001 → MB22.0` (*Avolition*); vaciados `CAT_002` (`6A21.0` era esquizoafectivo; re-firmado en Commit AA), `CAT_003`/`004`/`005` (`6A21.Z`), `MOT_004` (`MB40.0` era *Asomatognosia*), `NEG_001`/`002` (`6A20` Esquizofrenia), `NEG_003` y `VOL_002`–`007`/`009` (`MB24.*`). `MOT_005` (*Discinesia*) queda vacío sin código hoja único.
+- **Dominios y errata:** `CAT_004` (`DOM-11 → DOM-05`), `NEG_002` (`+DOM-05, DOM-06`), `NEG_003` (`+DOM-02`); `MOT_010` `"and with"` → `"y con"`.
+- **Pendientes anotados sin tocar:** evaluar en próxima pasada si `MOT_004` excluye `CAT_002`/`CAT_004`, y limpiar placeholder `?:Fobia Social / TEPT` en `NEG_001`.
+
+
 
 
 

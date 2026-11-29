@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (194)
+## Casos pendientes (192)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (193)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (191)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -132,10 +132,9 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | MOT_004 · Catalepsia <!-- k:e201d08154 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MOT_005 · Discinesia <!-- k:12be23ceba --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MOT_007 · Estereotipia <!-- k:fb1d451a8b --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| MOT_009 · Mitgehen <!-- k:3e107e17ab --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality) <!-- k:1d50411b96 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| NEG_002 · Alogia <!-- k:d077ceb952 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto) <!-- k:4f806867b6 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| NEG_002 · Alogia <!-- k:d2854897f3 --> | expresión principal en DOM-05, DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto) <!-- k:dd67f3349c --> | expresión principal en DOM-02, DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEU_003 · Síndrome de Charles Bonnet <!-- k:a4b79fa5fe --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEU_004 · Alucinosis peduncular <!-- k:04cc9be2fc --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEU_005 · Síndrome de la mano alienígena <!-- k:ad835b1a54 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -220,7 +219,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | THO_008 · Paralogia <!-- k:b16f8b5f6f --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_010 · Tangencialidad <!-- k:dcd794913d --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | VOL_005 · Hiperbulia <!-- k:e60710d770 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| VOL_008 · Impulsividad patológica <!-- k:ae8e08018b --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 
 ### Descriptor que coincide con un término del léxico sin enlazar (1)
 
@@ -230,6 +228,10 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · VOL_008 · Impulsividad patológica: expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-11-29 · NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto): expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-11-29 · NEG_002 · Alogia: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-11-29 · MOT_009 · Mitgehen: expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · MEM_028 · Paramnesia del espejo: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · MEM_022 · Onirismo: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · MEM_021 · Obnubilación: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

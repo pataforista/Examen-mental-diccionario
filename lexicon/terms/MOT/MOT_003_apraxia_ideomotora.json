@@ -42,7 +42,18 @@
       "context": "praxias_ideomotoras"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MOT_001",
+      "canonical_name": "Apraxia constructiva",
+      "reason": "La apraxia ideomotora afecta gestos transitivos o intransitivos a la orden; la constructiva afecta el ensamblaje espacial."
+    },
+    {
+      "term_id": "MOT_002",
+      "canonical_name": "Apraxia ideacional",
+      "reason": "En la ideomotora falla la ejecución del gesto simple; en la ideacional se desorganiza la secuencia conceptual completa de una tarea."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",

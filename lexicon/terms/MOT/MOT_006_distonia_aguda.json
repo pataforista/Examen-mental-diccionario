@@ -38,7 +38,13 @@
       "context": "psicomotricidad_conacion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MOT_005",
+      "canonical_name": "Discinesia",
+      "reason": "La distonía aguda produce contracciones sostenidas dolorosas y posturas anómalas (p. ej. crisis oculógira); la discinesia son movimientos repetitivos fluidos."
+    }
+  ],
   "alerts": [
     {
       "type": "safety_critical",

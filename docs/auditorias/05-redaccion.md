@@ -22,9 +22,9 @@ Planilla (`marcador_subjetivo`, `nombre`, `notas_docentes`) o el archivo del té
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (72)
+## Casos pendientes (71)
 
-### Sin notas docentes (72)
+### Sin notas docentes (71)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -98,11 +98,11 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | VOL_004 · Flexibilidad cérea <!-- k:e9740ab8fe --> | sin teaching_notes |  |
 | VOL_005 · Hiperbulia <!-- k:093b80eeae --> | sin teaching_notes |  |
 | VOL_006 · Hipobulia <!-- k:138df43934 --> | sin teaching_notes |  |
-| VOL_008 · Impulsividad patológica <!-- k:f1ecf43763 --> | sin teaching_notes |  |
 | VOL_009 · Negativismo <!-- k:f1a8f11620 --> | sin teaching_notes |  |
 
 ## Resueltos
 
+- 2026-11-29 · VOL_008 · Impulsividad patológica: sin teaching_notes
 - 2026-11-29 · MEM_006 · Amnesia psicógena: sin teaching_notes
 - 2026-11-28 · THO_009 · Perseveración: "El paciente refiere experiencia compatible con perseveración." — describir lo que la persona refiere, con sus palabras — decisión: Opción A: subjective_marker=null y reescrito en behavioral_marker (ver 05-redaccion-marcadores.md, Commit E2) (2026-11-27)
 - 2026-11-28 · THO_002 · Asociación por consonancia (clang): "El paciente refiere experiencia compatible con asociación por consonancia (clang)." — describir lo que la persona refiere, con sus palabras — decisión: Opción A: subjective_marker=null y reescrito en behavioral_marker (ver 05-redaccion-marcadores.md, Commit E2) (2026-11-27)

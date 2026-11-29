@@ -38,9 +38,19 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-05",
+      "relation": "primary_expression",
+      "context": "pobreza_del_lenguaje"
+    },
+    {
       "domain_id": "DOM-09",
       "relation": "primary_expression",
       "context": ""
+    },
+    {
+      "domain_id": "DOM-06",
+      "relation": "secondary_expression",
+      "context": "pobreza_ideativa"
     }
   ],
   "exclusions": [
@@ -53,15 +63,33 @@
       "term_id": "",
       "canonical_name": "Afasia o Mutismo Psicógeno Selectivo",
       "reason": "En la afasia cortical broca se aprecia discurrir con la falla en el polo expresivo sintáctico y lo reportan dolorosamente por la falla focal estricta de base. En este mutismo/pobreza esquizoideo, yace el desapego fundamental y falta del fondo de intercurso de pensamiento o social de ser humano sin el distrés típico en base focal expresiva."
+    },
+    {
+      "term_id": "CNS_006",
+      "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+      "reason": "En la bradipsiquia el pensamiento fluye lento pero puede ser rico en contenido; en la alogia hay reducción masiva de la producción o del contenido ideativo."
+    },
+    {
+      "term_id": "SPE_007",
+      "canonical_name": "Mutismo",
+      "reason": "El mutismo es ausencia total de emisión verbal; la alogia abarca la pobreza cuantitativa o cualitativa del habla y del pensamiento."
+    },
+    {
+      "term_id": "TALD_021",
+      "canonical_name": "Pobreza del habla",
+      "reason": "TALD_021 operacionaliza la reducción cuantitativa de habla en la escala TALD; la alogia integra además la pobreza de contenido y el déficit asociativo negativo."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "diagnostic_error",
+      "message": "Evaluar diagnóstico diferencial con depresión melancólica grave, afasia, sedación farmacológica y deterioro neurocognitivo antes de atribuir a síntoma negativo primario."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "6A20"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "83162002"
     }

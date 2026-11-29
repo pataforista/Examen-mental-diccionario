@@ -21,9 +21,15 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (104)
+## Casos pendientes (103)
 
-### Resto (104)
+### Desactualizadas (volver a revisar) (1)
+
+| Término o campo | Hallazgo | Decisión |
+|---|---|---|
+| CAT_002 · Estupor catatónico <!-- k:047de21ba2 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 3/5 |  |
+
+### Resto (102)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -86,7 +92,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | MOT_006 · Distonía aguda <!-- k:798b893c49 --> | Sin revisar · riesgo 1/5 |  |
 | MOT_007 · Estereotipia <!-- k:7bc01baaf2 --> | Sin revisar · riesgo 0/5 |  |
 | MOT_008 · Manierismos <!-- k:6538f93c0a --> | Sin revisar · riesgo 0/5 |  |
-| MOT_009 · Mitgehen <!-- k:fe4ef9735c --> | Sin revisar · riesgo 0/5 |  |
 | MOT_010 · Tics <!-- k:be22332221 --> | Sin revisar · riesgo 0/5 |  |
 | NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality) <!-- k:880663cce8 --> | Sin revisar · riesgo 1/5 |  |
 | NEG_002 · Alogia <!-- k:30b70b035d --> | Sin revisar · riesgo 2/5 |  |
@@ -129,11 +134,12 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | VOL_005 · Hiperbulia <!-- k:dc71eca246 --> | Sin revisar · riesgo 1/5 |  |
 | VOL_006 · Hipobulia <!-- k:2085fb1c98 --> | Sin revisar · riesgo 1/5 |  |
 | VOL_007 · Impulsividad <!-- k:2a31924328 --> | Sin revisar · riesgo 2/5 |  |
-| VOL_008 · Impulsividad patológica <!-- k:694af9c696 --> | Sin revisar · riesgo 2/5 |  |
 | VOL_009 · Negativismo <!-- k:06ee52a9ca --> | Sin revisar · riesgo 2/5 |  |
 
 ## Resueltos
 
+- 2026-11-29 · VOL_008 · Impulsividad patológica: Sin revisar · riesgo 2/5
+- 2026-11-29 · MOT_009 · Mitgehen: Sin revisar · riesgo 0/5
 - 2026-11-29 · MEM_028 · Paramnesia del espejo: Sin revisar · riesgo 1/5
 - 2026-11-29 · MEM_027 · Hipermnesia traumática: Sin revisar · riesgo 2/5
 - 2026-11-29 · MEM_026 · Síndrome de Korsakoff: Sin revisar · riesgo 2/5

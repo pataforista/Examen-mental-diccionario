@@ -64,15 +64,33 @@
       "term_id": "NEU_007",
       "canonical_name": "Paratonía (Gegenhalten)",
       "reason": "La paratonía es un negativismo motor donde la resistencia del paciente aumenta en proporción a la fuerza del examinador."
+    },
+    {
+      "term_id": "MOT_004",
+      "canonical_name": "Catalepsia",
+      "reason": "La catalepsia es el mantenimiento pasivo de posturas; la flexibilidad cérea añade la resistencia plástica inicial característica al moldear el miembro."
+    },
+    {
+      "term_id": "CAT_003",
+      "canonical_name": "Mitmachen y Mitgehen",
+      "reason": "En la flexibilidad cérea existe resistencia plástica inicial y mantenimiento postural; en Mitmachen/Mitgehen el miembro cede con presión mínima sin resistencia."
+    },
+    {
+      "term_id": "CAT_002",
+      "canonical_name": "Estupor catatónico",
+      "reason": "El estupor catatónico es la ausencia global de reactividad psicomotora; la flexibilidad cérea es un signo motor específico del tono al moldeamiento pasivo."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Signo patognomónico de catatonia: evaluar síndrome catatónico completo, descartar etiología médica o tóxica y vigilar riesgo de inmovilidad, deshidratación, tromboembolismo y catatonia maligna."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "2808006"
     }

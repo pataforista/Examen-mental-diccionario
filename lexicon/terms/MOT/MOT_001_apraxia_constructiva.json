@@ -42,7 +42,18 @@
       "context": "praxias_visuoconstructivas"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MOT_002",
+      "canonical_name": "Apraxia ideacional",
+      "reason": "La apraxia constructiva compromete el ensamblaje visoespacial; la ideacional altera la secuencia conceptual de actos complejos con objetos."
+    },
+    {
+      "term_id": "MOT_003",
+      "canonical_name": "Apraxia ideomotora",
+      "reason": "La apraxia constructiva afecta dibujos o construcciones espaciales; la ideomotora impide ejecutar gestos a la orden o imitación."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",

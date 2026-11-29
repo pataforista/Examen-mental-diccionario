@@ -62,13 +62,16 @@
       "reason": "El oposicionismo (ej. trastorno negativista desafiante) tiene intención interpersonal, rebeldía y carga afectiva irritable; el negativismo catatónico es frío, automático y psicomotor."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Signo cardinal de catatonia: vigilar rechazo de ingesta, hidratación y medicación y evaluar causa orgánica o progresión a catatonia maligna."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "34185006"
     }

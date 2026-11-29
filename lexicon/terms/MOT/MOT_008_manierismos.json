@@ -38,7 +38,13 @@
       "context": "psicomotricidad_conacion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MOT_007",
+      "canonical_name": "Estereotipia",
+      "reason": "Los manierismos conservan una intención comunicativa o simbólica idiosincrásica; las estereotipias son repeticiones mecánicas carentes de propósito."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",

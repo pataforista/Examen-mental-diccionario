@@ -37,7 +37,18 @@
       "context": "psicomotricidad_conacion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MOT_001",
+      "canonical_name": "Apraxia constructiva",
+      "reason": "La apraxia ideacional afecta el plan conceptual de tareas secuenciales; la constructiva altera la organización espacial."
+    },
+    {
+      "term_id": "MOT_003",
+      "canonical_name": "Apraxia ideomotora",
+      "reason": "En la ideacional se pierde la secuencia del acto complejo; en la ideomotora se conserva el plan pero falla la ejecución de gestos simples a la orden."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",

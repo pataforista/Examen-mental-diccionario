@@ -44,8 +44,8 @@
   ],
   "exclusions": [
     {
-      "term_id": "MOT_009",
-      "canonical_name": "Mitgehen",
+      "term_id": "CAT_003",
+      "canonical_name": "Mitmachen y Mitgehen",
       "reason": "En mitgehen la respuesta es al movimiento del examinador; en utilización es al objeto."
     }
   ],

@@ -88,9 +88,19 @@
   ],
   "exclusions": [
     {
-      "term_id": "AKT_001",
-      "canonical_name": "Acatisia",
-      "reason": "Sin exclusiones diferenciales obligatorias documentadas en esta versión."
+      "term_id": "AFF_007",
+      "canonical_name": "Ansiedad",
+      "reason": "La ansiedad es un estado afectivo de aprensión o preocupación; la acatisia es una urgencia motora egodistónica (frecuentemente inducida por fármacos) con incapacidad para permanecer quieto."
+    },
+    {
+      "term_id": "MOT_005",
+      "canonical_name": "Discinesia",
+      "reason": "La discinesia consiste en movimientos involuntarios anormales sin urgencia subjetiva; la acatisia combina inquietud interna penosa con necesidad imperiosa de moverse."
+    },
+    {
+      "term_id": "RSK_001",
+      "canonical_name": "Riesgo autolítico (general)",
+      "reason": "La acatisia severa puede desencadenar desesperación y conductas suicidas impulsivas; diferenciar el riesgo autolítico del cuadro motor para tratar la causa farmacológica sin subir la dosis."
     }
   ],
   "teaching_notes": [
@@ -110,5 +120,10 @@
       "psicopatologia_clasica"
     ]
   },
-  "mappings": {}
+  "mappings": {
+    "cie11": {
+      "code": "8A07.1",
+      "label": "Akathisia"
+    }
+  }
 }

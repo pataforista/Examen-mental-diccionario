@@ -11,6 +11,16 @@
       "term": "fenómeno del imán",
       "context": "clínico",
       "locale": "es"
+    },
+    {
+      "term": "mitgehen",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "mitmachen",
+      "context": "clínico",
+      "locale": "es"
     }
   ],
   "term_kind": "síntoma",
@@ -47,19 +57,26 @@
       "term_id": "VOL_004",
       "canonical_name": "Flexibilidad cérea",
       "reason": "En la flexibilidad cérea hay una resistencia plástica inicial; en el Mitmachen la resistencia es nula."
+    },
+    {
+      "term_id": "CAT_005",
+      "canonical_name": "Obediencia automática",
+      "reason": "Mitmachen/Mitgehen son respuestas motoras pasivas ante presión física del examinador; la obediencia automática es el cumplimiento literal e inmediato de órdenes verbales."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Signo catatónico motor: evaluar síndrome catatónico completo (escala Bush-Francis), descartar etiología médica o neurológica y vigilar progresión a catatonia maligna."
+    }
+  ],
   "teaching_notes": [
     "Diferenciar Mitgehen (seguimiento activo pero automático) de Mitmachen (cooperación pasiva).",
     "Es un signo muy específico de catatonia y difícil de simular."
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6A21.Z",
-      "label": "Catatonia"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "247895000",
       "preferred_term": "Mitgehen (finding)"
