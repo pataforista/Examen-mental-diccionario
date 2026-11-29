@@ -82,5 +82,12 @@
     }
   },
   "version": "1.0.0",
-  "status": "active"
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "4c5c3df4ecc682f1",
+    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+  }
 }

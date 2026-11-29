@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:45:19.098Z",
+  "generated_at": "2026-11-29T20:46:06.915Z",
   "total_terms": 283,
   "terms": [
     {
@@ -11387,7 +11387,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_002",
@@ -11481,7 +11486,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_003",
@@ -11567,7 +11577,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_004",
@@ -11678,6 +11693,11 @@
         "clinical_tradition": [
           "psicopatologia_clasica"
         ]
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -11774,7 +11794,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_007",
@@ -11858,7 +11883,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_008",
@@ -11944,7 +11974,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_009",
@@ -12025,7 +12060,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_010",
@@ -12106,7 +12146,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_011",
@@ -12303,7 +12348,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_013",
@@ -12400,7 +12450,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_015",
@@ -12487,7 +12542,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_017",
@@ -12611,6 +12671,11 @@
         "clinical_tradition": [
           "psicopatologia_clasica"
         ]
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -12685,7 +12750,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_019",
@@ -12774,7 +12844,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_020",
@@ -12855,7 +12930,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_021",
@@ -12953,7 +13033,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_022",
@@ -13042,7 +13127,12 @@
           "psicopatologia_francesa"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_023",
@@ -13135,7 +13225,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_024",
@@ -13216,7 +13311,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_025",
@@ -13424,7 +13524,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_027",
@@ -13507,7 +13612,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_028",
@@ -13601,7 +13711,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MOT_001",

@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (127)
+## Casos pendientes (104)
 
-### Resto (127)
+### Resto (104)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -78,29 +78,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | INS_010 · Noesis de recuperación <!-- k:b555051ddb --> | Sin revisar · riesgo 1/5 |  |
 | JUD_001 · Juicio <!-- k:4c0e408d7b --> | Sin revisar · riesgo 1/5 |  |
 | JUD_002 · Juicio de Realidad <!-- k:1e3e04518e --> | Sin revisar · riesgo 1/5 |  |
-| MEM_001 · Alteración de conciencia <!-- k:ebbdf5e318 --> | Sin revisar · riesgo 0/5 |  |
-| MEM_002 · Amnesia anterógrada <!-- k:7dffc13725 --> | Sin revisar · riesgo 1/5 |  |
-| MEM_003 · Amnesia anterógrada disociativa <!-- k:bfd84cf42e --> | Sin revisar · riesgo 1/5 |  |
-| MEM_004 · Amnesia disociativa <!-- k:c3ab92e0dc --> | Sin revisar · riesgo 1/5 |  |
-| MEM_005 · Amnesia global transitoria <!-- k:ed9eb51346 --> | Sin revisar · riesgo 1/5 |  |
-| MEM_007 · Amnesia retrógrada <!-- k:cf3ef8c5b5 --> | Sin revisar · riesgo 1/5 |  |
-| MEM_008 · Confabulación espontánea <!-- k:ab18839cdc --> | Sin revisar · riesgo 1/5 |  |
-| MEM_009 · Confabulación provocada <!-- k:014f6b3a8a --> | Sin revisar · riesgo 0/5 |  |
-| MEM_010 · Criptomnesia <!-- k:4144658e5e --> | Sin revisar · riesgo 0/5 |  |
-| MEM_012 · Déjà senti <!-- k:38687148df --> | Sin revisar · riesgo 0/5 |  |
-| MEM_013 · Déjà vu <!-- k:4f77756f74 --> | Sin revisar · riesgo 0/5 |  |
-| MEM_015 · Estado confusional <!-- k:a698c23ece --> | Sin revisar · riesgo 1/5 |  |
-| MEM_017 · Fuga disociativa <!-- k:987fe49306 --> | Sin revisar · riesgo 2/5 |  |
-| MEM_018 · Inatención <!-- k:5f26d05bdf --> | Sin revisar · riesgo 0/5 |  |
-| MEM_019 · Jamais vu <!-- k:5d7c21932a --> | Sin revisar · riesgo 0/5 |  |
-| MEM_020 · Memoria dependiente del estado <!-- k:94c47e918f --> | Sin revisar · riesgo 0/5 |  |
-| MEM_021 · Obnubilación <!-- k:db1c1bad25 --> | Sin revisar · riesgo 1/5 |  |
-| MEM_022 · Onirismo <!-- k:5d28765a54 --> | Sin revisar · riesgo 2/5 |  |
-| MEM_023 · Paramnesia reduplicativa <!-- k:fc44672a1f --> | Sin revisar · riesgo 1/5 |  |
-| MEM_024 · Presque vu patológico <!-- k:c84f98e8a8 --> | Sin revisar · riesgo 0/5 |  |
-| MEM_026 · Síndrome de Korsakoff <!-- k:0572898bec --> | Sin revisar · riesgo 2/5 |  |
-| MEM_027 · Hipermnesia traumática <!-- k:34d040c986 --> | Sin revisar · riesgo 2/5 |  |
-| MEM_028 · Paramnesia del espejo <!-- k:baa562327d --> | Sin revisar · riesgo 1/5 |  |
 | MOT_001 · Apraxia constructiva <!-- k:6a26bfe561 --> | Sin revisar · riesgo 0/5 |  |
 | MOT_002 · Apraxia ideacional <!-- k:abb63f44e4 --> | Sin revisar · riesgo 0/5 |  |
 | MOT_003 · Apraxia ideomotora <!-- k:4ce05bc465 --> | Sin revisar · riesgo 0/5 |  |
@@ -157,6 +134,29 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · MEM_028 · Paramnesia del espejo: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_027 · Hipermnesia traumática: Sin revisar · riesgo 2/5
+- 2026-11-29 · MEM_026 · Síndrome de Korsakoff: Sin revisar · riesgo 2/5
+- 2026-11-29 · MEM_024 · Presque vu patológico: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_023 · Paramnesia reduplicativa: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_022 · Onirismo: Sin revisar · riesgo 2/5
+- 2026-11-29 · MEM_021 · Obnubilación: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_020 · Memoria dependiente del estado: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_019 · Jamais vu: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_018 · Inatención: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_017 · Fuga disociativa: Sin revisar · riesgo 2/5
+- 2026-11-29 · MEM_015 · Estado confusional: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_013 · Déjà vu: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_012 · Déjà senti: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_010 · Criptomnesia: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_009 · Confabulación provocada: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_008 · Confabulación espontánea: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_007 · Amnesia retrógrada: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_005 · Amnesia global transitoria: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_004 · Amnesia disociativa: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_003 · Amnesia anterógrada disociativa: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_002 · Amnesia anterógrada: Sin revisar · riesgo 1/5
+- 2026-11-29 · MEM_001 · Alteración de conciencia: Sin revisar · riesgo 0/5
 - 2026-11-29 · MEM_014 · Déjà vu / Jamais vu: Sin revisar · riesgo 0/5
 - 2026-11-29 · MEM_006 · Amnesia psicógena: Sin revisar · riesgo 1/5
 - 2026-11-29 · COG_006 · Déficit intelectual: Sin revisar · riesgo 1/5

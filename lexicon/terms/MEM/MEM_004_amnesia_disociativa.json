@@ -107,5 +107,12 @@
     "clinical_tradition": [
       "psicopatologia_clasica"
     ]
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "5db59079c2602994",
+    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
   }
 }
