@@ -103,8 +103,8 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-11-29",
-    "content_hash": "ff1b72bae3b6ffae",
-    "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "content_hash": "d585f85863e4f827",
+    "notes": "Re-firmado en Lote 5B por absorcion de TALD_008 (glosomania/clanging y scale_id TALD_015); firma previa de 5A cubria el estado anterior"
   },
   "clinical_assessment": {
     "recommended_scales": [

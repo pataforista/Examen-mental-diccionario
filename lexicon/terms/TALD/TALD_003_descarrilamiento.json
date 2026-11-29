@@ -84,5 +84,12 @@
     "clinical_tradition": [
       "psicopatologia_clinica"
     ]
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "bb00acd6e7428a3e",
+    "notes": "Lote 5B emd-y9e (TALD_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }
