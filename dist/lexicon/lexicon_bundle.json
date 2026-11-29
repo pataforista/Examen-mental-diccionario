@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-28T13:49:53.538Z",
+  "generated_at": "2026-11-29T15:28:25.528Z",
   "total_terms": 289,
   "terms": [
     {
@@ -15191,7 +15191,13 @@
           "context": "sensopercepcion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "PER_014",
+          "canonical_name": "Ilusión",
+          "reason": "En los acoasmas no existe estímulo acústico externo; en la ilusión se malinterpreta un sonido real."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -15265,7 +15271,13 @@
           "context": "sensopercepcion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "PER_003",
+          "canonical_name": "Alucinaciones auditivas dialogantes",
+          "reason": "Las comentadoras narran las acciones del paciente en tercera persona; las dialogantes son dos o más voces conversando entre sí."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -15358,7 +15370,13 @@
           "context": "sensopercepcion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "PER_002",
+          "canonical_name": "Alucinaciones auditivas comentadoras",
+          "reason": "Las dialogantes conversan entre sí sobre el paciente; las comentadoras narran continuamente sus actos."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -15552,6 +15570,11 @@
           "canonical_name": "Pseudoalucinación",
           "reason": "En pseudoalucinación predomina la atribución interna, no el anclaje a sueño.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "PER_006",
+          "canonical_name": "Alucinaciones hipnopómpicas",
+          "reason": "Las hipnagógicas ocurren al iniciar el sueño; las hipnopómpicas ocurren al despertar."
         }
       ],
       "alerts": [
@@ -15670,6 +15693,11 @@
           "canonical_name": "Alucinación verdadera",
           "reason": "Las alucinaciones verdaderas pueden ocurrir fuera de transiciones sueño-vigilia.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "PER_005",
+          "canonical_name": "Alucinaciones hipnagógicas",
+          "reason": "Las hipnopómpicas ocurren al despertar; las hipnagógicas ocurren en la transición vigilia-sueño."
         }
       ],
       "alerts": [
@@ -15744,8 +15772,19 @@
           "context": "sensopercepcion"
         }
       ],
-      "exclusions": [],
-      "alerts": [],
+      "exclusions": [
+        {
+          "term_id": "PER_022",
+          "canonical_name": "Sentido de presencia",
+          "reason": "En el sentido de presencia hay convicción de alguien cercano sin percepción sensorial; en la extracampina existe percepción sensorial definida fuera del campo fisiológico."
+        }
+      ],
+      "alerts": [
+        {
+          "type": "clinical_differentiation",
+          "message": "Distinguir de pseudoalucinación, sentido de presencia y error de localización; verificar si la percepción ocurre realmente fuera del campo sensorial fisiológico."
+        }
+      ],
       "teaching_notes": [
         "Es un fenómeno espacialmente paradójico. El paciente no 'siente' que está ahí, 'lo ve' con los ojos de la mente pero proyectado fuera del rango visual.",
         "Diferenciar del 'Sentido de presencia' donde no hay imagen sensorial clara."
@@ -15822,6 +15861,11 @@
           "term_id": "PER_014",
           "canonical_name": "Ilusión",
           "reason": "En la ilusión el estímulo real se transforma; en la alucinación funcional, se perciben ambos simultáneamente."
+        },
+        {
+          "term_id": "PER_009",
+          "canonical_name": "Alucinación refleja",
+          "reason": "En la funcional el estímulo real y la alucinación comparten modalidad sensorial; en la refleja pertenecen a modalidades distintas."
         }
       ],
       "alerts": [
@@ -15908,7 +15952,13 @@
           "context": "sensopercepcion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "PER_008",
+          "canonical_name": "Alucinación funcional",
+          "reason": "En la refleja el estímulo desencadenante está en otra modalidad sensorial; en la funcional ocurre en la misma modalidad."
+        }
+      ],
       "alerts": [
         {
           "type": "toxicological_warning",
@@ -16039,6 +16089,11 @@
           "canonical_name": "Ilusión",
           "reason": "La ilusión requiere un estímulo real malinterpretado.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "PER_011",
+          "canonical_name": "Alucinosis",
+          "reason": "En la alucinosis se conserva el juicio de realidad (insight de irrealidad); en la alucinación verdadera hay convicción de realidad."
         }
       ],
       "alerts": [
@@ -16544,6 +16599,11 @@
           "canonical_name": "Alucinación verdadera",
           "reason": "En la alucinación no existe estímulo externo real.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "PER_001",
+          "canonical_name": "Acoasmas",
+          "reason": "La ilusión parte de un estímulo real deformado; los acoasmas son sonidos elementales sin estímulo externo."
         }
       ],
       "alerts": [
@@ -17165,6 +17225,11 @@
           "canonical_name": "Alucinación verdadera",
           "reason": "En la alucinación verdadera existe atribución externa y pérdida del juicio de realidad.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "PER_011",
+          "canonical_name": "Alucinosis",
+          "reason": "La pseudoalucinación se vive en el espacio interno sin objetividad plena; la alucinosis se percibe como externa pero con insight de irrealidad."
         }
       ],
       "alerts": [
@@ -17202,7 +17267,7 @@
     },
     {
       "term_id": "PER_022",
-      "canonical_name": "Sentido de Presencia",
+      "canonical_name": "Sentido de presencia",
       "synonyms_and_slang": [
         {
           "term": "presencia fantasmagórica",
@@ -17331,9 +17396,14 @@
       ],
       "exclusions": [
         {
-          "term_id": "PER_023",
-          "canonical_name": "Sonorización del pensamiento (Gedankenlautwerden)",
-          "reason": "Sin exclusiones diferenciales obligatorias documentadas en esta versión."
+          "term_id": "DEL_015",
+          "canonical_name": "Difusión del pensamiento",
+          "reason": "En la difusión los pensamientos se escapan y otros acceden a ellos; en la sonorización el paciente los oye él mismo en voz alta."
+        },
+        {
+          "term_id": "PER_010",
+          "canonical_name": "Alucinación verdadera",
+          "reason": "En la alucinación verbal externa la voz es percibida como ajena; en la sonorización el paciente reconoce que se trata de su propio pensamiento."
         }
       ],
       "alerts": [

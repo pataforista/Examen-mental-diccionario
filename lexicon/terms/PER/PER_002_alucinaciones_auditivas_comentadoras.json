@@ -37,7 +37,13 @@
       "context": "sensopercepcion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "PER_003",
+      "canonical_name": "Alucinaciones auditivas dialogantes",
+      "reason": "Las comentadoras narran las acciones del paciente en tercera persona; las dialogantes son dos o más voces conversando entre sí."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",

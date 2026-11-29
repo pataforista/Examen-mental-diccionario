@@ -37,7 +37,13 @@
       "context": "sensopercepcion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "PER_014",
+      "canonical_name": "Ilusión",
+      "reason": "En los acoasmas no existe estímulo acústico externo; en la ilusión se malinterpreta un sonido real."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",

@@ -37,7 +37,13 @@
       "context": "sensopercepcion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "PER_008",
+      "canonical_name": "Alucinación funcional",
+      "reason": "En la refleja el estímulo desencadenante está en otra modalidad sensorial; en la funcional ocurre en la misma modalidad."
+    }
+  ],
   "alerts": [
     {
       "type": "toxicological_warning",

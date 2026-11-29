@@ -83,6 +83,11 @@
       "canonical_name": "Pseudoalucinación",
       "reason": "En pseudoalucinación predomina la atribución interna, no el anclaje a sueño.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "PER_006",
+      "canonical_name": "Alucinaciones hipnopómpicas",
+      "reason": "Las hipnagógicas ocurren al iniciar el sueño; las hipnopómpicas ocurren al despertar."
     }
   ],
   "alerts": [

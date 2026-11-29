@@ -77,6 +77,11 @@
       "canonical_name": "Alucinación verdadera",
       "reason": "Las alucinaciones verdaderas pueden ocurrir fuera de transiciones sueño-vigilia.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "PER_005",
+      "canonical_name": "Alucinaciones hipnagógicas",
+      "reason": "Las hipnopómpicas ocurren al despertar; las hipnagógicas ocurren en la transición vigilia-sueño."
     }
   ],
   "alerts": [

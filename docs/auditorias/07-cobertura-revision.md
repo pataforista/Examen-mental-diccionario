@@ -1,6 +1,6 @@
 # Auditoría: Cobertura de la revisión clínica
 
-> Generado con `npm run lexicon:audit` el 2026-11-28. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
+> Generado con `npm run lexicon:audit` el 2026-11-29. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
 
 ## Qué revisa
 
@@ -195,7 +195,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | PER_019 · Palinopsia <!-- k:ba5096d35a --> | Sin revisar · riesgo 0/5 |  |
 | PER_020 · Pareidolia <!-- k:b8b7719e6e --> | Sin revisar · riesgo 0/5 |  |
 | PER_021 · Pseudoalucinación <!-- k:ae68576beb --> | Sin revisar · riesgo 1/5 |  |
-| PER_022 · Sentido de Presencia <!-- k:2d99d6ad2c --> | Sin revisar · riesgo 1/5 |  |
+| PER_022 · Sentido de presencia <!-- k:2d99d6ad2c --> | Sin revisar · riesgo 1/5 |  |
 | PER_023 · Sonorización del pensamiento (Gedankenlautwerden) <!-- k:87e51b33cf --> | Sin revisar · riesgo 0/5 |  |
 | PHM_001 · Alteración del campo de conciencia (EASE) <!-- k:8d1bb3a650 --> | Sin revisar · riesgo 1/5 |  |
 | PHM_002 · Rapto de atención (EASE) <!-- k:d4feaca43d --> | Sin revisar · riesgo 1/5 |  |

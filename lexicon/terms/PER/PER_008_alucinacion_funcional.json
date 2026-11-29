@@ -42,6 +42,11 @@
       "term_id": "PER_014",
       "canonical_name": "Ilusión",
       "reason": "En la ilusión el estímulo real se transforma; en la alucinación funcional, se perciben ambos simultáneamente."
+    },
+    {
+      "term_id": "PER_009",
+      "canonical_name": "Alucinación refleja",
+      "reason": "En la funcional el estímulo real y la alucinación comparten modalidad sensorial; en la refleja pertenecen a modalidades distintas."
     }
   ],
   "alerts": [

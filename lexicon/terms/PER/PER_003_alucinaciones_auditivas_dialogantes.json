@@ -37,7 +37,13 @@
       "context": "sensopercepcion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "PER_002",
+      "canonical_name": "Alucinaciones auditivas comentadoras",
+      "reason": "Las dialogantes conversan entre sí sobre el paciente; las comentadoras narran continuamente sus actos."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",

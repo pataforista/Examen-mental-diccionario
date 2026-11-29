@@ -1,6 +1,6 @@
 # Auditoría: Dominios y listas del Integrador
 
-> Generado con `npm run lexicon:audit` el 2026-11-28. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
+> Generado con `npm run lexicon:audit` el 2026-11-29. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
 
 ## Qué revisa
 
@@ -158,7 +158,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | PER_017 · Metamorfopsia <!-- k:48e39c67b9 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_019 · Palinopsia <!-- k:f60f642609 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_020 · Pareidolia <!-- k:634f20d942 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_022 · Sentido de Presencia <!-- k:fa432bae0c --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| PER_022 · Sentido de presencia <!-- k:fa432bae0c --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_023 · Sonorización del pensamiento (Gedankenlautwerden) <!-- k:5e0493ec53 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PHM_001 · Alteración del campo de conciencia (EASE) <!-- k:8af9c96868 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PHM_002 · Rapto de atención (EASE) <!-- k:e44c8fa0ce --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |

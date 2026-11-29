@@ -51,3 +51,8 @@
 - `DEL_030` Fregoli corregido `síntoma → síndrome`.
 - Distribución final: `106/110/58/5/3/7` (289 términos).
 - Pendientes para próxima pasada taxonómica: `term_kind` de `DEL_018` y `DEL_031`, y exclusiones de los 16 `DEL_*` restantes.
+
+## Notas Commit J (previo a firma de Lote 3 `PER_*`, 2026-11-29)
+
+- **Patrón schneideriano (`risk_weight` 0 vs 1):** revisar en bloque en próxima pasada clínica si los síntomas de primer rango (`DEL_015`, `DEL_022`, `DEL_027`, `PER_002`, `PER_003`, `PER_023`) pasan de `0 → 1` (relevancia diagnóstica/diferencial). Por consistencia se mantienen en `0` en Commit J.
+- **`PER_001` Acoasmas:** revisar en próxima pasada de redacción el matiz diferencial frente a tinnitus (cualidad alucinatoria externa).

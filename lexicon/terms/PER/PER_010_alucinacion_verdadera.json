@@ -90,6 +90,11 @@
       "canonical_name": "Ilusión",
       "reason": "La ilusión requiere un estímulo real malinterpretado.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "PER_011",
+      "canonical_name": "Alucinosis",
+      "reason": "En la alucinosis se conserva el juicio de realidad (insight de irrealidad); en la alucinación verdadera hay convicción de realidad."
     }
   ],
   "alerts": [

@@ -39,9 +39,14 @@
   ],
   "exclusions": [
     {
-      "term_id": "PER_023",
-      "canonical_name": "Sonorización del pensamiento (Gedankenlautwerden)",
-      "reason": "Sin exclusiones diferenciales obligatorias documentadas en esta versión."
+      "term_id": "DEL_015",
+      "canonical_name": "Difusión del pensamiento",
+      "reason": "En la difusión los pensamientos se escapan y otros acceden a ellos; en la sonorización el paciente los oye él mismo en voz alta."
+    },
+    {
+      "term_id": "PER_010",
+      "canonical_name": "Alucinación verdadera",
+      "reason": "En la alucinación verbal externa la voz es percibida como ajena; en la sonorización el paciente reconoce que se trata de su propio pensamiento."
     }
   ],
   "alerts": [

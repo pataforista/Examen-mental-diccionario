@@ -38,8 +38,19 @@
       "context": "sensopercepcion"
     }
   ],
-  "exclusions": [],
-  "alerts": [],
+  "exclusions": [
+    {
+      "term_id": "PER_022",
+      "canonical_name": "Sentido de presencia",
+      "reason": "En el sentido de presencia hay convicción de alguien cercano sin percepción sensorial; en la extracampina existe percepción sensorial definida fuera del campo fisiológico."
+    }
+  ],
+  "alerts": [
+    {
+      "type": "clinical_differentiation",
+      "message": "Distinguir de pseudoalucinación, sentido de presencia y error de localización; verificar si la percepción ocurre realmente fuera del campo sensorial fisiológico."
+    }
+  ],
   "teaching_notes": [
     "Es un fenómeno espacialmente paradójico. El paciente no 'siente' que está ahí, 'lo ve' con los ojos de la mente pero proyectado fuera del rango visual.",
     "Diferenciar del 'Sentido de presencia' donde no hay imagen sensorial clara."

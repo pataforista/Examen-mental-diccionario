@@ -1,6 +1,6 @@
 # Auditorías del léxico
 
-> Generado con `npm run lexicon:audit` el 2026-11-28. Cómo trabajar con estos documentos: [guía de revisión clínica](../GUIA_REVISION_CLINICA.md).
+> Generado con `npm run lexicon:audit` el 2026-11-29. Cómo trabajar con estos documentos: [guía de revisión clínica](../GUIA_REVISION_CLINICA.md).
 
 Cada auditoría reúne un tipo de hallazgo que necesita **criterio clínico**: el validador los detecta, pero no puede decidir cuál es la opción correcta. Los errores que rompen la app no están aquí: los bloquea `npm test`.
 

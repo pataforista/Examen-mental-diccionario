@@ -54,6 +54,11 @@
       "canonical_name": "Alucinación verdadera",
       "reason": "En la alucinación no existe estímulo externo real.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "PER_001",
+      "canonical_name": "Acoasmas",
+      "reason": "La ilusión parte de un estímulo real deformado; los acoasmas son sonidos elementales sin estímulo externo."
     }
   ],
   "alerts": [
