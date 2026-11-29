@@ -75,5 +75,12 @@
       "context": "clínico",
       "locale": "es"
     }
-  ]
+  ],
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "35bbe17bbf902ab8",
+    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+  }
 }

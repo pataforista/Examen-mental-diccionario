@@ -79,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "0d869edd3754f524",
-    "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-11-29",
+    "content_hash": "29ece4f90c7a5b92",
+    "notes": "Re-firmado en Lote 8 tras corregir CIE-11 erroneo (vaciado 6A21.0 esquizoafectivo); firma previa de Lote 1 cubria el estado anterior"
   }
 }

@@ -21,19 +21,12 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (103)
+## Casos pendientes (78)
 
-### Desactualizadas (volver a revisar) (1)
-
-| Término o campo | Hallazgo | Decisión |
-|---|---|---|
-| CAT_002 · Estupor catatónico <!-- k:047de21ba2 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 3/5 |  |
-
-### Resto (102)
+### Resto (78)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
-| AKT_001 · Acatisia <!-- k:7ca2224596 --> | Sin revisar · riesgo 2/5 |  |
 | APP_001 · Actitud hacia el entrevistador <!-- k:99d99bc01c --> | Sin revisar · riesgo 0/5 |  |
 | APP_002 · Aliño e higiene <!-- k:2488f866f4 --> | Sin revisar · riesgo 0/5 |  |
 | APP_003 · Contacto visual <!-- k:4bbd57e24d --> | Sin revisar · riesgo 0/5 |  |
@@ -57,9 +50,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | ARC_019 · Psicastenia <!-- k:be3a42a13b --> | Sin revisar · riesgo 1/5 |  |
 | ARC_020 · Wahnstimmung <!-- k:2026df7a38 --> | Sin revisar · riesgo 2/5 |  |
 | ARC_021 · Psicosis maníaco-depresiva <!-- k:ffb3688a65 --> | Sin revisar · riesgo 0/5 |  |
-| CAT_003 · Mitmachen y Mitgehen <!-- k:2192692fa0 --> | Sin revisar · riesgo 2/5 |  |
-| CAT_004 · Mutismo catatónico <!-- k:febcb8c9c3 --> | Sin revisar · riesgo 2/5 |  |
-| CAT_005 · Obediencia automática <!-- k:1f5ea09541 --> | Sin revisar · riesgo 2/5 |  |
 | CNT_001 · Idea sobrevalorada <!-- k:a498fe403b --> | Sin revisar · riesgo 0/5 |  |
 | CNT_002 · Obsesión <!-- k:4f2a1518a1 --> | Sin revisar · riesgo 0/5 |  |
 | HIS_001 · Folie à deux <!-- k:f58f21e53c --> | Sin revisar · riesgo 2/5 |  |
@@ -84,18 +74,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | INS_010 · Noesis de recuperación <!-- k:b555051ddb --> | Sin revisar · riesgo 1/5 |  |
 | JUD_001 · Juicio <!-- k:4c0e408d7b --> | Sin revisar · riesgo 1/5 |  |
 | JUD_002 · Juicio de Realidad <!-- k:1e3e04518e --> | Sin revisar · riesgo 1/5 |  |
-| MOT_001 · Apraxia constructiva <!-- k:6a26bfe561 --> | Sin revisar · riesgo 0/5 |  |
-| MOT_002 · Apraxia ideacional <!-- k:abb63f44e4 --> | Sin revisar · riesgo 0/5 |  |
-| MOT_003 · Apraxia ideomotora <!-- k:4ce05bc465 --> | Sin revisar · riesgo 0/5 |  |
-| MOT_004 · Catalepsia <!-- k:f7d472dd0c --> | Sin revisar · riesgo 1/5 |  |
-| MOT_005 · Discinesia <!-- k:0f7dbd1c58 --> | Sin revisar · riesgo 1/5 |  |
-| MOT_006 · Distonía aguda <!-- k:798b893c49 --> | Sin revisar · riesgo 1/5 |  |
-| MOT_007 · Estereotipia <!-- k:7bc01baaf2 --> | Sin revisar · riesgo 0/5 |  |
-| MOT_008 · Manierismos <!-- k:6538f93c0a --> | Sin revisar · riesgo 0/5 |  |
-| MOT_010 · Tics <!-- k:be22332221 --> | Sin revisar · riesgo 0/5 |  |
-| NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality) <!-- k:880663cce8 --> | Sin revisar · riesgo 1/5 |  |
-| NEG_002 · Alogia <!-- k:30b70b035d --> | Sin revisar · riesgo 2/5 |  |
-| NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto) <!-- k:24779a0347 --> | Sin revisar · riesgo 2/5 |  |
 | NEU_001 · Agnosia visual <!-- k:cc1c4fdb74 --> | Sin revisar · riesgo 1/5 |  |
 | NEU_002 · Prosopagnosia <!-- k:5ca1a04e37 --> | Sin revisar · riesgo 1/5 |  |
 | NEU_003 · Síndrome de Charles Bonnet <!-- k:4c44181ccb --> | Sin revisar · riesgo 1/5 |  |
@@ -127,17 +105,34 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | SELF_011 · Transitivismo <!-- k:d455d87df0 --> | Sin revisar · riesgo 1/5 |  |
 | SOM_001 · Dismorfofobia <!-- k:8f9486d650 --> | Sin revisar · riesgo 2/5 |  |
 | SOM_002 · Hipocondría <!-- k:67f8241850 --> | Sin revisar · riesgo 1/5 |  |
-| VOL_001 · Abulia <!-- k:bc8ee49514 --> | Sin revisar · riesgo 2/5 |  |
-| VOL_002 · Ambivalencia volitiva <!-- k:190e605a26 --> | Sin revisar · riesgo 1/5 |  |
-| VOL_003 · Ecopraxia <!-- k:500d81ccf7 --> | Sin revisar · riesgo 1/5 |  |
-| VOL_004 · Flexibilidad cérea <!-- k:1d2f3e4ef8 --> | Sin revisar · riesgo 2/5 |  |
-| VOL_005 · Hiperbulia <!-- k:dc71eca246 --> | Sin revisar · riesgo 1/5 |  |
-| VOL_006 · Hipobulia <!-- k:2085fb1c98 --> | Sin revisar · riesgo 1/5 |  |
-| VOL_007 · Impulsividad <!-- k:2a31924328 --> | Sin revisar · riesgo 2/5 |  |
-| VOL_009 · Negativismo <!-- k:06ee52a9ca --> | Sin revisar · riesgo 2/5 |  |
 
 ## Resueltos
 
+- 2026-11-29 · VOL_009 · Negativismo: Sin revisar · riesgo 2/5
+- 2026-11-29 · VOL_007 · Impulsividad: Sin revisar · riesgo 2/5
+- 2026-11-29 · VOL_006 · Hipobulia: Sin revisar · riesgo 1/5
+- 2026-11-29 · VOL_005 · Hiperbulia: Sin revisar · riesgo 1/5
+- 2026-11-29 · VOL_004 · Flexibilidad cérea: Sin revisar · riesgo 2/5
+- 2026-11-29 · VOL_003 · Ecopraxia: Sin revisar · riesgo 1/5
+- 2026-11-29 · VOL_002 · Ambivalencia volitiva: Sin revisar · riesgo 1/5
+- 2026-11-29 · VOL_001 · Abulia: Sin revisar · riesgo 2/5
+- 2026-11-29 · NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto): Sin revisar · riesgo 2/5
+- 2026-11-29 · NEG_002 · Alogia: Sin revisar · riesgo 2/5
+- 2026-11-29 · NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality): Sin revisar · riesgo 1/5
+- 2026-11-29 · MOT_010 · Tics: Sin revisar · riesgo 0/5
+- 2026-11-29 · MOT_008 · Manierismos: Sin revisar · riesgo 0/5
+- 2026-11-29 · MOT_007 · Estereotipia: Sin revisar · riesgo 0/5
+- 2026-11-29 · MOT_006 · Distonía aguda: Sin revisar · riesgo 1/5
+- 2026-11-29 · MOT_005 · Discinesia: Sin revisar · riesgo 1/5
+- 2026-11-29 · MOT_004 · Catalepsia: Sin revisar · riesgo 1/5
+- 2026-11-29 · MOT_003 · Apraxia ideomotora: Sin revisar · riesgo 0/5
+- 2026-11-29 · MOT_002 · Apraxia ideacional: Sin revisar · riesgo 0/5
+- 2026-11-29 · MOT_001 · Apraxia constructiva: Sin revisar · riesgo 0/5
+- 2026-11-29 · CAT_005 · Obediencia automática: Sin revisar · riesgo 2/5
+- 2026-11-29 · CAT_004 · Mutismo catatónico: Sin revisar · riesgo 2/5
+- 2026-11-29 · CAT_003 · Mitmachen y Mitgehen: Sin revisar · riesgo 2/5
+- 2026-11-29 · AKT_001 · Acatisia: Sin revisar · riesgo 2/5
+- 2026-11-29 · CAT_002 · Estupor catatónico: Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 3/5
 - 2026-11-29 · VOL_008 · Impulsividad patológica: Sin revisar · riesgo 2/5
 - 2026-11-29 · MOT_009 · Mitgehen: Sin revisar · riesgo 0/5
 - 2026-11-29 · MEM_028 · Paramnesia del espejo: Sin revisar · riesgo 1/5
