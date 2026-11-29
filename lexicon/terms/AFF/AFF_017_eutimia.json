@@ -74,5 +74,12 @@
     "snomed_ct": {}
   },
   "version": "1.0.0",
-  "status": "active"
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "f9d345ac311237c3",
+    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+  }
 }

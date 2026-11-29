@@ -127,5 +127,12 @@
       "code": "MB24.60",
       "label": "Constricted affect"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "cba2f51d38950237",
+    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

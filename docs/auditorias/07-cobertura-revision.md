@@ -21,28 +21,12 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (220)
+## Casos pendientes (204)
 
-### Resto (220)
+### Resto (204)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
-| AFF_001 · Afecto constreñido <!-- k:4117b5f7ea --> | Sin revisar · riesgo 1/5 |  |
-| AFF_002 · Alexitimia <!-- k:ef186bd271 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_003 · Ambivalencia <!-- k:b81376097b --> | Sin revisar · riesgo 1/5 |  |
-| AFF_005 · Angustia <!-- k:9b6338d138 --> | Sin revisar · riesgo 2/5 |  |
-| AFF_006 · Anhedonia <!-- k:c104e37b60 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_007 · Ansiedad <!-- k:ce3d2be1b4 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_009 · Apatía <!-- k:ed8070236c --> | Sin revisar · riesgo 1/5 |  |
-| AFF_010 · Aplanamiento afectivo <!-- k:de4ee7cb52 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_011 · Atimia <!-- k:b366361ef7 --> | Sin revisar · riesgo 2/5 |  |
-| AFF_012 · Culpa patológica <!-- k:58a209495f --> | Sin revisar · riesgo 2/5 |  |
-| AFF_013 · Depresión <!-- k:d56d7b788b --> | Sin revisar · riesgo 2/5 |  |
-| AFF_014 · Disforia <!-- k:14436075fc --> | Sin revisar · riesgo 1/5 |  |
-| AFF_015 · Embotamiento afectivo <!-- k:bf8e6ed83d --> | Sin revisar · riesgo 1/5 |  |
-| AFF_016 · Euforia <!-- k:7500670fce --> | Sin revisar · riesgo 1/5 |  |
-| AFF_017 · Eutimia <!-- k:3b86c9f0be --> | Sin revisar · riesgo 0/5 |  |
-| AFF_018 · Fatiga emocional <!-- k:4fe538e73c --> | Sin revisar · riesgo 1/5 |  |
 | AFF_019 · Hipomanía <!-- k:eee5767ccd --> | Sin revisar · riesgo 1/5 |  |
 | AFF_020 · Hipotimia <!-- k:733ac095b0 --> | Sin revisar · riesgo 1/5 |  |
 | AFF_021 · Incongruencia afectiva <!-- k:1b691a1468 --> | Sin revisar · riesgo 1/5 |  |
@@ -250,6 +234,22 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · AFF_018 · Fatiga emocional: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_017 · Eutimia: Sin revisar · riesgo 0/5
+- 2026-11-29 · AFF_016 · Euforia: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_015 · Embotamiento afectivo: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_014 · Disforia: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_013 · Depresión: Sin revisar · riesgo 2/5
+- 2026-11-29 · AFF_012 · Culpa patológica: Sin revisar · riesgo 2/5
+- 2026-11-29 · AFF_011 · Atimia: Sin revisar · riesgo 2/5
+- 2026-11-29 · AFF_010 · Aplanamiento afectivo: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_009 · Apatía: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_007 · Ansiedad: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_006 · Anhedonia: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_005 · Angustia: Sin revisar · riesgo 2/5
+- 2026-11-29 · AFF_003 · Ambivalencia: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_002 · Alexitimia: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_001 · Afecto constreñido: Sin revisar · riesgo 1/5
 - 2026-11-29 · AFF_008 · Ansiedad afectiva: Sin revisar · riesgo 1/5
 - 2026-11-29 · PER_023 · Sonorización del pensamiento (Gedankenlautwerden): Sin revisar · riesgo 0/5
 - 2026-11-29 · PER_022 · Sentido de presencia: Sin revisar · riesgo 1/5
