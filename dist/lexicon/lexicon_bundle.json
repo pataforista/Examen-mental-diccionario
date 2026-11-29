@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:01:02.849Z",
+  "generated_at": "2026-11-29T20:02:36.418Z",
   "total_terms": 288,
   "terms": [
     {
@@ -1772,7 +1772,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_020",
@@ -1861,7 +1866,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_021",
@@ -1956,7 +1966,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_022",
@@ -2040,7 +2055,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_023",
@@ -2273,7 +2293,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_025",
@@ -2367,7 +2392,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_026",
@@ -2447,7 +2477,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_027",
@@ -2544,7 +2579,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_028",
@@ -2628,7 +2668,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_030",
@@ -2703,7 +2748,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_031",
@@ -2798,7 +2848,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_032",
@@ -2885,7 +2940,12 @@
           "psicopatologia_clásica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_033",
@@ -2962,7 +3022,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_034",
@@ -3048,7 +3113,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "AFF_035",
@@ -3172,6 +3242,11 @@
           "code": "MB24.5",
           "label": "Depressed mood"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -3294,6 +3369,11 @@
           "code": "MB24.8",
           "label": "Elevated mood"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {

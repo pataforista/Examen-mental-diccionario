@@ -118,5 +118,12 @@
       "code": "MB24.8",
       "label": "Elevated mood"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "9fb97023797d4f04",
+    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

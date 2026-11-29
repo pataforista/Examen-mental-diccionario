@@ -120,5 +120,12 @@
       "code": "MB24.5",
       "label": "Depressed mood"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "d3109b2f5dfef44c",
+    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

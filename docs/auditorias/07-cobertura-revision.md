@@ -21,28 +21,12 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (204)
+## Casos pendientes (188)
 
-### Resto (204)
+### Resto (188)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
-| AFF_019 · Hipomanía <!-- k:eee5767ccd --> | Sin revisar · riesgo 1/5 |  |
-| AFF_020 · Hipotimia <!-- k:733ac095b0 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_021 · Incongruencia afectiva <!-- k:1b691a1468 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_022 · Incontinencia afectiva <!-- k:ac1bb7ef65 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_024 · Irritabilidad <!-- k:d3d5766b92 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_025 · Labilidad afectiva <!-- k:cb7cd5a08c --> | Sin revisar · riesgo 1/5 |  |
-| AFF_026 · Llaneza afectiva <!-- k:a2634253ee --> | Sin revisar · riesgo 0/5 |  |
-| AFF_027 · Manía <!-- k:0f54872df0 --> | Sin revisar · riesgo 2/5 |  |
-| AFF_028 · Miedo <!-- k:90b6de6dc1 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_030 · Perplejidad <!-- k:6cf8826fb9 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_031 · Pánico <!-- k:de69348245 --> | Sin revisar · riesgo 2/5 |  |
-| AFF_032 · Raptus <!-- k:090ed5c52d --> | Sin revisar · riesgo 2/5 |  |
-| AFF_033 · Rigidez afectiva <!-- k:3916c3636b --> | Sin revisar · riesgo 1/5 |  |
-| AFF_034 · Sentimientos impuestos <!-- k:5965729266 --> | Sin revisar · riesgo 2/5 |  |
-| AFF_035 · Ánimo depresivo <!-- k:31774958e6 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_036 · Ánimo elevado <!-- k:c1ff91dd59 --> | Sin revisar · riesgo 1/5 |  |
 | AKT_001 · Acatisia <!-- k:7ca2224596 --> | Sin revisar · riesgo 2/5 |  |
 | APP_001 · Actitud hacia el entrevistador <!-- k:99d99bc01c --> | Sin revisar · riesgo 0/5 |  |
 | APP_002 · Aliño e higiene <!-- k:2488f866f4 --> | Sin revisar · riesgo 0/5 |  |
@@ -234,6 +218,22 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · AFF_036 · Ánimo elevado: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_035 · Ánimo depresivo: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_034 · Sentimientos impuestos: Sin revisar · riesgo 2/5
+- 2026-11-29 · AFF_033 · Rigidez afectiva: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_032 · Raptus: Sin revisar · riesgo 2/5
+- 2026-11-29 · AFF_031 · Pánico: Sin revisar · riesgo 2/5
+- 2026-11-29 · AFF_030 · Perplejidad: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_028 · Miedo: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_027 · Manía: Sin revisar · riesgo 2/5
+- 2026-11-29 · AFF_026 · Llaneza afectiva: Sin revisar · riesgo 0/5
+- 2026-11-29 · AFF_025 · Labilidad afectiva: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_024 · Irritabilidad: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_022 · Incontinencia afectiva: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_021 · Incongruencia afectiva: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_020 · Hipotimia: Sin revisar · riesgo 1/5
+- 2026-11-29 · AFF_019 · Hipomanía: Sin revisar · riesgo 1/5
 - 2026-11-29 · AFF_018 · Fatiga emocional: Sin revisar · riesgo 1/5
 - 2026-11-29 · AFF_017 · Eutimia: Sin revisar · riesgo 0/5
 - 2026-11-29 · AFF_016 · Euforia: Sin revisar · riesgo 1/5
