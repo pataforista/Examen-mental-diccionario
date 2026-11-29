@@ -114,5 +114,12 @@
     ]
   },
   "status": "active",
-  "mappings": {}
+  "mappings": {},
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "ff63c76c5c0b700d",
+    "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
+  }
 }

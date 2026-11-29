@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (244)
+## Casos pendientes (221)
 
-### Resto (244)
+### Resto (221)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -174,29 +174,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | NSC_001 · Saliencia aberrante <!-- k:dff876eea6 --> | Sin revisar · riesgo 2/5 |  |
 | NSC_002 · Metacognición <!-- k:aaa6d770c5 --> | Sin revisar · riesgo 0/5 |  |
 | NSC_003 · Anomalía del sentido de agencia <!-- k:83786fc150 --> | Sin revisar · riesgo 1/5 |  |
-| PER_001 · Acoasmas <!-- k:94f44a399b --> | Sin revisar · riesgo 0/5 |  |
-| PER_002 · Alucinaciones auditivas comentadoras <!-- k:2f6673983d --> | Sin revisar · riesgo 0/5 |  |
-| PER_003 · Alucinaciones auditivas dialogantes <!-- k:08e55339be --> | Sin revisar · riesgo 0/5 |  |
-| PER_004 · Alucinaciones cenestésicas <!-- k:0383da77e5 --> | Sin revisar · riesgo 0/5 |  |
-| PER_005 · Alucinaciones hipnagógicas <!-- k:6a65de3a28 --> | Sin revisar · riesgo 0/5 |  |
-| PER_006 · Alucinaciones hipnopómpicas <!-- k:28915d898d --> | Sin revisar · riesgo 0/5 |  |
-| PER_007 · Alucinación extracampina <!-- k:7c583f9409 --> | Sin revisar · riesgo 1/5 |  |
-| PER_008 · Alucinación funcional <!-- k:e00fd0c884 --> | Sin revisar · riesgo 1/5 |  |
-| PER_009 · Alucinación refleja <!-- k:980ef7fe39 --> | Sin revisar · riesgo 1/5 |  |
-| PER_010 · Alucinación verdadera <!-- k:a2c13de2be --> | Sin revisar · riesgo 2/5 |  |
-| PER_011 · Alucinosis <!-- k:781040d721 --> | Sin revisar · riesgo 1/5 |  |
-| PER_012 · Distorsión perceptiva visual <!-- k:840b454462 --> | Sin revisar · riesgo 1/5 |  |
-| PER_013 · Flashback <!-- k:c32d3d48ed --> | Sin revisar · riesgo 2/5 |  |
-| PER_014 · Ilusión <!-- k:679181ad20 --> | Sin revisar · riesgo 0/5 |  |
-| PER_015 · Imagen eidética <!-- k:eb6a1f3f97 --> | Sin revisar · riesgo 0/5 |  |
-| PER_016 · Macropsia <!-- k:441229b460 --> | Sin revisar · riesgo 0/5 |  |
-| PER_017 · Metamorfopsia <!-- k:d4a861c6a5 --> | Sin revisar · riesgo 0/5 |  |
-| PER_018 · Micropsia <!-- k:bc1109da23 --> | Sin revisar · riesgo 0/5 |  |
-| PER_019 · Palinopsia <!-- k:ba5096d35a --> | Sin revisar · riesgo 0/5 |  |
-| PER_020 · Pareidolia <!-- k:b8b7719e6e --> | Sin revisar · riesgo 0/5 |  |
-| PER_021 · Pseudoalucinación <!-- k:ae68576beb --> | Sin revisar · riesgo 1/5 |  |
-| PER_022 · Sentido de presencia <!-- k:2d99d6ad2c --> | Sin revisar · riesgo 1/5 |  |
-| PER_023 · Sonorización del pensamiento (Gedankenlautwerden) <!-- k:87e51b33cf --> | Sin revisar · riesgo 0/5 |  |
 | PHM_001 · Alteración del campo de conciencia (EASE) <!-- k:8d1bb3a650 --> | Sin revisar · riesgo 1/5 |  |
 | PHM_002 · Rapto de atención (EASE) <!-- k:d4feaca43d --> | Sin revisar · riesgo 1/5 |  |
 | PHM_003 · Pérdida de la perspectiva (EASE) <!-- k:da0f6d4ce3 --> | Sin revisar · riesgo 1/5 |  |
@@ -274,6 +251,29 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · PER_023 · Sonorización del pensamiento (Gedankenlautwerden): Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_022 · Sentido de presencia: Sin revisar · riesgo 1/5
+- 2026-11-29 · PER_021 · Pseudoalucinación: Sin revisar · riesgo 1/5
+- 2026-11-29 · PER_020 · Pareidolia: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_019 · Palinopsia: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_018 · Micropsia: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_017 · Metamorfopsia: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_016 · Macropsia: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_015 · Imagen eidética: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_014 · Ilusión: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_013 · Flashback: Sin revisar · riesgo 2/5
+- 2026-11-29 · PER_012 · Distorsión perceptiva visual: Sin revisar · riesgo 1/5
+- 2026-11-29 · PER_011 · Alucinosis: Sin revisar · riesgo 1/5
+- 2026-11-29 · PER_010 · Alucinación verdadera: Sin revisar · riesgo 2/5
+- 2026-11-29 · PER_009 · Alucinación refleja: Sin revisar · riesgo 1/5
+- 2026-11-29 · PER_008 · Alucinación funcional: Sin revisar · riesgo 1/5
+- 2026-11-29 · PER_007 · Alucinación extracampina: Sin revisar · riesgo 1/5
+- 2026-11-29 · PER_006 · Alucinaciones hipnopómpicas: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_005 · Alucinaciones hipnagógicas: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_004 · Alucinaciones cenestésicas: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_003 · Alucinaciones auditivas dialogantes: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_002 · Alucinaciones auditivas comentadoras: Sin revisar · riesgo 0/5
+- 2026-11-29 · PER_001 · Acoasmas: Sin revisar · riesgo 0/5
 - 2026-11-28 · DEL_031 · Síntomas positivos atenuados: Sin revisar · riesgo 0/5
 - 2026-11-28 · DEL_030 · Síndrome de Fregoli: Sin revisar · riesgo 0/5
 - 2026-11-28 · DEL_029 · Síndrome de Cotard: Sin revisar · riesgo 2/5

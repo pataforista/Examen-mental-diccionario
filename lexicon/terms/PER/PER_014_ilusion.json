@@ -96,5 +96,12 @@
       "code": "MB27.4",
       "label": "Illusions"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "2908ba894dc8ae64",
+    "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

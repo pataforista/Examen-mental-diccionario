@@ -125,5 +125,12 @@
       "code": "MB27.23",
       "label": "Hypnagogic hallucinations"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "29c9fcfb0af39204",
+    "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T15:28:25.528Z",
+  "generated_at": "2026-11-29T15:31:30.452Z",
   "total_terms": 289,
   "terms": [
     {
@@ -15230,7 +15230,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_002",
@@ -15329,7 +15334,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_003",
@@ -15409,7 +15419,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_004",
@@ -15483,7 +15498,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_005",
@@ -15612,6 +15632,11 @@
           "code": "MB27.23",
           "label": "Hypnagogic hallucinations"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -15730,7 +15755,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_007",
@@ -15815,7 +15845,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_008",
@@ -15911,7 +15946,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_009",
@@ -15995,7 +16035,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_010",
@@ -16136,6 +16181,11 @@
           "code": "MB27.2",
           "label": "Hallucinations"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -16248,7 +16298,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_012",
@@ -16428,7 +16483,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_013",
@@ -16541,7 +16601,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_014",
@@ -16641,6 +16706,11 @@
           "code": "MB27.4",
           "label": "Illusions"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -16732,7 +16802,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_016",
@@ -16806,7 +16881,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_017",
@@ -16880,7 +16960,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_018",
@@ -16967,7 +17052,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_019",
@@ -17041,7 +17131,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_020",
@@ -17170,7 +17265,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_021",
@@ -17263,7 +17363,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_022",
@@ -17353,7 +17458,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_023",
@@ -17438,7 +17548,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PHM_001",
