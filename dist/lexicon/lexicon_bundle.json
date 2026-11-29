@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T21:04:02.490Z",
+  "generated_at": "2026-11-29T21:04:51.949Z",
   "total_terms": 279,
   "terms": [
     {
@@ -6930,6 +6930,11 @@
           "code": "MB26.6",
           "label": "Overvalued ideas"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -7005,6 +7010,11 @@
           "code": "MB26.5",
           "label": "Obsessions"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -10606,7 +10616,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "INS_003",
@@ -10677,7 +10692,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "INS_004",
@@ -10753,7 +10773,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "INS_005",
@@ -10824,7 +10849,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "INS_006",
@@ -10905,7 +10935,12 @@
         }
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "INS_007",
@@ -10979,7 +11014,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "INS_008",
@@ -11070,7 +11110,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "INS_009",
@@ -11144,7 +11189,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "INS_010",
@@ -11218,7 +11268,12 @@
         "snomed_ct": {}
       },
       "version": "1.0.0",
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "JUD_001",
@@ -11289,7 +11344,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "JUD_002",
@@ -11373,7 +11433,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "MEM_001",
@@ -20021,7 +20086,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SELF_002",
@@ -20122,7 +20192,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SELF_004",
@@ -20226,7 +20301,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SELF_005",
@@ -20351,6 +20431,11 @@
           "code": "MB27.0",
           "label": "Depersonalisation"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -20466,6 +20551,11 @@
           "code": "MB27.1",
           "label": "Derealisation"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -20576,7 +20666,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SELF_008",
@@ -20674,7 +20769,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SELF_009",
@@ -20771,7 +20871,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SELF_010",
@@ -20868,7 +20973,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SELF_011",
@@ -20960,7 +21070,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SER_001",

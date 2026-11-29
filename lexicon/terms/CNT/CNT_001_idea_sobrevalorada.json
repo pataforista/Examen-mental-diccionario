@@ -76,5 +76,12 @@
       "code": "MB26.6",
       "label": "Overvalued ideas"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "9db27c098d4e14cb",
+    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

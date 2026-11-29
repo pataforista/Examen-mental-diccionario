@@ -71,5 +71,12 @@
       "code": "MB26.5",
       "label": "Obsessions"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "ed4076198d2aa274",
+    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }
