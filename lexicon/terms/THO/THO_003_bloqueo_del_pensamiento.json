@@ -74,5 +74,12 @@
       "code": "MB25.3",
       "label": "Thought blocking"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "411dacfdaeded5ce",
+    "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

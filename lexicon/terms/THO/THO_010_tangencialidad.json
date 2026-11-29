@@ -91,5 +91,12 @@
       "code": "MB25.01",
       "label": "Tangentiality"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "295360a95254260d",
+    "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

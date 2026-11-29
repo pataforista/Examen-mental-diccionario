@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (187)
+## Casos pendientes (178)
 
-### Resto (187)
+### Resto (178)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -196,15 +196,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | TALD_022 · Presión/Agalopamiento de Ideas <!-- k:4c9175632b --> | Sin revisar · riesgo 2/5 |  |
 | TALD_023 · Rumiación <!-- k:b7046baf19 --> | Sin revisar · riesgo 2/5 |  |
 | TALD_024 · Ruptura del Pensamiento <!-- k:6051c0a601 --> | Sin revisar · riesgo 1/5 |  |
-| THO_001 · Asociaciones laxas <!-- k:5a92c2ec0a --> | Sin revisar · riesgo 0/5 |  |
-| THO_002 · Asociación por consonancia (clang) <!-- k:5f6c7afe07 --> | Sin revisar · riesgo 0/5 |  |
-| THO_003 · Bloqueo del pensamiento <!-- k:ee3fcb0132 --> | Sin revisar · riesgo 0/5 |  |
-| THO_004 · Circunstancialidad <!-- k:d30bc4f0f2 --> | Sin revisar · riesgo 0/5 |  |
-| THO_006 · Fuga de ideas <!-- k:864957d904 --> | Sin revisar · riesgo 0/5 |  |
-| THO_007 · Incoherencia <!-- k:6892fc0367 --> | Sin revisar · riesgo 2/5 |  |
-| THO_008 · Paralogia <!-- k:afdacfe527 --> | Sin revisar · riesgo 1/5 |  |
-| THO_009 · Perseveración <!-- k:ab491aa618 --> | Sin revisar · riesgo 0/5 |  |
-| THO_010 · Tangencialidad <!-- k:a72a1fe2d6 --> | Sin revisar · riesgo 0/5 |  |
 | VOL_001 · Abulia <!-- k:bc8ee49514 --> | Sin revisar · riesgo 2/5 |  |
 | VOL_002 · Ambivalencia volitiva <!-- k:190e605a26 --> | Sin revisar · riesgo 1/5 |  |
 | VOL_003 · Ecopraxia <!-- k:500d81ccf7 --> | Sin revisar · riesgo 1/5 |  |
@@ -217,6 +208,15 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · THO_010 · Tangencialidad: Sin revisar · riesgo 0/5
+- 2026-11-29 · THO_009 · Perseveración: Sin revisar · riesgo 0/5
+- 2026-11-29 · THO_008 · Paralogia: Sin revisar · riesgo 1/5
+- 2026-11-29 · THO_007 · Incoherencia: Sin revisar · riesgo 2/5
+- 2026-11-29 · THO_006 · Fuga de ideas: Sin revisar · riesgo 0/5
+- 2026-11-29 · THO_004 · Circunstancialidad: Sin revisar · riesgo 0/5
+- 2026-11-29 · THO_003 · Bloqueo del pensamiento: Sin revisar · riesgo 0/5
+- 2026-11-29 · THO_002 · Asociación por consonancia (clang): Sin revisar · riesgo 0/5
+- 2026-11-29 · THO_001 · Asociaciones laxas: Sin revisar · riesgo 0/5
 - 2026-11-29 · THO_005 · Ensalada de palabras: Sin revisar · riesgo 0/5
 - 2026-11-29 · AFF_036 · Ánimo elevado: Sin revisar · riesgo 1/5
 - 2026-11-29 · AFF_035 · Ánimo depresivo: Sin revisar · riesgo 1/5

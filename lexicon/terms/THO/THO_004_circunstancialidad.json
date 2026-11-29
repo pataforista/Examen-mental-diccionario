@@ -101,5 +101,12 @@
       "code": "MB25.00",
       "label": "Circumstantiality"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "53edfe70e7b837f3",
+    "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }
