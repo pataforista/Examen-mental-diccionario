@@ -109,7 +109,8 @@
   "status": "active",
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB23.9",
+      "label": "Echolalia"
     }
   }
 }

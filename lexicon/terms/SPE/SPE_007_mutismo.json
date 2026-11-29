@@ -52,6 +52,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-05",
+      "relation": "primary_expression",
+      "context": "produccion_verbal"
+    },
+    {
       "domain_id": "DOM-03",
       "relation": "primary_expression",
       "context": "comunicación"
@@ -73,6 +78,16 @@
       "canonical_name": "Coma",
       "reason": "En el coma hay pérdida de conciencia; en el mutismo la vigilia suele estar conservada.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "CAT_004",
+      "canonical_name": "Mutismo catatónico",
+      "reason": "El mutismo general puede tener múltiples etiologías (depresión grave, selectivo, orgánico); el mutismo catatónico se integra en un síndrome catatónico con signos psicomotores."
+    },
+    {
+      "term_id": "SPE_012",
+      "canonical_name": "Afasia",
+      "reason": "En el mutismo el sistema lingüístico está preservado pero no hay emisión; en la afasia existe alteración neurológica adquirida del procesamiento del lenguaje."
     }
   ],
   "alerts": [
@@ -108,7 +123,8 @@
   "status": "active",
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB23.D",
+      "label": "Mutism"
     }
   }
 }

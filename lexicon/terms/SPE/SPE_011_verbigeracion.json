@@ -56,7 +56,23 @@
       "context": "catatonia_o_desorganizacion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "SPE_008",
+      "canonical_name": "Palilalia",
+      "reason": "La palilalia repite las últimas palabras propias con velocidad creciente y volumen decreciente; la verbigeración es una repetición estereotipada, rítmica y monótona sin finalidad comunicativa."
+    },
+    {
+      "term_id": "SPE_003",
+      "canonical_name": "Ecolalia",
+      "reason": "La ecolalia repite las palabras del interlocutor; la verbigeración repite de forma autónoma y estereotipada palabras o frases propias."
+    },
+    {
+      "term_id": "THO_009",
+      "canonical_name": "Perseveración",
+      "reason": "La perseveración repite una respuesta previa ante preguntas nuevas; la verbigeración emite frases o palabras como letanía autónoma al margen del intercambio."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_warning",
@@ -87,8 +103,6 @@
   },
   "status": "active",
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    }
+    "cie11": {}
   }
 }

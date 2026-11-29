@@ -70,6 +70,11 @@
       "term_id": "COG_006",
       "canonical_name": "Déficit intelectual",
       "reason": "En el déficit el error es por falta de capacidad; en la pararrespuesta hay evidencia de que *entendió* la pregunta pero falla el enlace a la respuesta correcta."
+    },
+    {
+      "term_id": "THO_010",
+      "canonical_name": "Tangencialidad",
+      "reason": "En las pararrespuestas el paciente comprende el núcleo de la pregunta y lo elude con una respuesta aproximada o absurda; en la tangencialidad se desvía involuntariamente sin alcanzar la meta."
     }
   ],
   "alerts": [
@@ -103,9 +108,7 @@
   },
   "status": "active",
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "tald_scale": {
       "item_number": 5,
       "type": "objective",

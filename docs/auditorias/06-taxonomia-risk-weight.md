@@ -93,5 +93,16 @@
 - **Normalización editorial:** 7 `canonical_name` pasados de Title Case a oración (`TALD_007`, `TALD_011`, `TALD_019`, `TALD_020`, `TALD_021`, `TALD_022`, `TALD_024`).
 - **Pendiente de `term_kind` (anotado sin tocar):** los 11 ítems observables restantes de TALD (`TALD_002`, `003`, `007`, `009`, `012`, `014`, `015`, `018`, `019`, `021`, `024`) figuran como `síntoma` siendo signos observables por el evaluador; revisar en próxima pasada de taxonomía.
 
+## Lote 6 (`SPE_*`, Commit T + Commit U)
+
+- **Distribución `risk_weight` 0..5 sin cambios:** `105 / 116 / 49 / 5 / 3 / 7` (285 términos). Único `w=2`: `SPE_007` (*Mutismo*, con alerta `safety_critical` específica).
+- **CIE-11 (11 errores de bloque `MB24.*` corregidos):**
+  - Asignados verificados contra CIE-11 MMS: `SPE_002 → MA80.2` (*Dysarthria*), `SPE_003 → MB23.9` (*Echolalia*), `SPE_007 → MB23.D` (*Mutism*), `SPE_010 → MB23.L` (*Pressured speech*); `SPE_012` mantiene `MA80.0` (*Aphasia*).
+  - Vaciados por no tener código hoja propio en `MA80`/`MB23`/`MB25`: `SPE_001` (*Aprosodia*), `SPE_004` (*Latencia de respuesta aumentada*), `SPE_005` (*Logoclonia*), `SPE_006` (*Logorrea*; `MB23.L` reservado a `SPE_010` para evitar duplicación), `SPE_008` (*Palilalia*), `SPE_009` (*Pararrespuestas*), `SPE_011` (*Verbigeración*).
+- **Dominio añadido:** `SPE_007` (*Mutismo*) añade `DOM-05` (`primary_expression`).
+- **Trazabilidad de firma `SPE_009`:** `SPE_009` absorbió `TALD_013` (*Para-respuesta / Crosstalk*) en Commit R (`5e39ce9`) estando aún sin firmar, y recibió la exclusión `THO_010` en Commit T; se firma por primera y única vez en Commit U (sin re-firmas acumuladas).
+- **Pendiente de `term_kind` (anotado sin tocar):** 9 términos observables del habla figuran como `síntoma` (`SPE_001`–`SPE_008`, `SPE_010`); solo `SPE_009` y `SPE_011` figuran como `signo` y `SPE_012` como `síndrome`. Revisar en próxima pasada de taxonomía.
+
+
 
 

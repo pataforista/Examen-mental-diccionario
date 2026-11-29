@@ -81,8 +81,6 @@
   },
   "status": "active",
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    }
+    "cie11": {}
   }
 }

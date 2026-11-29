@@ -118,7 +118,8 @@
   "status": "active",
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MA80.2",
+      "label": "Dysarthria"
     }
   }
 }

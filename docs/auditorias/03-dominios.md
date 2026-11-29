@@ -191,7 +191,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | SPE_001 · Aprosodia <!-- k:6fe54cb8c5 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_004 · Latencia de respuesta aumentada <!-- k:0b8fd793b2 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_005 · Logoclonia <!-- k:597e9bb6f0 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| SPE_007 · Mutismo <!-- k:f5bfe7420d --> | expresión principal en DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| SPE_007 · Mutismo <!-- k:8877a03496 --> | expresión principal en DOM-05, DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_008 · Palilalia <!-- k:d1d11a3309 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_009 · Pararrespuestas (Vorbeireden) <!-- k:e218f5478c --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_010 · Presión de habla <!-- k:f8388090c6 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -230,6 +230,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · SPE_007 · Mutismo: expresión principal en DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · TALD_013 · Para-respuesta / Crosstalk: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · TALD_008 · Glosomanía / Clanging: expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · DOM-06 · Pensamiento: curso y forma: asociacion_de_ideas: "ensalada_de_palabras" → THO_005 no existe

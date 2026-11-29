@@ -74,6 +74,11 @@
       "canonical_name": "Ecolalia",
       "reason": "La palilalia es autorrepetición; la ecolalia es repetición de otros.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "SPE_005",
+      "canonical_name": "Logoclonia",
+      "reason": "La palilalia repite palabras o frases completas propias; la logoclonia se restringe a la repetición espasmódica de la sílaba final."
     }
   ],
   "alerts": [
@@ -106,8 +111,6 @@
   },
   "status": "active",
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    }
+    "cie11": {}
   }
 }

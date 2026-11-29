@@ -41,7 +41,18 @@
       "context": "lenguaje_comunicacion"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "SPE_006",
+      "canonical_name": "Logorrea",
+      "reason": "La logorrea enfatiza la cantidad excesiva de habla; la presión de habla destaca la urgencia incoercible y la dificultad para interrumpir al paciente."
+    },
+    {
+      "term_id": "THO_006",
+      "canonical_name": "Fuga de ideas",
+      "reason": "La presión de habla es un signo de velocidad y volumen verbal; la fuga de ideas es un trastorno del curso del pensamiento con saltos temáticos rápidos."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",
@@ -73,7 +84,8 @@
   "status": "active",
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB23.L",
+      "label": "Pressured speech"
     },
     "tald_scale": {
       "item_number": 9,

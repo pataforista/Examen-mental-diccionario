@@ -54,6 +54,16 @@
       "term_id": "CAT_004",
       "canonical_name": "Mutismo catatónico",
       "reason": "En el mutismo catatónico hay inhibición psicomotora/volitiva del habla con sistema lingüístico intacto."
+    },
+    {
+      "term_id": "THO_007",
+      "canonical_name": "Incoherencia",
+      "reason": "La afasia fluente (p. ej. Wernicke) produce jergafasia por lesión focal del lenguaje con signos neurológicos; la incoherencia es un trastorno formal del pensamiento."
+    },
+    {
+      "term_id": "SPE_007",
+      "canonical_name": "Mutismo",
+      "reason": "En el mutismo hay ausencia de emisión verbal con sistema lingüístico intacto; en la afasia no fluente o global hay alteración estructural del lenguaje."
     }
   ],
   "alerts": [

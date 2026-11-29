@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:20:43.468Z",
+  "generated_at": "2026-11-29T20:26:02.794Z",
   "total_terms": 285,
   "terms": [
     {
@@ -21132,9 +21132,7 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        }
+        "cie11": {}
       }
     },
     {
@@ -21257,7 +21255,8 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MA80.2",
+          "label": "Dysarthria"
         }
       }
     },
@@ -21372,7 +21371,8 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB23.9",
+          "label": "Echolalia"
         }
       }
     },
@@ -21413,7 +21413,18 @@
           "context": "lenguaje_comunicacion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "THO_003",
+          "canonical_name": "Bloqueo del pensamiento",
+          "reason": "En la latencia aumentada hay retraso al iniciar la respuesta; en el bloqueo el discurso se interrumpe súbitamente a mitad de una frase ya iniciada."
+        },
+        {
+          "term_id": "CNS_006",
+          "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+          "reason": "La latencia aumentada mide el intervalo antes de hablar; la bradipsiquia designa el enlentecimiento global del curso del pensamiento."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -21444,9 +21455,7 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        }
+        "cie11": {}
       }
     },
     {
@@ -21532,9 +21541,7 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        }
+        "cie11": {}
       }
     },
     {
@@ -21601,10 +21608,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Z",
-          "label": "Symptoms or signs involving speech"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "19129002",
           "preferred_term": "Logorrhea (finding)"
@@ -21684,6 +21688,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-05",
+          "relation": "primary_expression",
+          "context": "produccion_verbal"
+        },
+        {
           "domain_id": "DOM-03",
           "relation": "primary_expression",
           "context": "comunicación"
@@ -21705,6 +21714,16 @@
           "canonical_name": "Coma",
           "reason": "En el coma hay pérdida de conciencia; en el mutismo la vigilia suele estar conservada.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "CAT_004",
+          "canonical_name": "Mutismo catatónico",
+          "reason": "El mutismo general puede tener múltiples etiologías (depresión grave, selectivo, orgánico); el mutismo catatónico se integra en un síndrome catatónico con signos psicomotores."
+        },
+        {
+          "term_id": "SPE_012",
+          "canonical_name": "Afasia",
+          "reason": "En el mutismo el sistema lingüístico está preservado pero no hay emisión; en la afasia existe alteración neurológica adquirida del procesamiento del lenguaje."
         }
       ],
       "alerts": [
@@ -21740,7 +21759,8 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB23.D",
+          "label": "Mutism"
         }
       }
     },
@@ -21820,6 +21840,11 @@
           "canonical_name": "Ecolalia",
           "reason": "La palilalia es autorrepetición; la ecolalia es repetición de otros.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "SPE_005",
+          "canonical_name": "Logoclonia",
+          "reason": "La palilalia repite palabras o frases completas propias; la logoclonia se restringe a la repetición espasmódica de la sílaba final."
         }
       ],
       "alerts": [
@@ -21852,9 +21877,7 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        }
+        "cie11": {}
       }
     },
     {
@@ -21929,6 +21952,11 @@
           "term_id": "COG_006",
           "canonical_name": "Déficit intelectual",
           "reason": "En el déficit el error es por falta de capacidad; en la pararrespuesta hay evidencia de que *entendió* la pregunta pero falla el enlace a la respuesta correcta."
+        },
+        {
+          "term_id": "THO_010",
+          "canonical_name": "Tangencialidad",
+          "reason": "En las pararrespuestas el paciente comprende el núcleo de la pregunta y lo elude con una respuesta aproximada o absurda; en la tangencialidad se desvía involuntariamente sin alcanzar la meta."
         }
       ],
       "alerts": [
@@ -21962,9 +21990,7 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "tald_scale": {
           "item_number": 5,
           "type": "objective",
@@ -22024,7 +22050,18 @@
           "context": "lenguaje_comunicacion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "SPE_006",
+          "canonical_name": "Logorrea",
+          "reason": "La logorrea enfatiza la cantidad excesiva de habla; la presión de habla destaca la urgencia incoercible y la dificultad para interrumpir al paciente."
+        },
+        {
+          "term_id": "THO_006",
+          "canonical_name": "Fuga de ideas",
+          "reason": "La presión de habla es un signo de velocidad y volumen verbal; la fuga de ideas es un trastorno del curso del pensamiento con saltos temáticos rápidos."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -22056,7 +22093,8 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB23.L",
+          "label": "Pressured speech"
         },
         "tald_scale": {
           "item_number": 9,
@@ -22123,7 +22161,23 @@
           "context": "catatonia_o_desorganizacion"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "SPE_008",
+          "canonical_name": "Palilalia",
+          "reason": "La palilalia repite las últimas palabras propias con velocidad creciente y volumen decreciente; la verbigeración es una repetición estereotipada, rítmica y monótona sin finalidad comunicativa."
+        },
+        {
+          "term_id": "SPE_003",
+          "canonical_name": "Ecolalia",
+          "reason": "La ecolalia repite las palabras del interlocutor; la verbigeración repite de forma autónoma y estereotipada palabras o frases propias."
+        },
+        {
+          "term_id": "THO_009",
+          "canonical_name": "Perseveración",
+          "reason": "La perseveración repite una respuesta previa ante preguntas nuevas; la verbigeración emite frases o palabras como letanía autónoma al margen del intercambio."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_warning",
@@ -22154,9 +22208,7 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        }
+        "cie11": {}
       }
     },
     {
@@ -22215,6 +22267,16 @@
           "term_id": "CAT_004",
           "canonical_name": "Mutismo catatónico",
           "reason": "En el mutismo catatónico hay inhibición psicomotora/volitiva del habla con sistema lingüístico intacto."
+        },
+        {
+          "term_id": "THO_007",
+          "canonical_name": "Incoherencia",
+          "reason": "La afasia fluente (p. ej. Wernicke) produce jergafasia por lesión focal del lenguaje con signos neurológicos; la incoherencia es un trastorno formal del pensamiento."
+        },
+        {
+          "term_id": "SPE_007",
+          "canonical_name": "Mutismo",
+          "reason": "En el mutismo hay ausencia de emisión verbal con sistema lingüístico intacto; en la afasia no fluente o global hay alteración estructural del lenguaje."
         }
       ],
       "alerts": [
