@@ -57,18 +57,21 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Euforia de Manía Pura (Trastorno Afectivo Bipolar)",
-      "reason": "En la manía, la grandiosidad y la hiperactividad con discurso hiperacelerado (verborrea imparable y asociaciones de vuelo de ideas ideofugitivo) o presión para hablar acompañan a la euforia o jocosidad del sujeto de forma episódica, la Moria frontal es más crónica, vacía, impulsiva frontal, insulsa (simple sin gran verborrea per se de vuelo complejo creativo ni hiperiniciativa volitiva dirigida, más pueril y des-integrada al ambiente)."
+      "term_id": "AFF_027",
+      "canonical_name": "Manía",
+      "reason": "La moria es una jocosidad pueril y fatua secundaria a lesión frontal/prefrontal sin aumento genuino de energía ni ciclo afectivo maníaco primario."
+    },
+    {
+      "term_id": "AFF_016",
+      "canonical_name": "Euforia",
+      "reason": "La euforia es un estado afectivo de bienestar excesivo; la moria se caracteriza específicamente por bromas insípidas, desinhibición y afecto fatuo frontal."
     }
   ],
   "alerts": [],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "snomed_ct": {}
   },
   "version": "1.0.0",

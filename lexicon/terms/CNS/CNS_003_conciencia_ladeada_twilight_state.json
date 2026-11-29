@@ -50,6 +50,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-01",
+      "relation": "primary_expression",
+      "context": "alteracion_cualitativa_conciencia"
+    },
+    {
       "domain_id": "DOM-10",
       "relation": "primary_expression",
       "context": ""
@@ -62,7 +67,12 @@
       "reason": "El estado crepuscular (twilight) se diferencia en poseer un campo de concentración más preservado (pero estrechado y rígido a una temática) con un fin más abrupto en lugar del inicio-fin difuso o la inatención-fluctuación continua patognomónica del delirium metabólico-tóxico."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Descartar crisis epiléptica (estado postictal o estatus no convulsivo), intoxicación patológica y riesgo conductual durante el estrechamiento de conciencia; valorar evaluación neurológica y EEG."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {

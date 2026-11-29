@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:27:09.190Z",
+  "generated_at": "2026-11-29T20:33:20.465Z",
   "total_terms": 285,
   "terms": [
     {
@@ -5922,15 +5922,23 @@
           "term_id": "",
           "canonical_name": "Astenia somática secundaria pura de patología física (p. ej. Anemia/Neoplasias) versus Anergia funcional Depresiva y Apatía",
           "reason": "La Anemia, Hipotiroidismo, etc. generan astenia documentable con biomarcador somatomédico específico y directo aunque frecuentemente con-causante sindrómico; en contraste, la apatía (indiferencia motivación plana), anhedonia y el retardo psicomotor confluyen frecuentemente de la mano con este reporte vivencial."
+        },
+        {
+          "term_id": "AFF_009",
+          "canonical_name": "Apatía",
+          "reason": "La anergia es carencia percibida de energía física/vital; la apatía es reducción primaria de la motivación, el interés y la iniciativa."
+        },
+        {
+          "term_id": "AFF_006",
+          "canonical_name": "Anhedonia",
+          "reason": "La anhedonia es incapacidad para experimentar placer; la anergia es falta global de energía o vigor para ejecutar actividades."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -6096,6 +6104,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "alteracion_cualitativa_conciencia"
+        },
+        {
           "domain_id": "DOM-10",
           "relation": "primary_expression",
           "context": ""
@@ -6108,7 +6121,12 @@
           "reason": "El estado crepuscular (twilight) se diferencia en poseer un campo de concentración más preservado (pero estrechado y rígido a una temática) con un fin más abrupto en lugar del inicio-fin difuso o la inatención-fluctuación continua patognomónica del delirium metabólico-tóxico."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Descartar crisis epiléptica (estado postictal o estatus no convulsivo), intoxicación patológica y riesgo conductual durante el estrechamiento de conciencia; valorar evaluación neurológica y EEG."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -6167,6 +6185,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "alteracion_conciencia_transicion_sueno"
+        },
+        {
           "domain_id": "DOM-10",
           "relation": "secondary_expression",
           "context": ""
@@ -6183,9 +6206,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "7A4Y"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -6244,6 +6265,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "nivel_conciencia_y_reactividad"
+        },
+        {
           "domain_id": "DOM-10",
           "relation": "secondary_expression",
           "context": ""
@@ -6254,15 +6280,38 @@
           "term_id": "",
           "canonical_name": "Estupor Orgánico",
           "reason": "En el semi-sopor o estupor neurológico hay alteración verdadera en la excitabilidad/nivel real fisiológico de corteza-tronco (el cerebro 'apenas' enciende) con pobre apertura ocular ante estímulos, mientras que el estupor psicógeno/psiquiátrico cursa con apertura permanente de ojos (estado subyacente de vigilia inamovible)."
+        },
+        {
+          "term_id": "CAT_002",
+          "canonical_name": "Estupor catatónico",
+          "reason": "El estupor psiquiátrico es la categoría amplia (catatónica, melancólica, psicótica o disociativa); el estupor catatónico es un subtipo integrado en el síndrome catatónico con signos motores específicos."
+        },
+        {
+          "term_id": "CNS_002",
+          "canonical_name": "Coma",
+          "reason": "En el coma existe pérdida profunda de conciencia y arreactividad neurológica (GCS 3-8); en el estupor psiquiátrico el nivel de alerta neurológico basal está preservado."
+        },
+        {
+          "term_id": "MEM_025",
+          "canonical_name": "Sopor",
+          "reason": "El sopor es una disminución orgánica profunda del nivel de alerta que solo responde a estímulos dolorosos; el estupor psiquiátrico preserva la vigilia basal."
+        },
+        {
+          "term_id": "SPE_007",
+          "canonical_name": "Mutismo",
+          "reason": "El mutismo afecta solo la emisión verbal; el estupor psiquiátrico implica inhibición global de la reactividad psicomotora y verbal."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Descartar estupor orgánico o neurológico (lesión estructural, causa metabólica o tóxica) y síndrome catatónico maligno; vigilar hidratación, nutrición y complicaciones médicas."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -6335,18 +6384,21 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Bloqueo o interceptación del pensamiento (Trastorno formal esquizofrénico)",
-          "reason": "En el Bloqueo el curso fluye bien y luego abrupta e involuntariamente se detiene por competo vaciándose (y la persona reanuda en un tema nuevo desconectado minutos después); en la bradipsiquia, la parada al medio ocurre por fatiga extrema y lentitud patológica general al hablar que el propio paciente argumenta con dolor (y el paciente si se retoma vuelve a conectar lenta y pausadamente en la misma idea)."
+          "term_id": "THO_003",
+          "canonical_name": "Bloqueo del pensamiento",
+          "reason": "En la bradipsiquia el pensamiento fluye de forma lenta pero continua; en el bloqueo se interrumpe súbitamente en medio del discurso."
+        },
+        {
+          "term_id": "TALD_017",
+          "canonical_name": "Pensamiento inhibido",
+          "reason": "La bradipsiquia designa el enlentecimiento observable del curso ideativo; el pensamiento inhibido enfatiza la vivencia subjetiva de pensar contra una resistencia interna."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "191689004"
         },
@@ -6416,6 +6468,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "nivel_alerta_somnolencia"
+        },
+        {
           "domain_id": "DOM-10",
           "relation": "primary_expression",
           "context": ""
@@ -6426,15 +6483,23 @@
           "term_id": "",
           "canonical_name": "Narcolepsia",
           "reason": "La narcolepsia (hipersomnia central) se caracteriza por crisis de sueño de entrada abrupta (irresistibles) frecuentemente asociadas a cataplexia, y no un letargo de base fluctuante dependiente del ambiente."
+        },
+        {
+          "term_id": "MEM_025",
+          "canonical_name": "Sopor",
+          "reason": "En el letargo el paciente despierta con órdenes verbales simples; en el sopor solo responde a estímulos intensos y repetidos o dolorosos."
+        },
+        {
+          "term_id": "MEM_021",
+          "canonical_name": "Obnubilación",
+          "reason": "El letargo enfatiza la tendencia invencible al sueño (somnolencia); la obnubilación describe enturbiamiento global de la claridad de conciencia y lentitud psíquica."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB20.0"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "271801002"
         }
@@ -6501,18 +6566,21 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Euforia de Manía Pura (Trastorno Afectivo Bipolar)",
-          "reason": "En la manía, la grandiosidad y la hiperactividad con discurso hiperacelerado (verborrea imparable y asociaciones de vuelo de ideas ideofugitivo) o presión para hablar acompañan a la euforia o jocosidad del sujeto de forma episódica, la Moria frontal es más crónica, vacía, impulsiva frontal, insulsa (simple sin gran verborrea per se de vuelo complejo creativo ni hiperiniciativa volitiva dirigida, más pueril y des-integrada al ambiente)."
+          "term_id": "AFF_027",
+          "canonical_name": "Manía",
+          "reason": "La moria es una jocosidad pueril y fatua secundaria a lesión frontal/prefrontal sin aumento genuino de energía ni ciclo afectivo maníaco primario."
+        },
+        {
+          "term_id": "AFF_016",
+          "canonical_name": "Euforia",
+          "reason": "La euforia es un estado afectivo de bienestar excesivo; la moria se caracteriza específicamente por bromas insípidas, desinhibición y afecto fatuo frontal."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -6570,6 +6638,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "perdida_transitoria_conciencia"
+        },
+        {
           "domain_id": "DOM-10",
           "relation": "primary_expression",
           "context": ""
@@ -6582,7 +6655,12 @@
           "reason": "El síncope típicamente NO posee aura sensorial compleja, ni movimientos tonicoclónicos sostenidos (aunque puede haber mioclonías sincopales muy leves), y la recuperación del nivel de alerta es rápida frente al extenso período posictal confuso propio de la convulsión."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Urgencia médica: descartar síncope cardiogénico (arritmias, cardiopatía estructural), hipotensión ortostática y crisis epiléptica; realizar ECG y valoración hemodinámica."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -6643,6 +6721,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "alteracion_focal_conciencia"
+        },
+        {
           "domain_id": "DOM-10",
           "relation": "secondary_expression",
           "context": ""
@@ -6659,9 +6742,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "6B62.0"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -6900,7 +6981,18 @@
           "context": "funciones_cognitivas"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MEM_008",
+          "canonical_name": "Confabulación espontánea",
+          "reason": "COG_002 designa el fenómeno general de confabulación; MEM_008 especifica la producción espontánea no solicitada de relatos falsos."
+        },
+        {
+          "term_id": "MEM_009",
+          "canonical_name": "Confabulación provocada",
+          "reason": "COG_002 designa el fenómeno general; MEM_009 especifica la confabulación desencadenada ante preguntas directas del examinador."
+        }
+      ],
       "alerts": [
         {
           "type": "neurological_note",
@@ -6914,8 +7006,8 @@
       "version": "1.1.0",
       "mappings": {
         "cie11": {
-          "code": "MB21.Z",
-          "label": "Symptoms or signs involving memory"
+          "code": "MB21.3",
+          "label": "Confabulation"
         },
         "snomed_ct": {
           "concept_id": "30154005",
@@ -6978,9 +7070,14 @@
       ],
       "exclusions": [
         {
-          "term_id": "COG_003",
-          "canonical_name": "Memoria de trabajo",
-          "reason": "Sin exclusiones diferenciales obligatorias documentadas en esta versión."
+          "term_id": "COG_001",
+          "canonical_name": "Atención y concentración",
+          "reason": "La atención sostiene el foco sobre un estímulo; la memoria de trabajo mantiene y manipula activamente la información durante segundos."
+        },
+        {
+          "term_id": "MEM_002",
+          "canonical_name": "Amnesia anterógrada",
+          "reason": "La memoria de trabajo opera en segundos sin consolidación; la amnesia anterógrada implica falla en consolidar recuerdos a largo plazo."
         }
       ],
       "alerts": [
@@ -7122,7 +7219,13 @@
           "context": "funciones_cognitivas"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_002",
+          "canonical_name": "Concretismo",
+          "reason": "COG_005 refiere la función cognitiva general evaluada mediante refranes y semejanzas; TALD_002 operacionaliza el fenómeno observable de concretismo en la escala TALD."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_warning",
@@ -7135,10 +7238,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB20.Z",
-          "label": "Symptoms or signs involving thought processes"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "247738006",
           "preferred_term": "Concrete thinking (finding)"

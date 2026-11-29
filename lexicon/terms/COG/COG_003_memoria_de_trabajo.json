@@ -40,9 +40,14 @@
   ],
   "exclusions": [
     {
-      "term_id": "COG_003",
-      "canonical_name": "Memoria de trabajo",
-      "reason": "Sin exclusiones diferenciales obligatorias documentadas en esta versión."
+      "term_id": "COG_001",
+      "canonical_name": "Atención y concentración",
+      "reason": "La atención sostiene el foco sobre un estímulo; la memoria de trabajo mantiene y manipula activamente la información durante segundos."
+    },
+    {
+      "term_id": "MEM_002",
+      "canonical_name": "Amnesia anterógrada",
+      "reason": "La memoria de trabajo opera en segundos sin consolidación; la amnesia anterógrada implica falla en consolidar recuerdos a largo plazo."
     }
   ],
   "alerts": [

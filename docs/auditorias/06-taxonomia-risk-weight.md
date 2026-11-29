@@ -103,6 +103,18 @@
 - **Trazabilidad de firma `SPE_009`:** `SPE_009` absorbió `TALD_013` (*Para-respuesta / Crosstalk*) en Commit R (`5e39ce9`) estando aún sin firmar, y recibió la exclusión `THO_010` en Commit T; se firma por primera y única vez en Commit U (sin re-firmas acumuladas).
 - **Pendiente de `term_kind` (anotado sin tocar):** 9 términos observables del habla figuran como `síntoma` (`SPE_001`–`SPE_008`, `SPE_010`); solo `SPE_009` y `SPE_011` figuran como `signo` y `SPE_012` como `síndrome`. Revisar en próxima pasada de taxonomía.
 
+## Lote 7A (`CNS_*` + `COG_*`, Commit V + Commit W)
+
+- **Distribución `risk_weight` 0..5 sin cambios:** `105 / 116 / 49 / 5 / 3 / 7` (285 términos).
+- **Bloqueantes resueltos:**
+  - `COG_003` (*Memoria de trabajo*): eliminada autorreferencia (`COG_003`) y reemplazada por `COG_001` (*Atención y concentración*) y `MEM_002` (*Amnesia anterógrada*).
+  - Alertas `safety_critical` añadidas en los 3 términos `w=2` vacíos: `CNS_003` (*Estado crepuscular*), `CNS_005` (*Estupor psiquiátrico*) y `CNS_009` (*Síncope*).
+  - `CNS_005 → CAT_002` (*Estupor catatónico*) añadida de forma asimétrica (sin tocar `CAT_002` firmado en Lote 1).
+- **Dominio `DOM-01` (Conciencia y orientación) añadido** como `primary_expression` en los 6 estados de conciencia (`CNS_003`, `CNS_004`, `CNS_005`, `CNS_007`, `CNS_009`, `CNS_010`).
+- **CIE-11 (9 ajustes):** `COG_002 → MB21.3` (*Confabulation*, verificado); vaciados `CNS_001` (`MB24.Y`), `CNS_004` (`7A4Y`), `CNS_005` (`MB24.Y`), `CNS_006` (`MB24.Y`), `CNS_007` (`MB20.0` era *Stupor*; sin código hoja en `MB20`, `MG42` es cap. 21 NEC), `CNS_008` (`MB24.Y`), `CNS_010` (`6B62.0` código de trastorno) y `COG_005` (`MB20.Z` conciencia).
+- **Pendiente editorial anotado sin tocar:** `CNS_006` (*"Lentitud del Pensamiento (Bradipsiquia)"*) mantiene Title Case para no invalidar firmas recientes de `TALD_017` y `SPE_004`; normalizar en pasada editorial posterior.
+
+
 
 
 

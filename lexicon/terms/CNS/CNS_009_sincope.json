@@ -50,6 +50,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-01",
+      "relation": "primary_expression",
+      "context": "perdida_transitoria_conciencia"
+    },
+    {
       "domain_id": "DOM-10",
       "relation": "primary_expression",
       "context": ""
@@ -62,7 +67,12 @@
       "reason": "El síncope típicamente NO posee aura sensorial compleja, ni movimientos tonicoclónicos sostenidos (aunque puede haber mioclonías sincopales muy leves), y la recuperación del nivel de alerta es rápida frente al extenso período posictal confuso propio de la convulsión."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Urgencia médica: descartar síncope cardiogénico (arritmias, cardiopatía estructural), hipotensión ortostática y crisis epiléptica; realizar ECG y valoración hemodinámica."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {

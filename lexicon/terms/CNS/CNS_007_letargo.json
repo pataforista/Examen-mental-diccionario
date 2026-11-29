@@ -55,6 +55,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-01",
+      "relation": "primary_expression",
+      "context": "nivel_alerta_somnolencia"
+    },
+    {
       "domain_id": "DOM-10",
       "relation": "primary_expression",
       "context": ""
@@ -65,15 +70,23 @@
       "term_id": "",
       "canonical_name": "Narcolepsia",
       "reason": "La narcolepsia (hipersomnia central) se caracteriza por crisis de sueño de entrada abrupta (irresistibles) frecuentemente asociadas a cataplexia, y no un letargo de base fluctuante dependiente del ambiente."
+    },
+    {
+      "term_id": "MEM_025",
+      "canonical_name": "Sopor",
+      "reason": "En el letargo el paciente despierta con órdenes verbales simples; en el sopor solo responde a estímulos intensos y repetidos o dolorosos."
+    },
+    {
+      "term_id": "MEM_021",
+      "canonical_name": "Obnubilación",
+      "reason": "El letargo enfatiza la tendencia invencible al sueño (somnolencia); la obnubilación describe enturbiamiento global de la claridad de conciencia y lentitud psíquica."
     }
   ],
   "alerts": [],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB20.0"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "271801002"
     }

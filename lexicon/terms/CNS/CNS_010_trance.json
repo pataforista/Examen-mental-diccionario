@@ -45,6 +45,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-01",
+      "relation": "primary_expression",
+      "context": "alteracion_focal_conciencia"
+    },
+    {
       "domain_id": "DOM-10",
       "relation": "secondary_expression",
       "context": ""
@@ -61,9 +66,7 @@
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "6B62.0"
-    },
+    "cie11": {},
     "snomed_ct": {}
   },
   "version": "1.0.0",

@@ -51,6 +51,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-01",
+      "relation": "primary_expression",
+      "context": "nivel_conciencia_y_reactividad"
+    },
+    {
       "domain_id": "DOM-10",
       "relation": "secondary_expression",
       "context": ""
@@ -61,15 +66,38 @@
       "term_id": "",
       "canonical_name": "Estupor Orgánico",
       "reason": "En el semi-sopor o estupor neurológico hay alteración verdadera en la excitabilidad/nivel real fisiológico de corteza-tronco (el cerebro 'apenas' enciende) con pobre apertura ocular ante estímulos, mientras que el estupor psicógeno/psiquiátrico cursa con apertura permanente de ojos (estado subyacente de vigilia inamovible)."
+    },
+    {
+      "term_id": "CAT_002",
+      "canonical_name": "Estupor catatónico",
+      "reason": "El estupor psiquiátrico es la categoría amplia (catatónica, melancólica, psicótica o disociativa); el estupor catatónico es un subtipo integrado en el síndrome catatónico con signos motores específicos."
+    },
+    {
+      "term_id": "CNS_002",
+      "canonical_name": "Coma",
+      "reason": "En el coma existe pérdida profunda de conciencia y arreactividad neurológica (GCS 3-8); en el estupor psiquiátrico el nivel de alerta neurológico basal está preservado."
+    },
+    {
+      "term_id": "MEM_025",
+      "canonical_name": "Sopor",
+      "reason": "El sopor es una disminución orgánica profunda del nivel de alerta que solo responde a estímulos dolorosos; el estupor psiquiátrico preserva la vigilia basal."
+    },
+    {
+      "term_id": "SPE_007",
+      "canonical_name": "Mutismo",
+      "reason": "El mutismo afecta solo la emisión verbal; el estupor psiquiátrico implica inhibición global de la reactividad psicomotora y verbal."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Descartar estupor orgánico o neurológico (lesión estructural, causa metabólica o tóxica) y síndrome catatónico maligno; vigilar hidratación, nutrición y complicaciones médicas."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "snomed_ct": {}
   },
   "version": "1.0.0",

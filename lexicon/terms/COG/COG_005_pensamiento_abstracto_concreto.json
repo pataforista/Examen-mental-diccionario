@@ -38,7 +38,13 @@
       "context": "funciones_cognitivas"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "TALD_002",
+      "canonical_name": "Concretismo",
+      "reason": "COG_005 refiere la función cognitiva general evaluada mediante refranes y semejanzas; TALD_002 operacionaliza el fenómeno observable de concretismo en la escala TALD."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_warning",
@@ -51,10 +57,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "MB20.Z",
-      "label": "Symptoms or signs involving thought processes"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "247738006",
       "preferred_term": "Concrete thinking (finding)"

@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (194)
+## Casos pendientes (197)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (193)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (196)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -65,10 +65,13 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | CAT_003 · Mitmachen y Mitgehen <!-- k:4cad69cbe2 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CAT_004 · Mutismo catatónico <!-- k:4d9bb9deb5 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_002 · Coma <!-- k:47522b0de0 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| CNS_003 · Estado crepuscular <!-- k:e1de1947f0 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_003 · Estado crepuscular <!-- k:79837813bf --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_004 · Estados oniroides o de trastorno hipnagógico patológico <!-- k:9490eb8460 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_005 · Estupor psiquiátrico <!-- k:6875018e0b --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_006 · Lentitud del Pensamiento (Bradipsiquia) <!-- k:aa56629e46 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| CNS_007 · Letargo <!-- k:0c242908ef --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| CNS_009 · Síncope <!-- k:f9be0ddd12 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_007 · Letargo <!-- k:4d534282f7 --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_009 · Síncope <!-- k:5a59fb3b65 --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_010 · Trance <!-- k:db35259732 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNT_001 · Idea sobrevalorada <!-- k:a1d97fc877 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNT_002 · Obsesión <!-- k:47c7143f5b --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | COG_001 · Atención y concentración <!-- k:a81f2a516f --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -230,6 +233,9 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · CNS_009 · Síncope: expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-11-29 · CNS_007 · Letargo: expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-11-29 · CNS_003 · Estado crepuscular: expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · SPE_007 · Mutismo: expresión principal en DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · TALD_013 · Para-respuesta / Crosstalk: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · TALD_008 · Glosomanía / Clanging: expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
