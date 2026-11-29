@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "El paciente nota que le es difícil encontrar las palabras adecuadas. Mientras habla, nota que la elección de palabras, la precisión lingüística y la fluidez están afectadas.",
     "required_features": [],
@@ -32,7 +32,13 @@
       "context": "tald_scale_subjective"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "SPE_012",
+      "canonical_name": "Afasia",
+      "reason": "TALD_004 describe una dificultad subjetiva percibida para elegir palabras o mantener fluidez; la afasia es un síndrome neurológico adquirido por lesión cerebral focal."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

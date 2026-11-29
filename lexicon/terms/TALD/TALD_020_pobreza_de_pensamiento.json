@@ -1,6 +1,6 @@
 {
   "term_id": "TALD_020",
-  "canonical_name": "Pobreza de Pensamiento",
+  "canonical_name": "Pobreza de pensamiento",
   "synonyms_and_slang": [
     {
       "term": "Pobreza de Pensamiento",
@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "El paciente tiene la sensación de que su pensamiento es poco imaginativo y restringido a solo unos pocos temas. Puede o no acompañarse de sentimientos desagradables.",
     "required_features": [],
@@ -32,7 +32,18 @@
       "context": "tald_scale_subjective"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "TALD_019",
+      "canonical_name": "Pobreza de contenido del habla",
+      "reason": "La pobreza de pensamiento es la vivencia subjetiva de escasez ideativa; la pobreza de contenido del habla es la observación objetiva de discurso vago o vacío."
+    },
+    {
+      "term_id": "TALD_021",
+      "canonical_name": "Pobreza del habla",
+      "reason": "La pobreza de pensamiento es subjetiva (reportada); la pobreza del habla es la reducción objetiva en la cantidad de habla espontánea."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

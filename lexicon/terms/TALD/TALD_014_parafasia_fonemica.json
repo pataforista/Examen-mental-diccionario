@@ -32,7 +32,18 @@
       "context": "tald_scale"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "SPE_002",
+      "canonical_name": "Disartria",
+      "reason": "La parafasia fonémica es un error en la selección o secuenciación de fonemas del lenguaje; la disartria es un trastorno motor de la articulación."
+    },
+    {
+      "term_id": "TALD_015",
+      "canonical_name": "Parafasia semántica",
+      "reason": "La parafasia fonémica altera sonidos o sílabas de la palabra; la semántica sustituye la palabra por otra relacionada por significado."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

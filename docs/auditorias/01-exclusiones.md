@@ -28,6 +28,8 @@ Ninguno.
 
 ## Resueltos
 
+- 2026-11-29 · TALD_017 · Pensamiento inhibido: CNS_006 figura como "Bradipsiquia"; hoy se llama "Lentitud del Pensamiento (Bradipsiquia)"
+- 2026-11-29 · TALD_011 · Interferencia del pensamiento: "Inserción del pensamiento" enlaza a DEL_016, que es "Erotomanía (Síndrome de Clérambault)"
 - 2026-11-27 · SPE_009 · Pararrespuestas (Vorbeireden): "Déficit intelectual" enlaza a COG_003, que es "Memoria de trabajo" — decisión: Creado COG_006 Déficit intelectual y enlazado (2026-11-27)
 - 2026-11-27 · SPE_002 · Disartria: "Afasia" enlaza a SPE_005, que es "Logoclonia" — decisión: Creado SPE_012 Afasia y enlazado (2026-11-27)
 - 2026-11-27 · CAT_004 · Mutismo catatónico: "Afasia" enlaza a SPE_001, que es "Aprosodia" — decisión: Creado SPE_012 Afasia y enlazado (2026-11-27)

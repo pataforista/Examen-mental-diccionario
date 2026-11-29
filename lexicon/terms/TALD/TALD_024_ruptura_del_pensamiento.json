@@ -1,6 +1,6 @@
 {
   "term_id": "TALD_024",
-  "canonical_name": "Ruptura del Pensamiento",
+  "canonical_name": "Ruptura del pensamiento",
   "synonyms_and_slang": [
     {
       "term": "Ruptura del Pensamiento",
@@ -32,7 +32,18 @@
       "context": "tald_scale"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "TALD_001",
+      "canonical_name": "Bloqueo",
+      "reason": "La ruptura es la interrupción objetivamente observada en el discurso; el bloqueo TALD designa la vivencia subjetiva reportada por el paciente."
+    },
+    {
+      "term_id": "THO_003",
+      "canonical_name": "Bloqueo del pensamiento",
+      "reason": "TALD_024 operacionaliza la observación objetiva dentro de la escala TALD; THO_003 abarca el signo/síntoma general."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

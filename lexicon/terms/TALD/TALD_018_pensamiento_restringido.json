@@ -32,7 +32,13 @@
       "context": "tald_scale"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "TALD_020",
+      "canonical_name": "Pobreza de pensamiento",
+      "reason": "El pensamiento restringido es la adherencia observable a pocos temas o ideas clave; la pobreza de pensamiento es la vivencia subjetiva de escasez o falta de imaginación ideativa."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

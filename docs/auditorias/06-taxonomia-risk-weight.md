@@ -82,4 +82,16 @@
 - **CIE-11 (7 errores `MB20.Z` corregidos):** `THO_001 → MB25.02` (*Disorganised thinking*, código hoja que indexa *loosening of associations*), `THO_003 → MB25.3` (*Thought blocking*), `THO_004 → MB25.00` (*Circumstantiality*), `THO_007 → MB25.03` (*Incoherence*), `THO_010 → MB25.01` (*Tangentiality*); vaciados `THO_002` (clang sin código específico en `MB25`) y `THO_008` (paralogia sin código específico en `MB25`). `THO_009` mantiene `MB21.9` (*Perseveration*, verificado).
 - **Pendiente de `term_kind` (anotado sin tocar):** 7 términos observables del discurso figuran como `síntoma` (`THO_001`, `THO_002`, `THO_004`, `THO_006`, `THO_007`, `THO_008`, `THO_010`); solo `THO_009` figura como `signo`. Evaluar reclasificación a `signo` en próxima pasada de taxonomía.
 
+## Lote 5B (`TALD_*`, Commit R + Commit S)
+
+- **Recalibración `w=2 → w=1` (9 ítems subjetivos TALD):** `TALD_001`, `TALD_004`, `TALD_005`, `TALD_006`, `TALD_011`, `TALD_017`, `TALD_020`, `TALD_022`, `TALD_023` bajados de `w=2` a `w=1` (el `w=2` era un artefacto de importación de escala con alerta genérica no clínica). Nota sobre `TALD_023` (*Rumiación*): borderline; puede subir a `w=2` en el futuro si se le asigna alerta específica de evaluación depresiva y riesgo suicida.
+- **2 fusiones:**
+  - `TALD_008` (*Glosomanía / Clanging*) → `THO_002` (*Asociación por consonancia (clang)*): absorbidos `"glosomanía"`, `"clanging"`, `DOM-05` y `scale_id: TALD_015`. `THO_002` re-firmado en Commit S (la firma previa de 5A cubría el estado sin estos sinónimos ni el metadato TALD).
+  - `TALD_013` (*Para-respuesta / Crosstalk*) → `SPE_009` (*Pararrespuestas (Vorbeireden)*): verificado que `SPE_009` es *Vorbeireden*; absorbidos `"para-respuesta"`, `"crosstalk"`, `DOM-06` y `scale_id: TALD_005`.
+- **Distribución `risk_weight` 0..5 actualizada:** **`105 / 116 / 49 / 5 / 3 / 7`** (**285 términos**), validada en `scripts/test_lexicon_tools.mjs`.
+- **CIE-11:** `TALD_012` (*Neologismos*) → `MB25.2` (*Neologisms*, verificado).
+- **Normalización editorial:** 7 `canonical_name` pasados de Title Case a oración (`TALD_007`, `TALD_011`, `TALD_019`, `TALD_020`, `TALD_021`, `TALD_022`, `TALD_024`).
+- **Pendiente de `term_kind` (anotado sin tocar):** los 11 ítems observables restantes de TALD (`TALD_002`, `003`, `007`, `009`, `012`, `014`, `015`, `018`, `019`, `021`, `024`) figuran como `síntoma` siendo signos observables por el evaluador; revisar en próxima pasada de taxonomía.
+
+
 

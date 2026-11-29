@@ -32,7 +32,13 @@
       "context": "tald_scale"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "TALD_014",
+      "canonical_name": "Parafasia fonémica",
+      "reason": "La parafasia semántica sustituye una palabra por otra de significado afín; la fonémica deforma la estructura sonora de la palabra."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

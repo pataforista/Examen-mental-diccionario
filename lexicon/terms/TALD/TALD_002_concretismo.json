@@ -42,7 +42,13 @@
       "context": "abstraccion_cognitiva"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "COG_005",
+      "canonical_name": "Pensamiento abstracto/concreto",
+      "reason": "El concretismo es el fenómeno observable de adherencia literal en el discurso; COG_005 refiere la función cognitiva general evaluada mediante pruebas de abstracción."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

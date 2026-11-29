@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "El proceso de pensamiento es experimentado por el paciente como enlentecido, frenado o inhibido, como si pensara contra una resistencia interna que no puede superar. Puede llegar a la experiencia subjetiva de no poder pensar en absoluto.",
     "required_features": [],
@@ -32,7 +32,13 @@
       "context": "tald_scale_subjective"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "CNS_006",
+      "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+      "reason": "El pensamiento inhibido enfatiza la vivencia subjetiva de frenado contra una resistencia interna; la bradipsiquia designa el enlentecimiento general del curso ideativo."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

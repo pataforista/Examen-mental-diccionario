@@ -36,7 +36,18 @@
       "context": "tald_scale"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "THO_001",
+      "canonical_name": "Asociaciones laxas",
+      "reason": "En el descarrilamiento las ideas se deslizan progresivamente fuera de la vía con conexiones oblicuas; las asociaciones laxas aluden de forma general a vínculos remotos o idiosincrásicos."
+    },
+    {
+      "term_id": "THO_010",
+      "canonical_name": "Tangencialidad",
+      "reason": "La tangencialidad se observa en respuestas oblicuas a preguntas; el descarrilamiento ocurre en el flujo espontáneo del discurso."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

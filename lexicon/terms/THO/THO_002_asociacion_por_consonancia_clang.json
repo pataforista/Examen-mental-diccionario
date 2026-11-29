@@ -6,6 +6,16 @@
       "term": "asociación por consonancia (clang)",
       "context": "clínico",
       "locale": "es"
+    },
+    {
+      "term": "glosomanía",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "clanging",
+      "context": "clinical_bilingual",
+      "locale": "en"
     }
   ],
   "term_kind": "síntoma",
@@ -35,6 +45,11 @@
       "domain_id": "DOM-06",
       "relation": "primary_expression",
       "context": "pensamiento_curso_forma"
+    },
+    {
+      "domain_id": "DOM-05",
+      "relation": "secondary_expression",
+      "context": "tald_scale"
     }
   ],
   "exclusions": [
@@ -77,7 +92,12 @@
   },
   "status": "active",
   "mappings": {
-    "cie11": {}
+    "cie11": {},
+    "tald_scale": {
+      "item_number": 15,
+      "type": "objective",
+      "scale_name": "Thought and Language Disturbance Scale"
+    }
   },
   "review": {
     "status": "revisado",
@@ -85,5 +105,14 @@
     "date": "2026-11-29",
     "content_hash": "ff1b72bae3b6ffae",
     "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
+  },
+  "clinical_assessment": {
+    "recommended_scales": [
+      {
+        "name": "TALD Scale",
+        "item": "Glosomanía / Clanging",
+        "scale_id": "TALD_015"
+      }
+    ]
   }
 }

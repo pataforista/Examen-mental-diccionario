@@ -11,6 +11,16 @@
       "term": "respuestas aproximadas",
       "context": "clinical_descriptive",
       "locale": "es"
+    },
+    {
+      "term": "para-respuesta",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "crosstalk",
+      "context": "clinical_bilingual",
+      "locale": "en"
     }
   ],
   "term_kind": "signo",
@@ -48,6 +58,11 @@
       "domain_id": "DOM-05",
       "relation": "primary_expression",
       "context": "comunicacion_y_juicio"
+    },
+    {
+      "domain_id": "DOM-06",
+      "relation": "secondary_expression",
+      "context": "tald_scale"
     }
   ],
   "exclusions": [
@@ -90,6 +105,20 @@
   "mappings": {
     "cie11": {
       "code": "MB24.Y"
+    },
+    "tald_scale": {
+      "item_number": 5,
+      "type": "objective",
+      "scale_name": "Thought and Language Disturbance Scale"
     }
+  },
+  "clinical_assessment": {
+    "recommended_scales": [
+      {
+        "name": "TALD Scale",
+        "item": "Para-respuesta / Crosstalk",
+        "scale_id": "TALD_005"
+      }
+    ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "term_id": "TALD_011",
-  "canonical_name": "Interferencia del Pensamiento",
+  "canonical_name": "Interferencia del pensamiento",
   "synonyms_and_slang": [
     {
       "term": "Interferencia del Pensamiento",
@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "Pensamientos o ideas intrusivas que no pertenecen a la línea de pensamiento actual. Pueden estar vinculados a estímulos externos y suelen ser afectivamente neutros.",
     "required_features": [],
@@ -32,7 +32,13 @@
       "context": "tald_scale_subjective"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "DEL_022",
+      "canonical_name": "Inserción del pensamiento",
+      "reason": "En la interferencia los pensamientos intrusivos se reconocen como propios y suelen ser afectivamente neutros; en la inserción se vivencian como impuestos desde el exterior."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

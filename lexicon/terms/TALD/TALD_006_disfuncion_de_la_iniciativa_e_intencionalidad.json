@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "El paciente experimenta subjetivamente una falta de iniciativa, 'energía' y de intencionalidad del pensamiento. Puede resultar en la incapacidad de realizar actividades de la vida diaria por falta de un concepto rector.",
     "required_features": [],

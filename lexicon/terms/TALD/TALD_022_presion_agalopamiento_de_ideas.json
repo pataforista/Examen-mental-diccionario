@@ -1,6 +1,6 @@
 {
   "term_id": "TALD_022",
-  "canonical_name": "Presión/Agalopamiento de Ideas",
+  "canonical_name": "Presión/agalopamiento de ideas",
   "synonyms_and_slang": [
     {
       "term": "Presión/Agalopamiento de Ideas",
@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "Numerosos pensamientos con contenido variado saltan o se imponen en la mente, alternando rápidamente. El paciente no puede controlar ni suprimir estos pensamientos que aparecen y desaparecen.",
     "required_features": [
@@ -36,7 +36,13 @@
       "context": "tald_scale_subjective"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "THO_006",
+      "canonical_name": "Fuga de ideas",
+      "reason": "La presión/agalopamiento de ideas es la experiencia subjetiva de pensamientos rápidos e incontrolables; la fuga de ideas es el fenómeno formal observable de saltos temáticos acelerados."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

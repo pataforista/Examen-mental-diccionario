@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (196)
+## Casos pendientes (194)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (195)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (193)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -202,21 +202,19 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | TALD_004 · Disfunción expresiva del lenguaje <!-- k:e4de4a17d0 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_005 · Disfunción receptiva del lenguaje <!-- k:5faf2ce775 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_006 · Disfunción de la iniciativa e intencionalidad <!-- k:523e70193d --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_007 · Disociación del Pensamiento <!-- k:f60b0a6816 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_008 · Glosomanía / Clanging <!-- k:0f41e66f49 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| TALD_007 · Disociación del pensamiento <!-- k:f60b0a6816 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_009 · Habla manierista <!-- k:028d5a164d --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_011 · Interferencia del Pensamiento <!-- k:40d38f29cd --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_013 · Para-respuesta / Crosstalk <!-- k:2e32ee478a --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| TALD_011 · Interferencia del pensamiento <!-- k:40d38f29cd --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_014 · Parafasia fonémica <!-- k:4886b3fe6e --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_015 · Parafasia semántica <!-- k:acb42489a1 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_017 · Pensamiento inhibido <!-- k:0d1bb103c5 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_018 · Pensamiento restringido <!-- k:c156dd2140 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_019 · Pobreza de Contenido del Habla <!-- k:4eb1809f3c --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_020 · Pobreza de Pensamiento <!-- k:02feaaba46 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_021 · Pobreza del Habla <!-- k:0f6942bc58 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_022 · Presión/Agalopamiento de Ideas <!-- k:0df0f6f850 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| TALD_019 · Pobreza de contenido del habla <!-- k:4eb1809f3c --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| TALD_020 · Pobreza de pensamiento <!-- k:02feaaba46 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| TALD_021 · Pobreza del habla <!-- k:0f6942bc58 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| TALD_022 · Presión/agalopamiento de ideas <!-- k:0df0f6f850 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_023 · Rumiación <!-- k:2317f62210 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_024 · Ruptura del Pensamiento <!-- k:33d7cd485e --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| TALD_024 · Ruptura del pensamiento <!-- k:33d7cd485e --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_002 · Asociación por consonancia (clang) <!-- k:abacbc4d89 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_004 · Circunstancialidad <!-- k:db798d00b4 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_008 · Paralogia <!-- k:b16f8b5f6f --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -232,6 +230,8 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · TALD_013 · Para-respuesta / Crosstalk: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-11-29 · TALD_008 · Glosomanía / Clanging: expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · DOM-06 · Pensamiento: curso y forma: asociacion_de_ideas: "ensalada_de_palabras" → THO_005 no existe
 - 2026-11-29 · DOM-05 · Habla y lenguaje: lenguaje_simbolico: "ensalada_de_palabras" → THO_005 no existe
 - 2026-11-29 · THO_007 · Incoherencia: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

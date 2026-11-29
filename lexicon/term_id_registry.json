@@ -1161,10 +1161,6 @@
       "path": "lexicon/terms/TALD/TALD_007_disociacion_del_pensamiento.json"
     },
     {
-      "term_id": "TALD_008",
-      "path": "lexicon/terms/TALD/TALD_008_glosomania_clanging.json"
-    },
-    {
       "term_id": "TALD_009",
       "path": "lexicon/terms/TALD/TALD_009_habla_manierista.json"
     },
@@ -1175,10 +1171,6 @@
     {
       "term_id": "TALD_012",
       "path": "lexicon/terms/TALD/TALD_012_neologismos.json"
-    },
-    {
-      "term_id": "TALD_013",
-      "path": "lexicon/terms/TALD/TALD_013_para_respuesta_crosstalk.json"
     },
     {
       "term_id": "TALD_014",

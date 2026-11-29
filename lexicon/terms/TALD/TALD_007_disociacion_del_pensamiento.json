@@ -1,6 +1,6 @@
 {
   "term_id": "TALD_007",
-  "canonical_name": "Disociación del Pensamiento",
+  "canonical_name": "Disociación del pensamiento",
   "synonyms_and_slang": [
     {
       "term": "Disociación del Pensamiento",
@@ -32,7 +32,23 @@
       "context": "tald_scale"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "TALD_003",
+      "canonical_name": "Descarrilamiento",
+      "reason": "En el descarrilamiento aún son reconocibles puentes asociativos oblicuos; en la disociación del pensamiento no hay relación entre frases u oraciones."
+    },
+    {
+      "term_id": "THO_007",
+      "canonical_name": "Incoherencia",
+      "reason": "La disociación (Zerfahrenheit) es un concepto de la escala TALD para la pérdida de conexión entre enunciados; la incoherencia incluye además la ruptura sintáctica global y la ensalada de palabras."
+    },
+    {
+      "term_id": "THO_001",
+      "canonical_name": "Asociaciones laxas",
+      "reason": "En las asociaciones laxas persisten nexos remotos; en la disociación del pensamiento el vínculo entre ideas está ausente."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

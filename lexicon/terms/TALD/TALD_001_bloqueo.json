@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "Bloqueo percibido y reportado de una línea de pensamiento en curso ('perder el hilo'). Incluye el 'Desvanecimiento' (Fading), que es una atenuación lenta del pensamiento en lugar de una terminación repentina. El bloqueo es notado subjetivamente por el paciente.",
     "required_features": [],
@@ -32,7 +32,18 @@
       "context": "tald_scale_subjective"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "TALD_024",
+      "canonical_name": "Ruptura del pensamiento",
+      "reason": "El bloqueo (TALD) es la experiencia subjetiva reportada por el paciente (incluye fading); la ruptura es la interrupción súbita objetivamente observable por el examinador."
+    },
+    {
+      "term_id": "THO_003",
+      "canonical_name": "Bloqueo del pensamiento",
+      "reason": "TALD_001 evalúa específicamente la dimensión subjetiva dentro de la escala TALD; THO_003 designa el concepto psicopatológico general."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

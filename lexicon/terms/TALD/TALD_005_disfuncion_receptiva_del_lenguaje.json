@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "Los significados de las palabras o frases solo pueden captarse o entenderse de forma incompleta, con esfuerzo o en absoluto (en conversaciones, películas, radio, etc.).",
     "required_features": [],
@@ -32,7 +32,13 @@
       "context": "tald_scale_subjective"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "SPE_012",
+      "canonical_name": "Afasia",
+      "reason": "TALD_005 describe una dificultad subjetiva reportada para captar significados; la afasia receptiva es un síndrome neurológico adquirido por lesión cerebral focal."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

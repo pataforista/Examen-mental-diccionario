@@ -49,6 +49,10 @@
       "item_number": 14,
       "type": "objective",
       "scale_name": "Thought and Language Disturbance Scale"
+    },
+    "cie11": {
+      "code": "MB25.2",
+      "label": "Neologisms"
     }
   },
   "clinical_assessment": {

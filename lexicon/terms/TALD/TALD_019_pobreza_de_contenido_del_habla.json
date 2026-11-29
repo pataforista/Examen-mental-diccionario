@@ -1,6 +1,6 @@
 {
   "term_id": "TALD_019",
-  "canonical_name": "Pobreza de Contenido del Habla",
+  "canonical_name": "Pobreza de contenido del habla",
   "synonyms_and_slang": [
     {
       "term": "Pobreza de Contenido del Habla",
@@ -36,7 +36,13 @@
       "context": "tald_scale"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "TALD_021",
+      "canonical_name": "Pobreza del habla",
+      "reason": "En la pobreza de contenido la cantidad de habla es adecuada pero transmite poca información; en la pobreza del habla está reducida la cantidad de producción verbal."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_assessment",

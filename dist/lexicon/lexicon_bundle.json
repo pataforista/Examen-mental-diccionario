@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:12:07.903Z",
-  "total_terms": 287,
+  "generated_at": "2026-11-29T20:19:28.180Z",
+  "total_terms": 285,
   "terms": [
     {
       "term_id": "AFF_001",
@@ -21870,6 +21870,16 @@
           "term": "respuestas aproximadas",
           "context": "clinical_descriptive",
           "locale": "es"
+        },
+        {
+          "term": "para-respuesta",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "crosstalk",
+          "context": "clinical_bilingual",
+          "locale": "en"
         }
       ],
       "term_kind": "signo",
@@ -21907,6 +21917,11 @@
           "domain_id": "DOM-05",
           "relation": "primary_expression",
           "context": "comunicacion_y_juicio"
+        },
+        {
+          "domain_id": "DOM-06",
+          "relation": "secondary_expression",
+          "context": "tald_scale"
         }
       ],
       "exclusions": [
@@ -21949,7 +21964,21 @@
       "mappings": {
         "cie11": {
           "code": "MB24.Y"
+        },
+        "tald_scale": {
+          "item_number": 5,
+          "type": "objective",
+          "scale_name": "Thought and Language Disturbance Scale"
         }
+      },
+      "clinical_assessment": {
+        "recommended_scales": [
+          {
+            "name": "TALD Scale",
+            "item": "Para-respuesta / Crosstalk",
+            "scale_id": "TALD_005"
+          }
+        ]
       }
     },
     {
@@ -22232,7 +22261,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "Bloqueo percibido y reportado de una línea de pensamiento en curso ('perder el hilo'). Incluye el 'Desvanecimiento' (Fading), que es una atenuación lenta del pensamiento en lugar de una terminación repentina. El bloqueo es notado subjetivamente por el paciente.",
         "required_features": [],
@@ -22254,7 +22283,18 @@
           "context": "tald_scale_subjective"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_024",
+          "canonical_name": "Ruptura del pensamiento",
+          "reason": "El bloqueo (TALD) es la experiencia subjetiva reportada por el paciente (incluye fading); la ruptura es la interrupción súbita objetivamente observable por el examinador."
+        },
+        {
+          "term_id": "THO_003",
+          "canonical_name": "Bloqueo del pensamiento",
+          "reason": "TALD_001 evalúa específicamente la dimensión subjetiva dentro de la escala TALD; THO_003 designa el concepto psicopatológico general."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -22337,7 +22377,13 @@
           "context": "abstraccion_cognitiva"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "COG_005",
+          "canonical_name": "Pensamiento abstracto/concreto",
+          "reason": "El concretismo es el fenómeno observable de adherencia literal en el discurso; COG_005 refiere la función cognitiva general evaluada mediante pruebas de abstracción."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -22414,7 +22460,18 @@
           "context": "tald_scale"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "THO_001",
+          "canonical_name": "Asociaciones laxas",
+          "reason": "En el descarrilamiento las ideas se deslizan progresivamente fuera de la vía con conexiones oblicuas; las asociaciones laxas aluden de forma general a vínculos remotos o idiosincrásicos."
+        },
+        {
+          "term_id": "THO_010",
+          "canonical_name": "Tangencialidad",
+          "reason": "La tangencialidad se observa en respuestas oblicuas a preguntas; el descarrilamiento ocurre en el flujo espontáneo del discurso."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -22465,7 +22522,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "El paciente nota que le es difícil encontrar las palabras adecuadas. Mientras habla, nota que la elección de palabras, la precisión lingüística y la fluidez están afectadas.",
         "required_features": [],
@@ -22487,7 +22544,13 @@
           "context": "tald_scale_subjective"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "SPE_012",
+          "canonical_name": "Afasia",
+          "reason": "TALD_004 describe una dificultad subjetiva percibida para elegir palabras o mantener fluidez; la afasia es un síndrome neurológico adquirido por lesión cerebral focal."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -22538,7 +22601,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "Los significados de las palabras o frases solo pueden captarse o entenderse de forma incompleta, con esfuerzo o en absoluto (en conversaciones, películas, radio, etc.).",
         "required_features": [],
@@ -22560,7 +22623,13 @@
           "context": "tald_scale_subjective"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "SPE_012",
+          "canonical_name": "Afasia",
+          "reason": "TALD_005 describe una dificultad subjetiva reportada para captar significados; la afasia receptiva es un síndrome neurológico adquirido por lesión cerebral focal."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -22611,7 +22680,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "El paciente experimenta subjetivamente una falta de iniciativa, 'energía' y de intencionalidad del pensamiento. Puede resultar en la incapacidad de realizar actividades de la vida diaria por falta de un concepto rector.",
         "required_features": [],
@@ -22674,7 +22743,7 @@
     },
     {
       "term_id": "TALD_007",
-      "canonical_name": "Disociación del Pensamiento",
+      "canonical_name": "Disociación del pensamiento",
       "synonyms_and_slang": [
         {
           "term": "Disociación del Pensamiento",
@@ -22706,7 +22775,23 @@
           "context": "tald_scale"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_003",
+          "canonical_name": "Descarrilamiento",
+          "reason": "En el descarrilamiento aún son reconocibles puentes asociativos oblicuos; en la disociación del pensamiento no hay relación entre frases u oraciones."
+        },
+        {
+          "term_id": "THO_007",
+          "canonical_name": "Incoherencia",
+          "reason": "La disociación (Zerfahrenheit) es un concepto de la escala TALD para la pérdida de conexión entre enunciados; la incoherencia incluye además la ruptura sintáctica global y la ensalada de palabras."
+        },
+        {
+          "term_id": "THO_001",
+          "canonical_name": "Asociaciones laxas",
+          "reason": "En las asociaciones laxas persisten nexos remotos; en la disociación del pensamiento el vínculo entre ideas está ausente."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -22731,79 +22816,6 @@
             "name": "TALD Scale",
             "item": "Disociación del Pensamiento",
             "scale_id": "TALD_004"
-          }
-        ]
-      },
-      "version": "1.0.0",
-      "status": "active",
-      "provenance": {
-        "phenomenology": [
-          "tald_scale"
-        ],
-        "clinical_tradition": [
-          "psicopatologia_clinica"
-        ]
-      }
-    },
-    {
-      "term_id": "TALD_008",
-      "canonical_name": "Glosomanía / Clanging",
-      "synonyms_and_slang": [
-        {
-          "term": "Glosomanía / Clanging",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "term_kind": "síntoma",
-      "granularity": "atomic",
-      "risk_weight": 1,
-      "definition_clinical": {
-        "core": "Patrón de habla en el que los sonidos, más que las relaciones significativas, gobiernan la elección de palabras, afectando la inteligibilidad e introduciendo palabras redundantes. Incluye rimas y asociaciones por juegos de palabras (polisemia/homofonía).",
-        "required_features": [],
-        "behavioral_marker": "Observable en la entrevista clínica"
-      },
-      "operationalization": {
-        "detectable_by": [
-          "entrevista_clinica"
-        ],
-        "time_relation": [
-          "presente_en_evaluacion"
-        ],
-        "pharmacological_link": false
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-05",
-          "relation": "primary_expression",
-          "context": "tald_scale"
-        }
-      ],
-      "exclusions": [],
-      "alerts": [
-        {
-          "type": "clinical_assessment",
-          "message": "Parte de la Escala TALD (Thought and Language Disturbance Scale). Fenómeno observable por el evaluador."
-        }
-      ],
-      "teaching_notes": [
-        "Concepto TALD_015 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
-      ],
-      "cognitive_pitfalls": [],
-      "mappings": {
-        "tald_scale": {
-          "item_number": 15,
-          "type": "objective",
-          "scale_name": "Thought and Language Disturbance Scale"
-        }
-      },
-      "clinical_assessment": {
-        "recommended_scales": [
-          {
-            "name": "TALD Scale",
-            "item": "Glosomanía / Clanging",
-            "scale_id": "TALD_015"
           }
         ]
       },
@@ -22893,7 +22905,7 @@
     },
     {
       "term_id": "TALD_011",
-      "canonical_name": "Interferencia del Pensamiento",
+      "canonical_name": "Interferencia del pensamiento",
       "synonyms_and_slang": [
         {
           "term": "Interferencia del Pensamiento",
@@ -22903,7 +22915,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "Pensamientos o ideas intrusivas que no pertenecen a la línea de pensamiento actual. Pueden estar vinculados a estímulos externos y suelen ser afectivamente neutros.",
         "required_features": [],
@@ -22925,7 +22937,13 @@
           "context": "tald_scale_subjective"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "DEL_022",
+          "canonical_name": "Inserción del pensamiento",
+          "reason": "En la interferencia los pensamientos intrusivos se reconocen como propios y suelen ser afectivamente neutros; en la inserción se vivencian como impuestos desde el exterior."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23015,6 +23033,10 @@
           "item_number": 14,
           "type": "objective",
           "scale_name": "Thought and Language Disturbance Scale"
+        },
+        "cie11": {
+          "code": "MB25.2",
+          "label": "Neologisms"
         }
       },
       "clinical_assessment": {
@@ -23023,79 +23045,6 @@
             "name": "TALD Scale",
             "item": "Neologismos",
             "scale_id": "TALD_014"
-          }
-        ]
-      },
-      "version": "1.0.0",
-      "status": "active",
-      "provenance": {
-        "phenomenology": [
-          "tald_scale"
-        ],
-        "clinical_tradition": [
-          "psicopatologia_clinica"
-        ]
-      }
-    },
-    {
-      "term_id": "TALD_013",
-      "canonical_name": "Para-respuesta / Crosstalk",
-      "synonyms_and_slang": [
-        {
-          "term": "Para-respuesta / Crosstalk",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "term_kind": "síntoma",
-      "granularity": "atomic",
-      "risk_weight": 1,
-      "definition_clinical": {
-        "core": "La respuesta del paciente pierde el punto en cuestión, aunque haya comprendido la pregunta. La evaluación no depende de si la respuesta es incorrecta o no, sino de que el paciente habla 'pasando de largo' el tema. Debe verificarse que el paciente haya entendido la pregunta correctamente.",
-        "required_features": [],
-        "behavioral_marker": "Observable en la entrevista clínica"
-      },
-      "operationalization": {
-        "detectable_by": [
-          "entrevista_clinica"
-        ],
-        "time_relation": [
-          "presente_en_evaluacion"
-        ],
-        "pharmacological_link": false
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-06",
-          "relation": "primary_expression",
-          "context": "tald_scale"
-        }
-      ],
-      "exclusions": [],
-      "alerts": [
-        {
-          "type": "clinical_assessment",
-          "message": "Parte de la Escala TALD (Thought and Language Disturbance Scale). Fenómeno observable por el evaluador."
-        }
-      ],
-      "teaching_notes": [
-        "Concepto TALD_005 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
-      ],
-      "cognitive_pitfalls": [],
-      "mappings": {
-        "tald_scale": {
-          "item_number": 5,
-          "type": "objective",
-          "scale_name": "Thought and Language Disturbance Scale"
-        }
-      },
-      "clinical_assessment": {
-        "recommended_scales": [
-          {
-            "name": "TALD Scale",
-            "item": "Para-respuesta / Crosstalk",
-            "scale_id": "TALD_005"
           }
         ]
       },
@@ -23144,7 +23093,18 @@
           "context": "tald_scale"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "SPE_002",
+          "canonical_name": "Disartria",
+          "reason": "La parafasia fonémica es un error en la selección o secuenciación de fonemas del lenguaje; la disartria es un trastorno motor de la articulación."
+        },
+        {
+          "term_id": "TALD_015",
+          "canonical_name": "Parafasia semántica",
+          "reason": "La parafasia fonémica altera sonidos o sílabas de la palabra; la semántica sustituye la palabra por otra relacionada por significado."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23217,7 +23177,13 @@
           "context": "tald_scale"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_014",
+          "canonical_name": "Parafasia fonémica",
+          "reason": "La parafasia semántica sustituye una palabra por otra de significado afín; la fonémica deforma la estructura sonora de la palabra."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23268,7 +23234,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "El proceso de pensamiento es experimentado por el paciente como enlentecido, frenado o inhibido, como si pensara contra una resistencia interna que no puede superar. Puede llegar a la experiencia subjetiva de no poder pensar en absoluto.",
         "required_features": [],
@@ -23290,7 +23256,13 @@
           "context": "tald_scale_subjective"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "CNS_006",
+          "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+          "reason": "El pensamiento inhibido enfatiza la vivencia subjetiva de frenado contra una resistencia interna; la bradipsiquia designa el enlentecimiento general del curso ideativo."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23363,7 +23335,13 @@
           "context": "tald_scale"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_020",
+          "canonical_name": "Pobreza de pensamiento",
+          "reason": "El pensamiento restringido es la adherencia observable a pocos temas o ideas clave; la pobreza de pensamiento es la vivencia subjetiva de escasez o falta de imaginación ideativa."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23404,7 +23382,7 @@
     },
     {
       "term_id": "TALD_019",
-      "canonical_name": "Pobreza de Contenido del Habla",
+      "canonical_name": "Pobreza de contenido del habla",
       "synonyms_and_slang": [
         {
           "term": "Pobreza de Contenido del Habla",
@@ -23440,7 +23418,13 @@
           "context": "tald_scale"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_021",
+          "canonical_name": "Pobreza del habla",
+          "reason": "En la pobreza de contenido la cantidad de habla es adecuada pero transmite poca información; en la pobreza del habla está reducida la cantidad de producción verbal."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23481,7 +23465,7 @@
     },
     {
       "term_id": "TALD_020",
-      "canonical_name": "Pobreza de Pensamiento",
+      "canonical_name": "Pobreza de pensamiento",
       "synonyms_and_slang": [
         {
           "term": "Pobreza de Pensamiento",
@@ -23491,7 +23475,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "El paciente tiene la sensación de que su pensamiento es poco imaginativo y restringido a solo unos pocos temas. Puede o no acompañarse de sentimientos desagradables.",
         "required_features": [],
@@ -23513,7 +23497,18 @@
           "context": "tald_scale_subjective"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_019",
+          "canonical_name": "Pobreza de contenido del habla",
+          "reason": "La pobreza de pensamiento es la vivencia subjetiva de escasez ideativa; la pobreza de contenido del habla es la observación objetiva de discurso vago o vacío."
+        },
+        {
+          "term_id": "TALD_021",
+          "canonical_name": "Pobreza del habla",
+          "reason": "La pobreza de pensamiento es subjetiva (reportada); la pobreza del habla es la reducción objetiva en la cantidad de habla espontánea."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23554,7 +23549,7 @@
     },
     {
       "term_id": "TALD_021",
-      "canonical_name": "Pobreza del Habla",
+      "canonical_name": "Pobreza del habla",
       "synonyms_and_slang": [
         {
           "term": "Pobreza del Habla",
@@ -23590,7 +23585,13 @@
           "context": "tald_scale"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_019",
+          "canonical_name": "Pobreza de contenido del habla",
+          "reason": "En la pobreza del habla las respuestas son breves o monosilábicas; en la pobreza de contenido la longitud es suficiente pero el aporte informativo es mínimo."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23631,7 +23632,7 @@
     },
     {
       "term_id": "TALD_022",
-      "canonical_name": "Presión/Agalopamiento de Ideas",
+      "canonical_name": "Presión/agalopamiento de ideas",
       "synonyms_and_slang": [
         {
           "term": "Presión/Agalopamiento de Ideas",
@@ -23641,7 +23642,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "Numerosos pensamientos con contenido variado saltan o se imponen en la mente, alternando rápidamente. El paciente no puede controlar ni suprimir estos pensamientos que aparecen y desaparecen.",
         "required_features": [
@@ -23667,7 +23668,13 @@
           "context": "tald_scale_subjective"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "THO_006",
+          "canonical_name": "Fuga de ideas",
+          "reason": "La presión/agalopamiento de ideas es la experiencia subjetiva de pensamientos rápidos e incontrolables; la fuga de ideas es el fenómeno formal observable de saltos temáticos acelerados."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23718,7 +23725,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "El paciente está constantemente ocupado con temas mayormente desagradables que giran sobre lo mismo sin llegar a ninguna conclusión. Es difícil interrumpir estos procesos y se experimentan como desagradables o tortuosos.",
         "required_features": [],
@@ -23781,7 +23788,7 @@
     },
     {
       "term_id": "TALD_024",
-      "canonical_name": "Ruptura del Pensamiento",
+      "canonical_name": "Ruptura del pensamiento",
       "synonyms_and_slang": [
         {
           "term": "Ruptura del Pensamiento",
@@ -23813,7 +23820,18 @@
           "context": "tald_scale"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "TALD_001",
+          "canonical_name": "Bloqueo",
+          "reason": "La ruptura es la interrupción objetivamente observada en el discurso; el bloqueo TALD designa la vivencia subjetiva reportada por el paciente."
+        },
+        {
+          "term_id": "THO_003",
+          "canonical_name": "Bloqueo del pensamiento",
+          "reason": "TALD_024 operacionaliza la observación objetiva dentro de la escala TALD; THO_003 abarca el signo/síntoma general."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_assessment",
@@ -23949,6 +23967,16 @@
           "term": "asociación por consonancia (clang)",
           "context": "clínico",
           "locale": "es"
+        },
+        {
+          "term": "glosomanía",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "clanging",
+          "context": "clinical_bilingual",
+          "locale": "en"
         }
       ],
       "term_kind": "síntoma",
@@ -23978,6 +24006,11 @@
           "domain_id": "DOM-06",
           "relation": "primary_expression",
           "context": "pensamiento_curso_forma"
+        },
+        {
+          "domain_id": "DOM-05",
+          "relation": "secondary_expression",
+          "context": "tald_scale"
         }
       ],
       "exclusions": [
@@ -24020,12 +24053,24 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {}
+        "cie11": {},
+        "tald_scale": {
+          "item_number": 15,
+          "type": "objective",
+          "scale_name": "Thought and Language Disturbance Scale"
+        }
       },
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
+      },
+      "clinical_assessment": {
+        "recommended_scales": [
+          {
+            "name": "TALD Scale",
+            "item": "Glosomanía / Clanging",
+            "scale_id": "TALD_015"
+          }
+        ]
       }
     },
     {

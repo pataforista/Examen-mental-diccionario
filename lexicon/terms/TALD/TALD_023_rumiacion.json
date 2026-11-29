@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "El paciente está constantemente ocupado con temas mayormente desagradables que giran sobre lo mismo sin llegar a ninguna conclusión. Es difícil interrumpir estos procesos y se experimentan como desagradables o tortuosos.",
     "required_features": [],

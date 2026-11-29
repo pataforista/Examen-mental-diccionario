@@ -21,9 +21,15 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (178)
+## Casos pendientes (177)
 
-### Resto (178)
+### Desactualizadas (volver a revisar) (1)
+
+| Término o campo | Hallazgo | Decisión |
+|---|---|---|
+| THO_002 · Asociación por consonancia (clang) <!-- k:c26bc5ff6d --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 0/5 |  |
+
+### Resto (176)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -174,28 +180,26 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | SPE_010 · Presión de habla <!-- k:09a9af6779 --> | Sin revisar · riesgo 0/5 |  |
 | SPE_011 · Verbigeración <!-- k:1c220dd275 --> | Sin revisar · riesgo 0/5 |  |
 | SPE_012 · Afasia <!-- k:d5fa9cd70b --> | Sin revisar · riesgo 1/5 |  |
-| TALD_001 · Bloqueo <!-- k:9d48e899cd --> | Sin revisar · riesgo 2/5 |  |
+| TALD_001 · Bloqueo <!-- k:9d48e899cd --> | Sin revisar · riesgo 1/5 |  |
 | TALD_002 · Concretismo <!-- k:a676b56a8e --> | Sin revisar · riesgo 1/5 |  |
 | TALD_003 · Descarrilamiento <!-- k:e1cff2b7ba --> | Sin revisar · riesgo 1/5 |  |
-| TALD_004 · Disfunción expresiva del lenguaje <!-- k:1b11a7e9ae --> | Sin revisar · riesgo 2/5 |  |
-| TALD_005 · Disfunción receptiva del lenguaje <!-- k:a646ac35d4 --> | Sin revisar · riesgo 2/5 |  |
-| TALD_006 · Disfunción de la iniciativa e intencionalidad <!-- k:e1eabfc46d --> | Sin revisar · riesgo 2/5 |  |
-| TALD_007 · Disociación del Pensamiento <!-- k:105adad7be --> | Sin revisar · riesgo 1/5 |  |
-| TALD_008 · Glosomanía / Clanging <!-- k:a38622dd18 --> | Sin revisar · riesgo 1/5 |  |
+| TALD_004 · Disfunción expresiva del lenguaje <!-- k:1b11a7e9ae --> | Sin revisar · riesgo 1/5 |  |
+| TALD_005 · Disfunción receptiva del lenguaje <!-- k:a646ac35d4 --> | Sin revisar · riesgo 1/5 |  |
+| TALD_006 · Disfunción de la iniciativa e intencionalidad <!-- k:e1eabfc46d --> | Sin revisar · riesgo 1/5 |  |
+| TALD_007 · Disociación del pensamiento <!-- k:105adad7be --> | Sin revisar · riesgo 1/5 |  |
 | TALD_009 · Habla manierista <!-- k:f0587a3025 --> | Sin revisar · riesgo 1/5 |  |
-| TALD_011 · Interferencia del Pensamiento <!-- k:42a36f4187 --> | Sin revisar · riesgo 2/5 |  |
+| TALD_011 · Interferencia del pensamiento <!-- k:42a36f4187 --> | Sin revisar · riesgo 1/5 |  |
 | TALD_012 · Neologismos <!-- k:fcc4f8e080 --> | Sin revisar · riesgo 1/5 |  |
-| TALD_013 · Para-respuesta / Crosstalk <!-- k:fbbec73940 --> | Sin revisar · riesgo 1/5 |  |
 | TALD_014 · Parafasia fonémica <!-- k:377d2dae2b --> | Sin revisar · riesgo 1/5 |  |
 | TALD_015 · Parafasia semántica <!-- k:68471df421 --> | Sin revisar · riesgo 1/5 |  |
-| TALD_017 · Pensamiento inhibido <!-- k:870019b193 --> | Sin revisar · riesgo 2/5 |  |
+| TALD_017 · Pensamiento inhibido <!-- k:870019b193 --> | Sin revisar · riesgo 1/5 |  |
 | TALD_018 · Pensamiento restringido <!-- k:d3cf4cb40a --> | Sin revisar · riesgo 1/5 |  |
-| TALD_019 · Pobreza de Contenido del Habla <!-- k:9e0063d86f --> | Sin revisar · riesgo 1/5 |  |
-| TALD_020 · Pobreza de Pensamiento <!-- k:90d14364d5 --> | Sin revisar · riesgo 2/5 |  |
-| TALD_021 · Pobreza del Habla <!-- k:70547a28e7 --> | Sin revisar · riesgo 1/5 |  |
-| TALD_022 · Presión/Agalopamiento de Ideas <!-- k:4c9175632b --> | Sin revisar · riesgo 2/5 |  |
-| TALD_023 · Rumiación <!-- k:b7046baf19 --> | Sin revisar · riesgo 2/5 |  |
-| TALD_024 · Ruptura del Pensamiento <!-- k:6051c0a601 --> | Sin revisar · riesgo 1/5 |  |
+| TALD_019 · Pobreza de contenido del habla <!-- k:9e0063d86f --> | Sin revisar · riesgo 1/5 |  |
+| TALD_020 · Pobreza de pensamiento <!-- k:90d14364d5 --> | Sin revisar · riesgo 1/5 |  |
+| TALD_021 · Pobreza del habla <!-- k:70547a28e7 --> | Sin revisar · riesgo 1/5 |  |
+| TALD_022 · Presión/agalopamiento de ideas <!-- k:4c9175632b --> | Sin revisar · riesgo 1/5 |  |
+| TALD_023 · Rumiación <!-- k:b7046baf19 --> | Sin revisar · riesgo 1/5 |  |
+| TALD_024 · Ruptura del pensamiento <!-- k:6051c0a601 --> | Sin revisar · riesgo 1/5 |  |
 | VOL_001 · Abulia <!-- k:bc8ee49514 --> | Sin revisar · riesgo 2/5 |  |
 | VOL_002 · Ambivalencia volitiva <!-- k:190e605a26 --> | Sin revisar · riesgo 1/5 |  |
 | VOL_003 · Ecopraxia <!-- k:500d81ccf7 --> | Sin revisar · riesgo 1/5 |  |
@@ -208,6 +212,8 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · TALD_013 · Para-respuesta / Crosstalk: Sin revisar · riesgo 1/5
+- 2026-11-29 · TALD_008 · Glosomanía / Clanging: Sin revisar · riesgo 1/5
 - 2026-11-29 · THO_010 · Tangencialidad: Sin revisar · riesgo 0/5
 - 2026-11-29 · THO_009 · Perseveración: Sin revisar · riesgo 0/5
 - 2026-11-29 · THO_008 · Paralogia: Sin revisar · riesgo 1/5
