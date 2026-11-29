@@ -22,9 +22,9 @@ Planilla (`marcador_subjetivo`, `nombre`, `notas_docentes`) o el archivo del té
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (73)
+## Casos pendientes (72)
 
-### Sin notas docentes (73)
+### Sin notas docentes (72)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -74,7 +74,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | MEM_002 · Amnesia anterógrada <!-- k:2b42d9ad81 --> | sin teaching_notes |  |
 | MEM_003 · Amnesia anterógrada disociativa <!-- k:e9b182bdb2 --> | sin teaching_notes |  |
 | MEM_005 · Amnesia global transitoria <!-- k:f84cdef559 --> | sin teaching_notes |  |
-| MEM_006 · Amnesia psicógena <!-- k:357a806aaa --> | sin teaching_notes |  |
 | MEM_007 · Amnesia retrógrada <!-- k:f60239fb67 --> | sin teaching_notes |  |
 | MEM_008 · Confabulación espontánea <!-- k:4cf0c846b8 --> | sin teaching_notes |  |
 | MEM_009 · Confabulación provocada <!-- k:9694336231 --> | sin teaching_notes |  |
@@ -104,6 +103,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · MEM_006 · Amnesia psicógena: sin teaching_notes
 - 2026-11-28 · THO_009 · Perseveración: "El paciente refiere experiencia compatible con perseveración." — describir lo que la persona refiere, con sus palabras — decisión: Opción A: subjective_marker=null y reescrito en behavioral_marker (ver 05-redaccion-marcadores.md, Commit E2) (2026-11-27)
 - 2026-11-28 · THO_002 · Asociación por consonancia (clang): "El paciente refiere experiencia compatible con asociación por consonancia (clang)." — describir lo que la persona refiere, con sus palabras — decisión: Opción A: subjective_marker=null y reescrito en behavioral_marker (ver 05-redaccion-marcadores.md, Commit E2) (2026-11-27)
 - 2026-11-28 · MOT_009 · Mitgehen: "El paciente refiere experiencia compatible con mitgehen." — describir lo que la persona refiere, con sus palabras — decisión: Opción A: subjective_marker=null y reescrito en behavioral_marker (ver 05-redaccion-marcadores.md, Commit E2) (2026-11-27)

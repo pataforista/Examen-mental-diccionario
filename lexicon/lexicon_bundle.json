@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:34:12.590Z",
-  "total_terms": 285,
+  "generated_at": "2026-11-29T20:45:19.098Z",
+  "total_terms": 283,
   "terms": [
     {
       "term_id": "AFF_001",
@@ -11350,6 +11350,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "nivel_y_contenido_conciencia"
+        },
+        {
           "domain_id": "DOM-10",
           "relation": "primary_expression",
           "context": "funciones_cognitivas"
@@ -11359,7 +11364,7 @@
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
         }
       ],
       "teaching_notes": [
@@ -11468,7 +11473,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MA14.00"
+          "code": "MB21.10",
+          "label": "Anterograde amnesia"
         },
         "snomed_ct": {
           "concept_id": "44271000"
@@ -11539,15 +11545,23 @@
           "term_id": "",
           "canonical_name": "Amnesia anterógrada orgánica",
           "reason": "La disociativa carece de sustrato neurológico y muestra inconsistencias en perfil de errores."
+        },
+        {
+          "term_id": "MEM_002",
+          "canonical_name": "Amnesia anterógrada",
+          "reason": "MEM_002 corresponde a amnesia anterógrada de base orgánica/neurológica; MEM_003 es un cuadro funcional/disociativo sin lesión estructural."
+        },
+        {
+          "term_id": "MEM_004",
+          "canonical_name": "Amnesia disociativa",
+          "reason": "La amnesia disociativa típica es retrógrada/autobiográfica; MEM_003 compromete específicamente la consolidación anterógrada."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "6B60.0"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "724655002"
         }
@@ -11563,11 +11577,21 @@
           "term": "amnesia disociativa",
           "context": "clínico",
           "locale": "es"
+        },
+        {
+          "term": "amnesia psicógena",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "amnesia postraumática funcional",
+          "context": "clínico",
+          "locale": "es"
         }
       ],
       "term_kind": "estado",
       "granularity": "atomic",
-      "risk_weight": 0,
+      "risk_weight": 1,
       "definition_clinical": {
         "core": "Incapacidad para recordar información autobiográfica importante, típicamente de naturaleza traumática o estresante, que no puede explicarse por el olvido ordinario ni por una enfermedad médica.",
         "required_features": [
@@ -11594,11 +11618,27 @@
           "context": "funciones_cognitivas"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MEM_002",
+          "canonical_name": "Amnesia anterógrada",
+          "reason": "La amnesia anterógrada orgánica impide consolidar recuerdos nuevos por lesión neurológica; la amnesia disociativa bloquea el acceso a recuerdos autobiográficos generalmente traumáticos."
+        },
+        {
+          "term_id": "MEM_007",
+          "canonical_name": "Amnesia retrógrada",
+          "reason": "La amnesia retrógrada orgánica sigue el gradiente de Ribot tras una noxa neurológica; la disociativa es selectiva para información autobiográfica/traumática."
+        },
+        {
+          "term_id": "MEM_017",
+          "canonical_name": "Fuga disociativa",
+          "reason": "La fuga disociativa añade desplazamiento físico inesperado y confusión o asunción de nueva identidad a la amnesia disociativa."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
         }
       ],
       "teaching_notes": [
@@ -11726,88 +11766,11 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "8A62"
+          "code": "MB21.12",
+          "label": "Transient global amnesia"
         },
         "snomed_ct": {
           "concept_id": "230435007"
-        }
-      },
-      "version": "1.0.0",
-      "status": "active"
-    },
-    {
-      "term_id": "MEM_006",
-      "canonical_name": "Amnesia psicógena",
-      "synonyms_and_slang": [
-        {
-          "term": "amnesia postraumática funcional",
-          "context": "clínico",
-          "locale": "es"
-        },
-        {
-          "term": "amnesia por represión",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "term_kind": "síntoma",
-      "granularity": "atomic",
-      "risk_weight": 1,
-      "definition_clinical": {
-        "core": "Pérdida de memoria claramente relacionada con un evento traumático específico, sin lesión neurológica. Mecanismo propuesto: inhibición activa de recuperación (Freud) o disociación de acceso consciente (Janet).",
-        "required_features": [
-          "causa traumática identificable",
-          "sin daño neurológico",
-          "pérdida selectiva vinculada al trauma"
-        ],
-        "subjective_marker": "El paciente no puede acceder a recuerdos del evento traumático aunque sí a memorias previas y posteriores.",
-        "behavioral_marker": "Evitación de estímulos relacionados; reactivación parcial posible con hipnosis o abreacción."
-      },
-      "operationalization": {
-        "detectable_by": [],
-        "time_relation": [],
-        "pharmacological_link": false,
-        "computable_markers": [
-          {
-            "marker": "trauma_identificable",
-            "type": "string",
-            "expected": "sí"
-          },
-          {
-            "marker": "memoria_implicita",
-            "type": "string",
-            "expected": "frecuentemente_preservada"
-          },
-          {
-            "marker": "organico",
-            "type": "string",
-            "expected": "ausente"
-          }
-        ]
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-10",
-          "relation": "primary_expression",
-          "context": ""
-        }
-      ],
-      "exclusions": [
-        {
-          "term_id": "MEM_004",
-          "canonical_name": "Amnesia disociativa",
-          "reason": "La psicógena enfatiza explícitamente el mecanismo psicodinámico; son conceptos solapados pero con énfasis distinto."
-        }
-      ],
-      "alerts": [],
-      "teaching_notes": [],
-      "cognitive_pitfalls": [],
-      "mappings": {
-        "cie11": {
-          "code": "6B60.0"
-        },
-        "snomed_ct": {
-          "concept_id": "724655002"
         }
       },
       "version": "1.0.0",
@@ -11887,7 +11850,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MA14.01"
+          "code": "MB21.11",
+          "label": "Retrograde amnesia"
         },
         "snomed_ct": {
           "concept_id": "44341000"
@@ -11963,15 +11927,18 @@
           "term_id": "",
           "canonical_name": "Mentira patológica (pseudología fantástica)",
           "reason": "En la confabulación no hay intención de engaño ni beneficio secundario."
+        },
+        {
+          "term_id": "COG_002",
+          "canonical_name": "Confabulación",
+          "reason": "COG_002 designa el fenómeno general de confabulación; MEM_008 especifica su forma espontánea no solicitada."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB20.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "405533002"
         }
@@ -12041,15 +12008,18 @@
           "term_id": "MEM_008",
           "canonical_name": "Confabulación espontánea",
           "reason": "La provocada requiere estimulación externa; la espontánea emerge sin ella."
+        },
+        {
+          "term_id": "COG_002",
+          "canonical_name": "Confabulación",
+          "reason": "COG_002 designa el fenómeno general; MEM_009 especifica la confabulación desencadenada ante preguntas directas."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB20.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "405533002"
         }
@@ -12408,85 +12378,29 @@
           "term_id": "",
           "canonical_name": "Aura epiléptica",
           "reason": "El déjà vu epiléptico se repite estereotipadamente, frecuentemente con automatismos."
-        }
-      ],
-      "alerts": [],
-      "teaching_notes": [],
-      "cognitive_pitfalls": [],
-      "mappings": {
-        "cie11": {
-          "code": "MB21.1"
         },
-        "snomed_ct": {
-          "concept_id": "11838006"
-        }
-      },
-      "version": "1.0.0",
-      "status": "active"
-    },
-    {
-      "term_id": "MEM_014",
-      "canonical_name": "Déjà vu / Jamais vu",
-      "term_kind": "fenómeno",
-      "definition_clinical": {
-        "core": "Alteración del sentido de familiaridad con el entorno.",
-        "required_features": [
-          "falsa familiaridad (déjà vu) o falsa extrañeza (jamais vu)"
-        ],
-        "subjective_marker": "Siente que ya ha vivido algo nuevo o que lo conocido le resulta extraño.",
-        "behavioral_marker": "Relata extrañeza o desconcierto súbito ante el entorno."
-      },
-      "granularity": "atomic",
-      "risk_weight": 0,
-      "operationalization": {
-        "detectable_by": [
-          "entrevista_clinica"
-        ],
-        "time_relation": [
-          "paroxistica"
-        ],
-        "pharmacological_link": false
-      },
-      "domain_links": [
         {
-          "domain_id": "DOM-10",
-          "relation": "primary_expression",
-          "context": "funciones_cognitivas"
+          "term_id": "MEM_012",
+          "canonical_name": "Déjà senti",
+          "reason": "El déjà vu es familiaridad perceptivo-situacional externa; el déjà senti es familiaridad interna con un estado emocional o pensamiento."
         }
       ],
-      "exclusions": [],
       "alerts": [
         {
           "type": "diagnostic_clue",
           "message": "Si es frecuente o se asocia a aura, considerar epilepsia del lóbulo temporal."
         }
       ],
-      "teaching_notes": [
-        "Describir déjà vu / jamais vu with fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
-      ],
-      "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
-      ],
-      "version": "1.0.0",
-      "provenance": {
-        "phenomenology": [
-          "consenso_editorial"
-        ],
-        "clinical_tradition": [
-          "psicopatologia_clasica"
-        ]
-      },
-      "synonyms_and_slang": [
-        {
-          "term": "déjà vu / jamais vu",
-          "context": "clínico",
-          "locale": "es"
+      "teaching_notes": [],
+      "cognitive_pitfalls": [],
+      "mappings": {
+        "cie11": {},
+        "snomed_ct": {
+          "concept_id": "11838006"
         }
-      ],
-      "status": "active",
-      "mappings": {}
+      },
+      "version": "1.0.0",
+      "status": "active"
     },
     {
       "term_id": "MEM_015",
@@ -12543,6 +12457,11 @@
         ]
       },
       "domain_links": [
+        {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "conciencia_y_orientacion"
+        },
         {
           "domain_id": "DOM-10",
           "relation": "primary_expression",
@@ -12665,12 +12584,18 @@
           "reason": "En la fuga la fragmentación de identidad es episódica y no hay alternancia sistemática entre estados-ego."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Descartar etiología orgánica o neurológica (epilepsia del lóbulo temporal, traumatismo craneal, intoxicación o demencia) antes de atribuir a causa disociativa; evaluar seguridad y vulnerabilidad durante el episodio."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "6B61"
+          "code": "6B61.0",
+          "label": "Dissociative amnesia with dissociative fugue"
         },
         "snomed_ct": {
           "concept_id": "61264004"
@@ -12727,11 +12652,17 @@
           "context": "funciones_cognitivas"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "COG_001",
+          "canonical_name": "Atención y concentración",
+          "reason": "COG_001 designa la capacidad cognitiva general; MEM_018 refiere el síntoma de falla o déficit atencional."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
         }
       ],
       "teaching_notes": [
@@ -12830,13 +12761,16 @@
           "reason": "Fenómenos inversos: familiaridad espuria vs. extrañeza de lo familiar."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "diagnostic_clue",
+          "message": "Si es frecuente o se asocia a aura, considerar epilepsia del lóbulo temporal."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB21.1"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -12958,11 +12892,6 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-11",
-          "relation": "primary_expression",
-          "context": "conciencia_y_alerta"
-        },
-        {
           "domain_id": "DOM-01",
           "relation": "primary_expression",
           "context": "nivel_de_conciencia"
@@ -12973,6 +12902,16 @@
           "term_id": "MEM_011",
           "canonical_name": "Delirium",
           "reason": "La obnubilación es un nivel de alerta; el delirium es un síndrome que puede incluir obnubilación pero con desorganización y alucinaciones."
+        },
+        {
+          "term_id": "CNS_007",
+          "canonical_name": "Letargo",
+          "reason": "El letargo enfatiza la tendencia invencible al sueño; la obnubilación describe enturbiamiento global de la claridad de conciencia y lentitud psíquica."
+        },
+        {
+          "term_id": "MEM_025",
+          "canonical_name": "Sopor",
+          "reason": "La obnubilación es un descenso leve-moderado del nivel de alerta; el sopor es profundo y solo responde a estímulos dolorosos intensos."
         }
       ],
       "alerts": [
@@ -12988,8 +12927,8 @@
       "version": "1.1.0",
       "mappings": {
         "cie11": {
-          "code": "MB21.0",
-          "label": "Stupor (clinical related)"
+          "code": "MB20.2",
+          "label": "Clouding of consciousness"
         },
         "snomed_ct": {
           "concept_id": "110359009",
@@ -13056,9 +12995,9 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-11",
+          "domain_id": "DOM-01",
           "relation": "primary_expression",
-          "context": "conciencia_y_alerta"
+          "context": "alteracion_cualitativa_conciencia"
         }
       ],
       "exclusions": [
@@ -13066,6 +13005,11 @@
           "term_id": "MEM_011",
           "canonical_name": "Delirium",
           "reason": "El onirismo es el componente fenoménico-alucinatorio del delirium."
+        },
+        {
+          "term_id": "CNS_004",
+          "canonical_name": "Estados oniroides o de trastorno hipnagógico patológico",
+          "reason": "El onirismo ocurre en vigilia (frecuente en cuadros tóxicos/febriles como delirium tremens); CNS_004 refiere fenómenos en la transición sueño-vigilia."
         }
       ],
       "alerts": [
@@ -13080,10 +13024,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6D70",
-          "label": "Delirium (clinical related)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "416180004",
           "preferred_term": "Oneirism (finding)"
@@ -13170,6 +13111,16 @@
           "term_id": "",
           "canonical_name": "Confabulación simple",
           "reason": "La paramnesia reduplicativa tiene estructura temática específica (duplicación) y no es un relleno mnésico general."
+        },
+        {
+          "term_id": "COG_002",
+          "canonical_name": "Confabulación",
+          "reason": "La confabulación rellena lagunas mnésicas de forma variable; la paramnesia reduplicativa es una creencia fija de duplicación de un lugar, persona u objeto."
+        },
+        {
+          "term_id": "MEM_028",
+          "canonical_name": "Paramnesia del espejo",
+          "reason": "La paramnesia reduplicativa duplica lugares o personas externas; la paramnesia del espejo desconoce la propia imagen reflejada como otra persona."
         }
       ],
       "alerts": [],
@@ -13448,14 +13399,25 @@
           "term_id": "",
           "canonical_name": "Demencia",
           "reason": "En Korsakoff los dominios cognitivos distintos a la memoria están relativamente preservados en fases iniciales."
+        },
+        {
+          "term_id": "MEM_002",
+          "canonical_name": "Amnesia anterógrada",
+          "reason": "La amnesia anterógrada es un síntoma aislado; el síndrome de Korsakoff combina amnesia anterógrada grave, confabulación y desorientación temporal."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Si existe sospecha de encefalopatía de Wernicke activa o riesgo de progresión, administrar tiamina parenteral antes de glucosa y descartar otras causas de síndrome amnésico agudo."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "6D71.0"
+          "code": "5B5A.11",
+          "label": "Korsakoff syndrome"
         },
         "snomed_ct": {
           "concept_id": "35239004"
@@ -13587,6 +13549,11 @@
       },
       "domain_links": [
         {
+          "domain_id": "DOM-10",
+          "relation": "primary_expression",
+          "context": "paramnesias_y_reconocimiento"
+        },
+        {
           "domain_id": "DOM-11",
           "relation": "primary_expression",
           "context": "conciencia_del_yo"
@@ -13597,6 +13564,11 @@
           "term_id": "DEL_028",
           "canonical_name": "Síndrome de Capgras",
           "reason": "Capgras afecta a personas reales; aquí afecta al reflejo."
+        },
+        {
+          "term_id": "MEM_023",
+          "canonical_name": "Paramnesia reduplicativa",
+          "reason": "La paramnesia del espejo afecta el reconocimiento de la propia imagen reflejada; la reduplicativa postula duplicación de lugares, objetos o personas."
         }
       ],
       "alerts": [

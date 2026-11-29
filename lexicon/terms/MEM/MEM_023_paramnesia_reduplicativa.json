@@ -65,6 +65,16 @@
       "term_id": "",
       "canonical_name": "Confabulación simple",
       "reason": "La paramnesia reduplicativa tiene estructura temática específica (duplicación) y no es un relleno mnésico general."
+    },
+    {
+      "term_id": "COG_002",
+      "canonical_name": "Confabulación",
+      "reason": "La confabulación rellena lagunas mnésicas de forma variable; la paramnesia reduplicativa es una creencia fija de duplicación de un lugar, persona u objeto."
+    },
+    {
+      "term_id": "MEM_028",
+      "canonical_name": "Paramnesia del espejo",
+      "reason": "La paramnesia reduplicativa duplica lugares o personas externas; la paramnesia del espejo desconoce la propia imagen reflejada como otra persona."
     }
   ],
   "alerts": [],

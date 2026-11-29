@@ -71,15 +71,23 @@
       "term_id": "",
       "canonical_name": "Aura epiléptica",
       "reason": "El déjà vu epiléptico se repite estereotipadamente, frecuentemente con automatismos."
+    },
+    {
+      "term_id": "MEM_012",
+      "canonical_name": "Déjà senti",
+      "reason": "El déjà vu es familiaridad perceptivo-situacional externa; el déjà senti es familiaridad interna con un estado emocional o pensamiento."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "diagnostic_clue",
+      "message": "Si es frecuente o se asocia a aura, considerar epilepsia del lóbulo temporal."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB21.1"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "11838006"
     }

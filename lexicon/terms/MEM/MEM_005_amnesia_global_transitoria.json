@@ -84,7 +84,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "8A62"
+      "code": "MB21.12",
+      "label": "Transient global amnesia"
     },
     "snomed_ct": {
       "concept_id": "230435007"

@@ -60,15 +60,23 @@
       "term_id": "",
       "canonical_name": "Amnesia anterógrada orgánica",
       "reason": "La disociativa carece de sustrato neurológico y muestra inconsistencias en perfil de errores."
+    },
+    {
+      "term_id": "MEM_002",
+      "canonical_name": "Amnesia anterógrada",
+      "reason": "MEM_002 corresponde a amnesia anterógrada de base orgánica/neurológica; MEM_003 es un cuadro funcional/disociativo sin lesión estructural."
+    },
+    {
+      "term_id": "MEM_004",
+      "canonical_name": "Amnesia disociativa",
+      "reason": "La amnesia disociativa típica es retrógrada/autobiográfica; MEM_003 compromete específicamente la consolidación anterógrada."
     }
   ],
   "alerts": [],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "6B60.0"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "724655002"
     }

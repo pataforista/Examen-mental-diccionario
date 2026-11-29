@@ -72,13 +72,16 @@
       "reason": "Fenómenos inversos: familiaridad espuria vs. extrañeza de lo familiar."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "diagnostic_clue",
+      "message": "Si es frecuente o se asocia a aura, considerar epilepsia del lóbulo temporal."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB21.1"
-    },
+    "cie11": {},
     "snomed_ct": {}
   },
   "version": "1.0.0",

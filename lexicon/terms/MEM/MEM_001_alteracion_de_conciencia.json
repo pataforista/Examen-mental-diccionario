@@ -32,6 +32,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-01",
+      "relation": "primary_expression",
+      "context": "nivel_y_contenido_conciencia"
+    },
+    {
       "domain_id": "DOM-10",
       "relation": "primary_expression",
       "context": "funciones_cognitivas"
@@ -41,7 +46,7 @@
   "alerts": [
     {
       "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
     }
   ],
   "teaching_notes": [

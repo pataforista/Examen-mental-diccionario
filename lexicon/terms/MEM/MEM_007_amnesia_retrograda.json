@@ -72,7 +72,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MA14.01"
+      "code": "MB21.11",
+      "label": "Retrograde amnesia"
     },
     "snomed_ct": {
       "concept_id": "44341000"

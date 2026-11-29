@@ -54,6 +54,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-01",
+      "relation": "primary_expression",
+      "context": "conciencia_y_orientacion"
+    },
+    {
       "domain_id": "DOM-10",
       "relation": "primary_expression",
       "context": ""

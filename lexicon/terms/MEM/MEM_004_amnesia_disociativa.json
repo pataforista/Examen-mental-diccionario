@@ -6,11 +6,21 @@
       "term": "amnesia disociativa",
       "context": "clínico",
       "locale": "es"
+    },
+    {
+      "term": "amnesia psicógena",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "amnesia postraumática funcional",
+      "context": "clínico",
+      "locale": "es"
     }
   ],
   "term_kind": "estado",
   "granularity": "atomic",
-  "risk_weight": 0,
+  "risk_weight": 1,
   "definition_clinical": {
     "core": "Incapacidad para recordar información autobiográfica importante, típicamente de naturaleza traumática o estresante, que no puede explicarse por el olvido ordinario ni por una enfermedad médica.",
     "required_features": [
@@ -37,11 +47,27 @@
       "context": "funciones_cognitivas"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MEM_002",
+      "canonical_name": "Amnesia anterógrada",
+      "reason": "La amnesia anterógrada orgánica impide consolidar recuerdos nuevos por lesión neurológica; la amnesia disociativa bloquea el acceso a recuerdos autobiográficos generalmente traumáticos."
+    },
+    {
+      "term_id": "MEM_007",
+      "canonical_name": "Amnesia retrógrada",
+      "reason": "La amnesia retrógrada orgánica sigue el gradiente de Ribot tras una noxa neurológica; la disociativa es selectiva para información autobiográfica/traumática."
+    },
+    {
+      "term_id": "MEM_017",
+      "canonical_name": "Fuga disociativa",
+      "reason": "La fuga disociativa añade desplazamiento físico inesperado y confusión o asunción de nueva identidad a la amnesia disociativa."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
     }
   ],
   "teaching_notes": [

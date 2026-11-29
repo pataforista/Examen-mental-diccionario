@@ -689,10 +689,6 @@
       "path": "lexicon/terms/MEM/MEM_005_amnesia_global_transitoria.json"
     },
     {
-      "term_id": "MEM_006",
-      "path": "lexicon/terms/MEM/MEM_006_amnesia_psicogena.json"
-    },
-    {
       "term_id": "MEM_007",
       "path": "lexicon/terms/MEM/MEM_007_amnesia_retrograda.json"
     },
@@ -719,10 +715,6 @@
     {
       "term_id": "MEM_013",
       "path": "lexicon/terms/MEM/MEM_013_deja_vu.json"
-    },
-    {
-      "term_id": "MEM_014",
-      "path": "lexicon/terms/MEM/MEM_014_deja_vu_jamais_vu.json"
     },
     {
       "term_id": "MEM_015",

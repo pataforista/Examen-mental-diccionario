@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (129)
+## Casos pendientes (127)
 
-### Resto (129)
+### Resto (127)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -81,16 +81,14 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | MEM_001 · Alteración de conciencia <!-- k:ebbdf5e318 --> | Sin revisar · riesgo 0/5 |  |
 | MEM_002 · Amnesia anterógrada <!-- k:7dffc13725 --> | Sin revisar · riesgo 1/5 |  |
 | MEM_003 · Amnesia anterógrada disociativa <!-- k:bfd84cf42e --> | Sin revisar · riesgo 1/5 |  |
-| MEM_004 · Amnesia disociativa <!-- k:c3ab92e0dc --> | Sin revisar · riesgo 0/5 |  |
+| MEM_004 · Amnesia disociativa <!-- k:c3ab92e0dc --> | Sin revisar · riesgo 1/5 |  |
 | MEM_005 · Amnesia global transitoria <!-- k:ed9eb51346 --> | Sin revisar · riesgo 1/5 |  |
-| MEM_006 · Amnesia psicógena <!-- k:bc83503208 --> | Sin revisar · riesgo 1/5 |  |
 | MEM_007 · Amnesia retrógrada <!-- k:cf3ef8c5b5 --> | Sin revisar · riesgo 1/5 |  |
 | MEM_008 · Confabulación espontánea <!-- k:ab18839cdc --> | Sin revisar · riesgo 1/5 |  |
 | MEM_009 · Confabulación provocada <!-- k:014f6b3a8a --> | Sin revisar · riesgo 0/5 |  |
 | MEM_010 · Criptomnesia <!-- k:4144658e5e --> | Sin revisar · riesgo 0/5 |  |
 | MEM_012 · Déjà senti <!-- k:38687148df --> | Sin revisar · riesgo 0/5 |  |
 | MEM_013 · Déjà vu <!-- k:4f77756f74 --> | Sin revisar · riesgo 0/5 |  |
-| MEM_014 · Déjà vu / Jamais vu <!-- k:b86acef2b6 --> | Sin revisar · riesgo 0/5 |  |
 | MEM_015 · Estado confusional <!-- k:a698c23ece --> | Sin revisar · riesgo 1/5 |  |
 | MEM_017 · Fuga disociativa <!-- k:987fe49306 --> | Sin revisar · riesgo 2/5 |  |
 | MEM_018 · Inatención <!-- k:5f26d05bdf --> | Sin revisar · riesgo 0/5 |  |
@@ -159,6 +157,8 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · MEM_014 · Déjà vu / Jamais vu: Sin revisar · riesgo 0/5
+- 2026-11-29 · MEM_006 · Amnesia psicógena: Sin revisar · riesgo 1/5
 - 2026-11-29 · COG_006 · Déficit intelectual: Sin revisar · riesgo 1/5
 - 2026-11-29 · COG_005 · Pensamiento abstracto/concreto: Sin revisar · riesgo 1/5
 - 2026-11-29 · COG_004 · Orientación: Sin revisar · riesgo 1/5

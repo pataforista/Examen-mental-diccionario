@@ -77,14 +77,25 @@
       "term_id": "",
       "canonical_name": "Demencia",
       "reason": "En Korsakoff los dominios cognitivos distintos a la memoria están relativamente preservados en fases iniciales."
+    },
+    {
+      "term_id": "MEM_002",
+      "canonical_name": "Amnesia anterógrada",
+      "reason": "La amnesia anterógrada es un síntoma aislado; el síndrome de Korsakoff combina amnesia anterógrada grave, confabulación y desorientación temporal."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Si existe sospecha de encefalopatía de Wernicke activa o riesgo de progresión, administrar tiamina parenteral antes de glucosa y descartar otras causas de síndrome amnésico agudo."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "6D71.0"
+      "code": "5B5A.11",
+      "label": "Korsakoff syndrome"
     },
     "snomed_ct": {
       "concept_id": "35239004"

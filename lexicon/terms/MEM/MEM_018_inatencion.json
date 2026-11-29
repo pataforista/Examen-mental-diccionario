@@ -37,11 +37,17 @@
       "context": "funciones_cognitivas"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "COG_001",
+      "canonical_name": "Atención y concentración",
+      "reason": "COG_001 designa la capacidad cognitiva general; MEM_018 refiere el síntoma de falla o déficit atencional."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
     }
   ],
   "teaching_notes": [

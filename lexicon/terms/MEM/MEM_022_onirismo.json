@@ -38,9 +38,9 @@
   },
   "domain_links": [
     {
-      "domain_id": "DOM-11",
+      "domain_id": "DOM-01",
       "relation": "primary_expression",
-      "context": "conciencia_y_alerta"
+      "context": "alteracion_cualitativa_conciencia"
     }
   ],
   "exclusions": [
@@ -48,6 +48,11 @@
       "term_id": "MEM_011",
       "canonical_name": "Delirium",
       "reason": "El onirismo es el componente fenoménico-alucinatorio del delirium."
+    },
+    {
+      "term_id": "CNS_004",
+      "canonical_name": "Estados oniroides o de trastorno hipnagógico patológico",
+      "reason": "El onirismo ocurre en vigilia (frecuente en cuadros tóxicos/febriles como delirium tremens); CNS_004 refiere fenómenos en la transición sueño-vigilia."
     }
   ],
   "alerts": [
@@ -62,10 +67,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6D70",
-      "label": "Delirium (clinical related)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "416180004",
       "preferred_term": "Oneirism (finding)"

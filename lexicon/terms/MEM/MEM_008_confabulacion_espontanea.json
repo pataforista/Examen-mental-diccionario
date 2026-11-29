@@ -65,15 +65,18 @@
       "term_id": "",
       "canonical_name": "Mentira patológica (pseudología fantástica)",
       "reason": "En la confabulación no hay intención de engaño ni beneficio secundario."
+    },
+    {
+      "term_id": "COG_002",
+      "canonical_name": "Confabulación",
+      "reason": "COG_002 designa el fenómeno general de confabulación; MEM_008 especifica su forma espontánea no solicitada."
     }
   ],
   "alerts": [],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB20.Y"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "405533002"
     }

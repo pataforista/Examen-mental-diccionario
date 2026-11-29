@@ -82,7 +82,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MA14.00"
+      "code": "MB21.10",
+      "label": "Anterograde amnesia"
     },
     "snomed_ct": {
       "concept_id": "44271000"

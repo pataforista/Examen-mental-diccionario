@@ -33,11 +33,6 @@
   },
   "domain_links": [
     {
-      "domain_id": "DOM-11",
-      "relation": "primary_expression",
-      "context": "conciencia_y_alerta"
-    },
-    {
       "domain_id": "DOM-01",
       "relation": "primary_expression",
       "context": "nivel_de_conciencia"
@@ -48,6 +43,16 @@
       "term_id": "MEM_011",
       "canonical_name": "Delirium",
       "reason": "La obnubilación es un nivel de alerta; el delirium es un síndrome que puede incluir obnubilación pero con desorganización y alucinaciones."
+    },
+    {
+      "term_id": "CNS_007",
+      "canonical_name": "Letargo",
+      "reason": "El letargo enfatiza la tendencia invencible al sueño; la obnubilación describe enturbiamiento global de la claridad de conciencia y lentitud psíquica."
+    },
+    {
+      "term_id": "MEM_025",
+      "canonical_name": "Sopor",
+      "reason": "La obnubilación es un descenso leve-moderado del nivel de alerta; el sopor es profundo y solo responde a estímulos dolorosos intensos."
     }
   ],
   "alerts": [
@@ -63,8 +68,8 @@
   "version": "1.1.0",
   "mappings": {
     "cie11": {
-      "code": "MB21.0",
-      "label": "Stupor (clinical related)"
+      "code": "MB20.2",
+      "label": "Clouding of consciousness"
     },
     "snomed_ct": {
       "concept_id": "110359009",

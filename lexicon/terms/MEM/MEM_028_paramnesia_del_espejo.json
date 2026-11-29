@@ -38,6 +38,11 @@
   },
   "domain_links": [
     {
+      "domain_id": "DOM-10",
+      "relation": "primary_expression",
+      "context": "paramnesias_y_reconocimiento"
+    },
+    {
       "domain_id": "DOM-11",
       "relation": "primary_expression",
       "context": "conciencia_del_yo"
@@ -48,6 +53,11 @@
       "term_id": "DEL_028",
       "canonical_name": "Síndrome de Capgras",
       "reason": "Capgras afecta a personas reales; aquí afecta al reflejo."
+    },
+    {
+      "term_id": "MEM_023",
+      "canonical_name": "Paramnesia reduplicativa",
+      "reason": "La paramnesia del espejo afecta el reconocimiento de la propia imagen reflejada; la reduplicativa postula duplicación de lugares, objetos o personas."
     }
   ],
   "alerts": [

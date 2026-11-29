@@ -114,6 +114,17 @@
 - **CIE-11 (9 ajustes):** `COG_002 → MB21.3` (*Confabulation*, verificado); vaciados `CNS_001` (`MB24.Y`), `CNS_004` (`7A4Y`), `CNS_005` (`MB24.Y`), `CNS_006` (`MB24.Y`), `CNS_007` (`MB20.0` era *Stupor*; sin código hoja en `MB20`, `MG42` es cap. 21 NEC), `CNS_008` (`MB24.Y`), `CNS_010` (`6B62.0` código de trastorno) y `COG_005` (`MB20.Z` conciencia).
 - **Pendiente editorial anotado sin tocar:** `CNS_006` (*"Lentitud del Pensamiento (Bradipsiquia)"*) mantiene Title Case para no invalidar firmas recientes de `TALD_017` y `SPE_004`; normalizar en pasada editorial posterior.
 
+## Lote 7B (`MEM_*`, Commit X + Commit Y)
+
+- **Fusión `MEM_006 → MEM_004` (Escenario A):** `MEM_006` (*Amnesia psicógena*, `w=1`) retirado a `_deprecated/`; `MEM_004` (*Amnesia disociativa*, `term_kind: estado`) sube de **`w=0 → w=1`** para no degradar el constructo, absorbiendo `"amnesia psicógena"` y `"amnesia postraumática funcional"`.
+- **Retiro `MEM_014` (*Déjà vu / Jamais vu*, `w=0`):** retirado a `_deprecated/`; su alerta `diagnostic_clue` de epilepsia del lóbulo temporal fue absorbida explícitamente en `MEM_013` (*Déjà vu*) y `MEM_019` (*Jamais vu*).
+- **Distribución `risk_weight` 0..5 actualizada:** **`103 / 116 / 49 / 5 / 3 / 7`** (**283 términos**: nivel 0 −1 por `MEM_014` y −1 por `MEM_004` `0→1`; nivel 1 −1 por `MEM_006` y +1 por `MEM_004` `0→1`), validada en `scripts/test_lexicon_tools.mjs`.
+- **Alertas bloqueantes añadidas en `w=2`:** `MEM_017` (*Fuga disociativa*) y `MEM_026` (*Síndrome de Korsakoff*, tiamina parenteral antes de glucosa si sospecha de Wernicke activa).
+- **CIE-11 (12 correcciones verificadas):** `MEM_002 → MB21.10`, `MEM_007 → MB21.11`, `MEM_005 → MB21.12` (reemplaza `8A62`, que era *Epileptic encephalopathies*), `MEM_017 → 6B61.0`, `MEM_021 → MB20.2` (reemplaza `MB21.0` con label erróneo *Stupor*), `MEM_026 → 5B5A.11` (*Korsakoff syndrome*, verificado); vaciados `MEM_003` (subtipo de `6B61`, sin duplicar `MEM_004`), `MEM_008`/`MEM_009` (`MB21.3` en `COG_002`), `MEM_013`/`MEM_019` (`MB21.1` era Amnesia), `MEM_022` (`6D70` en `MEM_011`).
+- **Dominios corregidos:** `DOM-01` añadido en `MEM_001`, `MEM_015`, `MEM_022` (quitando `DOM-11`); `DOM-11` (`primary_expression` erróneo con `context: conciencia_y_alerta`) quitado en `MEM_021`; `DOM-10` añadido en `MEM_028`.
+- **Pendiente de placeholders en texto libre anotado sin tocar:** `MEM_003`, `MEM_008`, `MEM_010`, `MEM_013`, `MEM_020`, `MEM_023`, `MEM_024`, `MEM_026` conservan exclusiones en texto libre para limpieza en pasada posterior.
+
+
 
 
 
