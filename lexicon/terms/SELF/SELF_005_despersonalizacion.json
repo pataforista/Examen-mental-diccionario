@@ -116,5 +116,10 @@
     ]
   },
   "status": "active",
-  "mappings": {}
+  "mappings": {
+    "cie11": {
+      "code": "MB27.0",
+      "label": "Depersonalisation"
+    }
+  }
 }

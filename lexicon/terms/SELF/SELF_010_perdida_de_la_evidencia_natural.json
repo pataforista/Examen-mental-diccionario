@@ -50,7 +50,18 @@
       "context": "conciencia_del_yo_y_mundo"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "SELF_007",
+      "canonical_name": "Disminución de la autoafección",
+      "reason": "La pérdida de la evidencia natural afecta el anclaje en el mundo compartido; la disminución de la autoafección compromete la vivencia inmediata de sí mismo."
+    },
+    {
+      "term_id": "SELF_008",
+      "canonical_name": "Hiperreflexividad",
+      "reason": "La pérdida de la evidencia natural es extravío del sentido común implícito; la hiperreflexividad es escrutinio excesivo e involuntario de procesos mentales o corporales."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_significance",

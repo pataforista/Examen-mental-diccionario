@@ -65,14 +65,30 @@
       "term_id": "",
       "canonical_name": "Negación psicológica (denial)",
       "reason": "La negación psicológica protege de la angustia de estar enfermo; la anosognosia es una 'ceguera' cognitiva real al defecto, sin angustia asociada."
+    },
+    {
+      "term_id": "SELF_002",
+      "canonical_name": "Anosognosia cognitiva",
+      "reason": "INS_001 designa la anosognosia general (neurológica y psiquiátrica); SELF_002 especifica el déficit de reconocimiento sobre funciones cognitivas en demencias."
+    },
+    {
+      "term_id": "INS_008",
+      "canonical_name": "Insight nulo",
+      "reason": "INS_001 abarca el desconocimiento de déficits neurológicos o clínicos generales; INS_008 evalúa la ausencia total de conciencia de enfermedad psiquiátrica."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Descartar lesión neurológica focal (parietal derecha o frontal) o deterioro neurocognitivo; en contexto psiquiátrico predice baja adherencia y riesgo de abandono terapéutico."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB21.2",
+      "label": "Anosognosia"
     },
     "snomed_ct": {
       "concept_id": "62476001"

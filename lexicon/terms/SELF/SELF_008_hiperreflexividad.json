@@ -50,7 +50,18 @@
       "context": "conciencia_del_yo"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "SELF_007",
+      "canonical_name": "Disminución de la autoafección",
+      "reason": "La hiperreflexividad es objetivación excesiva de lo tácito; la disminución de la autoafección es el debilitamiento del sentido inmediato de presencia propia."
+    },
+    {
+      "term_id": "SELF_010",
+      "canonical_name": "Pérdida de la evidencia natural",
+      "reason": "La hiperreflexividad se dirige hacia procesos internos propios; la pérdida de la evidencia natural compromete el sentido común y la familiaridad con lo cotidiano."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_significance",

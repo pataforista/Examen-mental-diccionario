@@ -38,11 +38,17 @@
       "context": "juicio_insight"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "JUD_002",
+      "canonical_name": "Juicio de realidad",
+      "reason": "JUD_001 evalúa el juicio práctico y social (prever riesgos y consecuencias); JUD_002 evalúa la diferenciación entre mundo interno y realidad externa."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
     }
   ],
   "teaching_notes": [

@@ -137,6 +137,15 @@
 - **Dominios y errata:** `CAT_004` (`DOM-11 → DOM-05`), `NEG_002` (`+DOM-05, DOM-06`), `NEG_003` (`+DOM-02`); `MOT_010` `"and with"` → `"y con"`.
 - **Pendientes anotados sin tocar:** evaluar en próxima pasada si `MOT_004` excluye `CAT_002`/`CAT_004`, y limpiar placeholder `?:Fobia Social / TEPT` en `NEG_001`.
 
+## Lote 9 (`CNT` + `INS` + `JUD` + `SELF`, Commit AB + Commit AC)
+
+- **Fusión `INS_002` + `SELF_003` → `INS_008` (*Insight nulo*):** `INS_002` (*Ausencia de insight psiquiátrico*, `w=2`) y `SELF_003` (*Anosognosia psicótica*, `w=2`, `core` idéntico verificado) retirados a `_deprecated/`; `INS_008` sube de **`w=1 → w=2`** con alerta `safety_critical`, absorbe ambos sinónimos y el modelo tridimensional de David (1990), preservando la trilogía `INS_005` / `INS_008` / `INS_009`.
+- **Recalibración `INS_010` (*Noesis de recuperación*):** sube de **`w=1 → w=2`** con alerta `suicide_risk` específica (riesgo de depresión post-psicótica y suicidio tras recuperación brusca del insight).
+- **Distribución `risk_weight` 0..5 actualizada:** **`102 / 114 / 48 / 5 / 3 / 7`** (**279 términos**), validada en `scripts/test_lexicon_tools.mjs`.
+- **CIE-11 (11 ajustes):** `CNT_001 → MB26.6`, `CNT_002 → MB26.5`, `INS_001 → MB21.2` (*Anosognosia* general verificada en CIE-11 MMS), `SELF_005 → MB27.0`, `SELF_006 → MB27.1`; vaciados `INS_010` (`F20.4` era CIE-10), `JUD_002` (`MB20.Z` conciencia) y `INS_003`/`004`/`007`/`009` (`MB24.Y` afecto).
+- **Erratas y exclusiones:** `INS_003` `"Egocintonía"` → `"Egosintonía"` (sincronizado en `INS_004`), `JUD_001` `"and"` → `"y"`, `JUD_002` `"Juicio de Realidad"` → `"Juicio de realidad"`; `SELF_005 → SELF_001` omitida. Nota de rationale: `INS_001 → SELF_002, INS_008` se mantiene como guía de navegación de categoría general a subtipo clínico específico; `SELF_011` (*Transitivismo*) queda con exclusión asimétrica a `DEL_015` (*Difusión del pensamiento*, evaluar posible fusión futura en próxima pasada).
+
+
 
 
 

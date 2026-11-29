@@ -47,7 +47,18 @@
       "context": "pensamiento_contenido"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "DEL_010",
+      "canonical_name": "Delirio primario (Jaspers)",
+      "reason": "La idea sobrevalorada es comprensible en el contexto biográfico y susceptible de cierta modulación, aunque domine la vida del sujeto; el delirio es una creencia fija irreductible y ajena a la realidad compartida."
+    },
+    {
+      "term_id": "CNT_002",
+      "canonical_name": "Obsesión",
+      "reason": "La idea sobrevalorada suele ser egosintónica y defendida por el sujeto; la obsesión es intrusiva, indeseada y egodistónica."
+    }
+  ],
   "alerts": [],
   "teaching_notes": [
     "A diferencia del delirio, existe algún grado de criticidad o plausibilidad cultural."
@@ -60,5 +71,10 @@
     "phenomenology": [],
     "clinical_tradition": []
   },
-  "mappings": {}
+  "mappings": {
+    "cie11": {
+      "code": "MB26.6",
+      "label": "Overvalued ideas"
+    }
+  }
 }

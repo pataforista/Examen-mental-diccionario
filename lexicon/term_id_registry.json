@@ -625,10 +625,6 @@
       "path": "lexicon/terms/INS/INS_001_anosognosia.json"
     },
     {
-      "term_id": "INS_002",
-      "path": "lexicon/terms/INS/INS_002_ausencia_de_insight_psiquiatrico.json"
-    },
-    {
       "term_id": "INS_003",
       "path": "lexicon/terms/INS/INS_003_egocintonia.json"
     },
@@ -1019,10 +1015,6 @@
     {
       "term_id": "SELF_002",
       "path": "lexicon/terms/SELF/SELF_002_anosognosia_cognitiva.json"
-    },
-    {
-      "term_id": "SELF_003",
-      "path": "lexicon/terms/SELF/SELF_003_anosognosia_psicotica.json"
     },
     {
       "term_id": "SELF_004",

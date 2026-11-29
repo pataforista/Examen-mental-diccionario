@@ -22,9 +22,9 @@ Planilla (`marcador_subjetivo`, `nombre`, `notas_docentes`) o el archivo del té
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (71)
+## Casos pendientes (70)
 
-### Sin notas docentes (71)
+### Sin notas docentes (70)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -64,8 +64,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | CNS_010 · Trance <!-- k:870c76981f --> | sin teaching_notes |  |
 | DEL_029 · Síndrome de Cotard <!-- k:f461f95d00 --> | sin teaching_notes |  |
 | INS_001 · Anosognosia <!-- k:b688184c55 --> | sin teaching_notes |  |
-| INS_002 · Ausencia de insight psiquiátrico <!-- k:618ce6ba2d --> | sin teaching_notes |  |
-| INS_003 · Egocintonía <!-- k:965fadaf37 --> | sin teaching_notes |  |
+| INS_003 · Egosintonía <!-- k:965fadaf37 --> | sin teaching_notes |  |
 | INS_004 · Egodistonía <!-- k:e04aca1537 --> | sin teaching_notes |  |
 | INS_006 · Insight emocional <!-- k:a3787826c5 --> | sin teaching_notes |  |
 | INS_007 · Insight intelectual <!-- k:baa29674ec --> | sin teaching_notes |  |
@@ -102,6 +101,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · INS_002 · Ausencia de insight psiquiátrico: sin teaching_notes
 - 2026-11-29 · VOL_008 · Impulsividad patológica: sin teaching_notes
 - 2026-11-29 · MEM_006 · Amnesia psicógena: sin teaching_notes
 - 2026-11-28 · THO_009 · Perseveración: "El paciente refiere experiencia compatible con perseveración." — describir lo que la persona refiere, con sus palabras — decisión: Opción A: subjective_marker=null y reescrito en behavioral_marker (ver 05-redaccion-marcadores.md, Commit E2) (2026-11-27)

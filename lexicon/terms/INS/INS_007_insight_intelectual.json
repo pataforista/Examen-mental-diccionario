@@ -55,15 +55,18 @@
       "term_id": "INS_006",
       "canonical_name": "Insight emocional",
       "reason": "El insight intelectual es 'saber sin sentir'; el emocional es la verdadera integración de ese conocimiento."
+    },
+    {
+      "term_id": "INS_009",
+      "canonical_name": "Insight parcial",
+      "reason": "En el insight intelectual el paciente repite racionalmente el diagnóstico sin cambio conductual; en el insight parcial reconoce solo algunos síntomas o los atribuye a causas ajenas."
     }
   ],
   "alerts": [],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "snomed_ct": {}
   },
   "version": "1.0.0",

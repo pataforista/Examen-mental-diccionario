@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:57:37.742Z",
-  "total_terms": 281,
+  "generated_at": "2026-11-29T21:04:02.490Z",
+  "total_terms": 279,
   "terms": [
     {
       "term_id": "AFF_001",
@@ -6901,7 +6901,18 @@
           "context": "pensamiento_contenido"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "DEL_010",
+          "canonical_name": "Delirio primario (Jaspers)",
+          "reason": "La idea sobrevalorada es comprensible en el contexto biográfico y susceptible de cierta modulación, aunque domine la vida del sujeto; el delirio es una creencia fija irreductible y ajena a la realidad compartida."
+        },
+        {
+          "term_id": "CNT_002",
+          "canonical_name": "Obsesión",
+          "reason": "La idea sobrevalorada suele ser egosintónica y defendida por el sujeto; la obsesión es intrusiva, indeseada y egodistónica."
+        }
+      ],
       "alerts": [],
       "teaching_notes": [
         "A diferencia del delirio, existe algún grado de criticidad o plausibilidad cultural."
@@ -6914,7 +6925,12 @@
         "phenomenology": [],
         "clinical_tradition": []
       },
-      "mappings": {}
+      "mappings": {
+        "cie11": {
+          "code": "MB26.6",
+          "label": "Overvalued ideas"
+        }
+      }
     },
     {
       "term_id": "CNT_002",
@@ -6960,7 +6976,18 @@
           "context": "pensamiento_contenido"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "CNT_001",
+          "canonical_name": "Idea sobrevalorada",
+          "reason": "La obsesión se experimenta como intrusiva y ajena a los deseos del sujeto (egodistónica); la idea sobrevalorada se asume como propia y justificada."
+        },
+        {
+          "term_id": "DEL_022",
+          "canonical_name": "Inserción del pensamiento",
+          "reason": "En la obsesión el paciente reconoce que el pensamiento se origina en su propia mente; en la inserción del pensamiento lo atribuye a una fuerza externa."
+        }
+      ],
       "alerts": [],
       "teaching_notes": [
         "Distinguir de la inserción del pensamiento: en la obsesión se reconoce como propio."
@@ -6973,7 +7000,12 @@
         "phenomenology": [],
         "clinical_tradition": []
       },
-      "mappings": {}
+      "mappings": {
+        "cie11": {
+          "code": "MB26.5",
+          "label": "Obsessions"
+        }
+      }
     },
     {
       "term_id": "COG_001",
@@ -10544,14 +10576,30 @@
           "term_id": "",
           "canonical_name": "Negación psicológica (denial)",
           "reason": "La negación psicológica protege de la angustia de estar enfermo; la anosognosia es una 'ceguera' cognitiva real al defecto, sin angustia asociada."
+        },
+        {
+          "term_id": "SELF_002",
+          "canonical_name": "Anosognosia cognitiva",
+          "reason": "INS_001 designa la anosognosia general (neurológica y psiquiátrica); SELF_002 especifica el déficit de reconocimiento sobre funciones cognitivas en demencias."
+        },
+        {
+          "term_id": "INS_008",
+          "canonical_name": "Insight nulo",
+          "reason": "INS_001 abarca el desconocimiento de déficits neurológicos o clínicos generales; INS_008 evalúa la ausencia total de conciencia de enfermedad psiquiátrica."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Descartar lesión neurológica focal (parietal derecha o frontal) o deterioro neurocognitivo; en contexto psiquiátrico predice baja adherencia y riesgo de abandono terapéutico."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB21.2",
+          "label": "Anosognosia"
         },
         "snomed_ct": {
           "concept_id": "62476001"
@@ -10561,85 +10609,8 @@
       "status": "active"
     },
     {
-      "term_id": "INS_002",
-      "canonical_name": "Ausencia de insight psiquiátrico",
-      "synonyms_and_slang": [
-        {
-          "term": "insight grado 1",
-          "context": "clínico",
-          "locale": "es"
-        },
-        {
-          "term": "nula conciencia de enfermedad",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "term_kind": "signo",
-      "granularity": "atomic",
-      "risk_weight": 2,
-      "definition_clinical": {
-        "core": "El paciente niega totalmente estar sufriendo un trastorno de salud mental. Interpreta todos sus síntomas (alucinaciones, delirios) no como productos de una enfermedad propia, sino como hechos externos reales objetivos. No es una simple 'no aceptación', sino una incapacidad cognitiva para re-evaluar la propia experiencia patológica. David (1990) lo evalúa en tres dimensiones: reconocimiento de estar enfermo, reconocimiento de síntomas específicos, y necesidad de tratamiento.",
-        "required_features": [
-          "negación de padecer alteración mental",
-          "atribución externa/real de los síntomas psicóticos"
-        ],
-        "subjective_marker": "'Yo no estoy loco, son ellos los que me persiguen. Los micrófonos son reales, por qué habría de tomar medicación.'",
-        "behavioral_marker": "Rechazo activo y hostil del tratamiento psiquiátrico, inasistencia a citas de salud mental, querulancia."
-      },
-      "operationalization": {
-        "detectable_by": [],
-        "time_relation": [],
-        "pharmacological_link": false,
-        "computable_markers": [
-          {
-            "marker": "reconocimiento_enfermedad",
-            "type": "string",
-            "expected": "nulo"
-          },
-          {
-            "marker": "atribucion_sintomas",
-            "type": "string",
-            "expected": "externa"
-          },
-          {
-            "marker": "necesidad_tratamiento",
-            "type": "string",
-            "expected": "rechazada"
-          }
-        ]
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-11",
-          "relation": "primary_expression",
-          "context": ""
-        }
-      ],
-      "exclusions": [
-        {
-          "term_id": "INS_009",
-          "canonical_name": "Insight parcial",
-          "reason": "El que presenta inicio parcial acepta que 'algo no está bien' aunque mantenga el sistema delirante intacto."
-        }
-      ],
-      "alerts": [],
-      "teaching_notes": [],
-      "cognitive_pitfalls": [],
-      "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
-        "snomed_ct": {
-          "concept_id": "23073007"
-        }
-      },
-      "version": "1.0.0",
-      "status": "active"
-    },
-    {
       "term_id": "INS_003",
-      "canonical_name": "Egocintonía",
+      "canonical_name": "Egosintonía",
       "synonyms_and_slang": [
         {
           "term": "sintonía con el ego",
@@ -10700,9 +10671,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "300403006"
         }
@@ -10770,7 +10739,7 @@
       "exclusions": [
         {
           "term_id": "INS_003",
-          "canonical_name": "Egocintonía",
+          "canonical_name": "Egosintonía",
           "reason": "El opuesto fenoménico directo. Diferencia, por ejemplo, los pensamientos restrictivos del TOC (egodistónicos) de los de la Anorexia Nerviosa (egosintónicos)."
         }
       ],
@@ -10778,9 +10747,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "23628003"
         }
@@ -10997,15 +10964,18 @@
           "term_id": "INS_006",
           "canonical_name": "Insight emocional",
           "reason": "El insight intelectual es 'saber sin sentir'; el emocional es la verdadera integración de ese conocimiento."
+        },
+        {
+          "term_id": "INS_009",
+          "canonical_name": "Insight parcial",
+          "reason": "En el insight intelectual el paciente repite racionalmente el diagnóstico sin cambio conductual; en el insight parcial reconoce solo algunos síntomas o los atribuye a causas ajenas."
         }
       ],
       "alerts": [],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -11019,13 +10989,23 @@
           "term": "anosognosia psiquiátrica",
           "context": "clinical",
           "locale": "es"
+        },
+        {
+          "term": "ausencia de insight psiquiátrico",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "anosognosia psicótica",
+          "context": "clínico",
+          "locale": "es"
         }
       ],
       "term_kind": "capacidad",
       "granularity": "atomic",
-      "risk_weight": 1,
+      "risk_weight": 2,
       "definition_clinical": {
-        "core": "Negación total de enfermedad o problemas, con atribución externa de los síntomas y rechazo del tratamiento.",
+        "core": "Negación total de enfermedad mental o problemas, con atribución externa de los síntomas y rechazo o desconocimiento de la necesidad de tratamiento (evaluado en las tres dimensiones de David: reconocimiento de enfermedad, atribución de síntomas y necesidad de tratamiento; incluye la conceptualización neurobiológica de anosognosia psicótica).",
         "required_features": [
           "negación de enfermedad",
           "atribución externa de experiencias",
@@ -11056,12 +11036,22 @@
           "term_id": "INS_005",
           "canonical_name": "Insight completo",
           "reason": "Diferenciación necesaria por gradiente de conciencia de enfermedad."
+        },
+        {
+          "term_id": "INS_009",
+          "canonical_name": "Insight parcial",
+          "reason": "En el insight parcial existe reconocimiento incompleto de síntomas o necesidad de ayuda; en el insight nulo la negación de la enfermedad y la atribución externa son totales."
+        },
+        {
+          "term_id": "INS_001",
+          "canonical_name": "Anosognosia",
+          "reason": "INS_001 designa el constructo general (neurológico y psiquiátrico) de desconocimiento de déficit; INS_008 se centra en la ausencia total de conciencia de enfermedad psiquiátrica."
         }
       ],
       "alerts": [
         {
-          "type": "clinical_attention",
-          "message": "El insight nulo se asocia con baja adherencia y mayor riesgo de recaídas."
+          "type": "safety_critical",
+          "message": "El insight nulo (o anosognosia psicótica) es uno de los principales predictores de baja adherencia, recaída, hospitalización involuntaria y cronicidad; planificar seguimiento estrecho y red de apoyo."
         }
       ],
       "teaching_notes": [
@@ -11150,9 +11140,7 @@
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Y"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -11175,7 +11163,7 @@
       ],
       "term_kind": "fenómeno",
       "granularity": "atomic",
-      "risk_weight": 1,
+      "risk_weight": 2,
       "definition_clinical": {
         "core": "Recuperación brusca y dolorosa del insight tras un episodio psicótico agudo. La súbita comprensión del desajuste con la realidad pasado y las consecuencias conductuales del brote, precipita frecuentemente el episodio depresivo post-esquizofrénico (riesgo suicida crítico). Concepto derivado de los hallazgos fenoménicos post-brote.",
         "required_features": [
@@ -11217,13 +11205,16 @@
           "reason": "La condición afectiva en este fenómeno está mecánicamente ligada a la adquisición del insight."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "suicide_risk",
+          "message": "La noesis de recuperación (insight súbito tras un brote psicótico) precipita con frecuencia episodio depresivo post-psicótico y riesgo suicida; evaluar ideación, plan y medios, y monitorizar en las semanas posteriores."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
-        "cie11": {
-          "code": "F20.4"
-        },
+        "cie11": {},
         "snomed_ct": {}
       },
       "version": "1.0.0",
@@ -11269,11 +11260,17 @@
           "context": "juicio_insight"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "JUD_002",
+          "canonical_name": "Juicio de realidad",
+          "reason": "JUD_001 evalúa el juicio práctico y social (prever riesgos y consecuencias); JUD_002 evalúa la diferenciación entre mundo interno y realidad externa."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
         }
       ],
       "teaching_notes": [
@@ -11296,7 +11293,7 @@
     },
     {
       "term_id": "JUD_002",
-      "canonical_name": "Juicio de Realidad",
+      "canonical_name": "Juicio de realidad",
       "synonyms_and_slang": [
         {
           "term": "prueba de realidad",
@@ -11339,7 +11336,13 @@
           "context": "insight_juicio"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "JUD_001",
+          "canonical_name": "Juicio",
+          "reason": "El juicio de realidad distingue lo interno de lo externo (criterio de psicosis); el juicio general refiere la capacidad práctica de valorar situaciones y consecuencias."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_critical",
@@ -11352,10 +11355,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB20.Z",
-          "label": "Symptoms or signs involving the nervous system"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "247761001",
           "preferred_term": "Impaired reality testing (finding)"
@@ -20125,112 +20125,6 @@
       "mappings": {}
     },
     {
-      "term_id": "SELF_003",
-      "canonical_name": "Anosognosia psicótica",
-      "synonyms_and_slang": [
-        {
-          "term": "pobre conciencia de enfermedad",
-          "context": "clinical_descriptive",
-          "locale": "es"
-        },
-        {
-          "term": "no cree que está enfermo",
-          "context": "colateral",
-          "locale": "es"
-        },
-        {
-          "term": "poor insight",
-          "context": "clinical_bilingual",
-          "locale": "en"
-        }
-      ],
-      "term_kind": "síntoma",
-      "granularity": "atomic",
-      "risk_weight": 2,
-      "definition_clinical": {
-        "core": "Incapacidad para reconocer la existencia de un trastorno mental propio, sus síntomas y la necesidad de tratamiento.",
-        "required_features": [
-          "negación de síntomas psicóticos presentes",
-          "falta de atribución de los síntomas a una enfermedad mental",
-          "rechazo de la necesidad de ayuda psiquiátrica"
-        ],
-        "subjective_marker": "Afirma estar perfectamente o que 'los demás son los que están mal'.",
-        "behavioral_marker": "Incumplimiento de medicación, rechazo de seguimientos, conducta a menudo oposicionista al sistema de salud."
-      },
-      "operationalization": {
-        "detectable_by": [
-          "entrevista_clinica",
-          "colateral",
-          "nota_clinica"
-        ],
-        "time_relation": [
-          "persistente",
-          "fluctuante"
-        ],
-        "pharmacological_link": false,
-        "computable_markers": [
-          {
-            "marker": "illness_awareness_scale",
-            "type": "ordinal_0_3",
-            "anchors": [
-              "0=total",
-              "1=parcial",
-              "2=mínima",
-              "3=nula"
-            ]
-          }
-        ]
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-11",
-          "relation": "primary_expression",
-          "context": "insight_psicotico"
-        }
-      ],
-      "exclusions": [
-        {
-          "term_id": "INS_001",
-          "canonical_name": "Anosognosia",
-          "reason": "Anosognosia es el término neuropsicológico más amplio.",
-          "ref_status": "forward"
-        }
-      ],
-      "alerts": [
-        {
-          "type": "safety_critical",
-          "message": "La anosognosia psicótica es el principal predictor de recaída, hospitalización involuntaria y cronicidad."
-        }
-      ],
-      "teaching_notes": [
-        "No es solo negación defensiva; hay evidencia de disfunción en redes de monitoreo del yo y cognición social.",
-        "Mejora a menudo con la remisión del episodio, pero puede persistir en formas crónicas."
-      ],
-      "cognitive_pitfalls": [
-        "Interpretar como 'mala voluntad' o 'falta de colaboración' deliberada.",
-        "Olvidar que el insight puede ser fragmentado (reconoce algunos síntomas pero no la enfermedad)."
-      ],
-      "examples": [
-        {
-          "type": "observation",
-          "text": "En urgencias por conducta bizarra, afirma: “No estoy enfermo; ustedes forman parte del complot”. Rechaza tratamiento no por evaluación razonable, sino por marco delirante; no concede posibilidad de enfermedad."
-        }
-      ],
-      "version": "1.0.0",
-      "provenance": {
-        "phenomenology": [
-          "Amador",
-          "David"
-        ],
-        "clinical_tradition": [
-          "Psiquiatría clínica",
-          "Psicopatología descriptiva"
-        ]
-      },
-      "status": "active",
-      "mappings": {}
-    },
-    {
       "term_id": "SELF_004",
       "canonical_name": "Autoscopia",
       "synonyms_and_slang": [
@@ -20452,7 +20346,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {
+        "cie11": {
+          "code": "MB27.0",
+          "label": "Depersonalisation"
+        }
+      }
     },
     {
       "term_id": "SELF_006",
@@ -20562,7 +20461,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {
+        "cie11": {
+          "code": "MB27.1",
+          "label": "Derealisation"
+        }
+      }
     },
     {
       "term_id": "SELF_007",
@@ -20627,6 +20531,16 @@
           "canonical_name": "Anhedonia",
           "reason": "La anhedonia es pérdida de placer; la autoafección es pérdida del sentido de 'ser' el sujeto de la experiencia.",
           "ref_status": "forward"
+        },
+        {
+          "term_id": "SELF_008",
+          "canonical_name": "Hiperreflexividad",
+          "reason": "La disminución de la autoafección es la pérdida del sentido tácito de ser sujeto; la hiperreflexividad es el polo complementario de autoobservación excesiva de procesos normalmente automáticos."
+        },
+        {
+          "term_id": "SELF_010",
+          "canonical_name": "Pérdida de la evidencia natural",
+          "reason": "La disminución de la autoafección afecta la presencia prerreflexiva del yo; la pérdida de la evidencia natural afecta la familiaridad tácita del mundo y el sentido común."
         }
       ],
       "alerts": [
@@ -20716,7 +20630,18 @@
           "context": "conciencia_del_yo"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "SELF_007",
+          "canonical_name": "Disminución de la autoafección",
+          "reason": "La hiperreflexividad es objetivación excesiva de lo tácito; la disminución de la autoafección es el debilitamiento del sentido inmediato de presencia propia."
+        },
+        {
+          "term_id": "SELF_010",
+          "canonical_name": "Pérdida de la evidencia natural",
+          "reason": "La hiperreflexividad se dirige hacia procesos internos propios; la pérdida de la evidencia natural compromete el sentido común y la familiaridad con lo cotidiano."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_significance",
@@ -20900,7 +20825,18 @@
           "context": "conciencia_del_yo_y_mundo"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "SELF_007",
+          "canonical_name": "Disminución de la autoafección",
+          "reason": "La pérdida de la evidencia natural afecta el anclaje en el mundo compartido; la disminución de la autoafección compromete la vivencia inmediata de sí mismo."
+        },
+        {
+          "term_id": "SELF_008",
+          "canonical_name": "Hiperreflexividad",
+          "reason": "La pérdida de la evidencia natural es extravío del sentido común implícito; la hiperreflexividad es escrutinio excesivo e involuntario de procesos mentales o corporales."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_significance",
@@ -20986,7 +20922,13 @@
           "context": "conciencia_del_yo_limites"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "DEL_015",
+          "canonical_name": "Difusión del pensamiento",
+          "reason": "El transitivismo altera los límites del yo atribuyendo experiencias, síntomas o acciones propias a otros o viceversa; la difusión del pensamiento refiere específicamente la creencia de que los pensamientos se propagan y son accesibles a los demás."
+        }
+      ],
       "alerts": [
         {
           "type": "clinical_severity",

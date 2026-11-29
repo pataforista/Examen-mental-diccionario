@@ -58,7 +58,7 @@
   "exclusions": [
     {
       "term_id": "INS_003",
-      "canonical_name": "Egocintonía",
+      "canonical_name": "Egosintonía",
       "reason": "El opuesto fenoménico directo. Diferencia, por ejemplo, los pensamientos restrictivos del TOC (egodistónicos) de los de la Anorexia Nerviosa (egosintónicos)."
     }
   ],
@@ -66,9 +66,7 @@
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "23628003"
     }

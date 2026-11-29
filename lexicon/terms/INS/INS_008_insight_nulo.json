@@ -6,13 +6,23 @@
       "term": "anosognosia psiquiátrica",
       "context": "clinical",
       "locale": "es"
+    },
+    {
+      "term": "ausencia de insight psiquiátrico",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "anosognosia psicótica",
+      "context": "clínico",
+      "locale": "es"
     }
   ],
   "term_kind": "capacidad",
   "granularity": "atomic",
-  "risk_weight": 1,
+  "risk_weight": 2,
   "definition_clinical": {
-    "core": "Negación total de enfermedad o problemas, con atribución externa de los síntomas y rechazo del tratamiento.",
+    "core": "Negación total de enfermedad mental o problemas, con atribución externa de los síntomas y rechazo o desconocimiento de la necesidad de tratamiento (evaluado en las tres dimensiones de David: reconocimiento de enfermedad, atribución de síntomas y necesidad de tratamiento; incluye la conceptualización neurobiológica de anosognosia psicótica).",
     "required_features": [
       "negación de enfermedad",
       "atribución externa de experiencias",
@@ -43,12 +53,22 @@
       "term_id": "INS_005",
       "canonical_name": "Insight completo",
       "reason": "Diferenciación necesaria por gradiente de conciencia de enfermedad."
+    },
+    {
+      "term_id": "INS_009",
+      "canonical_name": "Insight parcial",
+      "reason": "En el insight parcial existe reconocimiento incompleto de síntomas o necesidad de ayuda; en el insight nulo la negación de la enfermedad y la atribución externa son totales."
+    },
+    {
+      "term_id": "INS_001",
+      "canonical_name": "Anosognosia",
+      "reason": "INS_001 designa el constructo general (neurológico y psiquiátrico) de desconocimiento de déficit; INS_008 se centra en la ausencia total de conciencia de enfermedad psiquiátrica."
     }
   ],
   "alerts": [
     {
-      "type": "clinical_attention",
-      "message": "El insight nulo se asocia con baja adherencia y mayor riesgo de recaídas."
+      "type": "safety_critical",
+      "message": "El insight nulo (o anosognosia psicótica) es uno de los principales predictores de baja adherencia, recaída, hospitalización involuntaria y cronicidad; planificar seguimiento estrecho y red de apoyo."
     }
   ],
   "teaching_notes": [

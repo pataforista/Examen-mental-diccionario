@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (78)
+## Casos pendientes (76)
 
-### Resto (78)
+### Resto (76)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -63,17 +63,16 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | HIS_009 · Psicosis tóxica <!-- k:7ffb484902 --> | Sin revisar · riesgo 0/5 |  |
 | HIS_010 · Neurosis de angustia <!-- k:37170c5ab5 --> | Sin revisar · riesgo 0/5 |  |
 | INS_001 · Anosognosia <!-- k:25af651e0e --> | Sin revisar · riesgo 2/5 |  |
-| INS_002 · Ausencia de insight psiquiátrico <!-- k:9812969942 --> | Sin revisar · riesgo 2/5 |  |
-| INS_003 · Egocintonía <!-- k:741fac4e23 --> | Sin revisar · riesgo 0/5 |  |
+| INS_003 · Egosintonía <!-- k:741fac4e23 --> | Sin revisar · riesgo 0/5 |  |
 | INS_004 · Egodistonía <!-- k:0c949f009d --> | Sin revisar · riesgo 0/5 |  |
 | INS_005 · Insight completo <!-- k:6d3a516b35 --> | Sin revisar · riesgo 0/5 |  |
 | INS_006 · Insight emocional <!-- k:d780cb37eb --> | Sin revisar · riesgo 0/5 |  |
 | INS_007 · Insight intelectual <!-- k:213d6699c6 --> | Sin revisar · riesgo 1/5 |  |
-| INS_008 · Insight nulo <!-- k:e22eb01088 --> | Sin revisar · riesgo 1/5 |  |
+| INS_008 · Insight nulo <!-- k:e22eb01088 --> | Sin revisar · riesgo 2/5 |  |
 | INS_009 · Insight parcial <!-- k:16cfe36983 --> | Sin revisar · riesgo 1/5 |  |
-| INS_010 · Noesis de recuperación <!-- k:b555051ddb --> | Sin revisar · riesgo 1/5 |  |
+| INS_010 · Noesis de recuperación <!-- k:b555051ddb --> | Sin revisar · riesgo 2/5 |  |
 | JUD_001 · Juicio <!-- k:4c0e408d7b --> | Sin revisar · riesgo 1/5 |  |
-| JUD_002 · Juicio de Realidad <!-- k:1e3e04518e --> | Sin revisar · riesgo 1/5 |  |
+| JUD_002 · Juicio de realidad <!-- k:1e3e04518e --> | Sin revisar · riesgo 1/5 |  |
 | NEU_001 · Agnosia visual <!-- k:cc1c4fdb74 --> | Sin revisar · riesgo 1/5 |  |
 | NEU_002 · Prosopagnosia <!-- k:5ca1a04e37 --> | Sin revisar · riesgo 1/5 |  |
 | NEU_003 · Síndrome de Charles Bonnet <!-- k:4c44181ccb --> | Sin revisar · riesgo 1/5 |  |
@@ -94,7 +93,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | PHM_008 · Anomalías del sentido de pertenencia <!-- k:114c194a49 --> | Sin revisar · riesgo 1/5 |  |
 | SELF_001 · Actos impuestos (pasividad volitiva) <!-- k:9a5b3ea532 --> | Sin revisar · riesgo 2/5 |  |
 | SELF_002 · Anosognosia cognitiva <!-- k:1292848f99 --> | Sin revisar · riesgo 1/5 |  |
-| SELF_003 · Anosognosia psicótica <!-- k:34435ac173 --> | Sin revisar · riesgo 2/5 |  |
 | SELF_004 · Autoscopia <!-- k:03272a99a1 --> | Sin revisar · riesgo 0/5 |  |
 | SELF_005 · Despersonalización <!-- k:f25bdecb4b --> | Sin revisar · riesgo 1/5 |  |
 | SELF_006 · Desrealización <!-- k:1084c17bc9 --> | Sin revisar · riesgo 1/5 |  |
@@ -108,6 +106,8 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · SELF_003 · Anosognosia psicótica: Sin revisar · riesgo 2/5
+- 2026-11-29 · INS_002 · Ausencia de insight psiquiátrico: Sin revisar · riesgo 2/5
 - 2026-11-29 · VOL_009 · Negativismo: Sin revisar · riesgo 2/5
 - 2026-11-29 · VOL_007 · Impulsividad: Sin revisar · riesgo 2/5
 - 2026-11-29 · VOL_006 · Hipobulia: Sin revisar · riesgo 1/5

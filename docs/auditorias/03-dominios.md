@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (192)
+## Casos pendientes (190)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (191)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (189)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -107,11 +107,10 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | DEL_030 · Síndrome de Fregoli <!-- k:7b9ad6e6e3 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_031 · Síntomas positivos atenuados <!-- k:4043b8682f --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | INS_001 · Anosognosia <!-- k:5ac3e69c3d --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| INS_002 · Ausencia de insight psiquiátrico <!-- k:0888733895 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | INS_005 · Insight completo <!-- k:d2ce28c852 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | INS_009 · Insight parcial <!-- k:7550b4159d --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | JUD_001 · Juicio <!-- k:cd7fa95cea --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| JUD_002 · Juicio de Realidad <!-- k:a87cff9227 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| JUD_002 · Juicio de realidad <!-- k:a87cff9227 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_001 · Alteración de conciencia <!-- k:6130ed6e5b --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_003 · Amnesia anterógrada disociativa <!-- k:91a81d6204 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_004 · Amnesia disociativa <!-- k:55a65ff56c --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -174,7 +173,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | RSK_008 · Riesgo de violencia hacia otros <!-- k:3a4d28d2a6 --> | expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SELF_001 · Actos impuestos (pasividad volitiva) <!-- k:c1a8a913b6 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SELF_002 · Anosognosia cognitiva <!-- k:f7e31eb4e3 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| SELF_003 · Anosognosia psicótica <!-- k:363fea44da --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SELF_004 · Autoscopia <!-- k:9593577e43 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SELF_005 · Despersonalización <!-- k:9d854ef5a0 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SELF_006 · Desrealización <!-- k:f930f7a928 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -228,6 +226,8 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · SELF_003 · Anosognosia psicótica: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-11-29 · INS_002 · Ausencia de insight psiquiátrico: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · VOL_008 · Impulsividad patológica: expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto): expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · NEG_002 · Alogia: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

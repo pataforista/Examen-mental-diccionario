@@ -61,6 +61,16 @@
       "canonical_name": "Anhedonia",
       "reason": "La anhedonia es pérdida de placer; la autoafección es pérdida del sentido de 'ser' el sujeto de la experiencia.",
       "ref_status": "forward"
+    },
+    {
+      "term_id": "SELF_008",
+      "canonical_name": "Hiperreflexividad",
+      "reason": "La disminución de la autoafección es la pérdida del sentido tácito de ser sujeto; la hiperreflexividad es el polo complementario de autoobservación excesiva de procesos normalmente automáticos."
+    },
+    {
+      "term_id": "SELF_010",
+      "canonical_name": "Pérdida de la evidencia natural",
+      "reason": "La disminución de la autoafección afecta la presencia prerreflexiva del yo; la pérdida de la evidencia natural afecta la familiaridad tácita del mundo y el sentido común."
     }
   ],
   "alerts": [

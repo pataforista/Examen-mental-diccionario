@@ -1,6 +1,6 @@
 {
   "term_id": "JUD_002",
-  "canonical_name": "Juicio de Realidad",
+  "canonical_name": "Juicio de realidad",
   "synonyms_and_slang": [
     {
       "term": "prueba de realidad",
@@ -43,7 +43,13 @@
       "context": "insight_juicio"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "JUD_001",
+      "canonical_name": "Juicio",
+      "reason": "El juicio de realidad distingue lo interno de lo externo (criterio de psicosis); el juicio general refiere la capacidad práctica de valorar situaciones y consecuencias."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_critical",
@@ -56,10 +62,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "MB20.Z",
-      "label": "Symptoms or signs involving the nervous system"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "247761001",
       "preferred_term": "Impaired reality testing (finding)"

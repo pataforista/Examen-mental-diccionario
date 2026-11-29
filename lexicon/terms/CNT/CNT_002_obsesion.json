@@ -42,7 +42,18 @@
       "context": "pensamiento_contenido"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "CNT_001",
+      "canonical_name": "Idea sobrevalorada",
+      "reason": "La obsesión se experimenta como intrusiva y ajena a los deseos del sujeto (egodistónica); la idea sobrevalorada se asume como propia y justificada."
+    },
+    {
+      "term_id": "DEL_022",
+      "canonical_name": "Inserción del pensamiento",
+      "reason": "En la obsesión el paciente reconoce que el pensamiento se origina en su propia mente; en la inserción del pensamiento lo atribuye a una fuerza externa."
+    }
+  ],
   "alerts": [],
   "teaching_notes": [
     "Distinguir de la inserción del pensamiento: en la obsesión se reconoce como propio."
@@ -55,5 +66,10 @@
     "phenomenology": [],
     "clinical_tradition": []
   },
-  "mappings": {}
+  "mappings": {
+    "cie11": {
+      "code": "MB26.5",
+      "label": "Obsessions"
+    }
+  }
 }

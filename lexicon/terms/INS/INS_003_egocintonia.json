@@ -1,6 +1,6 @@
 {
   "term_id": "INS_003",
-  "canonical_name": "Egocintonía",
+  "canonical_name": "Egosintonía",
   "synonyms_and_slang": [
     {
       "term": "sintonía con el ego",
@@ -61,9 +61,7 @@
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Y"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "300403006"
     }

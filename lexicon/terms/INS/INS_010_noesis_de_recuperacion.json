@@ -15,7 +15,7 @@
   ],
   "term_kind": "fenómeno",
   "granularity": "atomic",
-  "risk_weight": 1,
+  "risk_weight": 2,
   "definition_clinical": {
     "core": "Recuperación brusca y dolorosa del insight tras un episodio psicótico agudo. La súbita comprensión del desajuste con la realidad pasado y las consecuencias conductuales del brote, precipita frecuentemente el episodio depresivo post-esquizofrénico (riesgo suicida crítico). Concepto derivado de los hallazgos fenoménicos post-brote.",
     "required_features": [
@@ -57,13 +57,16 @@
       "reason": "La condición afectiva en este fenómeno está mecánicamente ligada a la adquisición del insight."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "suicide_risk",
+      "message": "La noesis de recuperación (insight súbito tras un brote psicótico) precipita con frecuencia episodio depresivo post-psicótico y riesgo suicida; evaluar ideación, plan y medios, y monitorizar en las semanas posteriores."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {
-    "cie11": {
-      "code": "F20.4"
-    },
+    "cie11": {},
     "snomed_ct": {}
   },
   "version": "1.0.0",

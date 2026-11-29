@@ -28,6 +28,8 @@ Ninguno.
 
 ## Resueltos
 
+- 2026-11-29 · CNT_001 · Idea sobrevalorada: DEL_010 figura como "Delirio primario"; hoy se llama "Delirio primario (Jaspers)"
+- 2026-11-29 · CNT_001 · Idea sobrevalorada: DEL_009 figura como "Delirio"; hoy se llama "Delirio persecutorio"
 - 2026-11-29 · TALD_017 · Pensamiento inhibido: CNS_006 figura como "Bradipsiquia"; hoy se llama "Lentitud del Pensamiento (Bradipsiquia)"
 - 2026-11-29 · TALD_011 · Interferencia del pensamiento: "Inserción del pensamiento" enlaza a DEL_016, que es "Erotomanía (Síndrome de Clérambault)"
 - 2026-11-27 · SPE_009 · Pararrespuestas (Vorbeireden): "Déficit intelectual" enlaza a COG_003, que es "Memoria de trabajo" — decisión: Creado COG_006 Déficit intelectual y enlazado (2026-11-27)

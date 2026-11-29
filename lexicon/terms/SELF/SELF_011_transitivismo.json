@@ -50,7 +50,13 @@
       "context": "conciencia_del_yo_limites"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "DEL_015",
+      "canonical_name": "Difusión del pensamiento",
+      "reason": "El transitivismo altera los límites del yo atribuyendo experiencias, síntomas o acciones propias a otros o viceversa; la difusión del pensamiento refiere específicamente la creencia de que los pensamientos se propagan y son accesibles a los demás."
+    }
+  ],
   "alerts": [
     {
       "type": "clinical_severity",
