@@ -83,5 +83,12 @@
     ]
   },
   "status": "active",
-  "mappings": {}
+  "mappings": {},
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "a4722a5a6fc4eb99",
+    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+  }
 }

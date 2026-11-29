@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T22:44:00.834Z",
+  "generated_at": "2026-11-29T22:54:03.358Z",
   "total_terms": 279,
   "terms": [
     {
@@ -3579,7 +3579,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "APP_002",
@@ -3666,7 +3671,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "APP_003",
@@ -3737,7 +3747,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "APP_004",
@@ -3813,7 +3828,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "ARC_001",
@@ -14978,6 +14998,11 @@
           "concept_id": "85440001",
           "preferred_term": "Visual agnosia (finding)"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -15071,6 +15096,11 @@
           "concept_id": "40055003",
           "preferred_term": "Prosopagnosia (finding)"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -15171,6 +15201,11 @@
           "concept_id": "43944008",
           "preferred_term": "Charles Bonnet syndrome (disorder)"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -15266,6 +15301,11 @@
           "concept_id": "230263005",
           "preferred_term": "Peduncular hallucinosis (finding)"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -15361,6 +15401,11 @@
           "concept_id": "230262000",
           "preferred_term": "Alien hand syndrome (finding)"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -15448,6 +15493,11 @@
           "concept_id": "248739009",
           "preferred_term": "Utilization behaviour (finding)"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -15541,6 +15591,11 @@
           "concept_id": "248816005",
           "preferred_term": "Paratonia (finding)"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -15642,7 +15697,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "NSC_002",
@@ -15729,7 +15789,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "NSC_003",
@@ -15830,7 +15895,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PER_001",
@@ -18323,7 +18393,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PHM_002",
@@ -18406,7 +18481,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PHM_003",
@@ -18485,7 +18565,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PHM_004",
@@ -18578,7 +18663,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PHM_005",
@@ -18669,7 +18759,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PHM_006",
@@ -18752,7 +18847,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PHM_007",
@@ -18852,7 +18952,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "PHM_008",
@@ -18930,7 +19035,12 @@
         ]
       },
       "status": "active",
-      "mappings": {}
+      "mappings": {},
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "RSK_001",
@@ -21451,7 +21561,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SOM_002",
@@ -21540,7 +21655,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SPE_001",

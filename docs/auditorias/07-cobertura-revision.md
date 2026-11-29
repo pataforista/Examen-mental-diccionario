@@ -21,16 +21,12 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (53)
+## Casos pendientes (29)
 
-### Resto (53)
+### Resto (29)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
-| APP_001 · Actitud hacia el entrevistador <!-- k:99d99bc01c --> | Sin revisar · riesgo 0/5 |  |
-| APP_002 · Aliño e higiene <!-- k:2488f866f4 --> | Sin revisar · riesgo 0/5 |  |
-| APP_003 · Contacto visual <!-- k:4bbd57e24d --> | Sin revisar · riesgo 0/5 |  |
-| APP_004 · Facies y mímica <!-- k:8fb0a1565c --> | Sin revisar · riesgo 0/5 |  |
 | ARC_001 · Ambitendencia <!-- k:f53b01f4f4 --> | Sin revisar · riesgo 0/5 |  |
 | ARC_002 · Amentia <!-- k:a208069d37 --> | Sin revisar · riesgo 2/5 |  |
 | ARC_003 · Bouffée délirante <!-- k:cc3de57bd7 --> | Sin revisar · riesgo 1/5 |  |
@@ -60,29 +56,33 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | HIS_008 · Esquizofrenia simple (concepto histórico) <!-- k:53b5683438 --> | Sin revisar · riesgo 0/5 |  |
 | HIS_009 · Psicosis tóxica <!-- k:7ffb484902 --> | Sin revisar · riesgo 0/5 |  |
 | HIS_010 · Neurosis de angustia <!-- k:37170c5ab5 --> | Sin revisar · riesgo 0/5 |  |
-| NEU_001 · Agnosia visual <!-- k:cc1c4fdb74 --> | Sin revisar · riesgo 1/5 |  |
-| NEU_002 · Prosopagnosia <!-- k:5ca1a04e37 --> | Sin revisar · riesgo 1/5 |  |
-| NEU_003 · Síndrome de Charles Bonnet <!-- k:4c44181ccb --> | Sin revisar · riesgo 1/5 |  |
-| NEU_004 · Alucinosis peduncular <!-- k:789a9f7df2 --> | Sin revisar · riesgo 1/5 |  |
-| NEU_005 · Síndrome de la mano alienígena <!-- k:2ecb825580 --> | Sin revisar · riesgo 1/5 |  |
-| NEU_006 · Comportamiento de utilización <!-- k:4863a8aab7 --> | Sin revisar · riesgo 1/5 |  |
-| NEU_007 · Paratonía (Gegenhalten) <!-- k:4028e799fe --> | Sin revisar · riesgo 1/5 |  |
-| NSC_001 · Saliencia aberrante <!-- k:dff876eea6 --> | Sin revisar · riesgo 0/5 |  |
-| NSC_002 · Metacognición <!-- k:aaa6d770c5 --> | Sin revisar · riesgo 0/5 |  |
-| NSC_003 · Anomalía del sentido de agencia <!-- k:83786fc150 --> | Sin revisar · riesgo 1/5 |  |
-| PHM_001 · Alteración del campo de conciencia (EASE) <!-- k:8d1bb3a650 --> | Sin revisar · riesgo 1/5 |  |
-| PHM_002 · Rapto de atención (EASE) <!-- k:d4feaca43d --> | Sin revisar · riesgo 1/5 |  |
-| PHM_003 · Pérdida de la perspectiva (EASE) <!-- k:da0f6d4ce3 --> | Sin revisar · riesgo 1/5 |  |
-| PHM_004 · Anomalías de la vivencia del tiempo <!-- k:426b5d7ceb --> | Sin revisar · riesgo 1/5 |  |
-| PHM_005 · Déficit metacognitivo <!-- k:51f03d5c3d --> | Sin revisar · riesgo 1/5 |  |
-| PHM_006 · Alteración de la teoría de la mente <!-- k:27a14c553e --> | Sin revisar · riesgo 1/5 |  |
-| PHM_007 · Interocepción aberrante <!-- k:564b665a47 --> | Sin revisar · riesgo 1/5 |  |
-| PHM_008 · Anomalías del sentido de pertenencia <!-- k:114c194a49 --> | Sin revisar · riesgo 1/5 |  |
-| SOM_001 · Dismorfofobia <!-- k:8f9486d650 --> | Sin revisar · riesgo 2/5 |  |
-| SOM_002 · Hipocondría <!-- k:67f8241850 --> | Sin revisar · riesgo 1/5 |  |
 
 ## Resueltos
 
+- 2026-11-29 · SOM_002 · Hipocondría: Sin revisar · riesgo 1/5
+- 2026-11-29 · SOM_001 · Dismorfofobia: Sin revisar · riesgo 2/5
+- 2026-11-29 · PHM_008 · Anomalías del sentido de pertenencia: Sin revisar · riesgo 1/5
+- 2026-11-29 · PHM_007 · Interocepción aberrante: Sin revisar · riesgo 1/5
+- 2026-11-29 · PHM_006 · Alteración de la teoría de la mente: Sin revisar · riesgo 1/5
+- 2026-11-29 · PHM_005 · Déficit metacognitivo: Sin revisar · riesgo 1/5
+- 2026-11-29 · PHM_004 · Anomalías de la vivencia del tiempo: Sin revisar · riesgo 1/5
+- 2026-11-29 · PHM_003 · Pérdida de la perspectiva (EASE): Sin revisar · riesgo 1/5
+- 2026-11-29 · PHM_002 · Rapto de atención (EASE): Sin revisar · riesgo 1/5
+- 2026-11-29 · PHM_001 · Alteración del campo de conciencia (EASE): Sin revisar · riesgo 1/5
+- 2026-11-29 · NSC_003 · Anomalía del sentido de agencia: Sin revisar · riesgo 1/5
+- 2026-11-29 · NSC_002 · Metacognición: Sin revisar · riesgo 0/5
+- 2026-11-29 · NSC_001 · Saliencia aberrante: Sin revisar · riesgo 0/5
+- 2026-11-29 · NEU_007 · Paratonía (Gegenhalten): Sin revisar · riesgo 1/5
+- 2026-11-29 · NEU_006 · Comportamiento de utilización: Sin revisar · riesgo 1/5
+- 2026-11-29 · NEU_005 · Síndrome de la mano alienígena: Sin revisar · riesgo 1/5
+- 2026-11-29 · NEU_004 · Alucinosis peduncular: Sin revisar · riesgo 1/5
+- 2026-11-29 · NEU_003 · Síndrome de Charles Bonnet: Sin revisar · riesgo 1/5
+- 2026-11-29 · NEU_002 · Prosopagnosia: Sin revisar · riesgo 1/5
+- 2026-11-29 · NEU_001 · Agnosia visual: Sin revisar · riesgo 1/5
+- 2026-11-29 · APP_004 · Facies y mímica: Sin revisar · riesgo 0/5
+- 2026-11-29 · APP_003 · Contacto visual: Sin revisar · riesgo 0/5
+- 2026-11-29 · APP_002 · Aliño e higiene: Sin revisar · riesgo 0/5
+- 2026-11-29 · APP_001 · Actitud hacia el entrevistador: Sin revisar · riesgo 0/5
 - 2026-11-29 · SELF_011 · Transitivismo: Sin revisar · riesgo 1/5
 - 2026-11-29 · SELF_010 · Pérdida de la evidencia natural: Sin revisar · riesgo 0/5
 - 2026-11-29 · SELF_009 · Impulsos impuestos: Sin revisar · riesgo 1/5

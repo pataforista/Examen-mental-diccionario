@@ -96,5 +96,12 @@
       "concept_id": "43944008",
       "preferred_term": "Charles Bonnet syndrome (disorder)"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "f53b2ee2942e9b04",
+    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

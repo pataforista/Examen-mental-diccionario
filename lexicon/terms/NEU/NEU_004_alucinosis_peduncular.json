@@ -91,5 +91,12 @@
       "concept_id": "230263005",
       "preferred_term": "Peduncular hallucinosis (finding)"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "1e4c8e9416d8d641",
+    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }
