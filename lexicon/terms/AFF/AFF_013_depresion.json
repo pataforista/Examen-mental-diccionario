@@ -77,7 +77,12 @@
       "reason": "La depresión mayor supera el umbral en intensidad, número de síntomas y duración."
     }
   ],
-  "alerts": [],
+  "alerts": [
+    {
+      "type": "suicide_risk",
+      "message": "Evaluar riesgo suicida, síntomas psicóticos y deterioro funcional; derivación urgente si hay ideación estructurada o plan."
+    }
+  ],
   "teaching_notes": [],
   "cognitive_pitfalls": [],
   "mappings": {

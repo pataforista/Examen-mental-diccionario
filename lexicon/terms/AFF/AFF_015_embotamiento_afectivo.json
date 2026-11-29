@@ -72,7 +72,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.3"
+      "code": "MB24.61",
+      "label": "Blunted affect"
     },
     "snomed_ct": {
       "concept_id": "25403009"

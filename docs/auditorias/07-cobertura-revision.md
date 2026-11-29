@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (221)
+## Casos pendientes (220)
 
-### Resto (221)
+### Resto (220)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -33,7 +33,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | AFF_005 · Angustia <!-- k:9b6338d138 --> | Sin revisar · riesgo 2/5 |  |
 | AFF_006 · Anhedonia <!-- k:c104e37b60 --> | Sin revisar · riesgo 1/5 |  |
 | AFF_007 · Ansiedad <!-- k:ce3d2be1b4 --> | Sin revisar · riesgo 1/5 |  |
-| AFF_008 · Ansiedad afectiva <!-- k:8e3186299d --> | Sin revisar · riesgo 1/5 |  |
 | AFF_009 · Apatía <!-- k:ed8070236c --> | Sin revisar · riesgo 1/5 |  |
 | AFF_010 · Aplanamiento afectivo <!-- k:de4ee7cb52 --> | Sin revisar · riesgo 1/5 |  |
 | AFF_011 · Atimia <!-- k:b366361ef7 --> | Sin revisar · riesgo 2/5 |  |
@@ -251,6 +250,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · AFF_008 · Ansiedad afectiva: Sin revisar · riesgo 1/5
 - 2026-11-29 · PER_023 · Sonorización del pensamiento (Gedankenlautwerden): Sin revisar · riesgo 0/5
 - 2026-11-29 · PER_022 · Sentido de presencia: Sin revisar · riesgo 1/5
 - 2026-11-29 · PER_021 · Pseudoalucinación: Sin revisar · riesgo 1/5

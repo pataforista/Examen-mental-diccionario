@@ -70,6 +70,16 @@
       "term_id": "AFF_015",
       "canonical_name": "Embotamiento afectivo",
       "reason": "El embotamiento es cuantitativo (reducción); el aplanamiento es más severo, cualitativo (ausencia)."
+    },
+    {
+      "term_id": "AFF_009",
+      "canonical_name": "Apatía",
+      "reason": "El aplanamiento es déficit de expresión facial/vocal/gestual; la apatía es reducción global de la motivación y la iniciativa."
+    },
+    {
+      "term_id": "AFF_011",
+      "canonical_name": "Atimia",
+      "reason": "En el aplanamiento el paciente puede sentir emociones internamente sin expresarlas; en la atimia hay abolición de la vivencia afectiva subjetiva."
     }
   ],
   "alerts": [],
@@ -77,7 +87,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.3"
+      "code": "MB24.62",
+      "label": "Flat affect"
     },
     "snomed_ct": {
       "concept_id": "307473008"

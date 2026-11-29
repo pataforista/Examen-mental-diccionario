@@ -169,10 +169,6 @@
       "path": "lexicon/terms/AFF/AFF_007_ansiedad.json"
     },
     {
-      "term_id": "AFF_008",
-      "path": "lexicon/terms/AFF/AFF_008_ansiedad_afectiva.json"
-    },
-    {
       "term_id": "AFF_009",
       "path": "lexicon/terms/AFF/AFF_009_apatia.json"
     },

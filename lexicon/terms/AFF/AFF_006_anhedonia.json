@@ -27,7 +27,7 @@
   "granularity": "atomic",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Incapacidad o marcada reducción de la capacidad para experimentar placer. Dimensiones: anticipatoria (no esperar placer) y consumatoria (no experimentarlo al obtenerlo). Central en depresión mayor y esquizofrenia. Chapnan (1976) distinguió anhedonia física de social.",
+    "core": "Incapacidad o marcada reducción de la capacidad para experimentar placer. Dimensiones: anticipatoria (no esperar placer) y consumatoria (no experimentarlo al obtenerlo). Central en depresión mayor y esquizofrenia. Chapman (1976) distinguió anhedonia física de social.",
     "required_features": [
       "reducción marcada de capacidad hedónica",
       "persistente",
@@ -82,7 +82,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.Y"
+      "code": "MB24.2",
+      "label": "Anhedonia"
     },
     "snomed_ct": {
       "concept_id": "3415004"

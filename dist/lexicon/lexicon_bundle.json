@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T15:31:30.452Z",
-  "total_terms": 289,
+  "generated_at": "2026-11-29T17:17:23.729Z",
+  "total_terms": 288,
   "terms": [
     {
       "term_id": "AFF_001",
@@ -454,8 +454,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "AFF_008",
-          "canonical_name": "Ansiedad afectiva",
+          "term_id": "AFF_007",
+          "canonical_name": "Ansiedad",
           "reason": "La ansiedad afectiva es sostenida y de menor intensidad.",
           "ref_status": "forward"
         }
@@ -532,7 +532,7 @@
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Incapacidad o marcada reducción de la capacidad para experimentar placer. Dimensiones: anticipatoria (no esperar placer) y consumatoria (no experimentarlo al obtenerlo). Central en depresión mayor y esquizofrenia. Chapnan (1976) distinguió anhedonia física de social.",
+        "core": "Incapacidad o marcada reducción de la capacidad para experimentar placer. Dimensiones: anticipatoria (no esperar placer) y consumatoria (no experimentarlo al obtenerlo). Central en depresión mayor y esquizofrenia. Chapman (1976) distinguió anhedonia física de social.",
         "required_features": [
           "reducción marcada de capacidad hedónica",
           "persistente",
@@ -587,7 +587,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB24.2",
+          "label": "Anhedonia"
         },
         "snomed_ct": {
           "concept_id": "3415004"
@@ -609,6 +610,11 @@
           "term": "anxiety",
           "context": "clínico",
           "locale": "es"
+        },
+        {
+          "term": "ansiedad afectiva",
+          "context": "clínico",
+          "locale": "es"
         }
       ],
       "term_kind": "síntoma",
@@ -625,8 +631,13 @@
         "behavioral_marker": "Inquietud motora, evitación de situaciones, signos autonómicos (sudoración, palpitaciones, temblor)."
       },
       "operationalization": {
-        "detectable_by": [],
-        "time_relation": [],
+        "detectable_by": [
+          "entrevista_clinica",
+          "observacion"
+        ],
+        "time_relation": [
+          "persistente"
+        ],
         "pharmacological_link": false,
         "computable_markers": [
           {
@@ -660,12 +671,23 @@
           "reason": "El miedo tiene objeto identificable; la ansiedad puede ser sin objeto claro (flotante)."
         },
         {
-          "term_id": "",
-          "canonical_name": "Angustia vital",
-          "reason": "La angustia vital (existencial) es filosófica-normal; la ansiedad clínica es desproporcionada y disfuncional."
+          "term_id": "AFF_005",
+          "canonical_name": "Angustia",
+          "reason": "La angustia es un estado paroxístico con predominio de opresión somática (pecho/garganta) e inminencia catastrófica; la ansiedad implica aprensión/preocupación más sostenida."
+        },
+        {
+          "term_id": "AKT_001",
+          "canonical_name": "Acatisia",
+          "reason": "La acatisia es una urgencia motora egodistónica; la ansiedad afectiva es un tono emocional basal.",
+          "ref_status": "forward"
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "clinical_attention",
+          "message": "Ansiedad afectiva persistente puede amplificar síntomas somáticos y cognitivos; evaluar curso y factores precipitantes."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -679,126 +701,6 @@
       },
       "version": "1.0.0",
       "status": "active"
-    },
-    {
-      "term_id": "AFF_008",
-      "canonical_name": "Ansiedad afectiva",
-      "term_kind": "síntoma",
-      "granularity": "atomic",
-      "risk_weight": 1,
-      "definition_clinical": {
-        "core": "Estado de ánimo ansioso con miedo, tensión o preocupación persistente.",
-        "required_features": [
-          "tono afectivo ansioso predominante",
-          "persistencia temporal",
-          "malestar subjetivo"
-        ],
-        "subjective_marker": "Refiere nerviosismo, pavor o sensación de amenaza.",
-        "behavioral_marker": "Inquietud, sudoración, tensión muscular o taquicardia observables."
-      },
-      "operationalization": {
-        "detectable_by": [
-          "entrevista_clinica",
-          "observacion"
-        ],
-        "time_relation": [
-          "persistente"
-        ],
-        "pharmacological_link": false,
-        "computable_markers": [
-          {
-            "marker": "baseline_affect",
-            "type": "categorical",
-            "options": [
-              "calmo",
-              "ansioso",
-              "disforico"
-            ],
-            "expected": "ansioso"
-          },
-          {
-            "marker": "object_focus",
-            "type": "categorical",
-            "options": [
-              "difuso",
-              "definido"
-            ],
-            "expected": "difuso"
-          },
-          {
-            "marker": "somatic_tension",
-            "type": "ordinal_0_3",
-            "anchors": [
-              "ausente",
-              "leve",
-              "moderada",
-              "marcada"
-            ]
-          }
-        ]
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-09",
-          "relation": "primary_expression",
-          "context": "estado_afectivo"
-        }
-      ],
-      "exclusions": [
-        {
-          "term_id": "AKT_001",
-          "canonical_name": "Acatisia",
-          "reason": "La acatisia es una urgencia motora egodistónica; la ansiedad afectiva es un tono emocional basal.",
-          "ref_status": "forward"
-        },
-        {
-          "term_id": "AFF_005",
-          "canonical_name": "Angustia",
-          "reason": "La angustia es paroxística e intensa; la ansiedad afectiva es sostenida.",
-          "ref_status": "forward"
-        }
-      ],
-      "alerts": [
-        {
-          "type": "clinical_attention",
-          "message": "Ansiedad afectiva persistente puede amplificar síntomas somáticos y cognitivos; evaluar curso y factores precipitantes."
-        }
-      ],
-      "teaching_notes": [
-        "Describe el tono emocional, no un diagnóstico.",
-        "La ausencia de un objeto definido es el anclaje fenomenológico."
-      ],
-      "cognitive_pitfalls": [
-        "Confundir ansiedad afectiva con acatisia o con preocupación cognitiva estructurada."
-      ],
-      "examples": [
-        {
-          "type": "patient_quote",
-          "text": "Siento una opresión en el pecho… como si algo terrible fuera a pasar."
-        },
-        {
-          "type": "observation",
-          "text": "Se observa inquietud psicomotora (mueve los pies, se frota las manos), respiración superficial y tensión muscular. Pide reiteradamente que «terminemos rápido»."
-        }
-      ],
-      "version": "1.0.1",
-      "synonyms_and_slang": [
-        {
-          "term": "ansiedad afectiva",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "status": "active",
-      "provenance": {
-        "phenomenology": [
-          "consenso_editorial"
-        ],
-        "clinical_tradition": [
-          "psicopatologia_clasica"
-        ]
-      },
-      "mappings": {}
     },
     {
       "term_id": "AFF_009",
@@ -872,6 +774,11 @@
           "term_id": "VOL_001",
           "canonical_name": "Abulia",
           "reason": "La abulia es falta de voluntad; la apatía es más amplia (motivación, iniciativa, emoción)."
+        },
+        {
+          "term_id": "AFF_010",
+          "canonical_name": "Aplanamiento afectivo",
+          "reason": "La apatía es reducción de motivación e iniciativa dirigida a metas; el aplanamiento afecta específicamente la expresión emocional externa."
         }
       ],
       "alerts": [],
@@ -961,6 +868,16 @@
           "term_id": "AFF_015",
           "canonical_name": "Embotamiento afectivo",
           "reason": "El embotamiento es cuantitativo (reducción); el aplanamiento es más severo, cualitativo (ausencia)."
+        },
+        {
+          "term_id": "AFF_009",
+          "canonical_name": "Apatía",
+          "reason": "El aplanamiento es déficit de expresión facial/vocal/gestual; la apatía es reducción global de la motivación y la iniciativa."
+        },
+        {
+          "term_id": "AFF_011",
+          "canonical_name": "Atimia",
+          "reason": "En el aplanamiento el paciente puede sentir emociones internamente sin expresarlas; en la atimia hay abolición de la vivencia afectiva subjetiva."
         }
       ],
       "alerts": [],
@@ -968,7 +885,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.3"
+          "code": "MB24.62",
+          "label": "Flat affect"
         },
         "snomed_ct": {
           "concept_id": "307473008"
@@ -1127,14 +1045,25 @@
           "term_id": "",
           "canonical_name": "Culpa adaptativa",
           "reason": "La culpa adaptativa es proporcional al daño causado y motiva reparación; la patológica es desproporcionada y no se alivia."
+        },
+        {
+          "term_id": "DEL_019",
+          "canonical_name": "Idea delirante de culpa",
+          "reason": "En la culpa patológica persiste cierto grado de criticidad o plausibilidad; en la idea delirante de culpa existe convicción fija e irreductible."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "suicide_risk",
+          "message": "Evaluar riesgo depresivo y suicida; diferenciar de culpa adaptativa y de delirio de culpa (DEL_019)."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.Y"
+          "code": "MB24.B",
+          "label": "Feelings of guilt"
         },
         "snomed_ct": {}
       },
@@ -1220,7 +1149,12 @@
           "reason": "La depresión mayor supera el umbral en intensidad, número de síntomas y duración."
         }
       ],
-      "alerts": [],
+      "alerts": [
+        {
+          "type": "suicide_risk",
+          "message": "Evaluar riesgo suicida, síntomas psicóticos y deterioro funcional; derivación urgente si hay ideación estructurada o plan."
+        }
+      ],
       "teaching_notes": [],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -1311,6 +1245,11 @@
           "term_id": "AFF_007",
           "canonical_name": "Ansiedad",
           "reason": "La disforia incluye tristeza; la ansiedad pura es aprensión sin tristeza necesariamente."
+        },
+        {
+          "term_id": "AFF_023",
+          "canonical_name": "Ira",
+          "reason": "La disforia es un estado mixto sostenido de malestar, tristeza e irritabilidad; la ira es una emoción aguda e intensa de enojo dirigida hacia agresión."
         }
       ],
       "alerts": [],
@@ -1402,7 +1341,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.3"
+          "code": "MB24.61",
+          "label": "Blunted affect"
         },
         "snomed_ct": {
           "concept_id": "25403009"

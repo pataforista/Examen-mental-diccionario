@@ -56,3 +56,9 @@
 
 - **Patrón schneideriano (`risk_weight` 0 vs 1):** revisar en bloque en próxima pasada clínica si los síntomas de primer rango (`DEL_015`, `DEL_022`, `DEL_027`, `PER_002`, `PER_003`, `PER_023`) pasan de `0 → 1` (relevancia diagnóstica/diferencial). Por consistencia se mantienen en `0` en Commit J.
 - **`PER_001` Acoasmas:** revisar en próxima pasada de redacción el matiz diferencial frente a tinnitus (cualidad alucinatoria externa).
+
+## Notas Commit L (previo a firma de Lote 4A `AFF_001`–`AFF_018`, 2026-11-29)
+
+- Fusión `AFF_008` (*Ansiedad afectiva*) → `AFF_007` (*Ansiedad*, MB24.3); distribución final `106/109/58/5/3/7` (288 términos).
+- Correcciones CIE-11 verificadas: `AFF_006` → `MB24.2`, `AFF_010` → `MB24.62`, `AFF_012` → `MB24.B`, `AFF_015` → `MB24.61`.
+- `AFF_012`: exclusión en texto libre `Culpa adaptativa` sin `term_id` pendiente de vinculación o limpieza en próxima pasada.

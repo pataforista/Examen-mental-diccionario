@@ -75,6 +75,11 @@
       "term_id": "AFF_007",
       "canonical_name": "Ansiedad",
       "reason": "La disforia incluye tristeza; la ansiedad pura es aprensión sin tristeza necesariamente."
+    },
+    {
+      "term_id": "AFF_023",
+      "canonical_name": "Ira",
+      "reason": "La disforia es un estado mixto sostenido de malestar, tristeza e irritabilidad; la ira es una emoción aguda e intensa de enojo dirigida hacia agresión."
     }
   ],
   "alerts": [],

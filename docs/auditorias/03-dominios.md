@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (198)
+## Casos pendientes (197)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (197)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (196)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -34,7 +34,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | AFF_005 · Angustia <!-- k:9a7b7de532 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_006 · Anhedonia <!-- k:d88f9d8fed --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_007 · Ansiedad <!-- k:a2272a2128 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| AFF_008 · Ansiedad afectiva <!-- k:2c92cd1e39 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_009 · Apatía <!-- k:307ef4408b --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_011 · Atimia <!-- k:d88c669bc2 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_012 · Culpa patológica <!-- k:7607a84a36 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -234,6 +233,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · AFF_008 · Ansiedad afectiva: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-28 · DEL_021 · Ideas sobrevaloradas: expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-28 · DEL_011 · Delirio primario (autóctono): expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-28 · MEM_025 · Sopor: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

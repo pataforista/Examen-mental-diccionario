@@ -70,6 +70,11 @@
       "term_id": "VOL_001",
       "canonical_name": "Abulia",
       "reason": "La abulia es falta de voluntad; la apatía es más amplia (motivación, iniciativa, emoción)."
+    },
+    {
+      "term_id": "AFF_010",
+      "canonical_name": "Aplanamiento afectivo",
+      "reason": "La apatía es reducción de motivación e iniciativa dirigida a metas; el aplanamiento afecta específicamente la expresión emocional externa."
     }
   ],
   "alerts": [],
