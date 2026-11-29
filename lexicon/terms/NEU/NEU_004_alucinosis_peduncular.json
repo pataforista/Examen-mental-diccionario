@@ -49,6 +49,11 @@
       "term_id": "PER_011",
       "canonical_name": "Alucinosis",
       "reason": "La alucinosis peduncular es una subcategoría etiológica."
+    },
+    {
+      "term_id": "NEU_003",
+      "canonical_name": "Síndrome de Charles Bonnet",
+      "reason": "La alucinosis peduncular responde a lesión central mesencefálica/talámica; el síndrome de Charles Bonnet ocurre por pérdida visual periférica sin lesión encefálica focal."
     }
   ],
   "alerts": [

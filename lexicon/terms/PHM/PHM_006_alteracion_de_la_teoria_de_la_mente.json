@@ -44,7 +44,13 @@
       "context": "cognición_social"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "PHM_003",
+      "canonical_name": "Pérdida de la perspectiva (EASE)",
+      "reason": "La alteración de la teoría de la mente evalúa la inferencia de estados mentales ajenos; la pérdida de perspectiva en la EASE abarca además las dimensiones espacial y temporal."
+    }
+  ],
   "alerts": [],
   "teaching_notes": [
     "En esquizofrenia, el déficit de teoría de la mente se asocia a síntomas paranoides (sobreinterpretación de intenciones hostiles)."

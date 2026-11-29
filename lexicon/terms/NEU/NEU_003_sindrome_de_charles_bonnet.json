@@ -50,6 +50,11 @@
       "term_id": "PER_011",
       "canonical_name": "Alucinosis",
       "reason": "El síndrome de Charles Bonnet es una causa específica de alucinosis."
+    },
+    {
+      "term_id": "NEU_004",
+      "canonical_name": "Alucinosis peduncular",
+      "reason": "El síndrome de Charles Bonnet se debe a deaferentación por deterioro visual periférico; la alucinosis peduncular se origina en lesiones vasculares o tumorales del mesencéfalo o tálamo."
     }
   ],
   "alerts": [
@@ -84,8 +89,8 @@
   "status": "active",
   "mappings": {
     "cie11": {
-      "code": "MB27.2",
-      "label": "Visual hallucinations with insight"
+      "code": "9D56",
+      "label": "Visual release hallucinations"
     },
     "snomed_ct": {
       "concept_id": "43944008",

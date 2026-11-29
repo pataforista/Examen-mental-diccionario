@@ -43,7 +43,18 @@
       "context": "conciencia_corporal"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "SOM_002",
+      "canonical_name": "Hipocondría",
+      "reason": "La dismorfofobia se centra en un defecto estético percibido de la apariencia física; la hipocondría se centra en el temor persistente a padecer una enfermedad médica grave."
+    },
+    {
+      "term_id": "DEL_014",
+      "canonical_name": "Delirio somático monotemático",
+      "reason": "En la dismorfofobia persiste cierto grado de preocupación o idea sobrevalorada sobre la apariencia; en el delirio somático monotemático la convicción es delirante e irreductible."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_warning",
@@ -56,10 +67,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6B21",
-      "label": "Body dysmorphic disorder"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "53138004",
       "preferred_term": "Body dysmorphic disorder (disorder)"

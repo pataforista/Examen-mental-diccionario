@@ -15,7 +15,7 @@
   ],
   "term_kind": "constructo",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Mecanismo neurocognitivo por el cual estímulos neutros o irrelevantes adquieren una significación anómala, intensa y a menudo amenazante, contribuyendo a la formación de delirios y alucinaciones (Kapur, 2003).",
     "required_features": [
@@ -59,7 +59,13 @@
       "context": "alucinación"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "DEL_018",
+      "canonical_name": "Humor delirante (Wahnstimmung)",
+      "reason": "La saliencia aberrante es un constructo neurocognitivo teórico (Kapur); el humor delirante (Wahnstimmung) es el fenómeno clínico observable/reportado de extrañeza y significación inminente."
+    }
+  ],
   "alerts": [
     {
       "type": "conceptual_note",

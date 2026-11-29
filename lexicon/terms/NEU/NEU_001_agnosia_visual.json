@@ -48,6 +48,11 @@
       "term_id": "PER_010",
       "canonical_name": "Alucinación verdadera",
       "reason": "En la agnosia no hay percepción falsa, sino falla de reconocimiento."
+    },
+    {
+      "term_id": "NEU_002",
+      "canonical_name": "Prosopagnosia",
+      "reason": "La agnosia visual compromete el reconocimiento de objetos o formas en general; la prosopagnosia es un déficit selectivo del reconocimiento de rostros familiares."
     }
   ],
   "alerts": [
@@ -82,7 +87,7 @@
   "status": "active",
   "mappings": {
     "cie11": {
-      "code": "MB21.2",
+      "code": "MB4B.1",
       "label": "Agnosia"
     },
     "snomed_ct": {

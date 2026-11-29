@@ -48,6 +48,11 @@
       "term_id": "DEL_028",
       "canonical_name": "Síndrome de Capgras",
       "reason": "En Capgras el rostro es reconocido pero se cree que es un impostor; en prosopagnosia no hay reconocimiento perceptivo."
+    },
+    {
+      "term_id": "NEU_001",
+      "canonical_name": "Agnosia visual",
+      "reason": "La prosopagnosia afecta selectivamente el reconocimiento facial preservando otros objetos; la agnosia visual compromete de forma más amplia objetos y formas."
     }
   ],
   "alerts": [
@@ -79,10 +84,7 @@
   },
   "status": "active",
   "mappings": {
-    "cie11": {
-      "code": "MB21.2",
-      "label": "Prosopagnosia"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "40055003",
       "preferred_term": "Prosopagnosia (finding)"

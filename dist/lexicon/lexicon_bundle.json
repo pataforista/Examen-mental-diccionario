@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T21:04:51.949Z",
+  "generated_at": "2026-11-29T22:44:00.834Z",
   "total_terms": 279,
   "terms": [
     {
@@ -3631,7 +3631,13 @@
           "context": "apariencia_general"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "NEG_003",
+          "canonical_name": "Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto)",
+          "reason": "APP_002 designa la evaluación basal del autocuidado observable durante el examen mental; NEG_003 describe el deterioro crónico y grave del autocuidado propio del síndrome negativo."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_error",
@@ -14926,6 +14932,11 @@
           "term_id": "PER_010",
           "canonical_name": "Alucinación verdadera",
           "reason": "En la agnosia no hay percepción falsa, sino falla de reconocimiento."
+        },
+        {
+          "term_id": "NEU_002",
+          "canonical_name": "Prosopagnosia",
+          "reason": "La agnosia visual compromete el reconocimiento de objetos o formas en general; la prosopagnosia es un déficit selectivo del reconocimiento de rostros familiares."
         }
       ],
       "alerts": [
@@ -14960,7 +14971,7 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB21.2",
+          "code": "MB4B.1",
           "label": "Agnosia"
         },
         "snomed_ct": {
@@ -15019,6 +15030,11 @@
           "term_id": "DEL_028",
           "canonical_name": "Síndrome de Capgras",
           "reason": "En Capgras el rostro es reconocido pero se cree que es un impostor; en prosopagnosia no hay reconocimiento perceptivo."
+        },
+        {
+          "term_id": "NEU_001",
+          "canonical_name": "Agnosia visual",
+          "reason": "La prosopagnosia afecta selectivamente el reconocimiento facial preservando otros objetos; la agnosia visual compromete de forma más amplia objetos y formas."
         }
       ],
       "alerts": [
@@ -15050,10 +15066,7 @@
       },
       "status": "active",
       "mappings": {
-        "cie11": {
-          "code": "MB21.2",
-          "label": "Prosopagnosia"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "40055003",
           "preferred_term": "Prosopagnosia (finding)"
@@ -15112,6 +15125,11 @@
           "term_id": "PER_011",
           "canonical_name": "Alucinosis",
           "reason": "El síndrome de Charles Bonnet es una causa específica de alucinosis."
+        },
+        {
+          "term_id": "NEU_004",
+          "canonical_name": "Alucinosis peduncular",
+          "reason": "El síndrome de Charles Bonnet se debe a deaferentación por deterioro visual periférico; la alucinosis peduncular se origina en lesiones vasculares o tumorales del mesencéfalo o tálamo."
         }
       ],
       "alerts": [
@@ -15146,8 +15164,8 @@
       "status": "active",
       "mappings": {
         "cie11": {
-          "code": "MB27.2",
-          "label": "Visual hallucinations with insight"
+          "code": "9D56",
+          "label": "Visual release hallucinations"
         },
         "snomed_ct": {
           "concept_id": "43944008",
@@ -15206,6 +15224,11 @@
           "term_id": "PER_011",
           "canonical_name": "Alucinosis",
           "reason": "La alucinosis peduncular es una subcategoría etiológica."
+        },
+        {
+          "term_id": "NEU_003",
+          "canonical_name": "Síndrome de Charles Bonnet",
+          "reason": "La alucinosis peduncular responde a lesión central mesencefálica/talámica; el síndrome de Charles Bonnet ocurre por pérdida visual periférica sin lesión encefálica focal."
         }
       ],
       "alerts": [
@@ -15537,7 +15560,7 @@
       ],
       "term_kind": "constructo",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Mecanismo neurocognitivo por el cual estímulos neutros o irrelevantes adquieren una significación anómala, intensa y a menudo amenazante, contribuyendo a la formación de delirios y alucinaciones (Kapur, 2003).",
         "required_features": [
@@ -15581,7 +15604,13 @@
           "context": "alucinación"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "DEL_018",
+          "canonical_name": "Humor delirante (Wahnstimmung)",
+          "reason": "La saliencia aberrante es un constructo neurocognitivo teórico (Kapur); el humor delirante (Wahnstimmung) es el fenómeno clínico observable/reportado de extrañeza y significación inminente."
+        }
+      ],
       "alerts": [
         {
           "type": "conceptual_note",
@@ -15667,6 +15696,11 @@
           "term_id": "INS_007",
           "canonical_name": "Insight intelectual",
           "reason": "El insight es un tipo de conocimiento metacognitivo sobre la enfermedad; la metacognición es un dominio más amplio."
+        },
+        {
+          "term_id": "PHM_005",
+          "canonical_name": "Déficit metacognitivo",
+          "reason": "NSC_002 describe la capacidad cognitiva general de metacognición; PHM_005 describe su alteración clínica en esquizofrenia o TOC."
         }
       ],
       "alerts": [],
@@ -18683,7 +18717,13 @@
           "context": "cognición_social"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "PHM_003",
+          "canonical_name": "Pérdida de la perspectiva (EASE)",
+          "reason": "La alteración de la teoría de la mente evalúa la inferencia de estados mentales ajenos; la pérdida de perspectiva en la EASE abarca además las dimensiones espacial y temporal."
+        }
+      ],
       "alerts": [],
       "teaching_notes": [
         "En esquizofrenia, el déficit de teoría de la mente se asocia a síntomas paranoides (sobreinterpretación de intenciones hostiles)."
@@ -21363,7 +21403,18 @@
           "context": "conciencia_corporal"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "SOM_002",
+          "canonical_name": "Hipocondría",
+          "reason": "La dismorfofobia se centra en un defecto estético percibido de la apariencia física; la hipocondría se centra en el temor persistente a padecer una enfermedad médica grave."
+        },
+        {
+          "term_id": "DEL_014",
+          "canonical_name": "Delirio somático monotemático",
+          "reason": "En la dismorfofobia persiste cierto grado de preocupación o idea sobrevalorada sobre la apariencia; en el delirio somático monotemático la convicción es delirante e irreductible."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_warning",
@@ -21376,10 +21427,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6B21",
-          "label": "Body dysmorphic disorder"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "53138004",
           "preferred_term": "Body dysmorphic disorder (disorder)"
@@ -21454,6 +21502,11 @@
           "term_id": "DEL_014",
           "canonical_name": "Delirio somático monotemático",
           "reason": "En la hipocondría hay una preocupación/miedo que puede ser cuestionado (idea sobrevalorada o ansiosa); en el delirio la certeza es absoluta e inamovible."
+        },
+        {
+          "term_id": "SOM_001",
+          "canonical_name": "Dismorfofobia",
+          "reason": "La hipocondría gira en torno al miedo a tener una enfermedad médica grave; la dismorfofobia se enfoca en un defecto físico o estético percibido."
         }
       ],
       "alerts": [],
@@ -21463,10 +21516,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6B23",
-          "label": "Hypochondriasis"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "60113000",
           "preferred_term": "Hypochondriasis (disorder)"

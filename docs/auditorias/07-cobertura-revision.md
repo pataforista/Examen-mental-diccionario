@@ -67,7 +67,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | NEU_005 · Síndrome de la mano alienígena <!-- k:2ecb825580 --> | Sin revisar · riesgo 1/5 |  |
 | NEU_006 · Comportamiento de utilización <!-- k:4863a8aab7 --> | Sin revisar · riesgo 1/5 |  |
 | NEU_007 · Paratonía (Gegenhalten) <!-- k:4028e799fe --> | Sin revisar · riesgo 1/5 |  |
-| NSC_001 · Saliencia aberrante <!-- k:dff876eea6 --> | Sin revisar · riesgo 2/5 |  |
+| NSC_001 · Saliencia aberrante <!-- k:dff876eea6 --> | Sin revisar · riesgo 0/5 |  |
 | NSC_002 · Metacognición <!-- k:aaa6d770c5 --> | Sin revisar · riesgo 0/5 |  |
 | NSC_003 · Anomalía del sentido de agencia <!-- k:83786fc150 --> | Sin revisar · riesgo 1/5 |  |
 | PHM_001 · Alteración del campo de conciencia (EASE) <!-- k:8d1bb3a650 --> | Sin revisar · riesgo 1/5 |  |

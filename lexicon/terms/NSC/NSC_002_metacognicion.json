@@ -50,6 +50,11 @@
       "term_id": "INS_007",
       "canonical_name": "Insight intelectual",
       "reason": "El insight es un tipo de conocimiento metacognitivo sobre la enfermedad; la metacognición es un dominio más amplio."
+    },
+    {
+      "term_id": "PHM_005",
+      "canonical_name": "Déficit metacognitivo",
+      "reason": "NSC_002 describe la capacidad cognitiva general de metacognición; PHM_005 describe su alteración clínica en esquizofrenia o TOC."
     }
   ],
   "alerts": [],

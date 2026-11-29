@@ -145,6 +145,17 @@
 - **CIE-11 (11 ajustes):** `CNT_001 → MB26.6`, `CNT_002 → MB26.5`, `INS_001 → MB21.2` (*Anosognosia* general verificada en CIE-11 MMS), `SELF_005 → MB27.0`, `SELF_006 → MB27.1`; vaciados `INS_010` (`F20.4` era CIE-10), `JUD_002` (`MB20.Z` conciencia) y `INS_003`/`004`/`007`/`009` (`MB24.Y` afecto).
 - **Erratas y exclusiones:** `INS_003` `"Egocintonía"` → `"Egosintonía"` (sincronizado en `INS_004`), `JUD_001` `"and"` → `"y"`, `JUD_002` `"Juicio de Realidad"` → `"Juicio de realidad"`; `SELF_005 → SELF_001` omitida. Nota de rationale: `INS_001 → SELF_002, INS_008` se mantiene como guía de navegación de categoría general a subtipo clínico específico; `SELF_011` (*Transitivismo*) queda con exclusión asimétrica a `DEL_015` (*Difusión del pensamiento*, evaluar posible fusión futura en próxima pasada).
 
+## Lote 10 (`APP` + `NEU` + `NSC` + `PHM` + `SOM`, Commit AD + Commit AE)
+
+- **Recalibración `NSC_001` (*Saliencia aberrante*):** bajado de **`w=2 → w=0`** (constructo teórico no directamente observable, coherente con `NSC_002` Metacognición).
+- **Distribución `risk_weight` 0..5 actualizada:** **`103 / 114 / 47 / 5 / 3 / 7`** (**279 términos**), validada en `scripts/test_lexicon_tools.mjs`.
+- **CIE-11 (5 ajustes verificados):** `NEU_001 → MB4B.1` (*Agnosia*), `NEU_003 → 9D56` (*Visual release hallucinations*, Charles Bonnet); vaciados `NEU_002` (`MB21.2` era *Anosognosia*; posible `9D92` como bloque general, sin código hoja específico), `SOM_001` (`6B21`) y `SOM_002` (`6B23`, códigos de trastorno de Cap. 6 en términos de síntoma).
+- **Notas para próxima pasada de taxonomía:**
+  - Constructos teóricos (`NSC_001`, `NSC_002`, `PHM_005`, `PHM_006`, `PHM_007`): valorar si `alerts` debe admitir un tipo `conceptual_note` explícito o si deben llevar `risk_weight: 0` sin excepción.
+  - `SOM_001` y `SOM_002`: si se necesita preservar el enlace con los trastornos `6B21`/`6B23`, crear campo `related_disorders` en lugar de usar `mappings.cie11`.
+  - Rationale exclusión asimétrica `NSC_001 → DEL_018`: orienta desde el constructo neurocognitivo hacia el fenómeno clínico observable (*Wahnstimmung*) sin exigir que `DEL_018` excluya un constructo teórico.
+
+
 
 
 
