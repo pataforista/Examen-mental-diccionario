@@ -126,5 +126,12 @@
       "code": "MB23.D",
       "label": "Mutism"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "fd7cec20c3819e11",
+    "notes": "Lote 6 emd-y9e (SPE_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

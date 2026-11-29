@@ -21,9 +21,9 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (156)
+## Casos pendientes (144)
 
-### Resto (156)
+### Resto (144)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -162,18 +162,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | SELF_011 · Transitivismo <!-- k:d455d87df0 --> | Sin revisar · riesgo 1/5 |  |
 | SOM_001 · Dismorfofobia <!-- k:8f9486d650 --> | Sin revisar · riesgo 2/5 |  |
 | SOM_002 · Hipocondría <!-- k:67f8241850 --> | Sin revisar · riesgo 1/5 |  |
-| SPE_001 · Aprosodia <!-- k:7bad45b75b --> | Sin revisar · riesgo 0/5 |  |
-| SPE_002 · Disartria <!-- k:8eabdd561e --> | Sin revisar · riesgo 1/5 |  |
-| SPE_003 · Ecolalia <!-- k:289469647a --> | Sin revisar · riesgo 0/5 |  |
-| SPE_004 · Latencia de respuesta aumentada <!-- k:dece11a8c8 --> | Sin revisar · riesgo 0/5 |  |
-| SPE_005 · Logoclonia <!-- k:1468c6a7af --> | Sin revisar · riesgo 0/5 |  |
-| SPE_006 · Logorrea <!-- k:357ae9366a --> | Sin revisar · riesgo 0/5 |  |
-| SPE_007 · Mutismo <!-- k:3bb8f11eb2 --> | Sin revisar · riesgo 2/5 |  |
-| SPE_008 · Palilalia <!-- k:d82a6491c2 --> | Sin revisar · riesgo 0/5 |  |
-| SPE_009 · Pararrespuestas (Vorbeireden) <!-- k:3eb7f2b23d --> | Sin revisar · riesgo 0/5 |  |
-| SPE_010 · Presión de habla <!-- k:09a9af6779 --> | Sin revisar · riesgo 0/5 |  |
-| SPE_011 · Verbigeración <!-- k:1c220dd275 --> | Sin revisar · riesgo 0/5 |  |
-| SPE_012 · Afasia <!-- k:d5fa9cd70b --> | Sin revisar · riesgo 1/5 |  |
 | VOL_001 · Abulia <!-- k:bc8ee49514 --> | Sin revisar · riesgo 2/5 |  |
 | VOL_002 · Ambivalencia volitiva <!-- k:190e605a26 --> | Sin revisar · riesgo 1/5 |  |
 | VOL_003 · Ecopraxia <!-- k:500d81ccf7 --> | Sin revisar · riesgo 1/5 |  |
@@ -186,6 +174,18 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-11-29 · SPE_012 · Afasia: Sin revisar · riesgo 1/5
+- 2026-11-29 · SPE_011 · Verbigeración: Sin revisar · riesgo 0/5
+- 2026-11-29 · SPE_010 · Presión de habla: Sin revisar · riesgo 0/5
+- 2026-11-29 · SPE_009 · Pararrespuestas (Vorbeireden): Sin revisar · riesgo 0/5
+- 2026-11-29 · SPE_008 · Palilalia: Sin revisar · riesgo 0/5
+- 2026-11-29 · SPE_007 · Mutismo: Sin revisar · riesgo 2/5
+- 2026-11-29 · SPE_006 · Logorrea: Sin revisar · riesgo 0/5
+- 2026-11-29 · SPE_005 · Logoclonia: Sin revisar · riesgo 0/5
+- 2026-11-29 · SPE_004 · Latencia de respuesta aumentada: Sin revisar · riesgo 0/5
+- 2026-11-29 · SPE_003 · Ecolalia: Sin revisar · riesgo 0/5
+- 2026-11-29 · SPE_002 · Disartria: Sin revisar · riesgo 1/5
+- 2026-11-29 · SPE_001 · Aprosodia: Sin revisar · riesgo 0/5
 - 2026-11-29 · TALD_024 · Ruptura del pensamiento: Sin revisar · riesgo 1/5
 - 2026-11-29 · TALD_023 · Rumiación: Sin revisar · riesgo 1/5
 - 2026-11-29 · TALD_022 · Presión/agalopamiento de ideas: Sin revisar · riesgo 1/5

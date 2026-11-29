@@ -78,5 +78,12 @@
   "status": "active",
   "mappings": {
     "cie11": {}
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "3e909df4cf636d47",
+    "notes": "Lote 6 emd-y9e (SPE_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T20:26:02.794Z",
+  "generated_at": "2026-11-29T20:27:09.190Z",
   "total_terms": 285,
   "terms": [
     {
@@ -21133,6 +21133,11 @@
       "status": "active",
       "mappings": {
         "cie11": {}
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -21258,6 +21263,11 @@
           "code": "MA80.2",
           "label": "Dysarthria"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -21374,6 +21384,11 @@
           "code": "MB23.9",
           "label": "Echolalia"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -21456,6 +21471,11 @@
       "status": "active",
       "mappings": {
         "cie11": {}
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -21542,6 +21562,11 @@
       "status": "active",
       "mappings": {
         "cie11": {}
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -21632,7 +21657,12 @@
           "psicopatologia_clasica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "SPE_007",
@@ -21762,6 +21792,11 @@
           "code": "MB23.D",
           "label": "Mutism"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -21878,6 +21913,11 @@
       "status": "active",
       "mappings": {
         "cie11": {}
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -22005,6 +22045,11 @@
             "scale_id": "TALD_005"
           }
         ]
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -22101,6 +22146,11 @@
           "type": "objective",
           "scale_name": "Thought and Language Disturbance Scale"
         }
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -22209,6 +22259,11 @@
       "status": "active",
       "mappings": {
         "cie11": {}
+      },
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
       }
     },
     {
@@ -22309,7 +22364,12 @@
           "psicopatologia_clinica"
         ]
       },
-      "status": "active"
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-11-29"
+      }
     },
     {
       "term_id": "TALD_001",

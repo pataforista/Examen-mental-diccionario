@@ -121,5 +121,12 @@
       "code": "MA80.2",
       "label": "Dysarthria"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-11-29",
+    "content_hash": "8dd1435bbfd02e18",
+    "notes": "Lote 6 emd-y9e (SPE_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }
