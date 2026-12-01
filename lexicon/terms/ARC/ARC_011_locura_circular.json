@@ -82,5 +82,12 @@
       "psiquiatria_francesa_siglo_XIX"
     ]
   },
-  "status": "active"
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-01",
+    "content_hash": "46be482af32afbde",
+    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+  }
 }

@@ -91,5 +91,12 @@
       "psicopatologia_clasica"
     ]
   },
-  "status": "active"
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-01",
+    "content_hash": "b14faf2755ec25f3",
+    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+  }
 }

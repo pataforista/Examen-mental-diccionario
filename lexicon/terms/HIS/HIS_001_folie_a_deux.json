@@ -90,5 +90,12 @@
       "concept_id": "191521003",
       "preferred_term": "Folie à deux (disorder)"
     }
+  },
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-01",
+    "content_hash": "eba0f5427be11324",
+    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
   }
 }

@@ -21,42 +21,39 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (27)
+## Casos pendientes (0)
 
-### Resto (27)
-
-| Término o campo | Hallazgo | Decisión |
-|---|---|---|
-| ARC_001 · Ambitendencia <!-- k:f53b01f4f4 --> | Sin revisar · riesgo 0/5 |  |
-| ARC_002 · Amentia <!-- k:a208069d37 --> | Sin revisar · riesgo 0/5 |  |
-| ARC_003 · Bouffée délirante <!-- k:cc3de57bd7 --> | Sin revisar · riesgo 1/5 |  |
-| ARC_004 · Degeneracionismo <!-- k:630f6d9cb0 --> | Sin revisar · riesgo 0/5 |  |
-| ARC_006 · Dementia praecox <!-- k:13e90dfacb --> | Sin revisar · riesgo 0/5 |  |
-| ARC_007 · Ecmnesia <!-- k:b161a01ccc --> | Sin revisar · riesgo 1/5 |  |
-| ARC_008 · Hipermnesia <!-- k:3e6de6b64c --> | Sin revisar · riesgo 0/5 |  |
-| ARC_009 · Histeria <!-- k:c2680f7e83 --> | Sin revisar · riesgo 0/5 |  |
-| ARC_011 · Locura circular <!-- k:7c3f239747 --> | Sin revisar · riesgo 0/5 |  |
-| ARC_012 · Locura de la duda <!-- k:04b63cf14c --> | Sin revisar · riesgo 1/5 |  |
-| ARC_013 · Lypemanía <!-- k:69d0a0ff4d --> | Sin revisar · riesgo 0/5 |  |
-| ARC_015 · Monomanía <!-- k:16f6dd668d --> | Sin revisar · riesgo 0/5 |  |
-| ARC_016 · Neurastenia <!-- k:0ead30fec8 --> | Sin revisar · riesgo 0/5 |  |
-| ARC_017 · Parafrenia <!-- k:aad7840481 --> | Sin revisar · riesgo 0/5 |  |
-| ARC_018 · Paranoia querulans <!-- k:3c54f9a7b8 --> | Sin revisar · riesgo 1/5 |  |
-| ARC_019 · Psicastenia <!-- k:be3a42a13b --> | Sin revisar · riesgo 0/5 |  |
-| ARC_021 · Psicosis maníaco-depresiva <!-- k:ffb3688a65 --> | Sin revisar · riesgo 0/5 |  |
-| HIS_001 · Folie à deux <!-- k:f58f21e53c --> | Sin revisar · riesgo 2/5 |  |
-| HIS_002 · Moral insanity <!-- k:d2c1433289 --> | Sin revisar · riesgo 0/5 |  |
-| HIS_003 · Dipsomanía <!-- k:56811e01b3 --> | Sin revisar · riesgo 0/5 |  |
-| HIS_004 · Poriomanía <!-- k:6b7ec4db2f --> | Sin revisar · riesgo 0/5 |  |
-| HIS_005 · Ninfomanía / Satiriasis <!-- k:7b7c9fb6b8 --> | Sin revisar · riesgo 0/5 |  |
-| HIS_006 · Furor uterino <!-- k:e122135649 --> | Sin revisar · riesgo 0/5 |  |
-| HIS_007 · Locura lúcida <!-- k:c2dfbc2417 --> | Sin revisar · riesgo 0/5 |  |
-| HIS_008 · Esquizofrenia simple (concepto histórico) <!-- k:53b5683438 --> | Sin revisar · riesgo 0/5 |  |
-| HIS_009 · Psicosis tóxica <!-- k:7ffb484902 --> | Sin revisar · riesgo 0/5 |  |
-| HIS_010 · Neurosis de angustia <!-- k:37170c5ab5 --> | Sin revisar · riesgo 0/5 |  |
+Ninguno.
 
 ## Resueltos
 
+- 2026-12-01 · HIS_010 · Neurosis de angustia: Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_009 · Psicosis tóxica: Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_008 · Esquizofrenia simple (concepto histórico): Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_007 · Locura lúcida: Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_006 · Furor uterino: Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_005 · Ninfomanía / Satiriasis: Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_004 · Poriomanía: Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_003 · Dipsomanía: Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_002 · Moral insanity: Sin revisar · riesgo 0/5
+- 2026-12-01 · HIS_001 · Folie à deux: Sin revisar · riesgo 2/5
+- 2026-12-01 · ARC_021 · Psicosis maníaco-depresiva: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_019 · Psicastenia: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_018 · Paranoia querulans: Sin revisar · riesgo 1/5
+- 2026-12-01 · ARC_017 · Parafrenia: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_016 · Neurastenia: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_015 · Monomanía: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_013 · Lypemanía: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_012 · Locura de la duda: Sin revisar · riesgo 1/5
+- 2026-12-01 · ARC_011 · Locura circular: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_009 · Histeria: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_008 · Hipermnesia: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_007 · Ecmnesia: Sin revisar · riesgo 1/5
+- 2026-12-01 · ARC_006 · Dementia praecox: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_004 · Degeneracionismo: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_003 · Bouffée délirante: Sin revisar · riesgo 1/5
+- 2026-12-01 · ARC_002 · Amentia: Sin revisar · riesgo 0/5
+- 2026-12-01 · ARC_001 · Ambitendencia: Sin revisar · riesgo 0/5
 - 2026-12-01 · ARC_020 · Wahnstimmung: Sin revisar · riesgo 2/5
 - 2026-12-01 · ARC_014 · Manía sin delirio: Sin revisar · riesgo 2/5
 - 2026-11-29 · SOM_002 · Hipocondría: Sin revisar · riesgo 1/5
