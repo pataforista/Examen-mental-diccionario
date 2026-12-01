@@ -24,9 +24,9 @@
       "locale": "es"
     }
   ],
-  "term_kind": "estado",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
-  "risk_weight": 1,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Categoría clínica histórica que abarca una amplia gama de síntomas sensoriales (ceguera, anestesia), motores (parálisis, convulsiones) y mentales (amnesia, despersonalización) que carecen de base neurológica y se atribuyen a conflictos psíquicos.",
     "required_features": [
@@ -68,10 +68,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6B60",
-      "label": "Dissociative disorders (modern related)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "24982006",
       "preferred_term": "Histrionic personality disorder (clinical semantic link)"

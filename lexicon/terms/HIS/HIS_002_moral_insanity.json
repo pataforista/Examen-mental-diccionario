@@ -43,7 +43,13 @@
       "context": "trastorno_antisocial"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "HIS_007",
+      "canonical_name": "Locura lúcida",
+      "reason": "La moral insanity (Prichard) focaliza la desviación afectivo-moral del carácter; la locura lúcida / manía sin delirio (Pinel) enfatiza la conducta impulsiva sin afectación del intelecto."
+    }
+  ],
   "alerts": [
     {
       "type": "historical_note",

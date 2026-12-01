@@ -1,6 +1,6 @@
 {
   "registry_version": "1.3.0",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "prefixes": {
     "AFF": {
       "description": "Affect and Mood",
@@ -341,10 +341,6 @@
       "path": "lexicon/terms/ARC/ARC_013_lypemania.json"
     },
     {
-      "term_id": "ARC_014",
-      "path": "lexicon/terms/ARC/ARC_014_mania_sin_delirio.json"
-    },
-    {
       "term_id": "ARC_015",
       "path": "lexicon/terms/ARC/ARC_015_monomania.json"
     },
@@ -363,10 +359,6 @@
     {
       "term_id": "ARC_019",
       "path": "lexicon/terms/ARC/ARC_019_psicastenia.json"
-    },
-    {
-      "term_id": "ARC_020",
-      "path": "lexicon/terms/ARC/ARC_020_wahnstimmung.json"
     },
     {
       "term_id": "ARC_021",

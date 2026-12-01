@@ -48,7 +48,13 @@
       "context": "fuga_disociativa"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MEM_017",
+      "canonical_name": "Fuga disociativa",
+      "reason": "La poriomanía es un concepto histórico francés de impulsión motora a la deambulación; la fuga disociativa es el síndrome vigente con amnesia autobiográfica y posible cambio de identidad."
+    }
+  ],
   "alerts": [
     {
       "type": "historical_note",

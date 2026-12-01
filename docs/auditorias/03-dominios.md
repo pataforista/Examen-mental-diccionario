@@ -1,6 +1,6 @@
 # Auditoría: Dominios y listas del Integrador
 
-> Generado con `npm run lexicon:audit` el 2026-11-29. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
+> Generado con `npm run lexicon:audit` el 2026-12-01. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
 
 ## Qué revisa
 
@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (190)
+## Casos pendientes (189)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (189)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (188)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -60,7 +60,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | APP_004 · Facies y mímica <!-- k:24057c02e3 --> | expresión principal en DOM-02, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | ARC_007 · Ecmnesia <!-- k:a87cfddaeb --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | ARC_008 · Hipermnesia <!-- k:2fe320054f --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| ARC_020 · Wahnstimmung <!-- k:47dd3f2443 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CAT_001 · Catatonia maligna <!-- k:9325cc19ed --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CAT_003 · Mitmachen y Mitgehen <!-- k:4cad69cbe2 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CAT_004 · Mutismo catatónico <!-- k:4d9bb9deb5 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -226,6 +225,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-12-01 · ARC_020 · Wahnstimmung: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · SELF_003 · Anosognosia psicótica: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · INS_002 · Ausencia de insight psiquiátrico: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · VOL_008 · Impulsividad patológica: expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

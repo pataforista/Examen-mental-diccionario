@@ -47,7 +47,7 @@
   "exclusions": [
     {
       "term_id": "ARC_006",
-      "canonical_name": "Dementia Praecox",
+      "canonical_name": "Dementia praecox",
       "reason": "La locura circular se distingue por la restitución ad integrum tras las crisis; la dementia praecox conduce al deterioro."
     }
   ],
@@ -63,10 +63,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6A60",
-      "label": "Bipolar type I disorder (modern equivalent)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "191490001",
       "preferred_term": "Circular insanity (finding)"

@@ -13,9 +13,9 @@
       "locale": "es"
     }
   ],
-  "term_kind": "estado",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
-  "risk_weight": 1,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Concepto de Pierre Janet para describir un estado de 'insuficiencia psicológica' caracterizado por obsesiones, dudas, fobias, ansiedad y una disminución del 'sentimiento de realidad'.",
     "required_features": [
@@ -46,7 +46,7 @@
   "exclusions": [
     {
       "term_id": "ARC_012",
-      "canonical_name": "Locura de la Duda",
+      "canonical_name": "Locura de la duda",
       "reason": "La psicastenia es un síndrome más amplio que incluye la folie du doute."
     }
   ],
@@ -62,10 +62,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6B20.Z",
-      "label": "Obsessive-compulsive or related disorders"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "52297003",
       "preferred_term": "Psychasthenia (finding)"

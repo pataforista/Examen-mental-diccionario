@@ -58,10 +58,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "8E49",
-      "label": "Dissociative disorders (clinical semantic link)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "30182006",
       "preferred_term": "Neurasthenia (disorder)"

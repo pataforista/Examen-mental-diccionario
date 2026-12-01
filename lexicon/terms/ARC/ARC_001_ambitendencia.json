@@ -48,6 +48,11 @@
       "term_id": "AFF_003",
       "canonical_name": "Ambivalencia",
       "reason": "La ambivalencia es afectiva; la ambitendencia es motora/volitiva (conativa)."
+    },
+    {
+      "term_id": "VOL_002",
+      "canonical_name": "Ambivalencia volitiva",
+      "reason": "La ambitendencia se observa en el plano motor con inicio y detención inmediata de actos opuestos (serie catatónica); la ambivalencia volitiva designa la coexistencia de intenciones contrapuestas."
     }
   ],
   "alerts": [
@@ -62,10 +67,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6A21.Z",
-      "label": "Catatonia (clinical related)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "247861008",
       "preferred_term": "Ambitendence (finding)"

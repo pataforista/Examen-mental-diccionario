@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-11-29T22:54:03.358Z",
-  "total_terms": 279,
+  "generated_at": "2026-12-01T23:47:31.001Z",
+  "total_terms": 277,
   "terms": [
     {
       "term_id": "AFF_001",
@@ -3885,6 +3885,11 @@
           "term_id": "AFF_003",
           "canonical_name": "Ambivalencia",
           "reason": "La ambivalencia es afectiva; la ambitendencia es motora/volitiva (conativa)."
+        },
+        {
+          "term_id": "VOL_002",
+          "canonical_name": "Ambivalencia volitiva",
+          "reason": "La ambitendencia se observa en el plano motor con inicio y detención inmediata de actos opuestos (serie catatónica); la ambivalencia volitiva designa la coexistencia de intenciones contrapuestas."
         }
       ],
       "alerts": [
@@ -3899,10 +3904,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A21.Z",
-          "label": "Catatonia (clinical related)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "247861008",
           "preferred_term": "Ambitendence (finding)"
@@ -3943,9 +3945,9 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Término histórico (Meynert, Viena) para describir un cuadro agudo de profunda desorientación, desorganización del pensamiento y alucinaciones oníricas, con una etiología supuestamente orgánica-exhaustiva.",
         "required_features": [
@@ -3993,10 +3995,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6D70",
-          "label": "Delirium (modern equivalent)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "416180004",
           "preferred_term": "Oneirism (clinical semantic link)"
@@ -4163,10 +4162,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "N/A",
-          "label": "Obsolete historical concept"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "N/A",
           "preferred_term": "Degeneration theory (historical)"
@@ -4258,10 +4254,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A20",
-          "label": "Schizophrenia (modern equivalent)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "58214004",
           "preferred_term": "Dementia praecox (disorder)"
@@ -4346,10 +4339,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6B61",
-          "label": "Dissociative amnesia (clinical related)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "55030009",
           "preferred_term": "Ecmnesia (finding)"
@@ -4383,7 +4373,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Aumento anómalo de la capacidad de evacuación o retención de recuerdos, que a menudo se presenta como un flujo incontrolable de imágenes del pasado.",
+        "core": "Aumento anómalo de la capacidad de evocación o retención de recuerdos, que a menudo se presenta como un flujo incontrolable de imágenes del pasado.",
         "required_features": [
           "vivacidad inusual de los recuerdos",
           "capacidad de recordar detalles insignificantes",
@@ -4408,7 +4398,13 @@
           "context": "memoria"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MEM_027",
+          "canonical_name": "Hipermnesia traumática",
+          "reason": "La hipermnesia general es un aumento global del flujo de recuerdos (manía, tóxicos); la hipermnesia traumática se restringe a recuerdos intrusivos y vívidos de un evento traumático."
+        }
+      ],
       "alerts": [
         {
           "type": "diagnostic_warning",
@@ -4421,10 +4417,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Z",
-          "label": "Symptoms or signs involving cognitive functions"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "84307003",
           "preferred_term": "Hypermnesia (finding)"
@@ -4470,9 +4463,9 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
-      "risk_weight": 1,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Categoría clínica histórica que abarca una amplia gama de síntomas sensoriales (ceguera, anestesia), motores (parálisis, convulsiones) y mentales (amnesia, despersonalización) que carecen de base neurológica y se atribuyen a conflictos psíquicos.",
         "required_features": [
@@ -4514,10 +4507,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6B60",
-          "label": "Dissociative disorders (modern related)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "24982006",
           "preferred_term": "Histrionic personality disorder (clinical semantic link)"
@@ -4587,7 +4577,7 @@
       "exclusions": [
         {
           "term_id": "ARC_006",
-          "canonical_name": "Dementia Praecox",
+          "canonical_name": "Dementia praecox",
           "reason": "La locura circular se distingue por la restitución ad integrum tras las crisis; la dementia praecox conduce al deterioro."
         }
       ],
@@ -4603,10 +4593,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A60",
-          "label": "Bipolar type I disorder (modern equivalent)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "191490001",
           "preferred_term": "Circular insanity (finding)"
@@ -4686,10 +4673,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6B20",
-          "label": "Obsessive-compulsive disorder (modern equivalent)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "191696001",
           "preferred_term": "Folie du doute (finding)"
@@ -4773,10 +4757,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A70",
-          "label": "Single episode depressive disorder (modern related)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "49553000",
           "preferred_term": "Melancholia (finding)"
@@ -4788,86 +4769,6 @@
       "provenance": {
         "phenomenology": [
           "Esquirol",
-          "Pinel"
-        ],
-        "clinical_tradition": [
-          "psiquiatria_francesa_siglo_XIX"
-        ]
-      },
-      "status": "active"
-    },
-    {
-      "term_id": "ARC_014",
-      "canonical_name": "Manía sin delirio",
-      "synonyms_and_slang": [
-        {
-          "term": "manie sans délire",
-          "context": "clínico",
-          "locale": "es"
-        },
-        {
-          "term": "locura razonante",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "term_kind": "estado",
-      "granularity": "atomic",
-      "risk_weight": 2,
-      "definition_clinical": {
-        "core": "Concepto introducido por Pinel para describir estados de excitación afectiva y conductual extrema sin alteración de las funciones intelectuales ni presencia de delirio.",
-        "required_features": [
-          "excitación psicomotriz/furor",
-          "ausencia de delirio o alucinaciones",
-          "disrupción del afecto y el instinto"
-        ],
-        "subjective_marker": "El paciente se siente impulsado por una energía incontrolable sin justificación delirante.",
-        "behavioral_marker": "Arrebatos de ira, violencia impulsiva o agitación en sujetos que parecen razonar con normalidad."
-      },
-      "operationalization": {
-        "detectable_by": [
-          "observacion",
-          "entrevista_clinica"
-        ],
-        "time_relation": [
-          "historico"
-        ],
-        "pharmacological_link": false
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-15",
-          "relation": "historical_precursor",
-          "context": "trastornos_personalidad_y_manania"
-        }
-      ],
-      "exclusions": [],
-      "alerts": [
-        {
-          "type": "historical_note",
-          "message": "Fue el primer reconocimiento de que la locura no siempre implica una falta de razón, abriendo camino al concepto de psicopatía."
-        }
-      ],
-      "teaching_notes": [
-        "Pinel observó que algunos pacientes en el hospital de Bicêtre tenían crisis de furor manteniendo el juicio intacto.",
-        "Relacionado con la 'moral insanity' de Prichard."
-      ],
-      "version": "1.1.0",
-      "mappings": {
-        "cie11": {
-          "code": "6A60",
-          "label": "Bipolar type I disorder (modern related)"
-        },
-        "snomed_ct": {
-          "concept_id": "247859007",
-          "preferred_term": "Impulsivity (clinical semantic link)"
-        }
-      },
-      "clinical_assessment": {
-        "recommended_scales": []
-      },
-      "provenance": {
-        "phenomenology": [
           "Pinel"
         ],
         "clinical_tradition": [
@@ -4891,9 +4792,9 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
-      "risk_weight": 1,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Concepto de la psiquiatría clásica (Esquirol) que describe un delirio limitado a un solo objeto o grupo de objetos, mientras las demás facultades intelectuales permanecen conservadas.",
         "required_features": [
@@ -4940,10 +4841,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A24",
-          "label": "Delusional disorder (modern equivalent)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "83520000",
           "preferred_term": "Monomania (finding)"
@@ -5023,10 +4921,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "8E49",
-          "label": "Dissociative disorders (clinical semantic link)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "30182006",
           "preferred_term": "Neurasthenia (disorder)"
@@ -5061,9 +4956,9 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
-      "risk_weight": 2,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Término de Kraepelin para describir cuadros delirantes crónicos caracterizados por la presencia de delirios fantásticos, expansivos o imaginativos, en ausencia de deterioro cognitivo o emocional significativo (a diferencia de la esquizofrenia).",
         "required_features": [
@@ -5096,7 +4991,7 @@
       "exclusions": [
         {
           "term_id": "ARC_006",
-          "canonical_name": "Dementia Praecox",
+          "canonical_name": "Dementia praecox",
           "reason": "La parafrenia se distingue por la falta de deterioro (dementia) y la riqueza imaginativa."
         }
       ],
@@ -5112,10 +5007,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A24",
-          "label": "Delusional disorder (modern related)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "191539009",
           "preferred_term": "Paraphrenic schizophrenia (disorder)"
@@ -5201,10 +5093,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6A24",
-          "label": "Delusional disorder (modern related)"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "191538001",
           "preferred_term": "Querulous paranoia (finding)"
@@ -5239,9 +5128,9 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
-      "risk_weight": 1,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Concepto de Pierre Janet para describir un estado de 'insuficiencia psicológica' caracterizado por obsesiones, dudas, fobias, ansiedad y una disminución del 'sentimiento de realidad'.",
         "required_features": [
@@ -5272,7 +5161,7 @@
       "exclusions": [
         {
           "term_id": "ARC_012",
-          "canonical_name": "Locura de la Duda",
+          "canonical_name": "Locura de la duda",
           "reason": "La psicastenia es un síndrome más amplio que incluye la folie du doute."
         }
       ],
@@ -5288,10 +5177,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "6B20.Z",
-          "label": "Obsessive-compulsive or related disorders"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "52297003",
           "preferred_term": "Psychasthenia (finding)"
@@ -5307,98 +5193,6 @@
         ],
         "clinical_tradition": [
           "psiquiatria_francesa_siglo_XX"
-        ]
-      },
-      "status": "active"
-    },
-    {
-      "term_id": "ARC_020",
-      "canonical_name": "Wahnstimmung",
-      "synonyms_and_slang": [
-        {
-          "term": "humor delirante",
-          "context": "clínico",
-          "locale": "es"
-        },
-        {
-          "term": "atmósfera delirante",
-          "context": "clínico",
-          "locale": "es"
-        },
-        {
-          "term": "trema",
-          "context": "clínico",
-          "locale": "es"
-        }
-      ],
-      "term_kind": "síntoma",
-      "granularity": "atomic",
-      "risk_weight": 2,
-      "definition_clinical": {
-        "core": "Término de la fenomenología jaspersiana para describir el estado afectivo de tensión, inquietud y premonición en el que el mundo adquiere un significado nuevo y amenazante, pero el paciente aún no puede precisar de qué se trata.",
-        "required_features": [
-          "sentimiento de que 'algo algo está pasando'",
-          "perplejidad y angustia ante la significación nueva",
-          "estado previo a la cristalización de la idea delirante"
-        ],
-        "subjective_marker": "El paciente refiere que el mundo está 'extraño', que la gente parece actuar según un guion o que hay señales que no logra descifrar.",
-        "behavioral_marker": "Actitud expectante, sospecha injustificada y búsqueda inquieta de explicaciones en el entorno."
-      },
-      "operationalization": {
-        "detectable_by": [
-          "entrevista_clinica"
-        ],
-        "time_relation": [
-          "actual",
-          "episodica"
-        ],
-        "pharmacological_link": false
-      },
-      "domain_links": [
-        {
-          "domain_id": "DOM-09",
-          "relation": "primary_expression",
-          "context": "delirio_fase_pre-psicotica"
-        }
-      ],
-      "exclusions": [
-        {
-          "term_id": "DEL_018",
-          "canonical_name": "Humor delirante (Wahnstimmung)",
-          "reason": "Wahnstimmung es el término técnico original en alemán usado en fenomenología pura."
-        }
-      ],
-      "alerts": [
-        {
-          "type": "diagnostic_critical",
-          "message": "Fase nuclear del inicio de una psicosis esquizofrénica (Trema de Conrad)."
-        }
-      ],
-      "teaching_notes": [
-        "Es un cambio en la 'forma' de vivir el mundo, no solo un contenido erróneo.",
-        "Jaspers lo describió como parte del 'delirio primario'."
-      ],
-      "version": "1.1.0",
-      "mappings": {
-        "cie11": {
-          "code": "MB20.1",
-          "label": "Delusional ideas (clinical related)"
-        },
-        "snomed_ct": {
-          "concept_id": "191531002",
-          "preferred_term": "Delusional mood (finding)"
-        }
-      },
-      "clinical_assessment": {
-        "recommended_scales": []
-      },
-      "provenance": {
-        "phenomenology": [
-          "Jaspers",
-          "Conrad"
-        ],
-        "clinical_tradition": [
-          "fenomenologia_alemana"
         ]
       },
       "status": "active"
@@ -9889,11 +9683,17 @@
           "context": "trastorno_psicótico_inducido"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "DEL_010",
+          "canonical_name": "Delirio primario (Jaspers)",
+          "reason": "En la folie à deux el sistema delirante es inducido por la relación estrecha con un caso índice; en el delirio primario surge de forma autóctona sin inducción interpersonal."
+        }
+      ],
       "alerts": [
         {
-          "type": "historical_note",
-          "message": "Término clásico; en CIE-11 corresponde a 'Trastorno psicótico inducido (6A25.0)'. El término 'folie à deux' se mantiene por tradición clínica."
+          "type": "safety_critical",
+          "message": "Evaluar riesgo compartido (auto/heteroagresión o conductas peligrosas conjuntas), realizar valoración clínica individual de cada sujeto y considerar separación terapéutica del caso índice."
         }
       ],
       "teaching_notes": [
@@ -9975,7 +9775,13 @@
           "context": "trastorno_antisocial"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "HIS_007",
+          "canonical_name": "Locura lúcida",
+          "reason": "La moral insanity (Prichard) focaliza la desviación afectivo-moral del carácter; la locura lúcida / manía sin delirio (Pinel) enfatiza la conducta impulsiva sin afectación del intelecto."
+        }
+      ],
       "alerts": [
         {
           "type": "historical_note",
@@ -10138,7 +9944,13 @@
           "context": "fuga_disociativa"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MEM_017",
+          "canonical_name": "Fuga disociativa",
+          "reason": "La poriomanía es un concepto histórico francés de impulsión motora a la deambulación; la fuga disociativa es el síndrome vigente con amnesia autobiográfica y posible cambio de identidad."
+        }
+      ],
       "alerts": [
         {
           "type": "historical_note",
@@ -10172,7 +9984,7 @@
     },
     {
       "term_id": "HIS_005",
-      "canonical_name": "Nimfomanía / Satiriasis",
+      "canonical_name": "Ninfomanía / Satiriasis",
       "synonyms_and_slang": [
         {
           "term": "hipersexualidad patológica",
@@ -10316,6 +10128,16 @@
           "term": "folie lucide",
           "context": "histórico",
           "locale": "fr"
+        },
+        {
+          "term": "manía sin delirio",
+          "context": "clinical_historical",
+          "locale": "es"
+        },
+        {
+          "term": "manie sans délire",
+          "context": "clinical_historical",
+          "locale": "fr"
         }
       ],
       "term_kind": "concepto_historico",
@@ -10343,7 +10165,13 @@
           "context": "trastornos_de_la_personalidad"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "HIS_002",
+          "canonical_name": "Moral insanity",
+          "reason": "La locura lúcida (Pinel) enfatiza la conducta desordenada e impulsiva sin delirio ni deterioro intelectual; la moral insanity (Prichard) enfatiza la desviación afectivo-moral del carácter."
+        }
+      ],
       "alerts": [
         {
           "type": "historical_note",

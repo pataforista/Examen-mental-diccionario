@@ -12,7 +12,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Aumento anómalo de la capacidad de evacuación o retención de recuerdos, que a menudo se presenta como un flujo incontrolable de imágenes del pasado.",
+    "core": "Aumento anómalo de la capacidad de evocación o retención de recuerdos, que a menudo se presenta como un flujo incontrolable de imágenes del pasado.",
     "required_features": [
       "vivacidad inusual de los recuerdos",
       "capacidad de recordar detalles insignificantes",
@@ -37,7 +37,13 @@
       "context": "memoria"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MEM_027",
+      "canonical_name": "Hipermnesia traumática",
+      "reason": "La hipermnesia general es un aumento global del flujo de recuerdos (manía, tóxicos); la hipermnesia traumática se restringe a recuerdos intrusivos y vívidos de un evento traumático."
+    }
+  ],
   "alerts": [
     {
       "type": "diagnostic_warning",
@@ -50,10 +56,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "MB24.Z",
-      "label": "Symptoms or signs involving cognitive functions"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "84307003",
       "preferred_term": "Hypermnesia (finding)"

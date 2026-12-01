@@ -45,11 +45,17 @@
       "context": "trastorno_psicótico_inducido"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "DEL_010",
+      "canonical_name": "Delirio primario (Jaspers)",
+      "reason": "En la folie à deux el sistema delirante es inducido por la relación estrecha con un caso índice; en el delirio primario surge de forma autóctona sin inducción interpersonal."
+    }
+  ],
   "alerts": [
     {
-      "type": "historical_note",
-      "message": "Término clásico; en CIE-11 corresponde a 'Trastorno psicótico inducido (6A25.0)'. El término 'folie à deux' se mantiene por tradición clínica."
+      "type": "safety_critical",
+      "message": "Evaluar riesgo compartido (auto/heteroagresión o conductas peligrosas conjuntas), realizar valoración clínica individual de cada sujeto y considerar separación terapéutica del caso índice."
     }
   ],
   "teaching_notes": [

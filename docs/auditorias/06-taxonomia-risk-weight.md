@@ -155,6 +155,18 @@
   - `SOM_001` y `SOM_002`: si se necesita preservar el enlace con los trastornos `6B21`/`6B23`, crear campo `related_disorders` en lugar de usar `mappings.cie11`.
   - Rationale exclusión asimétrica `NSC_001 → DEL_018`: orienta desde el constructo neurocognitivo hacia el fenómeno clínico observable (*Wahnstimmung*) sin exigir que `DEL_018` excluya un constructo teórico.
 
+## Lote 11 (`ARC` + `HIS`, Commit AF + Commit AG — Cierre 100 % `emd-y9e`)
+
+- **2 retiros/fusiones:**
+  - `ARC_020` (*Wahnstimmung*, `w=2`, `MB20.1`) retirado a `_deprecated/` por duplicado exacto de `DEL_018` (*Humor delirante (Wahnstimmung)*). Confirmado que `DEL_030` es *Síndrome de Fregoli* (`DEL_030_sindrome_de_fregoli.json`), por lo que `HIS_001` (*Folie à deux*) es único.
+  - `ARC_014` (*Manía sin delirio*, `w=2`, Pinel) fusionado en `HIS_007` (*Locura lúcida*, Pinel `manie sans délire`), que permanece en **`w=0`** (`concepto_historico`; la manía clínica actual está en `AFF_027`, `w=2`). `domains/DOM-15_fenomenologia_historica.json` actualizado a `HIS_007`.
+- **Recalibración y `term_kind` en 5 términos históricos:** `ARC_002` (*Amentia*), `ARC_009` (*Histeria*), `ARC_015` (*Monomanía*), `ARC_017` (*Parafrenia*) y `ARC_019` (*Psicastenia*) pasan a **`w=0`** y **`term_kind: "concepto_historico"`**.
+- **`ARC_003` (*Bouffée délirante*):** mantenido en **`w=1`** (protegido por assert de Commit D; término vigente en la tradición clínica francesa equivalente a `6A23`). Pendiente de revisión de `term_kind` junto con `ARC_007`, `ARC_012` y `ARC_018` en próxima pasada de taxonomía.
+- **`HIS_001` (*Folie à deux*, `síndrome`, `w=2`, `6A25.0`):** sustituida nota histórica por alerta `safety_critical` específica.
+- **CIE-11 (15 vaciados):** vaciados 4 errores claros (`ARC_001`, `ARC_004`, `ARC_008`, `ARC_016`) y 11 equivalentes modernos (`ARC_002`, `006`, `007`, `009`, `011`, `012`, `013`, `015`, `017`, `018`, `019`); se mantienen `ARC_003` (`6A23`) y `HIS_001` (`6A25.0`). Propuesta arquitectónica anotada: crear campo `modern_equivalent` / `related_disorders` en futura revisión del schema si se desea preservar vínculos histórico→moderno sin duplicar códigos en `mappings.cie11`.
+- **Distribución final `risk_weight` 0..5:** **`108 / 111 / 43 / 5 / 3 / 7`** (**277 términos activos**, 100 % revisados y firmados en Commit AG).
+
+
 
 
 

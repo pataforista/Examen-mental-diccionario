@@ -13,9 +13,9 @@
       "locale": "es"
     }
   ],
-  "term_kind": "estado",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
-  "risk_weight": 1,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Concepto de la psiquiatría clásica (Esquirol) que describe un delirio limitado a un solo objeto o grupo de objetos, mientras las demás facultades intelectuales permanecen conservadas.",
     "required_features": [
@@ -62,10 +62,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6A24",
-      "label": "Delusional disorder (modern equivalent)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "83520000",
       "preferred_term": "Monomania (finding)"

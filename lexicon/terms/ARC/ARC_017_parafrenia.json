@@ -13,9 +13,9 @@
       "locale": "es"
     }
   ],
-  "term_kind": "estado",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Término de Kraepelin para describir cuadros delirantes crónicos caracterizados por la presencia de delirios fantásticos, expansivos o imaginativos, en ausencia de deterioro cognitivo o emocional significativo (a diferencia de la esquizofrenia).",
     "required_features": [
@@ -48,7 +48,7 @@
   "exclusions": [
     {
       "term_id": "ARC_006",
-      "canonical_name": "Dementia Praecox",
+      "canonical_name": "Dementia praecox",
       "reason": "La parafrenia se distingue por la falta de deterioro (dementia) y la riqueza imaginativa."
     }
   ],
@@ -64,10 +64,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6A24",
-      "label": "Delusional disorder (modern related)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "191539009",
       "preferred_term": "Paraphrenic schizophrenia (disorder)"

@@ -56,10 +56,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6A70",
-      "label": "Single episode depressive disorder (modern related)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "49553000",
       "preferred_term": "Melancholia (finding)"

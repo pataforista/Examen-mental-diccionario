@@ -6,6 +6,16 @@
       "term": "folie lucide",
       "context": "histórico",
       "locale": "fr"
+    },
+    {
+      "term": "manía sin delirio",
+      "context": "clinical_historical",
+      "locale": "es"
+    },
+    {
+      "term": "manie sans délire",
+      "context": "clinical_historical",
+      "locale": "fr"
     }
   ],
   "term_kind": "concepto_historico",
@@ -33,7 +43,13 @@
       "context": "trastornos_de_la_personalidad"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "HIS_002",
+      "canonical_name": "Moral insanity",
+      "reason": "La locura lúcida (Pinel) enfatiza la conducta desordenada e impulsiva sin delirio ni deterioro intelectual; la moral insanity (Prichard) enfatiza la desviación afectivo-moral del carácter."
+    }
+  ],
   "alerts": [
     {
       "type": "historical_note",

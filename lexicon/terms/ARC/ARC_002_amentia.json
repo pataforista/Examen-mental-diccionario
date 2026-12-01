@@ -13,9 +13,9 @@
       "locale": "es"
     }
   ],
-  "term_kind": "estado",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
-  "risk_weight": 2,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Término histórico (Meynert, Viena) para describir un cuadro agudo de profunda desorientación, desorganización del pensamiento y alucinaciones oníricas, con una etiología supuestamente orgánica-exhaustiva.",
     "required_features": [
@@ -63,10 +63,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "6D70",
-      "label": "Delirium (modern equivalent)"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "416180004",
       "preferred_term": "Oneirism (clinical semantic link)"
