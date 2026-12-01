@@ -79,7 +79,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar la reacción emocional justo al abordar temas sensibles (pérdidas, miedo, amenazas) y verificar si el paciente percibe la discordancia.",
+    "No confundir con risa nerviosa cultural o evasiva: la paramimia verdadera es rígida, reiterada y desconectada del contenido ideativo."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -95,8 +98,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "ef44b298bd9f3c3d",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "9c692e2d2329fbce",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

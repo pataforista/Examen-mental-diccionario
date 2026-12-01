@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-01T23:48:28.686Z",
+  "generated_at": "2026-12-01T23:58:05.738Z",
   "total_terms": 277,
   "terms": [
     {
@@ -209,7 +209,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar cómo describe el paciente sensaciones corporales ante situaciones emocionalmente cargadas (\"¿qué sintió en su cuerpo cuando pasó?\").",
+        "No confundir con aplanamiento afectivo (AFF_010): en la alexitimia el afecto puede expresarse, pero falla su simbolización e identificación verbal."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "snomed_ct": {}
@@ -219,7 +222,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -603,7 +606,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Distinguir anhedonia anticipatoria (\"ni ganas tengo de intentar\") de consumatoria (\"cuando lo hago tampoco lo disfruto\"); explorar ambas esferas.",
+        "Diferenciar de apatía (AFF_009, falta de motivación) y de embotamiento afectivo por ISRS; preguntar por intereses previos concretos del paciente."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -619,7 +625,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -713,7 +719,10 @@
           "message": "Ansiedad afectiva persistente puede amplificar síntomas somáticos y cognitivos; evaluar curso y factores precipitantes."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Indagar si la aprensión es flotante o ligada a desencadenantes específicos, y registrar síntomas autonómicos, tensión muscular y conductas evitativas.",
+        "Descartar siempre acatisia inducida por antipsicóticos o ISRS (AKT_001) y causas médicas (hipertiroidismo, cafeína, abstinencia)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -729,7 +738,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -812,7 +821,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar a familiares o colaterales por pérdida de iniciativa respecto al nivel basal previo, ya que el paciente apático rara vez consulta por ello.",
+        "No etiquetar automáticamente como depresión (AFF_013): la apatía pura cursa sin tristeza ni dolor psíquico y es típica de lesión frontal o demencia."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -828,7 +840,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -916,7 +928,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar congruencia entre expresión facial, prosodia y gestualidad espontánea durante toda la entrevista, y preguntar qué siente internamente.",
+        "Descartar bradicinesia facial o hipomimia por parkinsonismo neuroléptico y depresión melancólica grave antes de asumir síntoma negativo primario."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -932,7 +947,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1103,7 +1118,10 @@
           "message": "Evaluar riesgo depresivo y suicida; diferenciar de culpa adaptativa y de delirio de culpa (DEL_019)."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar desproporción, persistencia y grado de convicción: preguntar si acepta contraargumentos o si la culpa es irreductible.",
+        "Si alcanza certeza delirante (\"soy responsable de todas las desgracias del mundo\"), codificar además delirio de culpa (DEL_019) y evaluar riesgo suicida."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -1117,7 +1135,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1205,7 +1223,10 @@
           "message": "Evaluar riesgo suicida, síntomas psicóticos y deterioro funcional; derivación urgente si hay ideación estructurada o plan."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar tríada anímica (tristeza/vacío, anhedonia, anergia), variación diurna, síntomas vegetativos e ideación suicida de forma sistemática.",
+        "En adultos mayores, niños o cuadros atípicos puede predominar irritabilidad (AFF_024), quejas somáticas o inhibición psicomotora sobre la tristeza verbalizada."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -1220,7 +1241,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1308,7 +1329,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar por sensación de \"malestar interno intolerable\", tensión y mezcla de tristeza con irritabilidad o inquietud.",
+        "Muy orientadora de estados mixtos bipolares, abstinencia, acatisia o crisis disfóricas en TPB; no reducirla a \"ansiedad\" o \"depresión\" simples."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -1324,7 +1348,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1397,7 +1421,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Valorar si el paciente aún logra modular levemente su afecto ante estímulos intensos o temas muy significativos (a diferencia del afecto plano).",
+        "Preguntar si la reducción expresiva coincide con inicio o aumento de antipsicóticos o ISRS (embotamiento iatrogénico)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -1413,7 +1440,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1491,7 +1518,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Contrastar si la alegría excesiva se acompaña de hiperactividad y presión del habla o si es pasiva, vacía e inadecuada al contexto.",
+        "Una euforia \"boba\" o pasiva sin incremento de energía orienta a patología orgánica frontal derecha, esclerosis múltiple o esteroides más que a manía (AFF_027)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -1507,7 +1537,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1580,7 +1610,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Confirmar reactividad afectiva acorde al contexto en la entrevista y estabilidad longitudinal mediante entrevista colateral si hubo episodios previos.",
+        "No confundir eutimia con ausencia de sufrimiento circunstancial: la tristeza proporcionada ante un duelo reciente sigue siendo respuesta afectiva normal."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "snomed_ct": {}
@@ -1590,7 +1623,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1669,7 +1702,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Indagar carga crónica de cuidados, sobrecarga laboral o trauma vicario y si la empatía mejora tras periodos de descanso.",
+        "Diferenciar de anhedonia depresiva (AFF_006) y de aplanamiento afectivo (AFF_010): en la fatiga emocional la capacidad de disfrute fuera del estresor suele conservarse."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "snomed_ct": {}
@@ -1679,7 +1715,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1763,7 +1799,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar a colaterales por cambios observables de sueño (dormir menos sin cansancio), gastos, proyectos y ritmo verbal durante al menos 4 días.",
+        "El paciente suele vivir la hipomanía como bienestar o productividad y rara vez la reporta como problema; la historia longitudinal es indispensable."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -1776,7 +1815,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1859,7 +1898,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar impacto funcional real y duración, distinguiendo un descenso leve y crónico (trastorno depresivo persistente, antes distimia) de un episodio depresivo mayor completo.",
+        "Aunque sea subumbral, indagar siempre ideación de muerte o desesperanza y descartar causas médicas (hipotiroidismo, anemia)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -1870,7 +1912,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -1954,7 +1996,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar la reacción emocional justo al abordar temas sensibles (pérdidas, miedo, amenazas) y verificar si el paciente percibe la discordancia.",
+        "No confundir con risa nerviosa cultural o evasiva: la paramimia verdadera es rígida, reiterada y desconectada del contenido ideativo."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -1970,7 +2015,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -2281,7 +2326,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar si es un rasgo basal crónico o un cambio agudo respecto al funcionamiento previo, y qué estímulos mínimos la disparan.",
+        "En niños, adolescentes y estados mixtos bipolares, la irritabilidad marcada puede ser la expresión predominante de un episodio depresivo (AFF_013) o maníaco (AFF_027)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -2297,7 +2345,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -2380,7 +2428,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar transiciones rápidas (minutos) entre polos afectivos opuestos durante la entrevista y preguntar si corresponden a la vivencia interna.",
+        "Diferenciar de la incontinencia afectiva pseudobulbar (AFF_022, risa o llanto patológico neurológico desconectado del afecto subjetivo)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -2396,7 +2447,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -2470,7 +2521,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar el estilo comunicativo habitual, origen cultural y capacidad de resonar emocionalmente en temas significativos para la persona.",
+        "Evitar patologizar estilos expresivos sobrios o culturalmente contenidos como si fueran aplanamiento afectivo (AFF_010)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -2481,7 +2535,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -2570,7 +2624,10 @@
           "message": "Evaluar síntomas psicóticos, agitación o desorganización conductual, conductas de riesgo (financiero, sexual o heteroagresión) e indicación de hospitalización; descartar causa médica o tóxica (estimulantes, corticoides, hipertiroidismo)."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar tríada energía-sueño-juicio, conductas de riesgo (financiero, sexual, conducción), síntomas psicóticos y necesidad de contención.",
+        "Descartar siempre manía secundaria (corticoides, estimulantes, hipertiroidismo, lesión frontal) ante primer episodio o inicio tardío."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -2583,7 +2640,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -2656,7 +2713,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Identificar con precisión el objeto o amenaza percibida, su realismo en el contexto y las respuestas de evitación o huida asociadas.",
+        "Diferenciar de ansiedad (AFF_007, difusa o sin objeto claro) y de miedo secundario a un delirio persecutorio o alucinación."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -2672,7 +2732,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -2739,7 +2799,10 @@
       ],
       "exclusions": [],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar expresión facial de desconcierto y preguntar si siente que \"algo extraño está pasando\" aunque no logre explicarlo.",
+        "Signo de alto valor en pródromos psicóticos (Trema) y estados confusionales incipientes; explorar siempre orientación para descartar delirium (MEM_011)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -2752,7 +2815,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -2836,7 +2899,10 @@
           "message": "Descartar urgencia médica antes de codificar como pánico primario: síndrome coronario agudo o arritmias, tromboembolismo pulmonar, hipertiroidismo, hipoglucemia, feocromocitoma e intoxicación o abstinencia de sustancias."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Documentar inicio súbito, pico en minutos, síntomas autonómicos y cognitivos (miedo a morir o enloquecer) y desencadenantes situacionales.",
+        "Antes de atribuir a trastorno de pánico primario, descartar urgencias médicas (arritmias/SCA, TEP, hipoglucemia, hipertiroidismo, feocromocitoma, abstinencia)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -2852,7 +2918,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {
@@ -3104,7 +3170,10 @@
           "message": "Fenómeno de pasividad afectiva (síntoma de primer rango de Schneider): evaluar síndrome psicótico activo, otros fenómenos de pasividad del pensamiento o la voluntad y riesgo conductual."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar si la emoción se siente simplemente \"extraña o apagada\" o si percibe que una fuerza externa la introduce activamente contra su voluntad.",
+        "Síntoma de primer rango de Schneider: diferenciar de despersonalización (SELF_005, donde se mantiene el \"como si\" y el insight)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -3117,7 +3186,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       }
     },
     {

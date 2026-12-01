@@ -166,6 +166,12 @@
 - **CIE-11 (15 vaciados):** vaciados 4 errores claros (`ARC_001`, `ARC_004`, `ARC_008`, `ARC_016`) y 11 equivalentes modernos (`ARC_002`, `006`, `007`, `009`, `011`, `012`, `013`, `015`, `017`, `018`, `019`); se mantienen `ARC_003` (`6A23`) y `HIS_001` (`6A25.0`). Propuesta arquitectónica anotada: crear campo `modern_equivalent` / `related_disorders` en futura revisión del schema si se desea preservar vínculos histórico→moderno sin duplicar códigos en `mappings.cie11`.
 - **Distribución final `risk_weight` 0..5:** **`108 / 111 / 43 / 5 / 3 / 7`** (**277 términos activos**, 100 % revisados y firmados en Commit AG).
 
+## Gobernanza `emd-as2` (`teaching_notes` y `reviewHash`)
+
+- **Opción A aceptada (`emd-as2`):** las `teaching_notes` forman parte de `reviewHash` en `scripts/lexicon_checks.js` y, por tanto, de la firma clínica. Cada adición de notas docentes requiere re-firma del término con nota estandarizada (*"Re-firmado por adición de teaching_notes (emd-as2). Contenido clínico nuclear sin cambios."*). Si en el futuro se desea separar firma clínica de editorial, abrir un issue propio de migración de `reviewHash` (Opción B).
+- **Bloque D1 (`AFF_*`, 23 términos):** añadidas 2 notas docentes clínicas por término y re-firmados los 23 manteniendo **277/277 (100 %)**.
+
+
 
 
 

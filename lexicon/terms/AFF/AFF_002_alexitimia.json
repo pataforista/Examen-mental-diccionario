@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar cómo describe el paciente sensaciones corporales ante situaciones emocionalmente cargadas (\"¿qué sintió en su cuerpo cuando pasó?\").",
+    "No confundir con aplanamiento afectivo (AFF_010): en la alexitimia el afecto puede expresarse, pero falla su simbolización e identificación verbal."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "snomed_ct": {}
@@ -78,8 +81,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "bdf3951e7d20f7bf",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "08d832648c60d3d0",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

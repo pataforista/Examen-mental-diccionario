@@ -73,7 +73,10 @@
       "message": "Fenómeno de pasividad afectiva (síntoma de primer rango de Schneider): evaluar síndrome psicótico activo, otros fenómenos de pasividad del pensamiento o la voluntad y riesgo conductual."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Preguntar si la emoción se siente simplemente \"extraña o apagada\" o si percibe que una fuerza externa la introduce activamente contra su voluntad.",
+    "Síntoma de primer rango de Schneider: diferenciar de despersonalización (SELF_005, donde se mantiene el \"como si\" y el insight)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -86,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "17bb10d1eadda459",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "ea5ff469cb547a1e",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

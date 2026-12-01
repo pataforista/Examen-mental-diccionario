@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Valorar si el paciente aún logra modular levemente su afecto ante estímulos intensos o temas muy significativos (a diferencia del afecto plano).",
+    "Preguntar si la reducción expresiva coincide con inicio o aumento de antipsicóticos o ISRS (embotamiento iatrogénico)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -84,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "3e750cad17283df8",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "df36b1324a718f12",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

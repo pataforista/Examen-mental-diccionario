@@ -78,7 +78,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Distinguir anhedonia anticipatoria (\"ni ganas tengo de intentar\") de consumatoria (\"cuando lo hago tampoco lo disfruto\"); explorar ambas esferas.",
+    "Diferenciar de apatía (AFF_009, falta de motivación) y de embotamiento afectivo por ISRS; preguntar por intereses previos concretos del paciente."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -94,8 +97,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "e8779fcd8b6f9146",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "bf9838fedfb226f7",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

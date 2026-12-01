@@ -83,7 +83,10 @@
       "message": "Evaluar riesgo suicida, síntomas psicóticos y deterioro funcional; derivación urgente si hay ideación estructurada o plan."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar tríada anímica (tristeza/vacío, anhedonia, anergia), variación diurna, síntomas vegetativos e ideación suicida de forma sistemática.",
+    "En adultos mayores, niños o cuadros atípicos puede predominar irritabilidad (AFF_024), quejas somáticas o inhibición psicomotora sobre la tristeza verbalizada."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -98,8 +101,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "073bb62775b0d553",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "5b9203aca23fd126",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

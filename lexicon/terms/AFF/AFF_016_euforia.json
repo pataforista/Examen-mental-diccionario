@@ -73,7 +73,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Contrastar si la alegría excesiva se acompaña de hiperactividad y presión del habla o si es pasiva, vacía e inadecuada al contexto.",
+    "Una euforia \"boba\" o pasiva sin incremento de energía orienta a patología orgánica frontal derecha, esclerosis múltiple o esteroides más que a manía (AFF_027)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -89,8 +92,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "149db3404c06b688",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "b6485963349245bd",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

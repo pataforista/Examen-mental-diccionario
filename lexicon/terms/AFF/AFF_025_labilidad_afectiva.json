@@ -78,7 +78,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar transiciones rápidas (minutos) entre polos afectivos opuestos durante la entrevista y preguntar si corresponden a la vivencia interna.",
+    "Diferenciar de la incontinencia afectiva pseudobulbar (AFF_022, risa o llanto patológico neurológico desconectado del afecto subjetivo)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -94,8 +97,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "d51c224ea70f265a",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "7a5eec92edeb8b36",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

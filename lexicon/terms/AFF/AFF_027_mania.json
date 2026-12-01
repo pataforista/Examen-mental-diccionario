@@ -84,7 +84,10 @@
       "message": "Evaluar síntomas psicóticos, agitación o desorganización conductual, conductas de riesgo (financiero, sexual o heteroagresión) e indicación de hospitalización; descartar causa médica o tóxica (estimulantes, corticoides, hipertiroidismo)."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Evaluar tríada energía-sueño-juicio, conductas de riesgo (financiero, sexual, conducción), síntomas psicóticos y necesidad de contención.",
+    "Descartar siempre manía secundaria (corticoides, estimulantes, hipertiroidismo, lesión frontal) ante primer episodio o inicio tardío."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -97,8 +100,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "3933148760c9c666",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "9623f45ad036a9e1",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

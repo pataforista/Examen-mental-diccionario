@@ -83,7 +83,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar congruencia entre expresión facial, prosodia y gestualidad espontánea durante toda la entrevista, y preguntar qué siente internamente.",
+    "Descartar bradicinesia facial o hipomimia por parkinsonismo neuroléptico y depresión melancólica grave antes de asumir síntoma negativo primario."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -99,8 +102,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "456158bb210a76c7",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "83a8a46cf5c8729c",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

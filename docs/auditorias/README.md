@@ -10,7 +10,7 @@ Cada auditoría reúne un tipo de hallazgo que necesita **criterio clínico**: e
 | [Codificación CIE-11](02-codificacion-cie11.md) | 0 | 0 | 22 |
 | [Dominios y listas del Integrador](03-dominios.md) | 189 | 1 | 43 |
 | [Sinónimos](04-sinonimos.md) | 0 | 0 | 26 |
-| [Redacción clínica](05-redaccion.md) | 70 | 0 | 60 |
+| [Redacción clínica](05-redaccion.md) | 47 | 0 | 83 |
 | [Taxonomía y vocabularios](06-taxonomia.md) | 0 | 0 | 19 |
 | [Cobertura de la revisión clínica](07-cobertura-revision.md) | 0 | 0 | 296 |
 

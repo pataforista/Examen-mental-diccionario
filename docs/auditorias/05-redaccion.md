@@ -22,35 +22,12 @@ Planilla (`marcador_subjetivo`, `nombre`, `notas_docentes`) o el archivo del té
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (70)
+## Casos pendientes (47)
 
-### Sin notas docentes (70)
+### Sin notas docentes (47)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
-| AFF_002 · Alexitimia <!-- k:54ecc20c1e --> | sin teaching_notes |  |
-| AFF_006 · Anhedonia <!-- k:f15645638b --> | sin teaching_notes |  |
-| AFF_007 · Ansiedad <!-- k:860cd6683d --> | sin teaching_notes |  |
-| AFF_009 · Apatía <!-- k:f245321361 --> | sin teaching_notes |  |
-| AFF_010 · Aplanamiento afectivo <!-- k:7ad7f3fe05 --> | sin teaching_notes |  |
-| AFF_012 · Culpa patológica <!-- k:25cf4e0cf1 --> | sin teaching_notes |  |
-| AFF_013 · Depresión <!-- k:929d75c546 --> | sin teaching_notes |  |
-| AFF_014 · Disforia <!-- k:4151cc4bdf --> | sin teaching_notes |  |
-| AFF_015 · Embotamiento afectivo <!-- k:0b47f3159e --> | sin teaching_notes |  |
-| AFF_016 · Euforia <!-- k:4786d78757 --> | sin teaching_notes |  |
-| AFF_017 · Eutimia <!-- k:081fdc0c79 --> | sin teaching_notes |  |
-| AFF_018 · Fatiga emocional <!-- k:25a01b2b15 --> | sin teaching_notes |  |
-| AFF_019 · Hipomanía <!-- k:afd307745e --> | sin teaching_notes |  |
-| AFF_020 · Hipotimia <!-- k:1e8ca70cd4 --> | sin teaching_notes |  |
-| AFF_021 · Incongruencia afectiva <!-- k:b29c26dd05 --> | sin teaching_notes |  |
-| AFF_024 · Irritabilidad <!-- k:9556c60972 --> | sin teaching_notes |  |
-| AFF_025 · Labilidad afectiva <!-- k:0cce32d83b --> | sin teaching_notes |  |
-| AFF_026 · Llaneza afectiva <!-- k:7a40d3cb4d --> | sin teaching_notes |  |
-| AFF_027 · Manía <!-- k:356c1a0127 --> | sin teaching_notes |  |
-| AFF_028 · Miedo <!-- k:0b301bf15d --> | sin teaching_notes |  |
-| AFF_030 · Perplejidad <!-- k:f369dae684 --> | sin teaching_notes |  |
-| AFF_031 · Pánico <!-- k:ab32148619 --> | sin teaching_notes |  |
-| AFF_034 · Sentimientos impuestos <!-- k:2be9d25074 --> | sin teaching_notes |  |
 | CAT_004 · Mutismo catatónico <!-- k:d3d47f5291 --> | sin teaching_notes |  |
 | CNS_001 · Anergia <!-- k:ac304396f1 --> | sin teaching_notes |  |
 | CNS_002 · Coma <!-- k:a56067768f --> | sin teaching_notes |  |
@@ -101,6 +78,29 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-12-01 · AFF_034 · Sentimientos impuestos: sin teaching_notes
+- 2026-12-01 · AFF_031 · Pánico: sin teaching_notes
+- 2026-12-01 · AFF_030 · Perplejidad: sin teaching_notes
+- 2026-12-01 · AFF_028 · Miedo: sin teaching_notes
+- 2026-12-01 · AFF_027 · Manía: sin teaching_notes
+- 2026-12-01 · AFF_026 · Llaneza afectiva: sin teaching_notes
+- 2026-12-01 · AFF_025 · Labilidad afectiva: sin teaching_notes
+- 2026-12-01 · AFF_024 · Irritabilidad: sin teaching_notes
+- 2026-12-01 · AFF_021 · Incongruencia afectiva: sin teaching_notes
+- 2026-12-01 · AFF_020 · Hipotimia: sin teaching_notes
+- 2026-12-01 · AFF_019 · Hipomanía: sin teaching_notes
+- 2026-12-01 · AFF_018 · Fatiga emocional: sin teaching_notes
+- 2026-12-01 · AFF_017 · Eutimia: sin teaching_notes
+- 2026-12-01 · AFF_016 · Euforia: sin teaching_notes
+- 2026-12-01 · AFF_015 · Embotamiento afectivo: sin teaching_notes
+- 2026-12-01 · AFF_014 · Disforia: sin teaching_notes
+- 2026-12-01 · AFF_013 · Depresión: sin teaching_notes
+- 2026-12-01 · AFF_012 · Culpa patológica: sin teaching_notes
+- 2026-12-01 · AFF_010 · Aplanamiento afectivo: sin teaching_notes
+- 2026-12-01 · AFF_009 · Apatía: sin teaching_notes
+- 2026-12-01 · AFF_007 · Ansiedad: sin teaching_notes
+- 2026-12-01 · AFF_006 · Anhedonia: sin teaching_notes
+- 2026-12-01 · AFF_002 · Alexitimia: sin teaching_notes
 - 2026-11-29 · INS_002 · Ausencia de insight psiquiátrico: sin teaching_notes
 - 2026-11-29 · VOL_008 · Impulsividad patológica: sin teaching_notes
 - 2026-11-29 · MEM_006 · Amnesia psicógena: sin teaching_notes

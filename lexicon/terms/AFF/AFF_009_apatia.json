@@ -78,7 +78,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Preguntar a familiares o colaterales por pérdida de iniciativa respecto al nivel basal previo, ya que el paciente apático rara vez consulta por ello.",
+    "No etiquetar automáticamente como depresión (AFF_013): la apatía pura cursa sin tristeza ni dolor psíquico y es típica de lesión frontal o demencia."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -94,8 +97,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "fe1776016815b99f",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "ef5a75061695cbee",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

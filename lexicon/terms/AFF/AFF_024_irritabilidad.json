@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar si es un rasgo basal crónico o un cambio agudo respecto al funcionamiento previo, y qué estímulos mínimos la disparan.",
+    "En niños, adolescentes y estados mixtos bipolares, la irritabilidad marcada puede ser la expresión predominante de un episodio depresivo (AFF_013) o maníaco (AFF_027)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -84,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "81ea86857fd86cdc",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "8da15155f5021d39",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

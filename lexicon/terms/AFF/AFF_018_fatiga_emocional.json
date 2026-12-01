@@ -74,7 +74,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Indagar carga crónica de cuidados, sobrecarga laboral o trauma vicario y si la empatía mejora tras periodos de descanso.",
+    "Diferenciar de anhedonia depresiva (AFF_006) y de aplanamiento afectivo (AFF_010): en la fatiga emocional la capacidad de disfrute fuera del estresor suele conservarse."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "snomed_ct": {}
@@ -84,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "c434a495fbc76683",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "d3c9ce3a685c1d2f",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

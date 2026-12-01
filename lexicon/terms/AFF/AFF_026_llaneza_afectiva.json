@@ -69,7 +69,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar el estilo comunicativo habitual, origen cultural y capacidad de resonar emocionalmente en temas significativos para la persona.",
+    "Evitar patologizar estilos expresivos sobrios o culturalmente contenidos como si fueran aplanamiento afectivo (AFF_010)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -80,8 +83,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "2e8adeef825a7bd8",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "98ddc285d7a8a90d",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

@@ -79,7 +79,10 @@
       "message": "Descartar urgencia médica antes de codificar como pánico primario: síndrome coronario agudo o arritmias, tromboembolismo pulmonar, hipertiroidismo, hipoglucemia, feocromocitoma e intoxicación o abstinencia de sustancias."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Documentar inicio súbito, pico en minutos, síntomas autonómicos y cognitivos (miedo a morir o enloquecer) y desencadenantes situacionales.",
+    "Antes de atribuir a trastorno de pánico primario, descartar urgencias médicas (arritmias/SCA, TEP, hipoglucemia, hipertiroidismo, feocromocitoma, abstinencia)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -95,8 +98,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "f1684bcd2dc30def",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "ea7972b411f946a9",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

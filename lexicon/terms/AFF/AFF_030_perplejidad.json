@@ -62,7 +62,10 @@
   ],
   "exclusions": [],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar expresión facial de desconcierto y preguntar si siente que \"algo extraño está pasando\" aunque no logre explicarlo.",
+    "Signo de alto valor en pródromos psicóticos (Trema) y estados confusionales incipientes; explorar siempre orientación para descartar delirium (MEM_011)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -75,8 +78,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "69380b3515d403af",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "2d269bd7cb7022a5",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

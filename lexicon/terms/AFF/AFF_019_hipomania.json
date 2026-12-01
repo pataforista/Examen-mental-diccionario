@@ -79,7 +79,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Preguntar a colaterales por cambios observables de sueño (dormir menos sin cansancio), gastos, proyectos y ritmo verbal durante al menos 4 días.",
+    "El paciente suele vivir la hipomanía como bienestar o productividad y rara vez la reporta como problema; la historia longitudinal es indispensable."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -92,8 +95,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "595a77e6900dfcec",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "3dadc92796d91281",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

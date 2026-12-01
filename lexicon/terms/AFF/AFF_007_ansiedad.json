@@ -89,7 +89,10 @@
       "message": "Ansiedad afectiva persistente puede amplificar síntomas somáticos y cognitivos; evaluar curso y factores precipitantes."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Indagar si la aprensión es flotante o ligada a desencadenantes específicos, y registrar síntomas autonómicos, tensión muscular y conductas evitativas.",
+    "Descartar siempre acatisia inducida por antipsicóticos o ISRS (AKT_001) y causas médicas (hipertiroidismo, cafeína, abstinencia)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -105,8 +108,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "e3c857ea3ca4b77f",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "02de04b800b31f59",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

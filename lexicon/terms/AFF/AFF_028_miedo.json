@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Identificar con precisión el objeto o amenaza percibida, su realismo en el contexto y las respuestas de evitación o huida asociadas.",
+    "Diferenciar de ansiedad (AFF_007, difusa o sin objeto claro) y de miedo secundario a un delirio persecutorio o alucinación."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -84,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "9b07001b2d3d9b3e",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "8a7a76201ac4ca67",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

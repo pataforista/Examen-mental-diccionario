@@ -83,7 +83,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Preguntar por sensación de \"malestar interno intolerable\", tensión y mezcla de tristeza con irritabilidad o inquietud.",
+    "Muy orientadora de estados mixtos bipolares, abstinencia, acatisia o crisis disfóricas en TPB; no reducirla a \"ansiedad\" o \"depresión\" simples."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -99,8 +102,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "4110cc7d30e41a1d",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "8944e6ba40d733fb",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

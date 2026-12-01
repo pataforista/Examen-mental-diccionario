@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Confirmar reactividad afectiva acorde al contexto en la entrevista y estabilidad longitudinal mediante entrevista colateral si hubo episodios previos.",
+    "No confundir eutimia con ausencia de sufrimiento circunstancial: la tristeza proporcionada ante un duelo reciente sigue siendo respuesta afectiva normal."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "snomed_ct": {}
@@ -78,8 +81,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "f9d345ac311237c3",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-01",
+    "content_hash": "b243eedb3c8c43c4",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }
