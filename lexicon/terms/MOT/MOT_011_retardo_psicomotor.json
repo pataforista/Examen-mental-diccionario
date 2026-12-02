@@ -1,0 +1,100 @@
+{
+  "term_id": "MOT_011",
+  "canonical_name": "Retardo psicomotor",
+  "synonyms_and_slang": [
+    {
+      "term": "enlentecimiento psicomotor",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "inhibición psicomotora",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "psychomotor retardation",
+      "context": "clínico",
+      "locale": "en"
+    }
+  ],
+  "term_kind": "signo",
+  "granularity": "atomic",
+  "risk_weight": 1,
+  "definition_clinical": {
+    "core": "Enlentecimiento visible y generalizado de la actividad motora espontánea, la mímica, la postura y la velocidad de ejecución de los actos, habitualmente acompañado de reducción del volumen y ritmo del habla.",
+    "required_features": [
+      "reducción observable de la velocidad y amplitud motora",
+      "enlentecimiento en marcha, gestualidad o mímica facial",
+      "persistencia durante la entrevista sin bloqueo focal aislado"
+    ],
+    "subjective_marker": "El paciente describe sentir el cuerpo pesado o 'en cámara lenta'.",
+    "behavioral_marker": "Movimientos pausados, postura encorvada, hipomimia y latencia prolongada al ejecutar acciones simples."
+  },
+  "operationalization": {
+    "detectable_by": [
+      "observacion_clinica",
+      "entrevista_clinica"
+    ],
+    "time_relation": [
+      "episodica",
+      "persistente"
+    ],
+    "pharmacological_link": true
+  },
+  "domain_links": [
+    {
+      "domain_id": "DOM-04",
+      "relation": "primary_expression",
+      "context": "actividad_motora"
+    }
+  ],
+  "exclusions": [
+    {
+      "term_id": "VOL_001",
+      "canonical_name": "Abulia",
+      "reason": "La abulia es la falla específica en la iniciación o sostenimiento del acto voluntario; el retardo es enlentecimiento motor generalizado."
+    },
+    {
+      "term_id": "CNS_006",
+      "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
+      "reason": "La bradipsiquia alude al enlentecimiento del curso ideativo; el retardo psicomotor describe la expresión motora y conductual observable."
+    }
+  ],
+  "alerts": [],
+  "teaching_notes": [
+    "Observe latencia de inicio del movimiento, parpadeo, braceo al caminar, volumen vocal y tiempo de respuesta antes de atribuirlo solo a falta de cooperación.",
+    "Diferenciar de VOL_001 Abulia (déficit de iniciativa volitiva sin enlentecimiento motor generalizado), de CNS_006 Bradipsiquia (enlentecimiento cognitivo-ideativo) y de parkinsonismo farmacológico o catatonia incipiente."
+  ],
+  "version": "1.1.0",
+  "mappings": {
+    "cie11": {
+      "code": "",
+      "label": ""
+    },
+    "snomed_ct": {
+      "concept_id": "",
+      "preferred_term": ""
+    }
+  },
+  "clinical_assessment": {
+    "recommended_scales": []
+  },
+  "provenance": {
+    "phenomenology": [
+      "Kraepelin",
+      "Oyebode"
+    ],
+    "clinical_tradition": [
+      "psicopatologia_descriptiva"
+    ]
+  },
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-02",
+    "content_hash": "820cef19a79709db",
+    "notes": "Firmado en emd-nad (creacion de termino B)."
+  }
+}

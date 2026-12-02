@@ -62,8 +62,8 @@
   ],
   "exclusions": [
     {
-      "external_reference": "Negación psicológica (denial)",
-      "pending_term_creation": true,
+      "term_id": "INS_011",
+      "canonical_name": "Negación psicológica",
       "reason": "La negación psicológica protege de la angustia de estar enfermo; la anosognosia es una 'ceguera' cognitiva real al defecto, sin angustia asociada."
     },
     {
@@ -103,7 +103,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "3d55589e27299c3d",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "content_hash": "77fa0482e9791733",
+    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   }
 }

@@ -14,7 +14,7 @@
     },
     "APP": {
       "description": "Appearance and Behavior",
-      "next_seq": 5,
+      "next_seq": 6,
       "reserved": []
     },
     "ARC": {
@@ -29,7 +29,7 @@
     },
     "CNS": {
       "description": "",
-      "next_seq": 11,
+      "next_seq": 12,
       "reserved": []
     },
     "CNT": {
@@ -54,7 +54,7 @@
     },
     "INS": {
       "description": "Insight",
-      "next_seq": 11,
+      "next_seq": 12,
       "reserved": []
     },
     "JUD": {
@@ -64,12 +64,12 @@
     },
     "MEM": {
       "description": "Memory and orientation",
-      "next_seq": 29,
+      "next_seq": 31,
       "reserved": []
     },
     "MOT": {
       "description": "Motor behavior",
-      "next_seq": 11,
+      "next_seq": 13,
       "reserved": []
     },
     "NEG": {
@@ -79,7 +79,7 @@
     },
     "NEU": {
       "description": "",
-      "next_seq": 8,
+      "next_seq": 9,
       "reserved": []
     },
     "NSC": {
@@ -297,6 +297,10 @@
       "path": "lexicon/terms/APP/APP_004_facies_y_mimica.json"
     },
     {
+      "term_id": "APP_005",
+      "path": "lexicon/terms/APP/APP_005_oposicionismo.json"
+    },
+    {
       "term_id": "ARC_001",
       "path": "lexicon/terms/ARC/ARC_001_ambitendencia.json"
     },
@@ -423,6 +427,10 @@
     {
       "term_id": "CNS_010",
       "path": "lexicon/terms/CNS/CNS_010_trance.json"
+    },
+    {
+      "term_id": "CNS_011",
+      "path": "lexicon/terms/CNS/CNS_011_estupor_organico.json"
     },
     {
       "term_id": "CNT_001",
@@ -649,6 +657,10 @@
       "path": "lexicon/terms/INS/INS_010_noesis_de_recuperacion.json"
     },
     {
+      "term_id": "INS_011",
+      "path": "lexicon/terms/INS/INS_011_negacion_psicologica.json"
+    },
+    {
       "term_id": "JUD_001",
       "path": "lexicon/terms/JUD/JUD_001_juicio.json"
     },
@@ -757,6 +769,14 @@
       "path": "lexicon/terms/MEM/MEM_028_paramnesia_del_espejo.json"
     },
     {
+      "term_id": "MEM_029",
+      "path": "lexicon/terms/MEM/MEM_029_pseudologia_fantastica.json"
+    },
+    {
+      "term_id": "MEM_030",
+      "path": "lexicon/terms/MEM/MEM_030_amnesia_por_intoxicacion.json"
+    },
+    {
       "term_id": "MOT_001",
       "path": "lexicon/terms/MOT/MOT_001_apraxia_constructiva.json"
     },
@@ -791,6 +811,14 @@
     {
       "term_id": "MOT_010",
       "path": "lexicon/terms/MOT/MOT_010_tics.json"
+    },
+    {
+      "term_id": "MOT_011",
+      "path": "lexicon/terms/MOT/MOT_011_retardo_psicomotor.json"
+    },
+    {
+      "term_id": "MOT_012",
+      "path": "lexicon/terms/MOT/MOT_012_agitacion_psicomotora.json"
     },
     {
       "term_id": "NEG_001",
@@ -831,6 +859,10 @@
     {
       "term_id": "NEU_007",
       "path": "lexicon/terms/NEU/NEU_007_paratonia_gegenhalten.json"
+    },
+    {
+      "term_id": "NEU_008",
+      "path": "lexicon/terms/NEU/NEU_008_rigidez_en_rueda_dentada.json"
     },
     {
       "term_id": "NSC_001",

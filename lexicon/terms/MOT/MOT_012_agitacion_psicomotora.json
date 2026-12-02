@@ -1,0 +1,109 @@
+{
+  "term_id": "MOT_012",
+  "canonical_name": "Agitación psicomotora",
+  "synonyms_and_slang": [
+    {
+      "term": "excitación psicomotriz",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "psychomotor agitation",
+      "context": "clínico",
+      "locale": "en"
+    }
+  ],
+  "term_kind": "signo",
+  "granularity": "atomic",
+  "risk_weight": 3,
+  "definition_clinical": {
+    "core": "Estado de hiperactividad motora excesiva, desorganizada y no productiva, acompañada de tensión interna intensa, inquietud incoercible y riesgo de descontrol conductual.",
+    "required_features": [
+      "hiperactividad motora excesiva sin propósito organizado sostenido",
+      "tensión afectiva o conductual visible",
+      "dificultad o incapacidad para permanecer quieto durante la entrevista"
+    ],
+    "subjective_marker": "El paciente refiere desesperación interna, urgencia por moverse o sensación de pérdida de control.",
+    "behavioral_marker": "Deambulación incesante, gesticulación brusca, incapacidad para sentarse y posible escalada verbal o física."
+  },
+  "operationalization": {
+    "detectable_by": [
+      "observacion_aguda",
+      "entrevista_clinica"
+    ],
+    "time_relation": [
+      "aguda",
+      "episodica"
+    ],
+    "pharmacological_link": true
+  },
+  "domain_links": [
+    {
+      "domain_id": "DOM-04",
+      "relation": "primary_expression",
+      "context": "actividad_motora_aguda"
+    }
+  ],
+  "exclusions": [
+    {
+      "term_id": "VOL_005",
+      "canonical_name": "Hiperbulia",
+      "reason": "La hiperbulia implica exceso de iniciativa y acciones dirigidas a metas; la agitación psicomotora cursa con inquietud motora desorganizada sin propósito."
+    },
+    {
+      "term_id": "AKT_001",
+      "canonical_name": "Acatisia",
+      "reason": "La acatisia es una inquietud subjetiva y motora inducida por fármacos enfocada en miembros inferiores sin desorganización conductual global primaria."
+    },
+    {
+      "term_id": "VOL_007",
+      "canonical_name": "Impulsividad",
+      "reason": "La impulsividad se manifiesta en actos súbitos no reflexivos; la agitación psicomotora es un estado sostenido de hiperactividad desorganizada."
+    },
+    {
+      "term_id": "MEM_011",
+      "canonical_name": "Delirium",
+      "reason": "El delirium es un síndrome confusional agudo con fluctuación de la atención y conciencia; la agitación psicomotora es un signo que puede ocurrir con o sin delirium."
+    }
+  ],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Evaluar riesgo inmediato de auto o heteroagresión y descartar delirium, hipoxia, hipoglucemia, intoxicación, abstinencia o acatisia grave antes de sedar."
+    }
+  ],
+  "teaching_notes": [
+    "Evalúe seguridad del entorno, signos vitales, nivel de conciencia y desorganización conductual antes de cualquier contención o sedación.",
+    "No atribuir automáticamente a psicosis o manía: descartar MEM_011 Delirium, abstinencia/intoxicación, hipoxia/hipoglucemia, AKT_001 Acatisia grave (que empeora al subir antipsicóticos) y VOL_005 Hiperbulia."
+  ],
+  "version": "1.1.0",
+  "mappings": {
+    "cie11": {
+      "code": "",
+      "label": ""
+    },
+    "snomed_ct": {
+      "concept_id": "",
+      "preferred_term": ""
+    }
+  },
+  "clinical_assessment": {
+    "recommended_scales": []
+  },
+  "provenance": {
+    "phenomenology": [
+      "Oyebode"
+    ],
+    "clinical_tradition": [
+      "psiquiatria_de_urgencias"
+    ]
+  },
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-02",
+    "content_hash": "bee17833b1391ef9",
+    "notes": "Firmado en emd-nad (creacion de termino B)."
+  }
+}

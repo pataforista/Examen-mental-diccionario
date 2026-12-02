@@ -83,7 +83,13 @@
       "context": ""
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "term_id": "MOT_012",
+      "canonical_name": "Agitación psicomotora",
+      "reason": "El delirium es un síndrome confusional agudo con alteración fluctuante de atención y conciencia; la agitación psicomotora puede ser solo una manifestación conductual."
+    }
+  ],
   "alerts": [
     {
       "type": "medical_emergency",
@@ -109,8 +115,8 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "bd2745d369ae2110",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "content_hash": "8dd131baf62b4a6e",
+    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   },
   "differential_context": [
     {

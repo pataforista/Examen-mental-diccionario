@@ -182,6 +182,20 @@
 - **Excepción `taquilalia` (`emd-uff`):** `taquilalia` no enlaza a `SPE_010` (*Presión de habla*): conceptos distintos (aceleración del habla vs presión). Excepción explícita en `DOM-05.velocidad_y_ritmo.no_link` y soporte en `scripts/lexicon_checks.js`.
 - **Distribución final `risk_weight` 0..5:** **`111 / 108 / 43 / 5 / 3 / 7`** (**277 términos activos**, **277/277 vigentes**).
 
+## Creación de los 8 diferenciales B (`emd-nad`)
+
+- **8 términos creados (`pending_term_creation` → 0):**
+  - `CNS_011` (*Estupor orgánico*, `estado`, `DOM-01`, **`w=4`**, `safety_critical`; exclusión mutua con `CNS_005`, `MEM_025`, `CNS_002`, `CAT_002`).
+  - `INS_011` (*Negación psicológica*, `síntoma`, `DOM-11`, **`w=1`**; recíproca con `INS_001`).
+  - `MEM_029` (*Pseudología fantástica*, `signo`, `DOM-10`, **`w=1`**; recíproca con `MEM_008`).
+  - `MEM_030` (*Amnesia por intoxicación*, `síntoma`, `DOM-10`, **`w=1`**; recíproca con `MEM_020` y `MEM_005`).
+  - `MOT_011` (*Retardo psicomotor*, `signo`, `DOM-04`, **`w=1`**; recíproca con `VOL_001`).
+  - `NEU_008` (*Rigidez en rueda dentada*, `signo`, `DOM-04`, **`w=1`**, `iatrogenic_risk`; recíproca con `VOL_004`).
+  - `MOT_012` (*Agitación psicomotora*, `signo`, `DOM-04`, **`w=3`**, `safety_critical`; recíproca con `VOL_005`, `AKT_001`, `VOL_007`, `MEM_011`).
+  - `APP_005` (*Oposicionismo*, `signo`, `DOM-03`, **`w=1`**; recíproca con `VOL_009`, sin exclusión con `CAT_005` por ser opuestos).
+- **CIE-11:** vacíos con nota `"Sin código hoja verificado"` (pendiente de verificación contra MMS si aplica).
+- **Distribución final `risk_weight` 0..5:** **`111 / 114 / 43 / 6 / 4 / 7`** (**285 términos activos**, **285/285 vigentes**).
+
 
 
 

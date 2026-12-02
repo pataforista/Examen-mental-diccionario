@@ -1,0 +1,94 @@
+{
+  "term_id": "MEM_029",
+  "canonical_name": "Pseudología fantástica",
+  "synonyms_and_slang": [
+    {
+      "term": "mitomanía",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "mentira patológica",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "pseudologia fantastica",
+      "context": "clínico",
+      "locale": "en"
+    }
+  ],
+  "term_kind": "signo",
+  "granularity": "atomic",
+  "risk_weight": 1,
+  "definition_clinical": {
+    "core": "Elaboración reiterada de relatos fantásticos, grandiosos o inverosímiles que el paciente presenta como reales de forma desproporcionada a cualquier beneficio práctico inmediato, con conciencia parcial o fluctuante de su falsedad.",
+    "required_features": [
+      "relatos elaborados e inverosímiles con núcleo de realidad distorsionado",
+      "desproporción respecto a ganancia material externa clara",
+      "modulabilidad parcial ante preguntas neutras de verificación"
+    ],
+    "subjective_marker": "El paciente narra hazañas, vínculos o tragedias improbables con implicación dramática.",
+    "behavioral_marker": "Discurso fluido, teatral y cambiante en detalles biográficos cuando se contrasta con datos objetivos."
+  },
+  "operationalization": {
+    "detectable_by": [
+      "entrevista_clinica",
+      "historia_colateral"
+    ],
+    "time_relation": [
+      "persistente"
+    ],
+    "pharmacological_link": false
+  },
+  "domain_links": [
+    {
+      "domain_id": "DOM-10",
+      "relation": "primary_expression",
+      "context": "memoria_y_paramnesias"
+    }
+  ],
+  "exclusions": [
+    {
+      "term_id": "MEM_008",
+      "canonical_name": "Confabulación espontánea",
+      "reason": "En la confabulación espontánea no hay intención de engaño ni ganancia relacional, y existe un déficit mnésico orgánico subyacente."
+    }
+  ],
+  "alerts": [],
+  "teaching_notes": [
+    "Contraste los relatos grandiosos o inverosímiles con fuentes colaterales y observe cómo cambia la historia cuando se formulan preguntas neutras de verificación sin confrontación hostil.",
+    "Diferenciar de MEM_008 Confabulación espontánea (sin intención de engaño ni ganancia relacional, asociada a amnesia orgánica) y de un delirio estructurado (convicción fija no modulable por el interlocutor)."
+  ],
+  "version": "1.1.0",
+  "mappings": {
+    "cie11": {
+      "code": "",
+      "label": ""
+    },
+    "snomed_ct": {
+      "concept_id": "",
+      "preferred_term": ""
+    }
+  },
+  "clinical_assessment": {
+    "recommended_scales": []
+  },
+  "provenance": {
+    "phenomenology": [
+      "Delbrück",
+      "Sims"
+    ],
+    "clinical_tradition": [
+      "psicopatologia_clasica"
+    ]
+  },
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-02",
+    "content_hash": "97dc917fc458f07d",
+    "notes": "Firmado en emd-nad (creacion de termino B)."
+  }
+}

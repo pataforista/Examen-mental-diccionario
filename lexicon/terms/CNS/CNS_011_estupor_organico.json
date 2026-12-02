@@ -1,0 +1,115 @@
+{
+  "term_id": "CNS_011",
+  "canonical_name": "Estupor orgánico",
+  "synonyms_and_slang": [
+    {
+      "term": "estupor neurológico",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "estupor tóxico-metabólico",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "organic stupor",
+      "context": "clínico",
+      "locale": "en"
+    }
+  ],
+  "term_kind": "estado",
+  "granularity": "atomic",
+  "risk_weight": 4,
+  "definition_clinical": {
+    "core": "Estado de inconsciencia o disminución profunda de la vigilia con respuesta únicamente a estímulos dolorosos intensos y repetidos, de etiología neurológica, estructural o tóxico-metabólica. Diferénciese de MEM_025 Sopor (término general de nivel de conciencia) y de CNS_005 Estupor psiquiátrico (vigilia preservada con resistencia activa).",
+    "required_features": [
+      "reducción grave del nivel de alerta cortical",
+      "respuesta limitada a estímulos nociceptivos",
+      "etiología neurológica, metabólica o tóxica identificable"
+    ],
+    "subjective_marker": "No evaluable por abolición de la respuesta verbal espontánea.",
+    "behavioral_marker": "Inmovilidad, cierre ocular persistente, ausencia de respuesta verbal y retirada o quejido solo ante estímulo doloroso."
+  },
+  "operationalization": {
+    "detectable_by": [
+      "observacion_aguda",
+      "examen_neurologico"
+    ],
+    "time_relation": [
+      "aguda",
+      "transitoria"
+    ],
+    "pharmacological_link": true
+  },
+  "domain_links": [
+    {
+      "domain_id": "DOM-01",
+      "relation": "primary_expression",
+      "context": "nivel_de_conciencia"
+    }
+  ],
+  "exclusions": [
+    {
+      "term_id": "CNS_005",
+      "canonical_name": "Estupor psiquiátrico",
+      "reason": "En el estupor psiquiátrico hay vigilia preservada y apertura ocular o resistencia palpebral activa sin deterioro real del nivel de conciencia."
+    },
+    {
+      "term_id": "MEM_025",
+      "canonical_name": "Sopor",
+      "reason": "El sopor designa el nivel general de vigilancia reducida; el estupor orgánico especifica el cuadro de etiología neurológica o tóxico-metabólica."
+    },
+    {
+      "term_id": "CNS_002",
+      "canonical_name": "Coma",
+      "reason": "En el coma hay arreactividad total incluso ante estímulos nociceptivos intensos; en el estupor orgánico persiste respuesta al dolor."
+    },
+    {
+      "term_id": "CAT_002",
+      "canonical_name": "Estupor catatónico",
+      "reason": "En el estupor catatónico el paciente está despierto y vigilante, con signos motores catatónicos (flexibilidad cérea, negativismo) y sin compromiso metabólico primario."
+    }
+  ],
+  "alerts": [
+    {
+      "type": "safety_critical",
+      "message": "Urgencia médica inmediata: descartar hipoglucemia, hipoxia, intoxicación, sepsis, ACV o hipertensión intracraneal antes de atribución psiquiátrica."
+    }
+  ],
+  "teaching_notes": [
+    "Evalúe respuesta gradual a estímulo verbal, táctil y doloroso, reflejos de tronco, pupilas y signos focales o meníngeos; solicite glucemia capilar, oximetría y tóxicos de inmediato.",
+    "Diferenciar de MEM_025 Sopor (nivel general de vigilancia sin especificar causa), de CNS_005 Estupor psiquiátrico (vigilia preservada con resistencia activa a apertura ocular) y de CAT_002 Estupor catatónico."
+  ],
+  "version": "1.1.0",
+  "mappings": {
+    "cie11": {
+      "code": "",
+      "label": ""
+    },
+    "snomed_ct": {
+      "concept_id": "",
+      "preferred_term": ""
+    }
+  },
+  "clinical_assessment": {
+    "recommended_scales": []
+  },
+  "provenance": {
+    "phenomenology": [
+      "Jaspers",
+      "Plum & Posner"
+    ],
+    "clinical_tradition": [
+      "neuropsiquiatria_clinica"
+    ]
+  },
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-02",
+    "content_hash": "8109084baa9d4824",
+    "notes": "Firmado en emd-nad (creacion de termino B)."
+  }
+}

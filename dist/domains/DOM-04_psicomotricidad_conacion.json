@@ -28,6 +28,10 @@
         "enlentecimiento_psicomotor",
         "acinesia"
       ],
+      "term_links": {
+        "agitacion_psicomotora": "MOT_012",
+        "enlentecimiento_psicomotor": "MOT_011"
+      },
       "notes": "Acinesia: ausencia de movimiento voluntario (máximo grado de inhibición). Diferenciar inquietud de agitación."
     },
     {

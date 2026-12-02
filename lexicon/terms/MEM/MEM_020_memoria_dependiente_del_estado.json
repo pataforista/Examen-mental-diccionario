@@ -62,8 +62,8 @@
   ],
   "exclusions": [
     {
-      "external_reference": "Amnesia por intoxicación",
-      "pending_term_creation": true,
+      "term_id": "MEM_030",
+      "canonical_name": "Amnesia por intoxicación",
       "reason": "La amnesia por intoxicación implica fallo de codificación; la memoria dependiente del estado implica dificultad de recuperación inter-estados con codificación preservada."
     }
   ],
@@ -85,7 +85,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "36434a74eb56709a",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "content_hash": "9caeb90d44a43fe2",
+    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   }
 }

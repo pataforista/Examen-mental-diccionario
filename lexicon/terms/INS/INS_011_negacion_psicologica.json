@@ -1,0 +1,94 @@
+{
+  "term_id": "INS_011",
+  "canonical_name": "Negación psicológica",
+  "synonyms_and_slang": [
+    {
+      "term": "negación defensiva",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "denial",
+      "context": "clínico",
+      "locale": "en"
+    }
+  ],
+  "term_kind": "síntoma",
+  "granularity": "atomic",
+  "risk_weight": 1,
+  "definition_clinical": {
+    "core": "Mecanismo de defensa o rechazo afectivo mediante el cual el paciente minimiza, evita o niega una realidad clínica dolorosa o amenazante pese a conservar la capacidad cognitiva para registrarla.",
+    "required_features": [
+      "rechazo o minimización del problema clínico o sus consecuencias",
+      "preservación de la capacidad cognitiva básica de comprensión",
+      "reactividad emocional (angustia, irritabilidad o evitación) ante la confrontación"
+    ],
+    "subjective_marker": "El paciente expresa que 'no es para tanto' o cambia de tema con incomodidad cuando se mencionan datos objetivos.",
+    "behavioral_marker": "Evitación de pruebas o citas, respuestas defensivas y malestar visible al confrontar consecuencias reales."
+  },
+  "operationalization": {
+    "detectable_by": [
+      "entrevista_clinica"
+    ],
+    "time_relation": [
+      "episodica",
+      "persistente"
+    ],
+    "pharmacological_link": false
+  },
+  "domain_links": [
+    {
+      "domain_id": "DOM-11",
+      "relation": "primary_expression",
+      "context": "insight_y_conciencia_de_enfermedad"
+    }
+  ],
+  "exclusions": [
+    {
+      "term_id": "INS_001",
+      "canonical_name": "Anosognosia",
+      "reason": "La anosognosia es una incapacidad neurocognitiva genuina para registrar el déficit, sin angustia defensiva; la negación psicológica protege de la angustia."
+    },
+    {
+      "term_id": "INS_008",
+      "canonical_name": "Insight nulo",
+      "reason": "En el insight nulo psicótico falta atribución patológica por convicción delirante o déficit primario; la negación es un rechazo afectivo-defensivo."
+    }
+  ],
+  "alerts": [],
+  "teaching_notes": [
+    "Explore cómo reacciona el paciente ante pruebas objetivas o consecuencias concretas: en la negación aparece angustia, irritabilidad o evitación defensiva al confrontar el dato.",
+    "No confundir con INS_001 Anosognosia ni con INS_008 Insight nulo: el paciente en negación percibe la amenaza emocional y se defiende de ella, mientras que en la anosognosia hay una falta genuina de registro del déficit."
+  ],
+  "version": "1.1.0",
+  "mappings": {
+    "cie11": {
+      "code": "",
+      "label": ""
+    },
+    "snomed_ct": {
+      "concept_id": "",
+      "preferred_term": ""
+    }
+  },
+  "clinical_assessment": {
+    "recommended_scales": []
+  },
+  "provenance": {
+    "phenomenology": [
+      "Freud",
+      "Amador"
+    ],
+    "clinical_tradition": [
+      "psicopatologia_general"
+    ]
+  },
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-02",
+    "content_hash": "d6768d149274c18d",
+    "notes": "Firmado en emd-nad (creacion de termino B)."
+  }
+}

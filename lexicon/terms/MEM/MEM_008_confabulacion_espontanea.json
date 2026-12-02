@@ -62,8 +62,8 @@
       "reason": "La espontánea emerge sin ser elicitada; la provocada aparece en respuesta a preguntas directas."
     },
     {
-      "external_reference": "Mentira patológica (pseudología fantástica)",
-      "pending_term_creation": true,
+      "term_id": "MEM_029",
+      "canonical_name": "Pseudología fantástica",
       "reason": "En la confabulación no hay intención de engaño ni beneficio secundario."
     },
     {
@@ -90,7 +90,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "067c21ad7fadd227",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "content_hash": "1897e0b8332ac070",
+    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   }
 }

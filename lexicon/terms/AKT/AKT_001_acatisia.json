@@ -101,6 +101,11 @@
       "term_id": "RSK_001",
       "canonical_name": "Riesgo autolítico (general)",
       "reason": "La acatisia severa puede desencadenar desesperación y conductas suicidas impulsivas; diferenciar el riesgo autolítico del cuadro motor para tratar la causa farmacológica sin subir la dosis."
+    },
+    {
+      "term_id": "MOT_012",
+      "canonical_name": "Agitación psicomotora",
+      "reason": "La acatisia es una inquietud inducida por fármacos centrada en miembros inferiores; la agitación psicomotora es hiperactividad conductual global desorganizada."
     }
   ],
   "teaching_notes": [
@@ -129,8 +134,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "193a931c83c8d68d",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "86b0caa9f929419a",
+    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   }
 }

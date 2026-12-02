@@ -57,8 +57,8 @@
   ],
   "exclusions": [
     {
-      "external_reference": "Oposicionismo",
-      "pending_term_creation": true,
+      "term_id": "APP_005",
+      "canonical_name": "Oposicionismo",
       "reason": "El oposicionismo (ej. trastorno negativista desafiante) tiene intención interpersonal, rebeldía y carga afectiva irritable; el negativismo catatónico es frío, automático y psicomotor."
     }
   ],
@@ -85,7 +85,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "4e321c2108e400b1",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "content_hash": "7552eaa3c805dce4",
+    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   }
 }

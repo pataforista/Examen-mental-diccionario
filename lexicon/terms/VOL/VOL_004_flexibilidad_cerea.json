@@ -56,8 +56,8 @@
   ],
   "exclusions": [
     {
-      "external_reference": "Rigidez en rueda dentada",
-      "pending_term_creation": true,
+      "term_id": "NEU_008",
+      "canonical_name": "Rigidez en rueda dentada",
       "reason": "La patología extrapiramidal (parkinsonismo) tiene cata escalonada por temblor superpuesto, distinto de la plasticidad constante de la cera."
     },
     {
@@ -104,7 +104,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "65b2ab0d779b1268",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "content_hash": "469e9d703f784a49",
+    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   }
 }

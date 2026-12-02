@@ -1,0 +1,100 @@
+{
+  "term_id": "MEM_030",
+  "canonical_name": "Amnesia por intoxicación",
+  "synonyms_and_slang": [
+    {
+      "term": "blackout",
+      "context": "coloquial/clínico",
+      "locale": "en"
+    },
+    {
+      "term": "laguna alcohólica",
+      "context": "clínico",
+      "locale": "es"
+    },
+    {
+      "term": "amnesia anterógrada por sustancias",
+      "context": "clínico",
+      "locale": "es"
+    }
+  ],
+  "term_kind": "síntoma",
+  "granularity": "atomic",
+  "risk_weight": 1,
+  "definition_clinical": {
+    "core": "Fallo agudo en la consolidación de nuevos recuerdos durante un episodio de intoxicación por alcohol, benzodiacepinas u otras sustancias psicoactivas, pese a conservarse la capacidad de interactuar en el momento.",
+    "required_features": [
+      "laguna mnésica circunscrita a un periodo de intoxicación",
+      "fallo primario de codificación/consolidación hipocampal",
+      "conducta aparentemente preservada durante el episodio"
+    ],
+    "subjective_marker": "El paciente refiere no recordar en absoluto o solo de forma fragmentaria lo ocurrido tras beber o consumir sedantes.",
+    "behavioral_marker": "Incapacidad posterior para evocar eventos ocurridos mientras deambulaba o conversaba bajo intoxicación."
+  },
+  "operationalization": {
+    "detectable_by": [
+      "entrevista_clinica",
+      "historia_colateral"
+    ],
+    "time_relation": [
+      "episodica",
+      "aguda"
+    ],
+    "pharmacological_link": true
+  },
+  "domain_links": [
+    {
+      "domain_id": "DOM-10",
+      "relation": "primary_expression",
+      "context": "memoria_y_consolidacion"
+    }
+  ],
+  "exclusions": [
+    {
+      "term_id": "MEM_020",
+      "canonical_name": "Memoria dependiente del estado",
+      "reason": "En la memoria dependiente del estado hubo codificación preservada y la dificultad radica en recuperar el recuerdo fuera del estado farmacológico; en la amnesia por intoxicación falla la codificación."
+    },
+    {
+      "term_id": "MEM_005",
+      "canonical_name": "Amnesia global transitoria",
+      "reason": "La amnesia global transitoria cursa con perplejidad y preguntas repetitivas en ausencia de intoxicación aguda, con recuperación espontánea en menos de 24 horas."
+    }
+  ],
+  "alerts": [],
+  "teaching_notes": [
+    "Pregunte por lagunas en bloque tras consumo reciente de alcohol, benzodiacepinas o sedantes, y distinga entre fragmentación parcial (recuerdo con pistas) y blackout completo.",
+    "Diferenciar de MEM_020 Memoria dependiente del estado (recuperación bloqueada por cambio de estado con codificación conservada) y de MEM_005 Amnesia global transitoria; en intoxicación aguda el fallo es de consolidación."
+  ],
+  "version": "1.1.0",
+  "mappings": {
+    "cie11": {
+      "code": "",
+      "label": ""
+    },
+    "snomed_ct": {
+      "concept_id": "",
+      "preferred_term": ""
+    }
+  },
+  "clinical_assessment": {
+    "recommended_scales": []
+  },
+  "provenance": {
+    "phenomenology": [
+      "Goodwin",
+      "Oyebode"
+    ],
+    "clinical_tradition": [
+      "psicopatologia_descriptiva"
+    ]
+  },
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-02",
+    "content_hash": "2f89bce502045251",
+    "notes": "Firmado en emd-nad (creacion de termino B)."
+  }
+}

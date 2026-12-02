@@ -53,6 +53,11 @@
       "term_id": "AFF_032",
       "canonical_name": "Raptus",
       "reason": "La impulsividad es una predisposición sostenida a actuar sin planificación; el raptus es una descarga motora o conductual súbita, violenta y explosiva gatillada por un pico afectivo."
+    },
+    {
+      "term_id": "MOT_012",
+      "canonical_name": "Agitación psicomotora",
+      "reason": "La impulsividad se expresa como actos súbitos no reflexivos; la agitación psicomotora es un estado sostenido de hiperactividad desorganizada."
     }
   ],
   "alerts": [
@@ -95,8 +100,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "3f14a568976246e3",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "640b2d55bac2d12f",
+    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   }
 }

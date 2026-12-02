@@ -1,0 +1,99 @@
+{
+  "term_id": "NEU_008",
+  "canonical_name": "Rigidez en rueda dentada",
+  "synonyms_and_slang": [
+    {
+      "term": "signo de Negro",
+      "context": "neurológico",
+      "locale": "es"
+    },
+    {
+      "term": "cogwheel rigidity",
+      "context": "clínico",
+      "locale": "en"
+    }
+  ],
+  "term_kind": "signo",
+  "granularity": "atomic",
+  "risk_weight": 1,
+  "definition_clinical": {
+    "core": "Signo motor extrapiramidal caracterizado por una resistencia intermitente y escalonada percibida durante la movilización pasiva de una articulación, debida a la superposición de temblor sobre hipertonía rígida.",
+    "required_features": [
+      "resistencia escalonada o en saltos rítmicos a la movilización pasiva",
+      "independencia respecto a la velocidad del movimiento pasivo (diferente de espasticidad)",
+      "asociación frecuente a bloqueo dopaminérgico o parkinsonismo"
+    ],
+    "subjective_marker": "El paciente puede referir rigidez o torpeza en extremidades.",
+    "behavioral_marker": "Al flexionar y extender pasivamente muñeca o codo se palpan resaltos rítmicos regulares."
+  },
+  "operationalization": {
+    "detectable_by": [
+      "examen_fisico",
+      "observacion_clinica"
+    ],
+    "time_relation": [
+      "persistente",
+      "inicio_tras_farmaco"
+    ],
+    "pharmacological_link": true
+  },
+  "domain_links": [
+    {
+      "domain_id": "DOM-04",
+      "relation": "primary_expression",
+      "context": "signos_extrapiramidales"
+    }
+  ],
+  "exclusions": [
+    {
+      "term_id": "VOL_004",
+      "canonical_name": "Flexibilidad cérea",
+      "reason": "La flexibilidad cérea presenta resistencia plástica uniforme y mantenimiento de posturas impuestas, sin resaltos rítmicos extrapiramidales."
+    },
+    {
+      "term_id": "NEU_007",
+      "canonical_name": "Paratonía (Gegenhalten)",
+      "reason": "La paratonía aumenta de forma proporcional a la fuerza aplicada por el examinador y no presenta el patrón rítmico en saltos de la rueda dentada."
+    }
+  ],
+  "alerts": [
+    {
+      "type": "management_warning",
+      "message": "Signo extrapiramidal frecuente por antagonistas D2 (antipsicóticos, metoclopramida); revisar medicación y vigilar progresión si aparece fiebre o disautonomía."
+    }
+  ],
+  "teaching_notes": [
+    "Realice movilización pasiva lenta y continua de muñeca y codo (con maniobra de Froment en la extremidad contralateral) buscando resaltos rítmicos superpuestos a la hipertonía.",
+    "Diferenciar de VOL_004 Flexibilidad cérea (plasticidad moldeable uniforme), de NEU_007 Paratonía (resistencia proporcional al esfuerzo) y de la rigidez en 'tubo de plomo' del SNM_001 Síndrome neuroléptico maligno."
+  ],
+  "version": "1.1.0",
+  "mappings": {
+    "cie11": {
+      "code": "",
+      "label": ""
+    },
+    "snomed_ct": {
+      "concept_id": "",
+      "preferred_term": ""
+    }
+  },
+  "clinical_assessment": {
+    "recommended_scales": []
+  },
+  "provenance": {
+    "phenomenology": [
+      "Negro"
+    ],
+    "clinical_tradition": [
+      "neuropsiquiatria_clinica"
+    ]
+  },
+  "status": "active",
+  "review": {
+    "status": "revisado",
+    "reviewer": "Dr. Cesar Celada",
+    "date": "2026-12-02",
+    "content_hash": "9c92f876bb82f615",
+    "notes": "Firmado en emd-nad (creacion de termino B)."
+  }
+}

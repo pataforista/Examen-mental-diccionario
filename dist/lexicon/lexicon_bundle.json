@@ -1,7 +1,7 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-02T00:51:05.004Z",
-  "total_terms": 277,
+  "generated_at": "2026-12-02T01:05:29.710Z",
+  "total_terms": 285,
   "terms": [
     {
       "term_id": "AFF_001",
@@ -3551,6 +3551,11 @@
           "term_id": "RSK_001",
           "canonical_name": "Riesgo autolítico (general)",
           "reason": "La acatisia severa puede desencadenar desesperación y conductas suicidas impulsivas; diferenciar el riesgo autolítico del cuadro motor para tratar la causa farmacológica sin subir la dosis."
+        },
+        {
+          "term_id": "MOT_012",
+          "canonical_name": "Agitación psicomotora",
+          "reason": "La acatisia es una inquietud inducida por fármacos centrada en miembros inferiores; la agitación psicomotora es hiperactividad conductual global desorganizada."
         }
       ],
       "teaching_notes": [
@@ -3579,7 +3584,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -3905,6 +3910,99 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-11-29"
+      }
+    },
+    {
+      "term_id": "APP_005",
+      "canonical_name": "Oposicionismo",
+      "synonyms_and_slang": [
+        {
+          "term": "actitud oposicionista",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "conducta desafiante",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "oppositional behavior",
+          "context": "clínico",
+          "locale": "en"
+        }
+      ],
+      "term_kind": "signo",
+      "granularity": "atomic",
+      "risk_weight": 1,
+      "definition_clinical": {
+        "core": "Actitud interpersonal intencional de rechazo, desafío o resistencia verbal y conductual frente a normas, peticiones o límites del entrevistador, modulada por el vínculo y con carga afectiva irritable o defensiva.",
+        "required_features": [
+          "rechazo deliberado o desafiante ante peticiones o límites",
+          "intencionalidad relacional y carga afectiva observable",
+          "variabilidad según el contexto interpersonal o el interlocutor"
+        ],
+        "subjective_marker": "El paciente expresa enfado, desconfianza o rechazo explícito a colaborar con la entrevista o las indicaciones.",
+        "behavioral_marker": "Respuestas cortantes, negativa argumentativa a colaborar, desafío a reglas del encuadre."
+      },
+      "operationalization": {
+        "detectable_by": [
+          "entrevista_clinica",
+          "observacion_clinica"
+        ],
+        "time_relation": [
+          "episodica",
+          "persistente"
+        ],
+        "pharmacological_link": false
+      },
+      "domain_links": [
+        {
+          "domain_id": "DOM-03",
+          "relation": "primary_expression",
+          "context": "actitud_hacia_el_entrevistador"
+        }
+      ],
+      "exclusions": [
+        {
+          "term_id": "VOL_009",
+          "canonical_name": "Negativismo",
+          "reason": "El negativismo catatónico es una resistencia motora o conductual fría, automática y sin propósito interpersonal; el oposicionismo tiene intención relacional y carga afectiva."
+        }
+      ],
+      "alerts": [],
+      "teaching_notes": [
+        "Observe si la negativa tiene intención interpersonal, tono desafiante/irritable y varía según el vínculo o los límites de la entrevista.",
+        "Diferenciar de VOL_009 Negativismo catatónico (resistencia fría, automática y sin carga afectiva ni propósito interpersonal) y de CAT_005 Obediencia automática."
+      ],
+      "version": "1.1.0",
+      "mappings": {
+        "cie11": {
+          "code": "",
+          "label": ""
+        },
+        "snomed_ct": {
+          "concept_id": "",
+          "preferred_term": ""
+        }
+      },
+      "clinical_assessment": {
+        "recommended_scales": []
+      },
+      "provenance": {
+        "phenomenology": [
+          "Sims",
+          "Oyebode"
+        ],
+        "clinical_tradition": [
+          "psicopatologia_descriptiva"
+        ]
+      },
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-12-02"
       }
     },
     {
@@ -5561,7 +5659,13 @@
           "context": "conducta_motriz"
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "CNS_011",
+          "canonical_name": "Estupor orgánico",
+          "reason": "En el estupor catatónico hay vigilia conservada con signos catatónicos motores, sin depresión metabólica o estructural del nivel de conciencia."
+        }
+      ],
       "alerts": [
         {
           "type": "medical_emergency",
@@ -5602,7 +5706,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6066,6 +6170,11 @@
           "term_id": "MEM_025",
           "canonical_name": "Sopor",
           "reason": "En el sopor el paciente aún responde de forma transitoria a estímulos dolorosos intensos; en el coma existe arreactividad sostenida."
+        },
+        {
+          "term_id": "CNS_011",
+          "canonical_name": "Estupor orgánico",
+          "reason": "En el coma existe arreactividad total incluso ante estímulos nociceptivos intensos; en el estupor orgánico persiste respuesta al dolor."
         }
       ],
       "alerts": [
@@ -6346,8 +6455,8 @@
       ],
       "exclusions": [
         {
-          "external_reference": "Estupor Orgánico",
-          "pending_term_creation": true,
+          "term_id": "CNS_011",
+          "canonical_name": "Estupor orgánico",
           "reason": "En el semi-sopor o estupor neurológico hay alteración verdadera en la excitabilidad/nivel real fisiológico de corteza-tronco (el cerebro 'apenas' enciende) con pobre apertura ocular ante estímulos, mientras que el estupor psicógeno/psiquiátrico cursa con apertura permanente de ojos (estado subyacente de vigilia inamovible)."
         },
         {
@@ -6865,6 +6974,119 @@
           "reason": "En el diagnóstico (CIE-11 6B62 Trastorno de trance y posesión), se reemplaza la identidad usual por el 'espíritu' o convicción delirante, ocurriendo esto sin aceptación o deseo cultural prestando profundo malestar e inhabilitación y ocurriendo repetitivamente fuera de ritos."
         }
       ]
+    },
+    {
+      "term_id": "CNS_011",
+      "canonical_name": "Estupor orgánico",
+      "synonyms_and_slang": [
+        {
+          "term": "estupor neurológico",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "estupor tóxico-metabólico",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "organic stupor",
+          "context": "clínico",
+          "locale": "en"
+        }
+      ],
+      "term_kind": "estado",
+      "granularity": "atomic",
+      "risk_weight": 4,
+      "definition_clinical": {
+        "core": "Estado de inconsciencia o disminución profunda de la vigilia con respuesta únicamente a estímulos dolorosos intensos y repetidos, de etiología neurológica, estructural o tóxico-metabólica. Diferénciese de MEM_025 Sopor (término general de nivel de conciencia) y de CNS_005 Estupor psiquiátrico (vigilia preservada con resistencia activa).",
+        "required_features": [
+          "reducción grave del nivel de alerta cortical",
+          "respuesta limitada a estímulos nociceptivos",
+          "etiología neurológica, metabólica o tóxica identificable"
+        ],
+        "subjective_marker": "No evaluable por abolición de la respuesta verbal espontánea.",
+        "behavioral_marker": "Inmovilidad, cierre ocular persistente, ausencia de respuesta verbal y retirada o quejido solo ante estímulo doloroso."
+      },
+      "operationalization": {
+        "detectable_by": [
+          "observacion_aguda",
+          "examen_neurologico"
+        ],
+        "time_relation": [
+          "aguda",
+          "transitoria"
+        ],
+        "pharmacological_link": true
+      },
+      "domain_links": [
+        {
+          "domain_id": "DOM-01",
+          "relation": "primary_expression",
+          "context": "nivel_de_conciencia"
+        }
+      ],
+      "exclusions": [
+        {
+          "term_id": "CNS_005",
+          "canonical_name": "Estupor psiquiátrico",
+          "reason": "En el estupor psiquiátrico hay vigilia preservada y apertura ocular o resistencia palpebral activa sin deterioro real del nivel de conciencia."
+        },
+        {
+          "term_id": "MEM_025",
+          "canonical_name": "Sopor",
+          "reason": "El sopor designa el nivel general de vigilancia reducida; el estupor orgánico especifica el cuadro de etiología neurológica o tóxico-metabólica."
+        },
+        {
+          "term_id": "CNS_002",
+          "canonical_name": "Coma",
+          "reason": "En el coma hay arreactividad total incluso ante estímulos nociceptivos intensos; en el estupor orgánico persiste respuesta al dolor."
+        },
+        {
+          "term_id": "CAT_002",
+          "canonical_name": "Estupor catatónico",
+          "reason": "En el estupor catatónico el paciente está despierto y vigilante, con signos motores catatónicos (flexibilidad cérea, negativismo) y sin compromiso metabólico primario."
+        }
+      ],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Urgencia médica inmediata: descartar hipoglucemia, hipoxia, intoxicación, sepsis, ACV o hipertensión intracraneal antes de atribución psiquiátrica."
+        }
+      ],
+      "teaching_notes": [
+        "Evalúe respuesta gradual a estímulo verbal, táctil y doloroso, reflejos de tronco, pupilas y signos focales o meníngeos; solicite glucemia capilar, oximetría y tóxicos de inmediato.",
+        "Diferenciar de MEM_025 Sopor (nivel general de vigilancia sin especificar causa), de CNS_005 Estupor psiquiátrico (vigilia preservada con resistencia activa a apertura ocular) y de CAT_002 Estupor catatónico."
+      ],
+      "version": "1.1.0",
+      "mappings": {
+        "cie11": {
+          "code": "",
+          "label": ""
+        },
+        "snomed_ct": {
+          "concept_id": "",
+          "preferred_term": ""
+        }
+      },
+      "clinical_assessment": {
+        "recommended_scales": []
+      },
+      "provenance": {
+        "phenomenology": [
+          "Jaspers",
+          "Plum & Posner"
+        ],
+        "clinical_tradition": [
+          "neuropsiquiatria_clinica"
+        ]
+      },
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-12-02"
+      }
     },
     {
       "term_id": "CNT_001",
@@ -10684,8 +10906,8 @@
       ],
       "exclusions": [
         {
-          "external_reference": "Negación psicológica (denial)",
-          "pending_term_creation": true,
+          "term_id": "INS_011",
+          "canonical_name": "Negación psicológica",
           "reason": "La negación psicológica protege de la angustia de estar enfermo; la anosognosia es una 'ceguera' cognitiva real al defecto, sin angustia asociada."
         },
         {
@@ -11398,6 +11620,98 @@
       }
     },
     {
+      "term_id": "INS_011",
+      "canonical_name": "Negación psicológica",
+      "synonyms_and_slang": [
+        {
+          "term": "negación defensiva",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "denial",
+          "context": "clínico",
+          "locale": "en"
+        }
+      ],
+      "term_kind": "síntoma",
+      "granularity": "atomic",
+      "risk_weight": 1,
+      "definition_clinical": {
+        "core": "Mecanismo de defensa o rechazo afectivo mediante el cual el paciente minimiza, evita o niega una realidad clínica dolorosa o amenazante pese a conservar la capacidad cognitiva para registrarla.",
+        "required_features": [
+          "rechazo o minimización del problema clínico o sus consecuencias",
+          "preservación de la capacidad cognitiva básica de comprensión",
+          "reactividad emocional (angustia, irritabilidad o evitación) ante la confrontación"
+        ],
+        "subjective_marker": "El paciente expresa que 'no es para tanto' o cambia de tema con incomodidad cuando se mencionan datos objetivos.",
+        "behavioral_marker": "Evitación de pruebas o citas, respuestas defensivas y malestar visible al confrontar consecuencias reales."
+      },
+      "operationalization": {
+        "detectable_by": [
+          "entrevista_clinica"
+        ],
+        "time_relation": [
+          "episodica",
+          "persistente"
+        ],
+        "pharmacological_link": false
+      },
+      "domain_links": [
+        {
+          "domain_id": "DOM-11",
+          "relation": "primary_expression",
+          "context": "insight_y_conciencia_de_enfermedad"
+        }
+      ],
+      "exclusions": [
+        {
+          "term_id": "INS_001",
+          "canonical_name": "Anosognosia",
+          "reason": "La anosognosia es una incapacidad neurocognitiva genuina para registrar el déficit, sin angustia defensiva; la negación psicológica protege de la angustia."
+        },
+        {
+          "term_id": "INS_008",
+          "canonical_name": "Insight nulo",
+          "reason": "En el insight nulo psicótico falta atribución patológica por convicción delirante o déficit primario; la negación es un rechazo afectivo-defensivo."
+        }
+      ],
+      "alerts": [],
+      "teaching_notes": [
+        "Explore cómo reacciona el paciente ante pruebas objetivas o consecuencias concretas: en la negación aparece angustia, irritabilidad o evitación defensiva al confrontar el dato.",
+        "No confundir con INS_001 Anosognosia ni con INS_008 Insight nulo: el paciente en negación percibe la amenaza emocional y se defiende de ella, mientras que en la anosognosia hay una falta genuina de registro del déficit."
+      ],
+      "version": "1.1.0",
+      "mappings": {
+        "cie11": {
+          "code": "",
+          "label": ""
+        },
+        "snomed_ct": {
+          "concept_id": "",
+          "preferred_term": ""
+        }
+      },
+      "clinical_assessment": {
+        "recommended_scales": []
+      },
+      "provenance": {
+        "phenomenology": [
+          "Freud",
+          "Amador"
+        ],
+        "clinical_tradition": [
+          "psicopatologia_general"
+        ]
+      },
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-12-02"
+      }
+    },
+    {
       "term_id": "JUD_001",
       "canonical_name": "Juicio",
       "synonyms_and_slang": [
@@ -12031,6 +12345,11 @@
           "term_id": "MEM_011",
           "canonical_name": "Delirium",
           "reason": "En AGT no hay fluctuación de conciencia ni inatención global."
+        },
+        {
+          "term_id": "MEM_030",
+          "canonical_name": "Amnesia por intoxicación",
+          "reason": "La amnesia global transitoria ocurre sin intoxicación aguda y cursa con perplejidad y preguntas repetitivas; la amnesia por intoxicación es secundaria a consumo reciente."
         }
       ],
       "alerts": [],
@@ -12212,8 +12531,8 @@
           "reason": "La espontánea emerge sin ser elicitada; la provocada aparece en respuesta a preguntas directas."
         },
         {
-          "external_reference": "Mentira patológica (pseudología fantástica)",
-          "pending_term_creation": true,
+          "term_id": "MEM_029",
+          "canonical_name": "Pseudología fantástica",
           "reason": "En la confabulación no hay intención de engaño ni beneficio secundario."
         },
         {
@@ -12505,7 +12824,13 @@
           "context": ""
         }
       ],
-      "exclusions": [],
+      "exclusions": [
+        {
+          "term_id": "MOT_012",
+          "canonical_name": "Agitación psicomotora",
+          "reason": "El delirium es un síndrome confusional agudo con alteración fluctuante de atención y conciencia; la agitación psicomotora puede ser solo una manifestación conductual."
+        }
+      ],
       "alerts": [
         {
           "type": "medical_emergency",
@@ -13201,8 +13526,8 @@
       ],
       "exclusions": [
         {
-          "external_reference": "Amnesia por intoxicación",
-          "pending_term_creation": true,
+          "term_id": "MEM_030",
+          "canonical_name": "Amnesia por intoxicación",
           "reason": "La amnesia por intoxicación implica fallo de codificación; la memoria dependiente del estado implica dificultad de recuperación inter-estados con codificación preservada."
         }
       ],
@@ -13668,6 +13993,11 @@
           "term_id": "MEM_011",
           "canonical_name": "Delirium",
           "reason": "El delirium cursa con inatención y nivel de conciencia fluctuante, no únicamente depresión profunda sostenida del despertar."
+        },
+        {
+          "term_id": "CNS_011",
+          "canonical_name": "Estupor orgánico",
+          "reason": "El sopor describe el nivel general de vigilancia reducida; el estupor orgánico especifica el cuadro de etiología neurológica o tóxico-metabólica."
         }
       ],
       "alerts": [
@@ -13712,7 +14042,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-02"
       }
     },
     {
@@ -14015,6 +14345,196 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-11-29"
+      }
+    },
+    {
+      "term_id": "MEM_029",
+      "canonical_name": "Pseudología fantástica",
+      "synonyms_and_slang": [
+        {
+          "term": "mitomanía",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "mentira patológica",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "pseudologia fantastica",
+          "context": "clínico",
+          "locale": "en"
+        }
+      ],
+      "term_kind": "signo",
+      "granularity": "atomic",
+      "risk_weight": 1,
+      "definition_clinical": {
+        "core": "Elaboración reiterada de relatos fantásticos, grandiosos o inverosímiles que el paciente presenta como reales de forma desproporcionada a cualquier beneficio práctico inmediato, con conciencia parcial o fluctuante de su falsedad.",
+        "required_features": [
+          "relatos elaborados e inverosímiles con núcleo de realidad distorsionado",
+          "desproporción respecto a ganancia material externa clara",
+          "modulabilidad parcial ante preguntas neutras de verificación"
+        ],
+        "subjective_marker": "El paciente narra hazañas, vínculos o tragedias improbables con implicación dramática.",
+        "behavioral_marker": "Discurso fluido, teatral y cambiante en detalles biográficos cuando se contrasta con datos objetivos."
+      },
+      "operationalization": {
+        "detectable_by": [
+          "entrevista_clinica",
+          "historia_colateral"
+        ],
+        "time_relation": [
+          "persistente"
+        ],
+        "pharmacological_link": false
+      },
+      "domain_links": [
+        {
+          "domain_id": "DOM-10",
+          "relation": "primary_expression",
+          "context": "memoria_y_paramnesias"
+        }
+      ],
+      "exclusions": [
+        {
+          "term_id": "MEM_008",
+          "canonical_name": "Confabulación espontánea",
+          "reason": "En la confabulación espontánea no hay intención de engaño ni ganancia relacional, y existe un déficit mnésico orgánico subyacente."
+        }
+      ],
+      "alerts": [],
+      "teaching_notes": [
+        "Contraste los relatos grandiosos o inverosímiles con fuentes colaterales y observe cómo cambia la historia cuando se formulan preguntas neutras de verificación sin confrontación hostil.",
+        "Diferenciar de MEM_008 Confabulación espontánea (sin intención de engaño ni ganancia relacional, asociada a amnesia orgánica) y de un delirio estructurado (convicción fija no modulable por el interlocutor)."
+      ],
+      "version": "1.1.0",
+      "mappings": {
+        "cie11": {
+          "code": "",
+          "label": ""
+        },
+        "snomed_ct": {
+          "concept_id": "",
+          "preferred_term": ""
+        }
+      },
+      "clinical_assessment": {
+        "recommended_scales": []
+      },
+      "provenance": {
+        "phenomenology": [
+          "Delbrück",
+          "Sims"
+        ],
+        "clinical_tradition": [
+          "psicopatologia_clasica"
+        ]
+      },
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "term_id": "MEM_030",
+      "canonical_name": "Amnesia por intoxicación",
+      "synonyms_and_slang": [
+        {
+          "term": "blackout",
+          "context": "coloquial/clínico",
+          "locale": "en"
+        },
+        {
+          "term": "laguna alcohólica",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "amnesia anterógrada por sustancias",
+          "context": "clínico",
+          "locale": "es"
+        }
+      ],
+      "term_kind": "síntoma",
+      "granularity": "atomic",
+      "risk_weight": 1,
+      "definition_clinical": {
+        "core": "Fallo agudo en la consolidación de nuevos recuerdos durante un episodio de intoxicación por alcohol, benzodiacepinas u otras sustancias psicoactivas, pese a conservarse la capacidad de interactuar en el momento.",
+        "required_features": [
+          "laguna mnésica circunscrita a un periodo de intoxicación",
+          "fallo primario de codificación/consolidación hipocampal",
+          "conducta aparentemente preservada durante el episodio"
+        ],
+        "subjective_marker": "El paciente refiere no recordar en absoluto o solo de forma fragmentaria lo ocurrido tras beber o consumir sedantes.",
+        "behavioral_marker": "Incapacidad posterior para evocar eventos ocurridos mientras deambulaba o conversaba bajo intoxicación."
+      },
+      "operationalization": {
+        "detectable_by": [
+          "entrevista_clinica",
+          "historia_colateral"
+        ],
+        "time_relation": [
+          "episodica",
+          "aguda"
+        ],
+        "pharmacological_link": true
+      },
+      "domain_links": [
+        {
+          "domain_id": "DOM-10",
+          "relation": "primary_expression",
+          "context": "memoria_y_consolidacion"
+        }
+      ],
+      "exclusions": [
+        {
+          "term_id": "MEM_020",
+          "canonical_name": "Memoria dependiente del estado",
+          "reason": "En la memoria dependiente del estado hubo codificación preservada y la dificultad radica en recuperar el recuerdo fuera del estado farmacológico; en la amnesia por intoxicación falla la codificación."
+        },
+        {
+          "term_id": "MEM_005",
+          "canonical_name": "Amnesia global transitoria",
+          "reason": "La amnesia global transitoria cursa con perplejidad y preguntas repetitivas en ausencia de intoxicación aguda, con recuperación espontánea en menos de 24 horas."
+        }
+      ],
+      "alerts": [],
+      "teaching_notes": [
+        "Pregunte por lagunas en bloque tras consumo reciente de alcohol, benzodiacepinas o sedantes, y distinga entre fragmentación parcial (recuerdo con pistas) y blackout completo.",
+        "Diferenciar de MEM_020 Memoria dependiente del estado (recuperación bloqueada por cambio de estado con codificación conservada) y de MEM_005 Amnesia global transitoria; en intoxicación aguda el fallo es de consolidación."
+      ],
+      "version": "1.1.0",
+      "mappings": {
+        "cie11": {
+          "code": "",
+          "label": ""
+        },
+        "snomed_ct": {
+          "concept_id": "",
+          "preferred_term": ""
+        }
+      },
+      "clinical_assessment": {
+        "recommended_scales": []
+      },
+      "provenance": {
+        "phenomenology": [
+          "Goodwin",
+          "Oyebode"
+        ],
+        "clinical_tradition": [
+          "psicopatologia_descriptiva"
+        ]
+      },
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-12-02"
       }
     },
     {
@@ -14795,6 +15315,211 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-11-29"
+      }
+    },
+    {
+      "term_id": "MOT_011",
+      "canonical_name": "Retardo psicomotor",
+      "synonyms_and_slang": [
+        {
+          "term": "enlentecimiento psicomotor",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "inhibición psicomotora",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "psychomotor retardation",
+          "context": "clínico",
+          "locale": "en"
+        }
+      ],
+      "term_kind": "signo",
+      "granularity": "atomic",
+      "risk_weight": 1,
+      "definition_clinical": {
+        "core": "Enlentecimiento visible y generalizado de la actividad motora espontánea, la mímica, la postura y la velocidad de ejecución de los actos, habitualmente acompañado de reducción del volumen y ritmo del habla.",
+        "required_features": [
+          "reducción observable de la velocidad y amplitud motora",
+          "enlentecimiento en marcha, gestualidad o mímica facial",
+          "persistencia durante la entrevista sin bloqueo focal aislado"
+        ],
+        "subjective_marker": "El paciente describe sentir el cuerpo pesado o 'en cámara lenta'.",
+        "behavioral_marker": "Movimientos pausados, postura encorvada, hipomimia y latencia prolongada al ejecutar acciones simples."
+      },
+      "operationalization": {
+        "detectable_by": [
+          "observacion_clinica",
+          "entrevista_clinica"
+        ],
+        "time_relation": [
+          "episodica",
+          "persistente"
+        ],
+        "pharmacological_link": true
+      },
+      "domain_links": [
+        {
+          "domain_id": "DOM-04",
+          "relation": "primary_expression",
+          "context": "actividad_motora"
+        }
+      ],
+      "exclusions": [
+        {
+          "term_id": "VOL_001",
+          "canonical_name": "Abulia",
+          "reason": "La abulia es la falla específica en la iniciación o sostenimiento del acto voluntario; el retardo es enlentecimiento motor generalizado."
+        },
+        {
+          "term_id": "CNS_006",
+          "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
+          "reason": "La bradipsiquia alude al enlentecimiento del curso ideativo; el retardo psicomotor describe la expresión motora y conductual observable."
+        }
+      ],
+      "alerts": [],
+      "teaching_notes": [
+        "Observe latencia de inicio del movimiento, parpadeo, braceo al caminar, volumen vocal y tiempo de respuesta antes de atribuirlo solo a falta de cooperación.",
+        "Diferenciar de VOL_001 Abulia (déficit de iniciativa volitiva sin enlentecimiento motor generalizado), de CNS_006 Bradipsiquia (enlentecimiento cognitivo-ideativo) y de parkinsonismo farmacológico o catatonia incipiente."
+      ],
+      "version": "1.1.0",
+      "mappings": {
+        "cie11": {
+          "code": "",
+          "label": ""
+        },
+        "snomed_ct": {
+          "concept_id": "",
+          "preferred_term": ""
+        }
+      },
+      "clinical_assessment": {
+        "recommended_scales": []
+      },
+      "provenance": {
+        "phenomenology": [
+          "Kraepelin",
+          "Oyebode"
+        ],
+        "clinical_tradition": [
+          "psicopatologia_descriptiva"
+        ]
+      },
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "term_id": "MOT_012",
+      "canonical_name": "Agitación psicomotora",
+      "synonyms_and_slang": [
+        {
+          "term": "excitación psicomotriz",
+          "context": "clínico",
+          "locale": "es"
+        },
+        {
+          "term": "psychomotor agitation",
+          "context": "clínico",
+          "locale": "en"
+        }
+      ],
+      "term_kind": "signo",
+      "granularity": "atomic",
+      "risk_weight": 3,
+      "definition_clinical": {
+        "core": "Estado de hiperactividad motora excesiva, desorganizada y no productiva, acompañada de tensión interna intensa, inquietud incoercible y riesgo de descontrol conductual.",
+        "required_features": [
+          "hiperactividad motora excesiva sin propósito organizado sostenido",
+          "tensión afectiva o conductual visible",
+          "dificultad o incapacidad para permanecer quieto durante la entrevista"
+        ],
+        "subjective_marker": "El paciente refiere desesperación interna, urgencia por moverse o sensación de pérdida de control.",
+        "behavioral_marker": "Deambulación incesante, gesticulación brusca, incapacidad para sentarse y posible escalada verbal o física."
+      },
+      "operationalization": {
+        "detectable_by": [
+          "observacion_aguda",
+          "entrevista_clinica"
+        ],
+        "time_relation": [
+          "aguda",
+          "episodica"
+        ],
+        "pharmacological_link": true
+      },
+      "domain_links": [
+        {
+          "domain_id": "DOM-04",
+          "relation": "primary_expression",
+          "context": "actividad_motora_aguda"
+        }
+      ],
+      "exclusions": [
+        {
+          "term_id": "VOL_005",
+          "canonical_name": "Hiperbulia",
+          "reason": "La hiperbulia implica exceso de iniciativa y acciones dirigidas a metas; la agitación psicomotora cursa con inquietud motora desorganizada sin propósito."
+        },
+        {
+          "term_id": "AKT_001",
+          "canonical_name": "Acatisia",
+          "reason": "La acatisia es una inquietud subjetiva y motora inducida por fármacos enfocada en miembros inferiores sin desorganización conductual global primaria."
+        },
+        {
+          "term_id": "VOL_007",
+          "canonical_name": "Impulsividad",
+          "reason": "La impulsividad se manifiesta en actos súbitos no reflexivos; la agitación psicomotora es un estado sostenido de hiperactividad desorganizada."
+        },
+        {
+          "term_id": "MEM_011",
+          "canonical_name": "Delirium",
+          "reason": "El delirium es un síndrome confusional agudo con fluctuación de la atención y conciencia; la agitación psicomotora es un signo que puede ocurrir con o sin delirium."
+        }
+      ],
+      "alerts": [
+        {
+          "type": "safety_critical",
+          "message": "Evaluar riesgo inmediato de auto o heteroagresión y descartar delirium, hipoxia, hipoglucemia, intoxicación, abstinencia o acatisia grave antes de sedar."
+        }
+      ],
+      "teaching_notes": [
+        "Evalúe seguridad del entorno, signos vitales, nivel de conciencia y desorganización conductual antes de cualquier contención o sedación.",
+        "No atribuir automáticamente a psicosis o manía: descartar MEM_011 Delirium, abstinencia/intoxicación, hipoxia/hipoglucemia, AKT_001 Acatisia grave (que empeora al subir antipsicóticos) y VOL_005 Hiperbulia."
+      ],
+      "version": "1.1.0",
+      "mappings": {
+        "cie11": {
+          "code": "",
+          "label": ""
+        },
+        "snomed_ct": {
+          "concept_id": "",
+          "preferred_term": ""
+        }
+      },
+      "clinical_assessment": {
+        "recommended_scales": []
+      },
+      "provenance": {
+        "phenomenology": [
+          "Oyebode"
+        ],
+        "clinical_tradition": [
+          "psiquiatria_de_urgencias"
+        ]
+      },
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-12-02"
       }
     },
     {
@@ -15762,6 +16487,103 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-11-29"
+      }
+    },
+    {
+      "term_id": "NEU_008",
+      "canonical_name": "Rigidez en rueda dentada",
+      "synonyms_and_slang": [
+        {
+          "term": "signo de Negro",
+          "context": "neurológico",
+          "locale": "es"
+        },
+        {
+          "term": "cogwheel rigidity",
+          "context": "clínico",
+          "locale": "en"
+        }
+      ],
+      "term_kind": "signo",
+      "granularity": "atomic",
+      "risk_weight": 1,
+      "definition_clinical": {
+        "core": "Signo motor extrapiramidal caracterizado por una resistencia intermitente y escalonada percibida durante la movilización pasiva de una articulación, debida a la superposición de temblor sobre hipertonía rígida.",
+        "required_features": [
+          "resistencia escalonada o en saltos rítmicos a la movilización pasiva",
+          "independencia respecto a la velocidad del movimiento pasivo (diferente de espasticidad)",
+          "asociación frecuente a bloqueo dopaminérgico o parkinsonismo"
+        ],
+        "subjective_marker": "El paciente puede referir rigidez o torpeza en extremidades.",
+        "behavioral_marker": "Al flexionar y extender pasivamente muñeca o codo se palpan resaltos rítmicos regulares."
+      },
+      "operationalization": {
+        "detectable_by": [
+          "examen_fisico",
+          "observacion_clinica"
+        ],
+        "time_relation": [
+          "persistente",
+          "inicio_tras_farmaco"
+        ],
+        "pharmacological_link": true
+      },
+      "domain_links": [
+        {
+          "domain_id": "DOM-04",
+          "relation": "primary_expression",
+          "context": "signos_extrapiramidales"
+        }
+      ],
+      "exclusions": [
+        {
+          "term_id": "VOL_004",
+          "canonical_name": "Flexibilidad cérea",
+          "reason": "La flexibilidad cérea presenta resistencia plástica uniforme y mantenimiento de posturas impuestas, sin resaltos rítmicos extrapiramidales."
+        },
+        {
+          "term_id": "NEU_007",
+          "canonical_name": "Paratonía (Gegenhalten)",
+          "reason": "La paratonía aumenta de forma proporcional a la fuerza aplicada por el examinador y no presenta el patrón rítmico en saltos de la rueda dentada."
+        }
+      ],
+      "alerts": [
+        {
+          "type": "management_warning",
+          "message": "Signo extrapiramidal frecuente por antagonistas D2 (antipsicóticos, metoclopramida); revisar medicación y vigilar progresión si aparece fiebre o disautonomía."
+        }
+      ],
+      "teaching_notes": [
+        "Realice movilización pasiva lenta y continua de muñeca y codo (con maniobra de Froment en la extremidad contralateral) buscando resaltos rítmicos superpuestos a la hipertonía.",
+        "Diferenciar de VOL_004 Flexibilidad cérea (plasticidad moldeable uniforme), de NEU_007 Paratonía (resistencia proporcional al esfuerzo) y de la rigidez en 'tubo de plomo' del SNM_001 Síndrome neuroléptico maligno."
+      ],
+      "version": "1.1.0",
+      "mappings": {
+        "cie11": {
+          "code": "",
+          "label": ""
+        },
+        "snomed_ct": {
+          "concept_id": "",
+          "preferred_term": ""
+        }
+      },
+      "clinical_assessment": {
+        "recommended_scales": []
+      },
+      "provenance": {
+        "phenomenology": [
+          "Negro"
+        ],
+        "clinical_tradition": [
+          "neuropsiquiatria_clinica"
+        ]
+      },
+      "status": "active",
+      "review": {
+        "status": "revisado",
+        "reviewer": "Dr. Cesar Celada",
+        "date": "2026-12-02"
       }
     },
     {
@@ -25865,8 +26687,8 @@
           "reason": "La apatía es falta de motivación/interés; la abulia es la incapacidad ejecutiva de la acción voluntaria (pueden coexistir)."
         },
         {
-          "external_reference": "Retardo psicomotor",
-          "pending_term_creation": true,
+          "term_id": "MOT_011",
+          "canonical_name": "Retardo psicomotor",
           "reason": "El retardo es lentitud generalizada; la abulia es la falla específica en la iniciación/sostenimiento del acto voluntario."
         },
         {
@@ -26124,8 +26946,8 @@
       ],
       "exclusions": [
         {
-          "external_reference": "Rigidez en rueda dentada",
-          "pending_term_creation": true,
+          "term_id": "NEU_008",
+          "canonical_name": "Rigidez en rueda dentada",
           "reason": "La patología extrapiramidal (parkinsonismo) tiene cata escalonada por temblor superpuesto, distinto de la plasticidad constante de la cera."
         },
         {
@@ -26233,8 +27055,8 @@
       ],
       "exclusions": [
         {
-          "external_reference": "Agitación psicomotora",
-          "pending_term_creation": true,
+          "term_id": "MOT_012",
+          "canonical_name": "Agitación psicomotora",
           "reason": "La hiperbulia implica acciones dirigidas a metas (aunque desorganizadas); la agitación son movimientos sin propósito."
         }
       ],
@@ -26393,6 +27215,11 @@
           "term_id": "AFF_032",
           "canonical_name": "Raptus",
           "reason": "La impulsividad es una predisposición sostenida a actuar sin planificación; el raptus es una descarga motora o conductual súbita, violenta y explosiva gatillada por un pico afectivo."
+        },
+        {
+          "term_id": "MOT_012",
+          "canonical_name": "Agitación psicomotora",
+          "reason": "La impulsividad se expresa como actos súbitos no reflexivos; la agitación psicomotora es un estado sostenido de hiperactividad desorganizada."
         }
       ],
       "alerts": [
@@ -26435,7 +27262,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -26497,8 +27324,8 @@
       ],
       "exclusions": [
         {
-          "external_reference": "Oposicionismo",
-          "pending_term_creation": true,
+          "term_id": "APP_005",
+          "canonical_name": "Oposicionismo",
           "reason": "El oposicionismo (ej. trastorno negativista desafiante) tiene intención interpersonal, rebeldía y carga afectiva irritable; el negativismo catatónico es frío, automático y psicomotor."
         }
       ],
