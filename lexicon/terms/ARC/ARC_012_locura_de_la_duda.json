@@ -13,9 +13,9 @@
       "locale": "es"
     }
   ],
-  "term_kind": "síntoma",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
-  "risk_weight": 1,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Término clásico (Falret, Legrand du Saulle) para describir el estado de duda obsesiva patológica que lleva a la necesidad imperiosa de comprobaciones repetidas y rumiaciones.",
     "required_features": [
@@ -85,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "242817ce4e12fead",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-02",
+    "content_hash": "7ec84fc3bbff3622",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

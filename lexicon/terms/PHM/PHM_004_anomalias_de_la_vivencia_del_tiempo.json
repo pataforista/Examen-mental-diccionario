@@ -56,7 +56,7 @@
   "exclusions": [
     {
       "term_id": "CNS_006",
-      "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+      "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
       "reason": "La bradipsiquia es lentitud objetiva del pensamiento; aquí es alteración cualitativa del tiempo."
     }
   ],
@@ -93,8 +93,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "d65cc59709c3b76e",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "51c0d6c643066f48",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

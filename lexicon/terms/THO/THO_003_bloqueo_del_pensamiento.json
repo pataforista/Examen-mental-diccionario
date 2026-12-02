@@ -1,7 +1,7 @@
 {
   "term_id": "THO_003",
   "canonical_name": "Bloqueo del pensamiento",
-  "term_kind": "síntoma",
+  "term_kind": "signo",
   "definition_clinical": {
     "core": "Interrupción súbita e involuntaria del hilo del pensamiento.",
     "required_features": [
@@ -78,8 +78,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "411dacfdaeded5ce",
-    "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "f894549e716eccd1",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

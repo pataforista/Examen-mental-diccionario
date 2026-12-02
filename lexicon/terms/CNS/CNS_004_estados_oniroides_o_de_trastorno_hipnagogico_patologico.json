@@ -1,6 +1,6 @@
 {
   "term_id": "CNS_004",
-  "canonical_name": "Estados oniroides o de trastorno hipnagógico patológico",
+  "canonical_name": "Estados oniroides / hipnagógicos patológicos",
   "synonyms_and_slang": [
     {
       "term": "trastorno límite sueño-vigilia patológico",
@@ -76,7 +76,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "7f280cf6a68f342e",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "content_hash": "f47d291db9c961b1",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

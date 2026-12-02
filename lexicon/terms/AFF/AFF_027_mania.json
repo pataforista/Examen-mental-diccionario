@@ -18,7 +18,7 @@
       "locale": "es"
     }
   ],
-  "term_kind": "síntoma",
+  "term_kind": "síndrome",
   "granularity": "atomic",
   "risk_weight": 2,
   "definition_clinical": {
@@ -100,8 +100,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "9623f45ad036a9e1",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "date": "2026-12-02",
+    "content_hash": "8dc7b966d835d28b",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

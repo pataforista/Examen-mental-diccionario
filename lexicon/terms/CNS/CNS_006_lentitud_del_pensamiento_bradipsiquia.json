@@ -1,6 +1,6 @@
 {
   "term_id": "CNS_006",
-  "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+  "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
   "synonyms_and_slang": [
     {
       "term": "retraso ideativo marcado",
@@ -98,7 +98,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "90b0eb14abdb542d",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "content_hash": "bc151496c69f9afe",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

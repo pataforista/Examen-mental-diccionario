@@ -1,7 +1,7 @@
 {
   "term_id": "THO_006",
   "canonical_name": "Fuga de ideas",
-  "term_kind": "síntoma",
+  "term_kind": "signo",
   "definition_clinical": {
     "core": "Aceleración extrema del pensamiento con salto rápido entre temas, a menudo por asociaciones por asonancia o juegos de palabras.",
     "required_features": [
@@ -93,8 +93,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "92f5bf1ed8f90a64",
-    "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "0d6ed32ba5898951",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

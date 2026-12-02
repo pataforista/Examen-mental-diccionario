@@ -8,7 +8,7 @@
       "locale": "es"
     }
   ],
-  "term_kind": "síntoma",
+  "term_kind": "signo",
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
@@ -43,7 +43,7 @@
     },
     {
       "term_id": "CNS_006",
-      "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+      "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
       "reason": "La latencia aumentada mide el intervalo antes de hablar; la bradipsiquia designa el enlentecimiento global del curso del pensamiento."
     }
   ],
@@ -82,8 +82,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "3e909df4cf636d47",
-    "notes": "Lote 6 emd-y9e (SPE_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "bdda400720b5f34e",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

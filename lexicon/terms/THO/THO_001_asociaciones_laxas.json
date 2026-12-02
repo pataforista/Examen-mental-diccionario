@@ -1,7 +1,7 @@
 {
   "term_id": "THO_001",
   "canonical_name": "Asociaciones laxas",
-  "term_kind": "síntoma",
+  "term_kind": "signo",
   "definition_clinical": {
     "core": "Pérdida de la conexión lógica normal entre ideas, con vínculos remotos o idiosincrásicos.",
     "required_features": [
@@ -84,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "7e3732eb52566621",
-    "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "5c0ca503505626ed",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

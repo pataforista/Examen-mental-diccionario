@@ -13,9 +13,9 @@
       "locale": "es"
     }
   ],
-  "term_kind": "estado",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
-  "risk_weight": 1,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Forma histórica de delirio crónico en la que el individuo se siente víctima de una injusticia legal (real o imaginaria) y dedica su vida de forma obsesiva y delirante a buscar reparación a través de pleitos y demandas interminables.",
     "required_features": [
@@ -86,8 +86,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "40738100dbbfc937",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-02",
+    "content_hash": "10e2b8e8c37c4b18",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

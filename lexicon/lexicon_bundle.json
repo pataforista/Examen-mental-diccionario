@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-02T00:15:52.640Z",
+  "generated_at": "2026-12-02T00:33:21.953Z",
   "total_terms": 277,
   "terms": [
     {
@@ -1163,7 +1163,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "síndrome",
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
@@ -1241,7 +1241,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       }
     },
     {
@@ -1738,7 +1738,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "síndrome",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -1815,7 +1815,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       }
     },
     {
@@ -2558,7 +2558,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "síndrome",
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
@@ -2640,7 +2640,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       }
     },
     {
@@ -4109,7 +4109,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "síndrome",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -4185,7 +4185,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       }
     },
     {
@@ -4743,9 +4743,9 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
-      "risk_weight": 1,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Término clásico (Falret, Legrand du Saulle) para describir el estado de duda obsesiva patológica que lleva a la necesidad imperiosa de comprobaciones repetidas y rumiaciones.",
         "required_features": [
@@ -4815,7 +4815,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       }
     },
     {
@@ -5181,9 +5181,9 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
-      "risk_weight": 1,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Forma histórica de delirio crónico en la que el individuo se siente víctima de una injusticia legal (real o imaginaria) y dedica su vida de forma obsesiva y delirante a buscar reparación a través de pleitos y demandas interminables.",
         "required_features": [
@@ -5254,7 +5254,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6198,7 +6198,7 @@
     },
     {
       "term_id": "CNS_004",
-      "canonical_name": "Estados oniroides o de trastorno hipnagógico patológico",
+      "canonical_name": "Estados oniroides / hipnagógicos patológicos",
       "synonyms_and_slang": [
         {
           "term": "trastorno límite sueño-vigilia patológico",
@@ -6391,7 +6391,7 @@
     },
     {
       "term_id": "CNS_006",
-      "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+      "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
       "synonyms_and_slang": [
         {
           "term": "retraso ideativo marcado",
@@ -13375,7 +13375,7 @@
         },
         {
           "term_id": "CNS_004",
-          "canonical_name": "Estados oniroides o de trastorno hipnagógico patológico",
+          "canonical_name": "Estados oniroides / hipnagógicos patológicos",
           "reason": "El onirismo ocurre en vigilia (frecuente en cuadros tóxicos/febriles como delirium tremens); CNS_004 refiere fenómenos en la transición sueño-vigilia."
         }
       ],
@@ -13413,7 +13413,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -14934,7 +14934,7 @@
         },
         {
           "term_id": "CNS_006",
-          "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+          "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
           "reason": "En la bradipsiquia el pensamiento fluye lento pero puede ser rico en contenido; en la alogia hay reducción masiva de la producción o del contenido ideativo."
         },
         {
@@ -18783,7 +18783,7 @@
       "exclusions": [
         {
           "term_id": "CNS_006",
-          "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+          "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
           "reason": "La bradipsiquia es lentitud objetiva del pensamiento; aquí es alteración cualitativa del tiempo."
         }
       ],
@@ -18820,7 +18820,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -21835,7 +21835,7 @@
           "locale": "en"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -21920,7 +21920,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -21948,7 +21948,7 @@
           "locale": "en"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -22050,7 +22050,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -22073,7 +22073,7 @@
           "locale": "en"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -22171,7 +22171,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -22184,7 +22184,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -22219,7 +22219,7 @@
         },
         {
           "term_id": "CNS_006",
-          "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+          "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
           "reason": "La latencia aumentada mide el intervalo antes de hablar; la bradipsiquia designa el enlentecimiento global del curso del pensamiento."
         }
       ],
@@ -22258,7 +22258,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -22271,7 +22271,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -22349,7 +22349,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -22367,7 +22367,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -22444,7 +22444,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -22467,7 +22467,7 @@
           "locale": "en"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
@@ -22579,7 +22579,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -22602,7 +22602,7 @@
           "locale": "en"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -22700,7 +22700,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -22850,7 +22850,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -22933,7 +22933,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -23253,7 +23253,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -23334,7 +23334,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -23347,7 +23347,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -23427,7 +23427,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -23686,7 +23686,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -23767,7 +23767,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -23780,7 +23780,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -23845,7 +23845,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -23942,7 +23942,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -24011,7 +24011,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -24024,7 +24024,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -24100,7 +24100,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -24113,7 +24113,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -24184,7 +24184,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -24224,7 +24224,7 @@
       "exclusions": [
         {
           "term_id": "CNS_006",
-          "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+          "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
           "reason": "El pensamiento inhibido enfatiza la vivencia subjetiva de frenado contra una resistencia interna; la bradipsiquia designa el enlentecimiento general del curso ideativo."
         }
       ],
@@ -24268,7 +24268,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -24281,7 +24281,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -24352,7 +24352,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -24365,7 +24365,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -24440,7 +24440,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -24542,7 +24542,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -24617,7 +24617,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -24796,7 +24796,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -24872,13 +24872,13 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
       "term_id": "THO_001",
       "canonical_name": "Asociaciones laxas",
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "definition_clinical": {
         "core": "Pérdida de la conexión lógica normal entre ideas, con vínculos remotos o idiosincrásicos.",
         "required_features": [
@@ -24961,7 +24961,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -24984,7 +24984,7 @@
           "locale": "en"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -25068,7 +25068,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       },
       "clinical_assessment": {
         "recommended_scales": [
@@ -25083,7 +25083,7 @@
     {
       "term_id": "THO_003",
       "canonical_name": "Bloqueo del pensamiento",
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "definition_clinical": {
         "core": "Interrupción súbita e involuntaria del hilo del pensamiento.",
         "required_features": [
@@ -25160,7 +25160,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -25173,7 +25173,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -25270,13 +25270,13 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
       "term_id": "THO_006",
       "canonical_name": "Fuga de ideas",
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "definition_clinical": {
         "core": "Aceleración extrema del pensamiento con salto rápido entre temas, a menudo por asociaciones por asonancia o juegos de palabras.",
         "required_features": [
@@ -25368,7 +25368,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -25391,7 +25391,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
@@ -25508,7 +25508,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -25526,7 +25526,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
@@ -25596,7 +25596,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -25693,7 +25693,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "signo",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -25780,7 +25780,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {

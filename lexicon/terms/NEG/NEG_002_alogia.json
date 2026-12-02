@@ -66,7 +66,7 @@
     },
     {
       "term_id": "CNS_006",
-      "canonical_name": "Lentitud del Pensamiento (Bradipsiquia)",
+      "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
       "reason": "En la bradipsiquia el pensamiento fluye lento pero puede ser rico en contenido; en la alogia hay reducción masiva de la producción o del contenido ideativo."
     },
     {
@@ -103,7 +103,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "51282351cadba7ca",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "content_hash": "6d7a0d211e201734",
+    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

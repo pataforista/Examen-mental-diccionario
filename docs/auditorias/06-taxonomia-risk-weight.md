@@ -173,6 +173,15 @@
 - **Bloque D2 (`CNS_*` + `MEM_*`, 27 términos):** añadidas 2 notas docentes clínicas por término y re-firmados los 27 manteniendo **277/277 (100 %)**. Pendiente editorial anotado: normalizar `canonical_name` de `CNS_004` (p. ej. *"Estados oniroides / hipnagógicos patológicos"*) en pasada posterior.
 - **Bloque D3 (20 términos finales — cierre `emd-as2`):** añadidas 2 notas docentes clínicas por término (`CAT_004`, `DEL_029`, `INS_*`, `MOT_007`, `NEG_*`, `VOL_*`) y re-firmados los 20 manteniendo **277/277 (100 %)** y dejando **`sin-docencia = 0`** en todo el léxico.
 
+## Pasada de taxonomía y normalización (`emd-o5d`)
+
+- **28 observables del discurso/habla reclasificados `síntoma → signo`:** `THO_*` (8, incluido `THO_003`), `TALD_*` objetivos (11) y `SPE_*` (9).
+- **3 cuadros afectivos sindrómicos reclasificados `síntoma → síndrome`:** `AFF_013` (*Depresión*), `AFF_019` (*Hipomanía*) y `AFF_027` (*Manía*).
+- **`ARC_*`:** `ARC_003` (*Bouffée délirante*, `6A23`) pasa de `estado → síndrome` (mantiene `w=1` por vigencia clínica en la tradición francesa y assert de Commit D); `ARC_012` (*Locura de la duda*) y `ARC_018` (*Paranoia querulans*) pasan a `concepto_historico` y `w=0` (por regla `concepto_historico => risk_weight: 0`). Pendiente anotado para pasada posterior: revisar `ARC_004` y `ARC_013` (actualmente `estado`, `w=0`).
+- **Normalización de nombres:** `CNS_004` → `"Estados oniroides / hipnagógicos patológicos"` (sincronizado en `MEM_022`) y `CNS_006` → `"Lentitud del pensamiento (bradipsiquia)"` (sincronizado en `NEG_002`, `PHM_004`, `SPE_004`, `TALD_017`).
+- **Distribución final `risk_weight` 0..5:** **`110 / 109 / 43 / 5 / 3 / 7`** (**277 términos activos**, los 41 modificados re-firmados → **277/277 vigentes**).
+
+
 
 
 
