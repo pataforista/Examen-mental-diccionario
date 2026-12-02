@@ -196,6 +196,11 @@
 - **CIE-11:** vacíos con nota `"Sin código hoja verificado"` (pendiente de verificación contra MMS si aplica).
 - **Distribución final `risk_weight` 0..5:** **`111 / 114 / 43 / 6 / 4 / 7`** (**285 términos activos**, **285/285 vigentes**).
 
+## Decisión sobre `SPE_013` *Mutismo selectivo* (`emd-daa` — no aplica)
+
+- **Decisión:** no crear `SPE_013`. El *Mutismo selectivo* (DSM-5 `313.23`, CIE-11 `6B06`) es un trastorno nosológico de ansiedad infantil, no un signo atómico independiente del examen mental.
+- **Cobertura actual verificada en `SPE_007` (*Mutismo*):** ya incluye `"situacional"` en `operationalization.time_relation`, contempla el mutismo selectivo/parcial en `subjective_marker`, `exclusions` (`CAT_004`) y `teaching_notes`, y no contiene ningún placeholder formal pendiente en `exclusions`. El clínico que evalúe mutismo situacional navega a `SPE_007` y consulta el trastorno en CIE-11.
+
 
 
 
