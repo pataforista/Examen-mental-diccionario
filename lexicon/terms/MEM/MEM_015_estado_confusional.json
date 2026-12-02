@@ -72,7 +72,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Documentar orientación en tiempo, espacio y persona junto con pruebas formales de atención para determinar si cumple criterios completos de delirium (MEM_011).",
+    "Evitar usar \"confuso\" como etiqueta vaga: precisar qué dominios fallan (atención, memoria, lenguaje) y buscar etiología médica subyacente."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -87,8 +90,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "ac769d7193cccaec",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "0f3536f513fefd93",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

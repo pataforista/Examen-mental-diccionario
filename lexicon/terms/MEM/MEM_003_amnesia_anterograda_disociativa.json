@@ -73,7 +73,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar relación temporal con trauma agudo y discrepancias entre pruebas formales y desempeño funcional espontáneo en entrevista.",
+    "Descartar siempre causa orgánica (TCE, hipoxia, amnesia global transitoria, intoxicación por benzodiacepinas) antes de asumir mecanismo disociativo."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -86,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "4c5c3df4ecc682f1",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "64ae00657e70bf84",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Detectar respuestas plausibles pero falsas cuando el paciente intenta responder preguntas directas sobre eventos recientes que no recuerda.",
+    "Diferenciar de confabulación espontánea (MEM_008, más grave y asociada a daño frontal o Korsakoff) y de sugestibilidad normal bajo presión del entrevistador."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -81,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "f38ebd4f5bb49d1e",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "4f6b8955bd81d7dc",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

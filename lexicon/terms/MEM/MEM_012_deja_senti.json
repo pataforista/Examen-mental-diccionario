@@ -63,7 +63,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Preguntar si la sensación de familiaridad recae sobre una emoción o pensamiento interno (\"sentí exactamente esto antes\") más que sobre una escena externa.",
+    "Diferenciar de déjà vu (MEM_013, perceptivo-situacional); si es frecuente, breve y estereotipado, investigar aura de epilepsia del lóbulo temporal."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -76,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "cd1205501cdc1668",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "1ba3db91c3bb33a3",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

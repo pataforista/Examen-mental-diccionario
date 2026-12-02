@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar si los recuerdos inaccesibles emergieron o desaparecieron al cambiar de estado afectivo extremo (manía o depresión) o farmacológico (alcohol o BZD).",
+    "Diferenciar de amnesia orgánica (la recuperación al cambiar de estado es la clave) y de simulación (el patrón es involuntario y consistente con el estado)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -81,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "6b2a8913a7f020c9",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "3ab8c76fb14f29d7",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

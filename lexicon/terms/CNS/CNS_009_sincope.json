@@ -73,7 +73,10 @@
       "message": "Urgencia médica: descartar síncope cardiogénico (arritmias, cardiopatía estructural), hipotensión ortostática y crisis epiléptica; realizar ECG y valoración hemodinámica."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Recabar relato de testigos sobre pródromos (diaforesis, visión en túnel), duración de la pérdida postural y rapidez de recuperación de lucidez.",
+    "Diferenciar de crisis epiléptica generalizada (fase tónico-clónica, mordedura de lengua lateral, confusión postictal prolongada) y solicitar ECG para descartar causa cardiogénica."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -88,8 +91,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "23faf250dd97ec86",
-    "notes": "Lote 7A emd-y9e (CNS_* + COG_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "a8a2cbd5118290cf",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar bromas pueriles, desinhibición verbal o afecto fatuo desconectado de cualquier elevación genuina de energía o euforia sostenida.",
+    "No confundir con manía (AFF_027): la moria (Witzelsucht) apunta fuertemente a lesión prefrontal u orbitofrontal (demencia frontotemporal, meningioma, trauma)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -79,8 +82,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "0d8550ff4dec677d",
-    "notes": "Lote 7A emd-y9e (CNS_* + COG_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "37c7d43c49bdca65",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

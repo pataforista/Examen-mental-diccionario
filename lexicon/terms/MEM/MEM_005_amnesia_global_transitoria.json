@@ -80,7 +80,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Confirmar preservación de identidad personal, preguntas repetitivas (\"¿dónde estoy?\") y resolución completa en menos de 24 horas sin déficit focal.",
+    "Diferenciar de amnesia epiléptica transitoria (episodios breves y recurrentes), delirium (MEM_011) y fuga disociativa (MEM_017, donde sí se pierde la identidad)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -96,8 +99,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "20bf9ccfc025b876",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "0755e3bdea508775",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

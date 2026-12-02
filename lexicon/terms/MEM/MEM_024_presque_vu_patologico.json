@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar frecuencia del bloqueo de recuperación léxica durante el habla espontánea y si genera frustración clínica significativa.",
+    "Diferenciar de anomia orgánica (afasia anómica o deterioro neurocognitivo incipiente) mediante pruebas de denominación por confrontación visual."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -81,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "c02977c620c1d1cb",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "40c3fbd94ef42e45",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

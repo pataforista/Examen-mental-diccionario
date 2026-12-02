@@ -78,7 +78,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Preguntar específicamente si el paciente cree que el hospital o lugar actual existe duplicado en otro sitio idéntico simultáneamente.",
+    "Diferenciar de síndrome de Capgras (DEL_028, sustitución de personas por impostores): la paramnesia reduplicativa suele asociarse a lesión frontal derecha y parietal."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -93,8 +96,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "ff3a1e7a2525b480",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "b18ce477a355c824",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

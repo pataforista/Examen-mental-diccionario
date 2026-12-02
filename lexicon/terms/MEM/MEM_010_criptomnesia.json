@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar si el paciente reconoce al confrontarlo suavemente que la idea o relato pudo originarse en una lectura, conversación o sueño previo.",
+    "Diferenciar de plagio intencional (hay ausencia de engaño consciente) y de confabulación orgánica; suele ocurrir en personas sanas o bajo sobrecarga cognitiva."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -81,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "ec5e5993350269b7",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "11d9e15dff6c7ed9",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

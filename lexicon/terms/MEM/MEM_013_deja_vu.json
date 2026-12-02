@@ -84,7 +84,10 @@
       "message": "Si es frecuente o se asocia a aura, considerar epilepsia del lóbulo temporal."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Preguntar frecuencia, duración (segundos) y si el paciente conserva conciencia simultánea de que es imposible haber vivido esa escena.",
+    "Episodios aislados son normales en población sana; si son frecuentes, prolongados o seguidos de desconexión o automatismos, descartar epilepsia del lóbulo temporal."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -97,8 +100,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "e296765697750a2e",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "f0f5b338afdd923f",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

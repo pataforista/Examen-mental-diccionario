@@ -88,7 +88,10 @@
       "message": "Descartar causas reversibles (hipoglucemia, opioides, trauma, infección SNC) antes de atribuir a causa psiquiátrica."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Documentar puntuación exacta en la escala de Glasgow (GCS), respuesta pupilar, patrón respiratorio y reflejos de tronco encefálico.",
+    "Emergencia médica inmediata: descartar causas reversibles (hipoglucemia, intoxicación por opioides, trauma, infección del SNC) antes de cualquier atribución psiquiátrica."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -103,8 +106,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "d8f6ea82f5b87494",
-    "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "f0fc408bab6c0b17",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

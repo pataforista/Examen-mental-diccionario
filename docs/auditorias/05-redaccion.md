@@ -1,6 +1,6 @@
 # Auditoría: Redacción clínica
 
-> Generado con `npm run lexicon:audit` el 2026-12-01. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
+> Generado con `npm run lexicon:audit` el 2026-12-02. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
 
 ## Qué revisa
 
@@ -22,23 +22,13 @@ Planilla (`marcador_subjetivo`, `nombre`, `notas_docentes`) o el archivo del té
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (47)
+## Casos pendientes (20)
 
-### Sin notas docentes (47)
+### Sin notas docentes (20)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
 | CAT_004 · Mutismo catatónico <!-- k:d3d47f5291 --> | sin teaching_notes |  |
-| CNS_001 · Anergia <!-- k:ac304396f1 --> | sin teaching_notes |  |
-| CNS_002 · Coma <!-- k:a56067768f --> | sin teaching_notes |  |
-| CNS_003 · Estado crepuscular <!-- k:bdfbe804c6 --> | sin teaching_notes |  |
-| CNS_004 · Estados oniroides o de trastorno hipnagógico patológico <!-- k:7e0bd7ca2b --> | sin teaching_notes |  |
-| CNS_005 · Estupor psiquiátrico <!-- k:b53f93ea0c --> | sin teaching_notes |  |
-| CNS_006 · Lentitud del Pensamiento (Bradipsiquia) <!-- k:01765ca881 --> | sin teaching_notes |  |
-| CNS_007 · Letargo <!-- k:5ac92bc9f8 --> | sin teaching_notes |  |
-| CNS_008 · Moria <!-- k:74e7eeab36 --> | sin teaching_notes |  |
-| CNS_009 · Síncope <!-- k:62515f842c --> | sin teaching_notes |  |
-| CNS_010 · Trance <!-- k:870c76981f --> | sin teaching_notes |  |
 | DEL_029 · Síndrome de Cotard <!-- k:f461f95d00 --> | sin teaching_notes |  |
 | INS_001 · Anosognosia <!-- k:b688184c55 --> | sin teaching_notes |  |
 | INS_003 · Egosintonía <!-- k:965fadaf37 --> | sin teaching_notes |  |
@@ -47,23 +37,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | INS_007 · Insight intelectual <!-- k:baa29674ec --> | sin teaching_notes |  |
 | INS_009 · Insight parcial <!-- k:16dbc0f98f --> | sin teaching_notes |  |
 | INS_010 · Noesis de recuperación <!-- k:74330ccbab --> | sin teaching_notes |  |
-| MEM_002 · Amnesia anterógrada <!-- k:2b42d9ad81 --> | sin teaching_notes |  |
-| MEM_003 · Amnesia anterógrada disociativa <!-- k:e9b182bdb2 --> | sin teaching_notes |  |
-| MEM_005 · Amnesia global transitoria <!-- k:f84cdef559 --> | sin teaching_notes |  |
-| MEM_007 · Amnesia retrógrada <!-- k:f60239fb67 --> | sin teaching_notes |  |
-| MEM_008 · Confabulación espontánea <!-- k:4cf0c846b8 --> | sin teaching_notes |  |
-| MEM_009 · Confabulación provocada <!-- k:9694336231 --> | sin teaching_notes |  |
-| MEM_010 · Criptomnesia <!-- k:24a79ae588 --> | sin teaching_notes |  |
-| MEM_011 · Delirium <!-- k:f3ded90e82 --> | sin teaching_notes |  |
-| MEM_012 · Déjà senti <!-- k:089d698e36 --> | sin teaching_notes |  |
-| MEM_013 · Déjà vu <!-- k:c718c6d1be --> | sin teaching_notes |  |
-| MEM_015 · Estado confusional <!-- k:5a6f96db14 --> | sin teaching_notes |  |
-| MEM_017 · Fuga disociativa <!-- k:7b023890b8 --> | sin teaching_notes |  |
-| MEM_019 · Jamais vu <!-- k:49c854989d --> | sin teaching_notes |  |
-| MEM_020 · Memoria dependiente del estado <!-- k:774d33d306 --> | sin teaching_notes |  |
-| MEM_023 · Paramnesia reduplicativa <!-- k:7b784d2048 --> | sin teaching_notes |  |
-| MEM_024 · Presque vu patológico <!-- k:bf5cd77256 --> | sin teaching_notes |  |
-| MEM_026 · Síndrome de Korsakoff <!-- k:4da788b216 --> | sin teaching_notes |  |
 | MOT_007 · Estereotipia <!-- k:9efb19beaf --> | sin teaching_notes |  |
 | NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality) <!-- k:5aefa374e1 --> | sin teaching_notes |  |
 | NEG_002 · Alogia <!-- k:45b1168b05 --> | sin teaching_notes |  |
@@ -78,6 +51,33 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-12-02 · MEM_026 · Síndrome de Korsakoff: sin teaching_notes
+- 2026-12-02 · MEM_024 · Presque vu patológico: sin teaching_notes
+- 2026-12-02 · MEM_023 · Paramnesia reduplicativa: sin teaching_notes
+- 2026-12-02 · MEM_020 · Memoria dependiente del estado: sin teaching_notes
+- 2026-12-02 · MEM_019 · Jamais vu: sin teaching_notes
+- 2026-12-02 · MEM_017 · Fuga disociativa: sin teaching_notes
+- 2026-12-02 · MEM_015 · Estado confusional: sin teaching_notes
+- 2026-12-02 · MEM_013 · Déjà vu: sin teaching_notes
+- 2026-12-02 · MEM_012 · Déjà senti: sin teaching_notes
+- 2026-12-02 · MEM_011 · Delirium: sin teaching_notes
+- 2026-12-02 · MEM_010 · Criptomnesia: sin teaching_notes
+- 2026-12-02 · MEM_009 · Confabulación provocada: sin teaching_notes
+- 2026-12-02 · MEM_008 · Confabulación espontánea: sin teaching_notes
+- 2026-12-02 · MEM_007 · Amnesia retrógrada: sin teaching_notes
+- 2026-12-02 · MEM_005 · Amnesia global transitoria: sin teaching_notes
+- 2026-12-02 · MEM_003 · Amnesia anterógrada disociativa: sin teaching_notes
+- 2026-12-02 · MEM_002 · Amnesia anterógrada: sin teaching_notes
+- 2026-12-02 · CNS_010 · Trance: sin teaching_notes
+- 2026-12-02 · CNS_009 · Síncope: sin teaching_notes
+- 2026-12-02 · CNS_008 · Moria: sin teaching_notes
+- 2026-12-02 · CNS_007 · Letargo: sin teaching_notes
+- 2026-12-02 · CNS_006 · Lentitud del Pensamiento (Bradipsiquia): sin teaching_notes
+- 2026-12-02 · CNS_005 · Estupor psiquiátrico: sin teaching_notes
+- 2026-12-02 · CNS_004 · Estados oniroides o de trastorno hipnagógico patológico: sin teaching_notes
+- 2026-12-02 · CNS_003 · Estado crepuscular: sin teaching_notes
+- 2026-12-02 · CNS_002 · Coma: sin teaching_notes
+- 2026-12-02 · CNS_001 · Anergia: sin teaching_notes
 - 2026-12-01 · AFF_034 · Sentimientos impuestos: sin teaching_notes
 - 2026-12-01 · AFF_031 · Pánico: sin teaching_notes
 - 2026-12-01 · AFF_030 · Perplejidad: sin teaching_notes

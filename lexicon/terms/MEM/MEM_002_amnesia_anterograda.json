@@ -78,7 +78,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Evaluar con registro y evocación diferida de 3 a 5 palabras tras distracción (5 minutos) además de memoria de hechos recientes cotidianos.",
+    "Diferenciar de déficit atencional severo (el paciente ni siquiera registra la información) y de amnesia anterógrada disociativa (MEM_003)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -94,8 +97,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "d3f4da5821e857a9",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "4defe47e949ec92c",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar recuerdos autobiográficos previos al evento evaluando si sigue el gradiente de Ribot (se pierden primero los más recientes).",
+    "Un gradiente invertido (pérdida de recuerdos remotos con preservación de recientes o amnesia selectiva de identidad) orienta a amnesia disociativa (MEM_004)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -84,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "785c39bd808a9003",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "e0789ad611e71164",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

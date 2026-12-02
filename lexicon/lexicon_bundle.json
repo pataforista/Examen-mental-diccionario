@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-01T23:58:05.738Z",
+  "generated_at": "2026-12-02T00:02:09.725Z",
   "total_terms": 277,
   "terms": [
     {
@@ -5968,7 +5968,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar sensación de agotamiento físico y mental basal, variación diurna y pesadez corporal (\"parálisis plúmbea\") en depresión atípica.",
+        "Diferenciar de apatía (AFF_009, falta de motivación), anhedonia (AFF_006) y astenia médica secundaria (anemia, hipotiroidismo, neoplasias)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -5979,7 +5982,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6072,7 +6075,10 @@
           "message": "Descartar causas reversibles (hipoglucemia, opioides, trauma, infección SNC) antes de atribuir a causa psiquiátrica."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Documentar puntuación exacta en la escala de Glasgow (GCS), respuesta pupilar, patrón respiratorio y reflejos de tronco encefálico.",
+        "Emergencia médica inmediata: descartar causas reversibles (hipoglucemia, intoxicación por opioides, trauma, infección del SNC) antes de cualquier atribución psiquiátrica."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -6087,7 +6093,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6165,7 +6171,10 @@
           "message": "Descartar crisis epiléptica (estado postictal o estatus no convulsivo), intoxicación patológica y riesgo conductual durante el estrechamiento de conciencia; valorar evaluación neurológica y EEG."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Indagar inicio y término bruscos, duración del episodio, conductas automáticas y presencia de amnesia lacunar posterior al evento.",
+        "Sospechar siempre epilepsia del lóbulo temporal (estado postictal o estatus no convulsivo) o intoxicación patológica antes de etiquetar como disociación psicógena."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -6180,7 +6189,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6246,7 +6255,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar explícitamente si las alucinaciones ocurren exclusivamente al conciliar o despertar del sueño y si se acompañan de parálisis del sueño.",
+        "Diferenciar de alucinaciones psicóticas en vigilia plena y de parasomnias REM o abstinencia alcohólica o sedante; indagar síntomas de narcolepsia."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -6257,7 +6269,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6356,7 +6368,10 @@
           "message": "Descartar estupor orgánico o neurológico (lesión estructural, causa metabólica o tóxica) y síndrome catatónico maligno; vigilar hidratación, nutrición y complicaciones médicas."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar si el paciente mantiene contacto visual o parpadeo espontáneo y aplicar pruebas motoras suaves (Mitmachen) sin forzar.",
+        "Descartar siempre estupor orgánico (encefalopatía, lesión de tronco, intoxicación) y distinguir del estupor catatónico (CAT_002) y la melancolía severa."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -6367,7 +6382,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6448,7 +6463,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Medir cualitativamente la latencia entre pregunta y respuesta y verificar si las asociaciones siguen siendo lógicas aunque lentas.",
+        "Diferenciar de bloqueo del pensamiento (THO_003, interrupción súbita) y de afasia no fluente (SPE_012); investigar depresión melancólica, parkinsonismo o sedación farmacológica."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -6466,7 +6484,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6554,7 +6572,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Comprobar si el paciente despierta de forma completa y sostenida ante estímulos verbales simples o si vuelve a dormirse apenas cesa el estímulo.",
+        "Diferenciar de obnubilación (MEM_021) y sopor (MEM_025); revisar fármacos sedantes, apnea del sueño, alteraciones metabólicas e hipercapnia."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -6567,7 +6588,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6640,7 +6661,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar bromas pueriles, desinhibición verbal o afecto fatuo desconectado de cualquier elevación genuina de energía o euforia sostenida.",
+        "No confundir con manía (AFF_027): la moria (Witzelsucht) apunta fuertemente a lesión prefrontal u orbitofrontal (demencia frontotemporal, meningioma, trauma)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -6651,7 +6675,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6729,7 +6753,10 @@
           "message": "Urgencia médica: descartar síncope cardiogénico (arritmias, cardiopatía estructural), hipotensión ortostática y crisis epiléptica; realizar ECG y valoración hemodinámica."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Recabar relato de testigos sobre pródromos (diaforesis, visión en túnel), duración de la pérdida postural y rapidez de recuperación de lucidez.",
+        "Diferenciar de crisis epiléptica generalizada (fase tónico-clónica, mordedura de lengua lateral, confusión postictal prolongada) y solicitar ECG para descartar causa cardiogénica."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -6744,7 +6771,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -6812,7 +6839,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar contexto cultural o religioso, grado de control voluntario, reversibilidad y presencia o no de amnesia posterior al episodio.",
+        "No patologizar trances rituales o hipnóticos culturalmente sancionados; distinguir del trastorno de trance o posesión involuntario y disruptivo."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -6823,7 +6853,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -11656,7 +11686,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar con registro y evocación diferida de 3 a 5 palabras tras distracción (5 minutos) además de memoria de hechos recientes cotidianos.",
+        "Diferenciar de déficit atencional severo (el paciente ni siquiera registra la información) y de amnesia anterógrada disociativa (MEM_003)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -11672,7 +11705,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -11750,7 +11783,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar relación temporal con trauma agudo y discrepancias entre pruebas formales y desempeño funcional espontáneo en entrevista.",
+        "Descartar siempre causa orgánica (TCE, hipoxia, amnesia global transitoria, intoxicación por benzodiacepinas) antes de asumir mecanismo disociativo."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -11763,7 +11799,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -11964,7 +12000,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Confirmar preservación de identidad personal, preguntas repetitivas (\"¿dónde estoy?\") y resolución completa en menos de 24 horas sin déficit focal.",
+        "Diferenciar de amnesia epiléptica transitoria (episodios breves y recurrentes), delirium (MEM_011) y fuga disociativa (MEM_017, donde sí se pierde la identidad)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -11980,7 +12019,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12053,7 +12092,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar recuerdos autobiográficos previos al evento evaluando si sigue el gradiente de Ribot (se pierden primero los más recientes).",
+        "Un gradiente invertido (pérdida de recuerdos remotos con preservación de recientes o amnesia selectiva de identidad) orienta a amnesia disociativa (MEM_004)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -12069,7 +12111,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12147,7 +12189,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar si el paciente produce relatos fantásticos o inverosímiles sin provocación y con plena convicción de veracidad.",
+        "Diferenciar de mentira patológica (pseudología fantástica) y de delirios estructurados: la confabulación varía de una entrevista a otra y rellena lagunas mnésicas orgánicas."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -12160,7 +12205,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12233,7 +12278,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Detectar respuestas plausibles pero falsas cuando el paciente intenta responder preguntas directas sobre eventos recientes que no recuerda.",
+        "Diferenciar de confabulación espontánea (MEM_008, más grave y asociada a daño frontal o Korsakoff) y de sugestibilidad normal bajo presión del entrevistador."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -12246,7 +12294,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12319,7 +12367,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar si el paciente reconoce al confrontarlo suavemente que la idea o relato pudo originarse en una lectura, conversación o sueño previo.",
+        "Diferenciar de plagio intencional (hay ausencia de engaño consciente) y de confabulación orgánica; suele ocurrir en personas sanas o bajo sobrecarga cognitiva."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -12332,7 +12383,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12438,7 +12489,10 @@
           "message": "Urgencia médica: identificar y tratar la causa orgánica subyacente; monitorizar signos vitales y nivel de conciencia."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar atención con pruebas simples (meses del año al revés, dígitos), inicio agudo en horas o días y fluctuación clínica entre turnos.",
+        "Urgencia médica: buscar causas tratables (infección, fármacos anticolinérgicos, abstinencia, desequilibrio hidroelectrolítico) y no atribuir a demencia o psicosis primaria."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -12453,7 +12507,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12521,7 +12575,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar si la sensación de familiaridad recae sobre una emoción o pensamiento interno (\"sentí exactamente esto antes\") más que sobre una escena externa.",
+        "Diferenciar de déjà vu (MEM_013, perceptivo-situacional); si es frecuente, breve y estereotipado, investigar aura de epilepsia del lóbulo temporal."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -12534,7 +12591,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12623,7 +12680,10 @@
           "message": "Si es frecuente o se asocia a aura, considerar epilepsia del lóbulo temporal."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar frecuencia, duración (segundos) y si el paciente conserva conciencia simultánea de que es imposible haber vivido esa escena.",
+        "Episodios aislados son normales en población sana; si son frecuentes, prolongados o seguidos de desconexión o automatismos, descartar epilepsia del lóbulo temporal."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -12636,7 +12696,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12713,7 +12773,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Documentar orientación en tiempo, espacio y persona junto con pruebas formales de atención para determinar si cumple criterios completos de delirium (MEM_011).",
+        "Evitar usar \"confuso\" como etiqueta vaga: precisar qué dominios fallan (atención, memoria, lenguaje) y buscar etiología médica subyacente."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -12728,7 +12791,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -12832,7 +12895,10 @@
           "message": "Descartar etiología orgánica o neurológica (epilepsia del lóbulo temporal, traumatismo craneal, intoxicación o demencia) antes de atribuir a causa disociativa; evaluar seguridad y vulnerabilidad durante el episodio."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Recabar historial de viajes inesperados, pérdida de memoria autobiográfica y posible asunción de nueva identidad tras estresor o trauma severo.",
+        "Descartar siempre epilepsia del lóbulo temporal, traumatismo craneoencefálico, intoxicación o demencia con deambulación errática; evaluar vulnerabilidad del paciente."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -12857,7 +12923,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -13019,7 +13085,10 @@
           "message": "Si es frecuente o se asocia a aura, considerar epilepsia del lóbulo temporal."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Indagar sensación súbita de extrañeza ante rostros, lugares u objetos cotidianos perfectamente conocidos, y si ocurre tras fatiga o estrés.",
+        "Diferenciar de desrealización (SELF_006, sensación global de irrealidad del entorno) y de prosopagnosia (NEU_002, déficit neurológico persistente de reconocimiento facial)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -13030,7 +13099,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -13103,7 +13172,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar si los recuerdos inaccesibles emergieron o desaparecieron al cambiar de estado afectivo extremo (manía o depresión) o farmacológico (alcohol o BZD).",
+        "Diferenciar de amnesia orgánica (la recuperación al cambiar de estado es la clave) y de simulación (el patrón es involuntario y consistente con el estado)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -13116,7 +13188,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -13396,7 +13468,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar específicamente si el paciente cree que el hospital o lugar actual existe duplicado en otro sitio idéntico simultáneamente.",
+        "Diferenciar de síndrome de Capgras (DEL_028, sustitución de personas por impostores): la paramnesia reduplicativa suele asociarse a lesión frontal derecha y parietal."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -13411,7 +13486,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -13484,7 +13559,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar frecuencia del bloqueo de recuperación léxica durante el habla espontánea y si genera frustración clínica significativa.",
+        "Diferenciar de anomia orgánica (afasia anómica o deterioro neurocognitivo incipiente) mediante pruebas de denominación por confrontación visual."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -13497,7 +13575,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -13694,7 +13772,10 @@
           "message": "Si existe sospecha de encefalopatía de Wernicke activa o riesgo de progresión, administrar tiamina parenteral antes de glucosa y descartar otras causas de síndrome amnésico agudo."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar amnesia anterógrada severa, desorientación temporal marcada y presencia de confabulación con conciencia relativamente clara.",
+        "Indagar antecedente de consumo crónico de alcohol, desnutrición o hiperémesis; ante sospecha de encefalopatía de Wernicke activa, administrar tiamina parenteral antes de glucosa."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -13710,7 +13791,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {

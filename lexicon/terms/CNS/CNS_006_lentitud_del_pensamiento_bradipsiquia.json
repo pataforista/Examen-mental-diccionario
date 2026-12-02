@@ -76,7 +76,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Medir cualitativamente la latencia entre pregunta y respuesta y verificar si las asociaciones siguen siendo lógicas aunque lentas.",
+    "Diferenciar de bloqueo del pensamiento (THO_003, interrupción súbita) y de afasia no fluente (SPE_012); investigar depresión melancólica, parkinsonismo o sedación farmacológica."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -94,8 +97,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "44075f335a9501bd",
-    "notes": "Lote 7A emd-y9e (CNS_* + COG_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "90b0eb14abdb542d",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

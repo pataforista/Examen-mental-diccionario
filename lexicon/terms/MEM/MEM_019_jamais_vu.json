@@ -78,7 +78,10 @@
       "message": "Si es frecuente o se asocia a aura, considerar epilepsia del lóbulo temporal."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Indagar sensación súbita de extrañeza ante rostros, lugares u objetos cotidianos perfectamente conocidos, y si ocurre tras fatiga o estrés.",
+    "Diferenciar de desrealización (SELF_006, sensación global de irrealidad del entorno) y de prosopagnosia (NEU_002, déficit neurológico persistente de reconocimiento facial)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -89,8 +92,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "bf7ab7be5e43c5c8",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "9252187df9d53298",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

@@ -73,7 +73,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar si el paciente produce relatos fantásticos o inverosímiles sin provocación y con plena convicción de veracidad.",
+    "Diferenciar de mentira patológica (pseudología fantástica) y de delirios estructurados: la confabulación varía de una entrevista a otra y rellena lagunas mnésicas orgánicas."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -86,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "a46212fa4893a73b",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "876bffdad9a14249",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

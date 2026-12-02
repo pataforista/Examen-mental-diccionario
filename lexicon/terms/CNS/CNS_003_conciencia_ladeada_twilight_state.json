@@ -73,7 +73,10 @@
       "message": "Descartar crisis epiléptica (estado postictal o estatus no convulsivo), intoxicación patológica y riesgo conductual durante el estrechamiento de conciencia; valorar evaluación neurológica y EEG."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Indagar inicio y término bruscos, duración del episodio, conductas automáticas y presencia de amnesia lacunar posterior al evento.",
+    "Sospechar siempre epilepsia del lóbulo temporal (estado postictal o estatus no convulsivo) o intoxicación patológica antes de etiquetar como disociación psicógena."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -88,8 +91,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "f45af57124985d1e",
-    "notes": "Lote 7A emd-y9e (CNS_* + COG_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "0456f8d9f9eaea6d",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

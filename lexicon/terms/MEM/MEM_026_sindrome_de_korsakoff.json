@@ -90,7 +90,10 @@
       "message": "Si existe sospecha de encefalopatía de Wernicke activa o riesgo de progresión, administrar tiamina parenteral antes de glucosa y descartar otras causas de síndrome amnésico agudo."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Evaluar amnesia anterógrada severa, desorientación temporal marcada y presencia de confabulación con conciencia relativamente clara.",
+    "Indagar antecedente de consumo crónico de alcohol, desnutrición o hiperémesis; ante sospecha de encefalopatía de Wernicke activa, administrar tiamina parenteral antes de glucosa."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -106,8 +109,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "100a3a48116f709c",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "ee273512677733fb",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

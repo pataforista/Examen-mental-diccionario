@@ -99,7 +99,10 @@
       "message": "Descartar etiología orgánica o neurológica (epilepsia del lóbulo temporal, traumatismo craneal, intoxicación o demencia) antes de atribuir a causa disociativa; evaluar seguridad y vulnerabilidad durante el episodio."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Recabar historial de viajes inesperados, pérdida de memoria autobiográfica y posible asunción de nueva identidad tras estresor o trauma severo.",
+    "Descartar siempre epilepsia del lóbulo temporal, traumatismo craneoencefálico, intoxicación o demencia con deambulación errática; evaluar vulnerabilidad del paciente."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -124,8 +127,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "c9be40037fe8a56a",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "eff47dbed3879c98",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

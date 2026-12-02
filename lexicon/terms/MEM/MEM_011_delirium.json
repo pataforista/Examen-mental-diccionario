@@ -101,7 +101,10 @@
       "message": "Urgencia médica: identificar y tratar la causa orgánica subyacente; monitorizar signos vitales y nivel de conciencia."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Evaluar atención con pruebas simples (meses del año al revés, dígitos), inicio agudo en horas o días y fluctuación clínica entre turnos.",
+    "Urgencia médica: buscar causas tratables (infección, fármacos anticolinérgicos, abstinencia, desequilibrio hidroelectrolítico) y no atribuir a demencia o psicosis primaria."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -116,8 +119,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "ed5e176e97e2daec",
-    "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "0d1a76ab07e606c9",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

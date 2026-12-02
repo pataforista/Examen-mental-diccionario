@@ -1,6 +1,6 @@
 # Auditorías del léxico
 
-> Generado con `npm run lexicon:audit` el 2026-12-01. Cómo trabajar con estos documentos: [guía de revisión clínica](../GUIA_REVISION_CLINICA.md).
+> Generado con `npm run lexicon:audit` el 2026-12-02. Cómo trabajar con estos documentos: [guía de revisión clínica](../GUIA_REVISION_CLINICA.md).
 
 Cada auditoría reúne un tipo de hallazgo que necesita **criterio clínico**: el validador los detecta, pero no puede decidir cuál es la opción correcta. Los errores que rompen la app no están aquí: los bloquea `npm test`.
 
@@ -10,7 +10,7 @@ Cada auditoría reúne un tipo de hallazgo que necesita **criterio clínico**: e
 | [Codificación CIE-11](02-codificacion-cie11.md) | 0 | 0 | 22 |
 | [Dominios y listas del Integrador](03-dominios.md) | 189 | 1 | 43 |
 | [Sinónimos](04-sinonimos.md) | 0 | 0 | 26 |
-| [Redacción clínica](05-redaccion.md) | 47 | 0 | 83 |
+| [Redacción clínica](05-redaccion.md) | 20 | 0 | 110 |
 | [Taxonomía y vocabularios](06-taxonomia.md) | 0 | 0 | 19 |
 | [Cobertura de la revisión clínica](07-cobertura-revision.md) | 0 | 0 | 296 |
 
