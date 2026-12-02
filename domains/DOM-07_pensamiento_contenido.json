@@ -45,7 +45,15 @@
       ],
       "term_links": {
         "delirio_persecutorio": "DEL_009",
-        "delirio_nihilista": "DEL_029"
+        "delirio_de_referencia": "DEL_013",
+        "delirio_de_control_o_pasividad": "DEL_017",
+        "delirio_de_grandiosidad": "DEL_007",
+        "delirio_culpa": "DEL_019",
+        "delirio_ruina": "DEL_006",
+        "delirio_nihilista": "DEL_029",
+        "delirio_celotipico": "DEL_003",
+        "delirio_erotomanico": "DEL_016",
+        "delirio_somatico": "DEL_014"
       },
       "notes": "Delirio fantástico: bizarro, viola leyes físicas/biológicas. Delirio somático: convicción de defecto/enfermedad irreales (distinguir de hipocondría delirante). Incluye fenómenos de pasividad."
     },

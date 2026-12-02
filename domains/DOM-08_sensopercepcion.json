@@ -34,6 +34,8 @@
         "alucinacion_verdadera": "PER_010",
         "pseudoalucinacion": "PER_021",
         "alucinosis": "PER_011",
+        "alucinacion_hipnagogica": "PER_005",
+        "alucinacion_hipnopompica": "PER_006",
         "ilusion": "PER_014"
       },
       "notes": "Alucinación verdadera: percepción con corporeidad y objetividad en espacio externo. Pseudoalucinación: experiencia vívida en espacio interno; carece de corporeidad y objetividad (Jaspers). Alucinosis: fenómeno externo con juicio de realidad conservado (frecuente en abstinencia; ej. 'Veo siluetas pero sé que no están')."
@@ -51,6 +53,10 @@
         "cinestesica_motora",
         "extracampal"
       ],
+      "term_links": {
+        "cenestesica_visceral": "PER_004",
+        "extracampal": "PER_007"
+      },
       "notes": "Olfatogustativas: descartar patología neurológica. Cenestésicas/Viscerales: descartar patología médica urgente (IAM, disección)."
     },
     {
@@ -64,6 +70,12 @@
         "eco_del_pensamiento",
         "fonemas_elementales"
       ],
+      "term_links": {
+        "voces_comentadoras": "PER_002",
+        "voces_dialogantes": "PER_003",
+        "eco_del_pensamiento": "PER_023",
+        "fonemas_elementales": "PER_001"
+      },
       "notes": "Las voces imperativas implican riesgo. El eco del pensamiento es un síntoma de primer rango de Schneider."
     },
     {
@@ -92,7 +104,8 @@
       ],
       "term_links": {
         "micropsia": "PER_018",
-        "macropsia": "PER_016"
+        "macropsia": "PER_016",
+        "metamorfopsias": "PER_017"
       },
       "notes": "Distorsión de estímulos reales en intensidad, tamaño o forma. No implican creación de objetos inexistentes."
     }

@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (188)
+## Casos pendientes (171)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (188)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (171)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -80,21 +80,13 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | COG_005 · Pensamiento abstracto/concreto <!-- k:bd26e17213 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_001 · Apofanía <!-- k:5d3b5e7601 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_002 · BLIPS <!-- k:db492bcef9 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| DEL_003 · Celotipia (Síndrome de Otelo) <!-- k:3622579690 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_004 · Cristalización delirante <!-- k:6005b83d82 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_005 · Delirio de infestación (Ekbom) <!-- k:b7890e1e94 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| DEL_006 · Delirio de ruina/pobreza <!-- k:95d019693f --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| DEL_007 · Delirio grandioso <!-- k:551c0b2aa0 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_008 · Delirio místico-religioso de mandato <!-- k:2fc272335a --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_010 · Delirio primario (Jaspers) <!-- k:7e34932e64 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_012 · Delirio querulante <!-- k:f85aba087a --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| DEL_013 · Delirio referencial <!-- k:4fe0abdbbb --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| DEL_014 · Delirio somático monotemático <!-- k:24d0f183a4 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_015 · Difusión del pensamiento <!-- k:17bea2a8a3 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| DEL_016 · Erotomanía (Síndrome de Clérambault) <!-- k:4de20dc1ab --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| DEL_017 · Fenómenos de pasividad <!-- k:0b213512b4 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_018 · Humor delirante (Wahnstimmung) <!-- k:21ba5362ec --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| DEL_019 · Idea delirante de culpa <!-- k:3480a59876 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_020 · Ideas de referencia <!-- k:099a08b600 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_022 · Inserción del pensamiento <!-- k:ce2181ab1a --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | DEL_023 · Intermetamorfosis <!-- k:e8a4eabeb0 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -143,23 +135,14 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | NEU_007 · Paratonía (Gegenhalten) <!-- k:0a333f0b4e --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEU_008 · Rigidez en rueda dentada <!-- k:6124f578c4 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NSC_003 · Anomalía del sentido de agencia <!-- k:750cbfca03 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_001 · Acoasmas <!-- k:00f2c06c42 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_002 · Alucinaciones auditivas comentadoras <!-- k:66bf2e23d2 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_003 · Alucinaciones auditivas dialogantes <!-- k:6bbd1ab025 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_004 · Alucinaciones cenestésicas <!-- k:93a2033fee --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_005 · Alucinaciones hipnagógicas <!-- k:80cd6518c8 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_006 · Alucinaciones hipnopómpicas <!-- k:9aa156d9c4 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_007 · Alucinación extracampina <!-- k:56b09deced --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_008 · Alucinación funcional <!-- k:f5965f2b4c --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_009 · Alucinación refleja <!-- k:e95390bec7 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_012 · Distorsión perceptiva visual <!-- k:cefd5a799e --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_013 · Flashback <!-- k:9a4e601908 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_015 · Imagen eidética <!-- k:04fffb037e --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_017 · Metamorfopsia <!-- k:48e39c67b9 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_019 · Palinopsia <!-- k:f60f642609 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_020 · Pareidolia <!-- k:634f20d942 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PER_022 · Sentido de presencia <!-- k:fa432bae0c --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| PER_023 · Sonorización del pensamiento (Gedankenlautwerden) <!-- k:5e0493ec53 --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PHM_001 · Alteración del campo de conciencia (EASE) <!-- k:8af9c96868 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PHM_002 · Rapto de atención (EASE) <!-- k:e44c8fa0ce --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PHM_003 · Pérdida de la perspectiva (EASE) <!-- k:1013ed1df1 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -219,6 +202,23 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-12-02 · PER_023 · Sonorización del pensamiento (Gedankenlautwerden): expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · PER_017 · Metamorfopsia: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · PER_007 · Alucinación extracampina: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · PER_006 · Alucinaciones hipnopómpicas: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · PER_005 · Alucinaciones hipnagógicas: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · PER_004 · Alucinaciones cenestésicas: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · PER_003 · Alucinaciones auditivas dialogantes: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · PER_002 · Alucinaciones auditivas comentadoras: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · PER_001 · Acoasmas: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · DEL_019 · Idea delirante de culpa: expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · DEL_017 · Fenómenos de pasividad: expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · DEL_016 · Erotomanía (Síndrome de Clérambault): expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · DEL_014 · Delirio somático monotemático: expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · DEL_013 · Delirio referencial: expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · DEL_007 · Delirio grandioso: expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · DEL_006 · Delirio de ruina/pobreza: expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · DEL_003 · Celotipia (Síndrome de Otelo): expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-02 · THO_010 · Tangencialidad: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-02 · THO_004 · Circunstancialidad: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-02 · THO_002 · Asociación por consonancia (clang): expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

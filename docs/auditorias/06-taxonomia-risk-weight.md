@@ -201,6 +201,10 @@
 - **Decisión:** no crear `SPE_013`. El *Mutismo selectivo* (DSM-5 `313.23`, CIE-11 `6B06`) es un trastorno nosológico de ansiedad infantil, no un signo atómico independiente del examen mental.
 - **Cobertura actual verificada en `SPE_007` (*Mutismo*):** ya incluye `"situacional"` en `operationalization.time_relation`, contempla el mutismo selectivo/parcial en `subjective_marker`, `exclusions` (`CAT_004`) y `teaching_notes`, y no contiene ningún placeholder formal pendiente en `exclusions`. El clínico que evalúe mutismo situacional navega a `SPE_007` y consulta el trastorno en CIE-11.
 
+## Decisiones de selectividad en `03-dominios` (`emd-l40`)
+
+- **`DOM-07.ideas_delirantes` — `"delirio_mistico_religioso"`:** no se enlaza a `DEL_008`: `"delirio_mistico_religioso"` es un tema, no un constructo unitario, mientras que `DEL_008` (*Delirio místico-religioso de mandato*) exige instrucciones divinas que dirigen la conducta. Los constructos específicos ya quedan cubiertos por `DEL_007` (grandioso), `DEL_008` (de mandato) y `DEL_026` (revelación). Si en el futuro se requiere un constructo genérico de delirio religioso, crear término propio.
+
 
 
 
