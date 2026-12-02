@@ -273,6 +273,15 @@ for (const topic of TOPICS) {
   summary.push({ topic, count: rows.length, decided: rows.filter(r => decisions.get(r.key)?.decision).length, resolved: resolved.length });
 }
 
+const pendingCreations = [];
+for (const { term } of lexicon.terms) {
+  for (const e of term.exclusions || []) {
+    if (e.pending_term_creation === true && e.external_reference) {
+      pendingCreations.push({ term_id: term.term_id, canonical_name: term.canonical_name, external_reference: e.external_reference });
+    }
+  }
+}
+
 const index = [
   "# Auditorías del léxico",
   "",
@@ -284,6 +293,12 @@ const index = [
   "|---|---:|---:|---:|",
   ...summary.map(s => `| [${s.topic.title}](${s.topic.slug}.md) | ${s.count} | ${s.decided} | ${s.resolved} |`),
   "",
+  `## Diferenciales MSE pendientes de creación (\`pending_term_creation\`: ${pendingCreations.length})`,
+  "",
+  ...(pendingCreations.length
+    ? pendingCreations.map(p => `- \`${p.term_id}\` (*${p.canonical_name}*) → **${p.external_reference}**`)
+    : ["Ninguno."]),
+  "",
   "Orden sugerido: exclusiones y codificación primero (son errores de contenido), luego dominios y sinónimos (afectan a la búsqueda y al Integrador), y al final redacción y taxonomía. La cobertura de revisión avanza en paralelo.",
   ""
 ].join("\n");
@@ -291,3 +306,4 @@ fs.writeFileSync(path.join(OUT_DIR, "README.md"), index);
 
 console.log(`Auditorías → ${path.relative(ROOT, OUT_DIR)}/`);
 for (const s of summary) console.log(`  ${s.topic.slug.padEnd(24)} ${String(s.count).padStart(4)} pendientes · ${s.decided} con decisión · ${s.resolved} resueltos`);
+console.log(`  pending_term_creation    ${String(pendingCreations.length).padStart(4)} pendientes de crear`);

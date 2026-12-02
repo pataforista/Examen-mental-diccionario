@@ -14,4 +14,15 @@ Cada auditoría reúne un tipo de hallazgo que necesita **criterio clínico**: e
 | [Taxonomía y vocabularios](06-taxonomia.md) | 0 | 0 | 19 |
 | [Cobertura de la revisión clínica](07-cobertura-revision.md) | 0 | 0 | 296 |
 
+## Diferenciales MSE pendientes de creación (`pending_term_creation`: 8)
+
+- `CNS_005` (*Estupor psiquiátrico*) → **Estupor Orgánico**
+- `INS_001` (*Anosognosia*) → **Negación psicológica (denial)**
+- `MEM_008` (*Confabulación espontánea*) → **Mentira patológica (pseudología fantástica)**
+- `MEM_020` (*Memoria dependiente del estado*) → **Amnesia por intoxicación**
+- `VOL_001` (*Abulia*) → **Retardo psicomotor**
+- `VOL_004` (*Flexibilidad cérea*) → **Rigidez en rueda dentada**
+- `VOL_005` (*Hiperbulia*) → **Agitación psicomotora**
+- `VOL_009` (*Negativismo*) → **Oposicionismo**
+
 Orden sugerido: exclusiones y codificación primero (son errores de contenido), luego dominios y sinónimos (afectan a la búsqueda y al Integrador), y al final redacción y taxonomía. La cobertura de revisión avanza en paralelo.

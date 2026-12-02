@@ -285,6 +285,19 @@ const RULES = [
       return bad.length ? bad.map(e => `${e.term_id || "(sin term_id)"} (${e.canonical_name || e.external_reference || "sin nombre"})`).join(", ") : null;
     }
   },
+  {
+    id: "differential-context-invalido",
+    severity: "error",
+    title: "Bloque differential_context con formato inválido",
+    check: t => {
+      if (t.differential_context === undefined) return null;
+      if (!Array.isArray(t.differential_context)) return "differential_context debe ser un arreglo";
+      const bad = t.differential_context.filter(
+        d => !d || typeof d !== "object" || typeof d.concept !== "string" || !d.concept.trim() || typeof d.reason !== "string" || !d.reason.trim()
+      );
+      return bad.length ? `${bad.length} entrada(s) sin concept o reason válidos` : null;
+    }
+  },
 
   {
     id: "revision-invalida",
