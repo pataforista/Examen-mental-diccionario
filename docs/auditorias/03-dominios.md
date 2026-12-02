@@ -22,7 +22,7 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (189)
+## Casos pendientes (188)
 
 ### No figura en las listas de su dominio (Integrador y vista Dominios) (188)
 
@@ -217,14 +217,9 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | THO_010 · Tangencialidad <!-- k:dcd794913d --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | VOL_005 · Hiperbulia <!-- k:e60710d770 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 
-### Descriptor que coincide con un término del léxico sin enlazar (1)
-
-| Término o campo | Hallazgo | Decisión |
-|---|---|---|
-| DOM-05 · Habla y lenguaje <!-- k:7d27141f1a --> | velocidad_y_ritmo: "taquilalia" es sinónimo de SPE_010 (Presión de habla); enlázalo solo si es el mismo concepto | NO enlazar: taquilalia != presión de habla (contraejemplo de la guía) (2026-11-27) |
-
 ## Resueltos
 
+- 2026-12-02 · DOM-05 · Habla y lenguaje: velocidad_y_ritmo: "taquilalia" es sinónimo de SPE_010 (Presión de habla); enlázalo solo si es el mismo concepto — decisión: NO enlazar: taquilalia != presión de habla (contraejemplo de la guía) (2026-11-27)
 - 2026-12-01 · ARC_020 · Wahnstimmung: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · SELF_003 · Anosognosia psicótica: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-11-29 · INS_002 · Ausencia de insight psiquiátrico: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

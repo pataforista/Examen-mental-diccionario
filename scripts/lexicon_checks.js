@@ -464,7 +464,7 @@ const DOMAIN_RULES = [
       const out = [];
       for (const sc of d.subcomponents || []) {
         for (const label of sc.accepted_terms || []) {
-          if ((sc.term_links || {})[label]) continue;
+          if ((sc.term_links || {})[label] || (sc.no_link || []).includes(label)) continue;
           const k = normalize(label.replace(/_/g, " "));
           const byName = ctx.nameOwners.get(k) || ctx.nameOwners.get(k.replace(/\(.*?\)/g, "").trim());
           if (byName && byName.length === 1) {
