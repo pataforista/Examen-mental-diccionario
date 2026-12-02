@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (194)
+## Casos pendientes (188)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (194)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (188)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -58,7 +58,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | APP_002 · Aliño e higiene <!-- k:c00d37c4e7 --> | expresión principal en DOM-02, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | APP_003 · Contacto visual <!-- k:ba0cfc5cfe --> | expresión principal en DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | APP_004 · Facies y mímica <!-- k:24057c02e3 --> | expresión principal en DOM-02, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| APP_005 · Oposicionismo <!-- k:5e23159c2b --> | expresión principal en DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | ARC_007 · Ecmnesia <!-- k:a87cfddaeb --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | ARC_008 · Hipermnesia <!-- k:2fe320054f --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CAT_001 · Catatonia maligna <!-- k:9325cc19ed --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -68,7 +67,6 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | CNS_003 · Estado crepuscular <!-- k:79837813bf --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_004 · Estados oniroides / hipnagógicos patológicos <!-- k:9490eb8460 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_005 · Estupor psiquiátrico <!-- k:6875018e0b --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| CNS_006 · Lentitud del pensamiento (bradipsiquia) <!-- k:aa56629e46 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_007 · Letargo <!-- k:4d534282f7 --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_009 · Síncope <!-- k:5a59fb3b65 --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_010 · Trance <!-- k:db35259732 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -211,20 +209,22 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | TALD_015 · Parafasia semántica <!-- k:acb42489a1 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_017 · Pensamiento inhibido <!-- k:0d1bb103c5 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_018 · Pensamiento restringido <!-- k:c156dd2140 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| TALD_019 · Pobreza de contenido del habla <!-- k:4eb1809f3c --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_020 · Pobreza de pensamiento <!-- k:02feaaba46 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_021 · Pobreza del habla <!-- k:0f6942bc58 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_022 · Presión/agalopamiento de ideas <!-- k:0df0f6f850 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_023 · Rumiación <!-- k:2317f62210 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | TALD_024 · Ruptura del pensamiento <!-- k:33d7cd485e --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| THO_002 · Asociación por consonancia (clang) <!-- k:abacbc4d89 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| THO_004 · Circunstancialidad <!-- k:db798d00b4 --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | THO_008 · Paralogia <!-- k:b16f8b5f6f --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| THO_010 · Tangencialidad <!-- k:dcd794913d --> | expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | VOL_005 · Hiperbulia <!-- k:e60710d770 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 
 ## Resueltos
 
+- 2026-12-02 · THO_010 · Tangencialidad: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · THO_004 · Circunstancialidad: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · THO_002 · Asociación por consonancia (clang): expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · TALD_019 · Pobreza de contenido del habla: expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · CNS_006 · Lentitud del pensamiento (bradipsiquia): expresión principal en DOM-06, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-02 · APP_005 · Oposicionismo: expresión principal en DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-02 · DOM-04 · Psicomotricidad y conación: actividad_psicomotora: "enlentecimiento_psicomotor" es sinónimo de MOT_011 (Retardo psicomotor); enlázalo solo si es el mismo concepto
 - 2026-12-02 · DOM-04 · Psicomotricidad y conación: actividad_psicomotora: "agitacion_psicomotora" = MOT_012 (Agitación psicomotora); enlázalo en term_links
 - 2026-12-02 · MOT_012 · Agitación psicomotora: expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

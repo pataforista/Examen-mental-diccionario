@@ -25,6 +25,9 @@
         "taquipsiquia",
         "bradipsiquia"
       ],
+      "term_links": {
+        "bradipsiquia": "CNS_006"
+      },
       "notes": "Describe el tempo interno del pensamiento. No implica por sí misma alteración de la lógica."
     },
     {
@@ -42,6 +45,9 @@
       "term_links": {
         "asociaciones_laxas": "THO_001",
         "descarrilamiento": "TALD_003",
+        "pensamiento_tangencial": "THO_010",
+        "pensamiento_circunstancial": "THO_004",
+        "resonancia_o_rimas": "THO_002",
         "ensalada_de_palabras": "THO_007"
       },
       "notes": "Evalúa el nexo entre ideas sucesivas. 'Resonancia': asociación por sonido (ej. 'cine rima con fine, me siento fine'). 'Circunstancialidad' (con rodeos innecesarios) conserva meta final; 'tangencialidad' no."
@@ -54,13 +60,14 @@
         "bloqueo_del_pensamiento",
         "mente_en_blanco",
         "perseveracion",
-        "pobreza_informatica"
+        "pobreza_informativa"
       ],
       "term_links": {
         "bloqueo_del_pensamiento": "THO_003",
-        "perseveracion": "THO_009"
+        "perseveracion": "THO_009",
+        "pobreza_informativa": "TALD_019"
       },
-      "notes": "Pobreza informática (o de contenido): discurso fluido pero con información mínima o redundante (v.g. 'las cosas son como son porque al final la vida es así'). El bloqueo es observable; la mente en blanco es subjetiva."
+      "notes": "Pobreza informativa (o de contenido): discurso fluido pero con información mínima o redundante (v.g. 'las cosas son como son porque al final la vida es así'). El bloqueo es observable; la mente en blanco es subjetiva."
     },
     {
       "id": "direccionalidad",
