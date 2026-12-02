@@ -83,7 +83,10 @@
       "message": "Descartar lesión neurológica focal (parietal derecha o frontal) o deterioro neurocognitivo; en contexto psiquiátrico predice baja adherencia y riesgo de abandono terapéutico."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Contrastar la negación del paciente con el déficit objetivable en la exploración neurológica o neuropsicológica (hemiplejia, hemianopsia, déficit cognitivo).",
+    "Diferenciar de negación psicológica adaptativa y de insight nulo psiquiátrico (INS_008): la anosognosia estricta apunta a disfunción parietal derecha o frontal."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -99,8 +102,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "1c9f58d5264e81fc",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "1fb7db63f0590e7c",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

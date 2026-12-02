@@ -83,7 +83,10 @@
       "message": "Descartar lesión frontal o subcortical, depresión melancólica grave, catatonia o parkinsonismo; en grados severos vigilar ingesta, hidratación y deterioro funcional grave."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar si el paciente conserva el conocimiento de qué debería hacer y la fuerza motora, pero falla en iniciar y sostener la acción dirigida a metas.",
+    "Diferenciar de apatía (AFF_009, déficit afectivo-motivacional) y de depresión con retardo psicomotor; descartar lesión prefrontal o de ganglios basales."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
@@ -99,8 +102,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "33d422d5b1648fe8",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "42d18c4eac8b8c4f",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

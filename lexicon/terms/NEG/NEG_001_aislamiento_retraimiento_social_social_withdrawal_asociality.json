@@ -58,7 +58,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar trayectoria longitudinal desde el nivel premórbido (\"¿cuándo dejó de ver a sus amigos?\") y si el aislamiento cursa con indiferencia o deseo frustrado.",
+    "Diferenciar de evitación por fobia social, paranoia persecutoria o agorafobia: en el retraimiento negativo primario predomina la abulia y asocialidad."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -69,8 +72,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "5df080a9a759c54d",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "96388f5b4a54fd85",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

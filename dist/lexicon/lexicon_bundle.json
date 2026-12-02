@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-02T00:02:09.725Z",
+  "generated_at": "2026-12-02T00:15:52.640Z",
   "total_terms": 277,
   "terms": [
     {
@@ -5803,8 +5803,12 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
-      }
+        "date": "2026-12-02"
+      },
+      "teaching_notes": [
+        "Evaluar si coexiste con otros signos de la escala Bush-Francis (estupor, posturas, negativismo, Mitmachen) y si se comunica por escritura o gestos.",
+        "Diferenciar de afasia no fluente (SPE_012), mutismo selectivo o conversivo y mutismo por depresión melancólica grave; valorar respuesta a lorazepam de prueba."
+      ]
     },
     {
       "term_id": "CAT_005",
@@ -9627,7 +9631,10 @@
           "message": "Riesgo alto de conducta suicida, autonegligencia extrema e inanición/deshidratación; evaluar seguridad y estado médico."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar ideación nihilista corporal (\"mis órganos se pudrieron\") o existencial (\"estoy muerto\") y su grado de sistematización e irreductibilidad.",
+        "Fuerte asociación con depresión psicótica grave, riesgo suicida elevado o inanición por rechazo de ingesta; descartar también demencias y lesión parietal o frontal."
+      ],
       "cognitive_pitfalls": [],
       "examples": [
         {
@@ -9660,7 +9667,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-02"
       }
     },
     {
@@ -10692,7 +10699,10 @@
           "message": "Descartar lesión neurológica focal (parietal derecha o frontal) o deterioro neurocognitivo; en contexto psiquiátrico predice baja adherencia y riesgo de abandono terapéutico."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Contrastar la negación del paciente con el déficit objetivable en la exploración neurológica o neuropsicológica (hemiplejia, hemianopsia, déficit cognitivo).",
+        "Diferenciar de negación psicológica adaptativa y de insight nulo psiquiátrico (INS_008): la anosognosia estricta apunta a disfunción parietal derecha o frontal."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -10708,7 +10718,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -10771,7 +10781,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar si el síntoma o rasgo le genera conflicto interno o si lo percibe como parte valiosa, coherente y justificada de su identidad.",
+        "La egosintonía reduce drásticamente la demanda espontánea de ayuda y la adherencia (anorexia nerviosa, trastornos de personalidad, delirios); clave en el pronóstico terapéutico."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -10784,7 +10797,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -10852,7 +10865,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Indagar el nivel de angustia, rechazo y lucha activa contra el pensamiento o impulso intrusivo (\"sé que es absurdo pero no puedo evitarlo\").",
+        "Orienta a TOC, fobias o depresión con insight preservado (INS_004 ↔ INS_003); distinguir de pensamientos impuestos donde se pierde la autoría del yo."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -10865,7 +10881,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -11014,7 +11030,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar si la comprensión de enfermedad se traduce en cambios reales de conducta, autocuidado, prevención de recaídas y alianza terapéutica.",
+        "Diferenciar de insight intelectual (INS_007): aquí la asimilación afectiva modifica la actitud vital, no es mera repetición verbal del diagnóstico."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -11027,7 +11046,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -11095,7 +11114,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Preguntar cómo explica su ingreso o tratamiento y observar si recita términos médicos sin modificar conductas de riesgo ni adherencia real.",
+        "Trampa clínica frecuente: asumir buena conciencia de enfermedad solo porque el paciente conoce su diagnóstico verbalmente."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -11106,7 +11128,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -11270,7 +11292,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Desglosar las tres dimensiones de David (reconocimiento de trastorno, atribución de síntomas y necesidad de tratamiento) para ubicar qué falla.",
+        "Útil para diseñar psicoeducación dirigida: el paciente puede aceptar \"estrés o nervios\" y medicación sintomática aun negando el diagnóstico psicótico."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -11281,7 +11306,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -11349,7 +11374,10 @@
           "message": "La noesis de recuperación (insight súbito tras un brote psicótico) precipita con frecuencia episodio depresivo post-psicótico y riesgo suicida; evaluar ideación, plan y medios, y monitorizar en las semanas posteriores."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Vigilar la transición tras la remisión de psicosis aguda cuando el paciente toma conciencia súbita de lo ocurrido y de sus pérdidas o actos del brote.",
+        "Momento de altísimo riesgo de depresión post-psicótica y suicidio; requiere evaluación activa de ideación autolítica y soporte estrecho."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -11360,7 +11388,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -14572,7 +14600,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar si el movimiento o vocalización es rítmico, repetitivo, prolongado y carente de finalidad comunicativa o urgencia premonitoria.",
+        "Diferenciar de manierismos (MOT_008, gestos estilizados con propósito idiosincrásico) y tics (MOT_010, súbitos, breves y parcialmente suprimibles)."
+      ],
       "cognitive_pitfalls": [],
       "examples": [
         {
@@ -14601,7 +14632,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -14818,7 +14849,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar trayectoria longitudinal desde el nivel premórbido (\"¿cuándo dejó de ver a sus amigos?\") y si el aislamiento cursa con indiferencia o deseo frustrado.",
+        "Diferenciar de evitación por fobia social, paranoia persecutoria o agorafobia: en el retraimiento negativo primario predomina la abulia y asocialidad."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -14829,7 +14863,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -14920,7 +14954,10 @@
           "message": "Evaluar diagnóstico diferencial con depresión melancólica grave, afasia, sedación farmacológica y deterioro neurocognitivo antes de atribuir a síntoma negativo primario."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar tanto fluidez espontánea (latencia y longitud de respuestas) como contenido informativo (respuestas largas pero vacías) en entrevista abierta.",
+        "Descartar depresión melancólica con bradipsiquia (CNS_006), sedación por antipsicóticos, afasia (SPE_012) y deterioro cognitivo antes de concluir alogia primaria."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -14933,7 +14970,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -14999,7 +15036,10 @@
           "message": "Riesgo elevado de abandono, desnutrición, deshidratación, infecciones médicas y vulnerabilidad social; evaluar capacidad de autocuidado y necesidad de apoyo o protección."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Inspeccionar vestimenta, higiene corporal, estado dental y nutricional, y corroborar con red familiar condiciones del domicilio.",
+        "Diferenciar de abandono agudo en melancolía severa, TOC paralizante o demencia; en fases avanzadas puede exigir activación de trabajo social o soporte domiciliario."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -15012,7 +15052,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -25828,7 +25868,10 @@
           "message": "Descartar lesión frontal o subcortical, depresión melancólica grave, catatonia o parkinsonismo; en grados severos vigilar ingesta, hidratación y deterioro funcional grave."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar si el paciente conserva el conocimiento de qué debería hacer y la fuerza motora, pero falla en iniciar y sostener la acción dirigida a metas.",
+        "Diferenciar de apatía (AFF_009, déficit afectivo-motivacional) y de depresión con retardo psicomotor; descartar lesión prefrontal o de ganglios basales."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
@@ -25844,7 +25887,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -25901,7 +25944,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar vacilaciones motoras repetidas (acercar y retirar la mano, iniciar un paso y frenar) o parálisis decisional ante tareas simples.",
+        "Diferenciar de bloqueo motor parkinsoniano (freezing) y de ambitendencia (ARC_001, manifestación motora extrema en serie catatónica)."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -25914,7 +25960,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -25987,7 +26033,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Observar si el paciente imita de forma automática e involuntaria gestos o posturas del examinador sin instrucción previa.",
+        "Diferenciar de obediencia automática (CAT_005, cumplimiento de órdenes verbales) y de imitación social normal; buscar otros signos frontales o catatónicos."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -26000,7 +26049,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -26092,7 +26141,10 @@
           "message": "Signo patognomónico de catatonia: evaluar síndrome catatónico completo, descartar etiología médica o tóxica y vigilar riesgo de inmovilidad, deshidratación, tromboembolismo y catatonia maligna."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Explorar movilizando suavemente un brazo para detectar resistencia plástica inicial leve y mantenimiento prolongado de la postura antigravitatoria.",
+        "Signo patognomónico de catatonia: diferenciar de paratonía (NEU_007, resistencia proporcional a la fuerza) y rigidez en rueda dentada parkinsoniana."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -26105,7 +26157,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -26173,7 +26225,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Indagar multiplicación simultánea de proyectos, decisiones impulsivas e inicio de múltiples actividades sin llegar a concluirlas.",
+        "Diferenciar de agitación psicomotora (inquietud motora desorganizada sin propósito, no confundir con RSK_001 que es riesgo autolítico): en la hiperbulia maníaca hay exceso de iniciativa y propósitos."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -26184,7 +26239,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -26252,7 +26307,10 @@
         }
       ],
       "alerts": [],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Evaluar qué actividades cotidianas mantiene (rutinas simples) y cuáles abandona (tareas complejas que exigen planificación y esfuerzo sostenido).",
+        "Diferenciar de abulia (VOL_001, grado severo) y de fatiga somática médica (anemia, hipotiroidismo) o sedación farmacológica."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -26263,7 +26321,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     },
     {
@@ -26436,7 +26494,10 @@
           "message": "Signo cardinal de catatonia: vigilar rechazo de ingesta, hidratación y medicación y evaluar causa orgánica o progresión a catatonia maligna."
         }
       ],
-      "teaching_notes": [],
+      "teaching_notes": [
+        "Distinguir entre negativismo pasivo (no responder ni moverse ante la indicación) y activo (ejecutar exactamente la acción contraria).",
+        "Diferenciar de oposicionismo conductual deliberado u hostilidad: el negativismo catatónico es automático, inmotivado y resistente a persuasión o negociación."
+      ],
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
@@ -26449,7 +26510,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       }
     }
   ]

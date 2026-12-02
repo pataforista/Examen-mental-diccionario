@@ -87,7 +87,10 @@
       "message": "Signo patognomónico de catatonia: evaluar síndrome catatónico completo, descartar etiología médica o tóxica y vigilar riesgo de inmovilidad, deshidratación, tromboembolismo y catatonia maligna."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar movilizando suavemente un brazo para detectar resistencia plástica inicial leve y mantenimiento prolongado de la postura antigravitatoria.",
+    "Signo patognomónico de catatonia: diferenciar de paratonía (NEU_007, resistencia proporcional a la fuerza) y rigidez en rueda dentada parkinsoniana."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -100,8 +103,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "691ef0e3281d5e73",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "a41f0ee021ac5fc9",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

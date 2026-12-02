@@ -171,6 +171,8 @@
 - **Opción A aceptada (`emd-as2`):** las `teaching_notes` forman parte de `reviewHash` en `scripts/lexicon_checks.js` y, por tanto, de la firma clínica. Cada adición de notas docentes requiere re-firma del término con nota estandarizada (*"Re-firmado por adición de teaching_notes (emd-as2). Contenido clínico nuclear sin cambios."*). Si en el futuro se desea separar firma clínica de editorial, abrir un issue propio de migración de `reviewHash` (Opción B).
 - **Bloque D1 (`AFF_*`, 23 términos):** añadidas 2 notas docentes clínicas por término y re-firmados los 23 manteniendo **277/277 (100 %)**.
 - **Bloque D2 (`CNS_*` + `MEM_*`, 27 términos):** añadidas 2 notas docentes clínicas por término y re-firmados los 27 manteniendo **277/277 (100 %)**. Pendiente editorial anotado: normalizar `canonical_name` de `CNS_004` (p. ej. *"Estados oniroides / hipnagógicos patológicos"*) en pasada posterior.
+- **Bloque D3 (20 términos finales — cierre `emd-as2`):** añadidas 2 notas docentes clínicas por término (`CAT_004`, `DEL_029`, `INS_*`, `MOT_007`, `NEG_*`, `VOL_*`) y re-firmados los 20 manteniendo **277/277 (100 %)** y dejando **`sin-docencia = 0`** en todo el léxico.
+
 
 
 

@@ -61,7 +61,10 @@
       "message": "Riesgo elevado de abandono, desnutrición, deshidratación, infecciones médicas y vulnerabilidad social; evaluar capacidad de autocuidado y necesidad de apoyo o protección."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Inspeccionar vestimenta, higiene corporal, estado dental y nutricional, y corroborar con red familiar condiciones del domicilio.",
+    "Diferenciar de abandono agudo en melancolía severa, TOC paralizante o demencia; en fases avanzadas puede exigir activación de trabajo social o soporte domiciliario."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -74,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "2e0464472557f8f2",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "b41c593341560ffe",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

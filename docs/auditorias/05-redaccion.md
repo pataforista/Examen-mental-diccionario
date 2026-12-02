@@ -22,35 +22,32 @@ Planilla (`marcador_subjetivo`, `nombre`, `notas_docentes`) o el archivo del té
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (20)
+## Casos pendientes (0)
 
-### Sin notas docentes (20)
-
-| Término o campo | Hallazgo | Decisión |
-|---|---|---|
-| CAT_004 · Mutismo catatónico <!-- k:d3d47f5291 --> | sin teaching_notes |  |
-| DEL_029 · Síndrome de Cotard <!-- k:f461f95d00 --> | sin teaching_notes |  |
-| INS_001 · Anosognosia <!-- k:b688184c55 --> | sin teaching_notes |  |
-| INS_003 · Egosintonía <!-- k:965fadaf37 --> | sin teaching_notes |  |
-| INS_004 · Egodistonía <!-- k:e04aca1537 --> | sin teaching_notes |  |
-| INS_006 · Insight emocional <!-- k:a3787826c5 --> | sin teaching_notes |  |
-| INS_007 · Insight intelectual <!-- k:baa29674ec --> | sin teaching_notes |  |
-| INS_009 · Insight parcial <!-- k:16dbc0f98f --> | sin teaching_notes |  |
-| INS_010 · Noesis de recuperación <!-- k:74330ccbab --> | sin teaching_notes |  |
-| MOT_007 · Estereotipia <!-- k:9efb19beaf --> | sin teaching_notes |  |
-| NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality) <!-- k:5aefa374e1 --> | sin teaching_notes |  |
-| NEG_002 · Alogia <!-- k:45b1168b05 --> | sin teaching_notes |  |
-| NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto) <!-- k:3765a2ea8f --> | sin teaching_notes |  |
-| VOL_001 · Abulia <!-- k:17d2271175 --> | sin teaching_notes |  |
-| VOL_002 · Ambivalencia volitiva <!-- k:6599f26479 --> | sin teaching_notes |  |
-| VOL_003 · Ecopraxia <!-- k:e9b6566bc4 --> | sin teaching_notes |  |
-| VOL_004 · Flexibilidad cérea <!-- k:e9740ab8fe --> | sin teaching_notes |  |
-| VOL_005 · Hiperbulia <!-- k:093b80eeae --> | sin teaching_notes |  |
-| VOL_006 · Hipobulia <!-- k:138df43934 --> | sin teaching_notes |  |
-| VOL_009 · Negativismo <!-- k:f1a8f11620 --> | sin teaching_notes |  |
+Ninguno.
 
 ## Resueltos
 
+- 2026-12-02 · VOL_009 · Negativismo: sin teaching_notes
+- 2026-12-02 · VOL_006 · Hipobulia: sin teaching_notes
+- 2026-12-02 · VOL_005 · Hiperbulia: sin teaching_notes
+- 2026-12-02 · VOL_004 · Flexibilidad cérea: sin teaching_notes
+- 2026-12-02 · VOL_003 · Ecopraxia: sin teaching_notes
+- 2026-12-02 · VOL_002 · Ambivalencia volitiva: sin teaching_notes
+- 2026-12-02 · VOL_001 · Abulia: sin teaching_notes
+- 2026-12-02 · NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto): sin teaching_notes
+- 2026-12-02 · NEG_002 · Alogia: sin teaching_notes
+- 2026-12-02 · NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality): sin teaching_notes
+- 2026-12-02 · MOT_007 · Estereotipia: sin teaching_notes
+- 2026-12-02 · INS_010 · Noesis de recuperación: sin teaching_notes
+- 2026-12-02 · INS_009 · Insight parcial: sin teaching_notes
+- 2026-12-02 · INS_007 · Insight intelectual: sin teaching_notes
+- 2026-12-02 · INS_006 · Insight emocional: sin teaching_notes
+- 2026-12-02 · INS_004 · Egodistonía: sin teaching_notes
+- 2026-12-02 · INS_003 · Egosintonía: sin teaching_notes
+- 2026-12-02 · INS_001 · Anosognosia: sin teaching_notes
+- 2026-12-02 · DEL_029 · Síndrome de Cotard: sin teaching_notes
+- 2026-12-02 · CAT_004 · Mutismo catatónico: sin teaching_notes
 - 2026-12-02 · MEM_026 · Síndrome de Korsakoff: sin teaching_notes
 - 2026-12-02 · MEM_024 · Presque vu patológico: sin teaching_notes
 - 2026-12-02 · MEM_023 · Paramnesia reduplicativa: sin teaching_notes

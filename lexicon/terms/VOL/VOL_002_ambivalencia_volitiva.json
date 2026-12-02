@@ -52,7 +52,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar vacilaciones motoras repetidas (acercar y retirar la mano, iniciar un paso y frenar) o parálisis decisional ante tareas simples.",
+    "Diferenciar de bloqueo motor parkinsoniano (freezing) y de ambitendencia (ARC_001, manifestación motora extrema en serie catatónica)."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -65,8 +68,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "768b67e2865225c0",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "01de419b4f89b89d",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

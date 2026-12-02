@@ -68,7 +68,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar si la comprensión de enfermedad se traduce en cambios reales de conducta, autocuidado, prevención de recaídas y alianza terapéutica.",
+    "Diferenciar de insight intelectual (INS_007): aquí la asimilación afectiva modifica la actitud vital, no es mera repetición verbal del diagnóstico."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -81,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "d399fae798f97b7c",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "206c13d098c3ec0f",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

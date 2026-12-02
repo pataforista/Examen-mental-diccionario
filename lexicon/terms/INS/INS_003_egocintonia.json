@@ -58,7 +58,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Preguntar si el síntoma o rasgo le genera conflicto interno o si lo percibe como parte valiosa, coherente y justificada de su identidad.",
+    "La egosintonía reduce drásticamente la demanda espontánea de ayuda y la adherencia (anorexia nerviosa, trastornos de personalidad, delirios); clave en el pronóstico terapéutico."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -71,8 +74,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "374d1419aea437f0",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "8cf055c0f0d7d761",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

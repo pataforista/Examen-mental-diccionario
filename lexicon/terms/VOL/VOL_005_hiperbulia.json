@@ -63,7 +63,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Indagar multiplicación simultánea de proyectos, decisiones impulsivas e inicio de múltiples actividades sin llegar a concluirlas.",
+    "Diferenciar de agitación psicomotora (inquietud motora desorganizada sin propósito, no confundir con RSK_001 que es riesgo autolítico): en la hiperbulia maníaca hay exceso de iniciativa y propósitos."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -74,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "6c3d451d7f5d2d8a",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "404a93d258ffa695",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

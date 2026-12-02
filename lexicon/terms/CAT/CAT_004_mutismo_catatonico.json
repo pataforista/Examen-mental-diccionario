@@ -90,8 +90,12 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "f3389f4b9737b280",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
-  }
+    "date": "2026-12-02",
+    "content_hash": "c9c0ee9ec55fda35",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+  },
+  "teaching_notes": [
+    "Evaluar si coexiste con otros signos de la escala Bush-Francis (estupor, posturas, negativismo, Mitmachen) y si se comunica por escritura o gestos.",
+    "Diferenciar de afasia no fluente (SPE_012), mutismo selectivo o conversivo y mutismo por depresión melancólica grave; valorar respuesta a lorazepam de prueba."
+  ]
 }

@@ -86,7 +86,10 @@
       "message": "Evaluar diagnóstico diferencial con depresión melancólica grave, afasia, sedación farmacológica y deterioro neurocognitivo antes de atribuir a síntoma negativo primario."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Evaluar tanto fluidez espontánea (latencia y longitud de respuestas) como contenido informativo (respuestas largas pero vacías) en entrevista abierta.",
+    "Descartar depresión melancólica con bradipsiquia (CNS_006), sedación por antipsicóticos, afasia (SPE_012) y deterioro cognitivo antes de concluir alogia primaria."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -99,8 +102,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "7c9525b6793f5193",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "51282351cadba7ca",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

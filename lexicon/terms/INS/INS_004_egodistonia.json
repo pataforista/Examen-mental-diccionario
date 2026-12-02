@@ -63,7 +63,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Indagar el nivel de angustia, rechazo y lucha activa contra el pensamiento o impulso intrusivo (\"sé que es absurdo pero no puedo evitarlo\").",
+    "Orienta a TOC, fobias o depresión con insight preservado (INS_004 ↔ INS_003); distinguir de pensamientos impuestos donde se pierde la autoría del yo."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -76,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "fe2afe71c03a513e",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "b7bd96ee2cb157e0",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

@@ -63,7 +63,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Evaluar qué actividades cotidianas mantiene (rutinas simples) y cuáles abandona (tareas complejas que exigen planificación y esfuerzo sostenido).",
+    "Diferenciar de abulia (VOL_001, grado severo) y de fatiga somática médica (anemia, hipotiroidismo) o sedación farmacológica."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -74,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "0d400f0da01d06bb",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "cc81082bf7ee5f0c",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

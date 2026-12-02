@@ -35,7 +35,10 @@
       "message": "Riesgo alto de conducta suicida, autonegligencia extrema e inanición/deshidratación; evaluar seguridad y estado médico."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Explorar ideación nihilista corporal (\"mis órganos se pudrieron\") o existencial (\"estoy muerto\") y su grado de sistematización e irreductibilidad.",
+    "Fuerte asociación con depresión psicótica grave, riesgo suicida elevado o inanición por rechazo de ingesta; descartar también demencias y lesión parietal o frontal."
+  ],
   "cognitive_pitfalls": [],
   "examples": [
     {
@@ -68,8 +71,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "259b19815a3e1fbb",
-    "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "d2c3f5b4d75ba483",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

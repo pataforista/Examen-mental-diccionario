@@ -68,7 +68,10 @@
       "message": "Signo cardinal de catatonia: vigilar rechazo de ingesta, hidratación y medicación y evaluar causa orgánica o progresión a catatonia maligna."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Distinguir entre negativismo pasivo (no responder ni moverse ante la indicación) y activo (ejecutar exactamente la acción contraria).",
+    "Diferenciar de oposicionismo conductual deliberado u hostilidad: el negativismo catatónico es automático, inmotivado y resistente a persuasión o negociación."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -81,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "211220ab018f5060",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "9d94e758869f5b35",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

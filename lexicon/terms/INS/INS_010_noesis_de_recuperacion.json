@@ -63,7 +63,10 @@
       "message": "La noesis de recuperación (insight súbito tras un brote psicótico) precipita con frecuencia episodio depresivo post-psicótico y riesgo suicida; evaluar ideación, plan y medios, y monitorizar en las semanas posteriores."
     }
   ],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Vigilar la transición tras la remisión de psicosis aguda cuando el paciente toma conciencia súbita de lo ocurrido y de sus pérdidas o actos del brote.",
+    "Momento de altísimo riesgo de depresión post-psicótica y suicidio; requiere evaluación activa de ideación autolítica y soporte estrecho."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -74,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "e09a47fead983b60",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "a78e81e34203f1d6",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

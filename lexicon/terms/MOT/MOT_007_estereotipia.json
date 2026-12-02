@@ -50,7 +50,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Observar si el movimiento o vocalización es rítmico, repetitivo, prolongado y carente de finalidad comunicativa o urgencia premonitoria.",
+    "Diferenciar de manierismos (MOT_008, gestos estilizados con propósito idiosincrásico) y tics (MOT_010, súbitos, breves y parcialmente suprimibles)."
+  ],
   "cognitive_pitfalls": [],
   "examples": [
     {
@@ -79,8 +82,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "35bbe17bbf902ab8",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "d372c16181935f25",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }

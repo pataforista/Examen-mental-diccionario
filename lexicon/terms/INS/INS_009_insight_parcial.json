@@ -63,7 +63,10 @@
     }
   ],
   "alerts": [],
-  "teaching_notes": [],
+  "teaching_notes": [
+    "Desglosar las tres dimensiones de David (reconocimiento de trastorno, atribución de síntomas y necesidad de tratamiento) para ubicar qué falla.",
+    "Útil para diseñar psicoeducación dirigida: el paciente puede aceptar \"estrés o nervios\" y medicación sintomática aun negando el diagnóstico psicótico."
+  ],
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {},
@@ -74,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "691cc445b97450a4",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-02",
+    "content_hash": "a59eb0660f2fe164",
+    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   }
 }
