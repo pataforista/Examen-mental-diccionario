@@ -52,8 +52,8 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Depresión comórbida simple",
+      "term_id": "AFF_013",
+      "canonical_name": "Depresión",
       "reason": "La condición afectiva en este fenómeno está mecánicamente ligada a la adquisición del insight."
     }
   ],
@@ -78,7 +78,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "a78e81e34203f1d6",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "content_hash": "dcb6ae5ddb9485fe",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
   }
 }

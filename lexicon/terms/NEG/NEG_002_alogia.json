@@ -55,14 +55,19 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Bradipsiquia",
+      "term_id": "CNS_006",
+      "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
       "reason": "El bradipsiquico si fluye, aunque lentísimo y con cansancio vital y se llega a un constructo. El paciente Alógico no tiene una gran lentitud por sí per se si le sacas una palabra, simplemente la maquinaria ideativo-discursante conversacional carece del andamiaje profundo de contenido nuevo a manifestar que enlazar. Tácitamente bloqueando el discurso argumental creativo del intercambio conversacional bidireccional humano."
     },
     {
-      "term_id": "",
-      "canonical_name": "Afasia o Mutismo Psicógeno Selectivo",
-      "reason": "En la afasia cortical broca se aprecia discurrir con la falla en el polo expresivo sintáctico y lo reportan dolorosamente por la falla focal estricta de base. En este mutismo/pobreza esquizoideo, yace el desapego fundamental y falta del fondo de intercurso de pensamiento o social de ser humano sin el distrés típico en base focal expresiva."
+      "term_id": "SPE_012",
+      "canonical_name": "Afasia",
+      "reason": "En la afasia cortical (p. ej. Broca) se aprecia discurrir con falla en el polo expresivo sintáctico y el paciente la reporta con malestar por la falla focal; en la alogia yace el desapego y pobreza ideativa sin distrés focal expresivo."
+    },
+    {
+      "term_id": "SPE_007",
+      "canonical_name": "Mutismo",
+      "reason": "En el mutismo selectivo/psicógeno la inhibición del habla es situacional o reactiva manteniendo el fondo ideativo intacto; en la alogia hay empobrecimiento ideativo-discursivo estructural."
     },
     {
       "term_id": "CNS_006",
@@ -103,7 +108,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "6d7a0d211e201734",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "content_hash": "511fc29180ee36b4",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
   }
 }

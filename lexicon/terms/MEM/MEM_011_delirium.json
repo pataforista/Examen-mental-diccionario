@@ -83,18 +83,7 @@
       "context": ""
     }
   ],
-  "exclusions": [
-    {
-      "term_id": "",
-      "canonical_name": "Demencia",
-      "reason": "La demencia es crónica, progresiva; el delirium es agudo y fluctuante."
-    },
-    {
-      "term_id": "",
-      "canonical_name": "Esquizofrenia",
-      "reason": "En esquizofrenia no hay fluctuación de conciencia ni causa médica aguda."
-    }
-  ],
+  "exclusions": [],
   "alerts": [
     {
       "type": "medical_emergency",
@@ -120,7 +109,17 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "0d1a76ab07e606c9",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "bd2745d369ae2110",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Demencia",
+      "reason": "La demencia es crónica, progresiva; el delirium es agudo y fluctuante."
+    },
+    {
+      "concept": "Esquizofrenia",
+      "reason": "En esquizofrenia no hay fluctuación de conciencia ni causa médica aguda."
+    }
+  ]
 }

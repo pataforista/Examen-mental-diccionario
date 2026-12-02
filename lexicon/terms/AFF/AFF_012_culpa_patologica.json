@@ -62,11 +62,6 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Culpa adaptativa",
-      "reason": "La culpa adaptativa es proporcional al daño causado y motiva reparación; la patológica es desproporcionada y no se alivia."
-    },
-    {
       "term_id": "DEL_019",
       "canonical_name": "Idea delirante de culpa",
       "reason": "En la culpa patológica persiste cierto grado de criticidad o plausibilidad; en la idea delirante de culpa existe convicción fija e irreductible."
@@ -95,8 +90,14 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "449be25b51fe8dea",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "date": "2026-12-02",
+    "content_hash": "696620300802ae1c",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Culpa adaptativa",
+      "reason": "La culpa adaptativa es proporcional al daño causado y motiva reparación; la patológica es desproporcionada y no se alivia."
+    }
+  ]
 }

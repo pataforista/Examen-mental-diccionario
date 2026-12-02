@@ -276,9 +276,13 @@ const RULES = [
     severity: "error",
     title: "Exclusión que apunta a un término inexistente",
     check: (t, ctx) => {
-      // ref_status "forward" marca a propósito un término aún no redactado.
-      const bad = list(t.exclusions).filter(e => e.term_id && e.ref_status !== "forward" && !ctx.byId.has(e.term_id));
-      return bad.length ? bad.map(e => `${e.term_id} (${e.canonical_name || "sin nombre"})`).join(", ") : null;
+      // ref_status "forward" marca un término aún no redactado; pending_term_creation + external_reference marca un diferencial MSE externo pendiente.
+      const bad = list(t.exclusions).filter(e => {
+        if (e.pending_term_creation === true && e.external_reference && !e.term_id) return false;
+        if (!e.term_id) return true;
+        return e.ref_status !== "forward" && !ctx.byId.has(e.term_id);
+      });
+      return bad.length ? bad.map(e => `${e.term_id || "(sin term_id)"} (${e.canonical_name || e.external_reference || "sin nombre"})`).join(", ") : null;
     }
   },
 

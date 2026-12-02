@@ -86,11 +86,6 @@
       "term_id": "MEM_004",
       "canonical_name": "Amnesia disociativa",
       "reason": "La fuga es un sub-especificador de la amnesia disociativa que incluye el desplazamiento físico."
-    },
-    {
-      "term_id": "",
-      "canonical_name": "Trastorno disociativo de identidad",
-      "reason": "En la fuga la fragmentación de identidad es episódica y no hay alternancia sistemática entre estados-ego."
     }
   ],
   "alerts": [
@@ -128,7 +123,13 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "eff47dbed3879c98",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "e2715233b1779fa8",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Trastorno disociativo de identidad",
+      "reason": "En la fuga la fragmentación de identidad es episódica y no hay alternancia sistemática entre estados-ego."
+    }
+  ]
 }

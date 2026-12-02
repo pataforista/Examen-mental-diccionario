@@ -69,14 +69,9 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Amnesia anterógrada simple",
+      "term_id": "MEM_002",
+      "canonical_name": "Amnesia anterógrada",
       "reason": "Korsakoff incluye confabulación sistemática y es un síndrome con sustrato tiamínico definido."
-    },
-    {
-      "term_id": "",
-      "canonical_name": "Demencia",
-      "reason": "En Korsakoff los dominios cognitivos distintos a la memoria están relativamente preservados en fases iniciales."
     },
     {
       "term_id": "MEM_002",
@@ -110,7 +105,13 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "ee273512677733fb",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "4d1c6fc373b25efc",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Demencia",
+      "reason": "En Korsakoff los dominios cognitivos distintos a la memoria están relativamente preservados en fases iniciales."
+    }
+  ]
 }

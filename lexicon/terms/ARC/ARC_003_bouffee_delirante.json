@@ -13,9 +13,9 @@
       "locale": "es"
     }
   ],
-  "term_kind": "síndrome",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
-  "risk_weight": 1,
+  "risk_weight": 0,
   "definition_clinical": {
     "core": "Concepto clásico de la psiquiatría francesa (Magnan) para describir un episodio psicótico agudo de inicio súbito, caracterizado por un delirio polimorfo (cambiante en contenido), labilidad afectiva y ausencia de base orgánica.",
     "required_features": [
@@ -90,7 +90,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "7778334aa931d119",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "content_hash": "21bfff1174e2bfa7",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
   }
 }

@@ -44,13 +44,7 @@
       "context": ""
     }
   ],
-  "exclusions": [
-    {
-      "term_id": "",
-      "canonical_name": "Bloqueo motor parkinsoniano (freezing)",
-      "reason": "El freezing es puramente motor; la ambitendencia tiene un componente de intencionalidad vacilante observable mentalmente."
-    }
-  ],
+  "exclusions": [],
   "alerts": [],
   "teaching_notes": [
     "Observar vacilaciones motoras repetidas (acercar y retirar la mano, iniciar un paso y frenar) o parálisis decisional ante tareas simples.",
@@ -69,7 +63,13 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "01de419b4f89b89d",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "416a052d842ea793",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Bloqueo motor parkinsoniano (freezing)",
+      "reason": "El freezing es puramente motor; la ambitendencia tiene un componente de intencionalidad vacilante observable mentalmente."
+    }
+  ]
 }

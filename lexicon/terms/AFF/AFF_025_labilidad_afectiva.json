@@ -62,11 +62,6 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Afecto fugaz",
-      "reason": "El afecto fugaz implica emociones intensas pero breves (segundos); la labilidad implica oscilaciones sostenidas."
-    },
-    {
       "term_id": "AFF_022",
       "canonical_name": "Incontinencia afectiva",
       "reason": "La incontinencia afectiva suele tener base neurológica (síndrome pseudobulbar, ACV, EM) con incapacidad para contener el llanto o la risa; la labilidad afectiva es una oscilación emocional rápida más amplia."
@@ -97,8 +92,14 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "7a5eec92edeb8b36",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "date": "2026-12-02",
+    "content_hash": "d6b445f9b26c451d",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Afecto fugaz",
+      "reason": "El afecto fugaz implica emociones intensas pero breves (segundos); la labilidad implica oscilaciones sostenidas."
+    }
+  ]
 }

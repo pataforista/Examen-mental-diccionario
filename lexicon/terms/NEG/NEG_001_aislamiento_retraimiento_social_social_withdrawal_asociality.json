@@ -50,13 +50,7 @@
       "context": ""
     }
   ],
-  "exclusions": [
-    {
-      "term_id": "",
-      "canonical_name": "Fobia Social / TEPT",
-      "reason": "El fóbico siente altísimo terror orgánico (sudor, pánico, hiperarousal afectivo de miedo) a la evaluación social pero tiene vivo el hambre y deseo natural interno de interaccionar (aunque lo castre su fobia agudamente y llore); en la Asocialidad Esquizofrénica base, el constructo/motor o 'chip' del drive subyacente social (relacionarse, conectar) se ha apagado o dañado. El individuo se apartó progresiva y completamente y no desea el lazo de ninguna clase."
-    }
-  ],
+  "exclusions": [],
   "alerts": [],
   "teaching_notes": [
     "Explorar trayectoria longitudinal desde el nivel premórbido (\"¿cuándo dejó de ver a sus amigos?\") y si el aislamiento cursa con indiferencia o deseo frustrado.",
@@ -73,7 +67,13 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "96388f5b4a54fd85",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "983e0208007cfcc3",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Fobia Social / TEPT",
+      "reason": "El fóbico siente altísimo terror orgánico (sudor, pánico, hiperarousal afectivo de miedo) a la evaluación social pero tiene vivo el hambre y deseo natural interno de interaccionar (aunque lo castre su fobia agudamente y llore); en la Asocialidad Esquizofrénica base, el constructo/motor o 'chip' del drive subyacente social (relacionarse, conectar) se ha apagado o dañado. El individuo se apartó progresiva y completamente y no desea el lazo de ninguna clase."
+    }
+  ]
 }

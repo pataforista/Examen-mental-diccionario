@@ -67,8 +67,8 @@
       "reason": "La apatía es falta de motivación/interés; la abulia es la incapacidad ejecutiva de la acción voluntaria (pueden coexistir)."
     },
     {
-      "term_id": "",
-      "canonical_name": "Retardo psicomotor",
+      "external_reference": "Retardo psicomotor",
+      "pending_term_creation": true,
       "reason": "El retardo es lentitud generalizada; la abulia es la falla específica en la iniciación/sostenimiento del acto voluntario."
     },
     {
@@ -103,7 +103,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "42d18c4eac8b8c4f",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "content_hash": "b4ff6391a0115adb",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
   }
 }

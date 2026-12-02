@@ -57,11 +57,6 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Imitación social (mirroring)",
-      "reason": "El mirroring es sutil y facilita el rapport; la ecopraxia es burda, grosera y no contextual."
-    },
-    {
       "term_id": "CAT_005",
       "canonical_name": "Obediencia automática",
       "reason": "En la ecopraxia se copia la acción visualizada; en la obediencia automática se sigue la orden verbal sin vacilar."
@@ -85,7 +80,13 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "55ded4ebe1c08273",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "875a9c496bbdd092",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Imitación social (mirroring)",
+      "reason": "El mirroring es sutil y facilita el rapport; la ecopraxia es burda, grosera y no contextual."
+    }
+  ]
 }

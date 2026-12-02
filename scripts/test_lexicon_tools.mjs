@@ -61,7 +61,7 @@ fs.rmSync(dir, { recursive: true, force: true });
 const bundle = JSON.parse(fs.readFileSync(path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../lexicon/lexicon_bundle.json"), "utf8"));
 const byId = Object.fromEntries(bundle.terms.map(t => [t.term_id, t]));
 const expectedRisk = {
-  CAT_001: 5, SPE_007: 2, JUD_002: 1, ARC_003: 1, ARC_006: 0,
+  CAT_001: 5, SPE_007: 2, JUD_002: 1, ARC_003: 0, ARC_006: 0,
   ARC_013: 0, SNM_001: 5, SER_001: 5, CNS_002: 5, MEM_011: 3,
   RSK_003: 3, ARC_011: 0, HIS_003: 0, HIS_004: 0, HIS_005: 0,
   AFF_023: 2, DEL_003: 2, DEL_006: 2, DEL_008: 2, DEL_028: 2, DEL_029: 2
@@ -69,7 +69,7 @@ const expectedRisk = {
 const riskDiffs = Object.entries(expectedRisk).filter(([id, w]) => byId[id]?.risk_weight !== w).map(([id, w]) => `${id}=${byId[id]?.risk_weight} (esperado ${w})`);
 check(riskDiffs.length === 0, "recalibración risk_weight de los 21 términos", riskDiffs.join(", "));
 const dist = [0, 1, 2, 3, 4, 5].map(w => bundle.terms.filter(t => t.risk_weight === w).length);
-check(dist.join("/") === "110/109/43/5/3/7", `distribución risk_weight 0..5 = ${dist.join("/")}`, "esperado 110/109/43/5/3/7");
+check(dist.join("/") === "111/108/43/5/3/7", `distribución risk_weight 0..5 = ${dist.join("/")}`, "esperado 111/108/43/5/3/7");
 
 // 5. Snapshot textual de 15 definiciones críticas (evita cambios accidentales en definition_clinical.core).
 const coreSnapshot = {

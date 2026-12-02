@@ -68,11 +68,6 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Muerte Encefálica",
-      "reason": "La muerte encefálica presupone daño irreversible total del encéfalo, incluyendo abolición de los reflejos del tronco y apnea sostenida; un coma puede tener reflejos troncoencefálicos conservados y preservar autonomía respiratoria."
-    },
-    {
       "term_id": "MEM_025",
       "canonical_name": "Sopor",
       "reason": "En el sopor el paciente aún responde de forma transitoria a estímulos dolorosos intensos; en el coma existe arreactividad sostenida."
@@ -107,7 +102,13 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "f0fc408bab6c0b17",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "6d15ae7c1fbec746",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Muerte Encefálica",
+      "reason": "La muerte encefálica presupone daño irreversible total del encéfalo, incluyendo abolición de los reflejos del tronco y apnea sostenida; un coma puede tener reflejos troncoencefálicos conservados y preservar autonomía respiratoria."
+    }
+  ]
 }

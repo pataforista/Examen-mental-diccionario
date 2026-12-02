@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-02T00:33:21.953Z",
+  "generated_at": "2026-12-02T00:51:05.004Z",
   "total_terms": 277,
   "terms": [
     {
@@ -1102,11 +1102,6 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Culpa adaptativa",
-          "reason": "La culpa adaptativa es proporcional al daño causado y motiva reparación; la patológica es desproporcionada y no se alivia."
-        },
-        {
           "term_id": "DEL_019",
           "canonical_name": "Idea delirante de culpa",
           "reason": "En la culpa patológica persiste cierto grado de criticidad o plausibilidad; en la idea delirante de culpa existe convicción fija e irreductible."
@@ -1135,8 +1130,14 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
-      }
+        "date": "2026-12-02"
+      },
+      "differential_context": [
+        {
+          "concept": "Culpa adaptativa",
+          "reason": "La culpa adaptativa es proporcional al daño causado y motiva reparación; la patológica es desproporcionada y no se alivia."
+        }
+      ]
     },
     {
       "term_id": "AFF_013",
@@ -2412,11 +2413,6 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Afecto fugaz",
-          "reason": "El afecto fugaz implica emociones intensas pero breves (segundos); la labilidad implica oscilaciones sostenidas."
-        },
-        {
           "term_id": "AFF_022",
           "canonical_name": "Incontinencia afectiva",
           "reason": "La incontinencia afectiva suele tener base neurológica (síndrome pseudobulbar, ACV, EM) con incapacidad para contener el llanto o la risa; la labilidad afectiva es una oscilación emocional rápida más amplia."
@@ -2447,8 +2443,14 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
-      }
+        "date": "2026-12-02"
+      },
+      "differential_context": [
+        {
+          "concept": "Afecto fugaz",
+          "reason": "El afecto fugaz implica emociones intensas pero breves (segundos); la labilidad implica oscilaciones sostenidas."
+        }
+      ]
     },
     {
       "term_id": "AFF_026",
@@ -2883,11 +2885,6 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Crisis autonómica médica",
-          "reason": "Descartar causas médicas (arritmias, hipoglucemia, feocromocitoma) antes de codificar como pánico."
-        },
-        {
           "term_id": "AFF_007",
           "canonical_name": "Ansiedad",
           "reason": "El pánico es una crisis paroxística y discreta que alcanza su pico en minutos; la ansiedad es un estado de aprensión y preocupación más sostenido."
@@ -2918,8 +2915,14 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
-      }
+        "date": "2026-12-02"
+      },
+      "differential_context": [
+        {
+          "concept": "Crisis autonómica médica",
+          "reason": "Descartar causas médicas (arritmias, hipoglucemia, feocromocitoma) antes de codificar como pánico."
+        }
+      ]
     },
     {
       "term_id": "AFF_032",
@@ -3159,8 +3162,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Despersonalización afectiva",
+          "term_id": "SELF_005",
+          "canonical_name": "Despersonalización",
           "reason": "En la despersonalización las emociones se sienten 'apagadas' o 'como de otro'; en los sentimientos impuestos se sienten como activamente introducidos."
         }
       ],
@@ -3186,7 +3189,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-02"
       }
     },
     {
@@ -4109,9 +4112,9 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síndrome",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
-      "risk_weight": 1,
+      "risk_weight": 0,
       "definition_clinical": {
         "core": "Concepto clásico de la psiquiatría francesa (Magnan) para describir un episodio psicótico agudo de inicio súbito, caracterizado por un delirio polimorfo (cambiante en contenido), labilidad afectiva y ausencia de base orgánica.",
         "required_features": [
@@ -5956,11 +5959,6 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Astenia somática secundaria pura de patología física (p. ej. Anemia/Neoplasias) versus Anergia funcional Depresiva y Apatía",
-          "reason": "La Anemia, Hipotiroidismo, etc. generan astenia documentable con biomarcador somatomédico específico y directo aunque frecuentemente con-causante sindrómico; en contraste, la apatía (indiferencia motivación plana), anhedonia y el retardo psicomotor confluyen frecuentemente de la mano con este reporte vivencial."
-        },
-        {
           "term_id": "AFF_009",
           "canonical_name": "Apatía",
           "reason": "La anergia es carencia percibida de energía física/vital; la apatía es reducción primaria de la motivación, el interés y la iniciativa."
@@ -5987,7 +5985,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Astenia somática secundaria pura de patología física (p. ej. Anemia/Neoplasias) versus Anergia funcional Depresiva y Apatía",
+          "reason": "La Anemia, Hipotiroidismo, etc. generan astenia documentable con biomarcador somatomédico específico y directo aunque frecuentemente con-causante sindrómico; en contraste, la apatía (indiferencia motivación plana), anhedonia y el retardo psicomotor confluyen frecuentemente de la mano con este reporte vivencial."
+        }
+      ]
     },
     {
       "term_id": "CNS_002",
@@ -6059,11 +6063,6 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Muerte Encefálica",
-          "reason": "La muerte encefálica presupone daño irreversible total del encéfalo, incluyendo abolición de los reflejos del tronco y apnea sostenida; un coma puede tener reflejos troncoencefálicos conservados y preservar autonomía respiratoria."
-        },
-        {
           "term_id": "MEM_025",
           "canonical_name": "Sopor",
           "reason": "En el sopor el paciente aún responde de forma transitoria a estímulos dolorosos intensos; en el coma existe arreactividad sostenida."
@@ -6098,7 +6097,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Muerte Encefálica",
+          "reason": "La muerte encefálica presupone daño irreversible total del encéfalo, incluyendo abolición de los reflejos del tronco y apnea sostenida; un coma puede tener reflejos troncoencefálicos conservados y preservar autonomía respiratoria."
+        }
+      ]
     },
     {
       "term_id": "CNS_003",
@@ -6253,8 +6258,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Onirismo o Delirio y/o parasomnias (T. Comportamiento sueños REM)",
+          "term_id": "MEM_022",
+          "canonical_name": "Onirismo",
           "reason": "Su cualidad temporal subyace estricto al momento liminar al descanso y puede el individuo mantener recordatorios fidedignos vividos y precisos a posteriori muy dolorosos en la cognición despierta."
         }
       ],
@@ -6341,8 +6346,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Estupor Orgánico",
+          "external_reference": "Estupor Orgánico",
+          "pending_term_creation": true,
           "reason": "En el semi-sopor o estupor neurológico hay alteración verdadera en la excitabilidad/nivel real fisiológico de corteza-tronco (el cerebro 'apenas' enciende) con pobre apertura ocular ante estímulos, mientras que el estupor psicógeno/psiquiátrico cursa con apertura permanente de ojos (estado subyacente de vigilia inamovible)."
         },
         {
@@ -6560,11 +6565,6 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Narcolepsia",
-          "reason": "La narcolepsia (hipersomnia central) se caracteriza por crisis de sueño de entrada abrupta (irresistibles) frecuentemente asociadas a cataplexia, y no un letargo de base fluctuante dependiente del ambiente."
-        },
-        {
           "term_id": "MEM_025",
           "canonical_name": "Sopor",
           "reason": "En el letargo el paciente despierta con órdenes verbales simples; en el sopor solo responde a estímulos intensos y repetidos o dolorosos."
@@ -6593,7 +6593,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Narcolepsia",
+          "reason": "La narcolepsia (hipersomnia central) se caracteriza por crisis de sueño de entrada abrupta (irresistibles) frecuentemente asociadas a cataplexia, y no un letargo de base fluctuante dependiente del ambiente."
+        }
+      ]
     },
     {
       "term_id": "CNS_008",
@@ -6744,13 +6750,7 @@
           "context": ""
         }
       ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Crisis epiléptica generalizada (convulsión)",
-          "reason": "El síncope típicamente NO posee aura sensorial compleja, ni movimientos tonicoclónicos sostenidos (aunque puede haber mioclonías sincopales muy leves), y la recuperación del nivel de alerta es rápida frente al extenso período posictal confuso propio de la convulsión."
-        }
-      ],
+      "exclusions": [],
       "alerts": [
         {
           "type": "safety_critical",
@@ -6776,7 +6776,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Crisis epiléptica generalizada (convulsión)",
+          "reason": "El síncope típicamente NO posee aura sensorial compleja, ni movimientos tonicoclónicos sostenidos (aunque puede haber mioclonías sincopales muy leves), y la recuperación del nivel de alerta es rápida frente al extenso período posictal confuso propio de la convulsión."
+        }
+      ]
     },
     {
       "term_id": "CNS_010",
@@ -6835,13 +6841,7 @@
           "context": ""
         }
       ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Trance de Posesión Patológico",
-          "reason": "En el diagnóstico (CIE-11 6B62 Trastorno de trance y posesión), se reemplaza la identidad usual por el 'espíritu' o convicción delirante, ocurriendo esto sin aceptación o deseo cultural prestando profundo malestar e inhabilitación y ocurriendo repetitivamente fuera de ritos."
-        }
-      ],
+      "exclusions": [],
       "alerts": [],
       "teaching_notes": [
         "Explorar contexto cultural o religioso, grado de control voluntario, reversibilidad y presencia o no de amnesia posterior al episodio.",
@@ -6858,7 +6858,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Trance de Posesión Patológico",
+          "reason": "En el diagnóstico (CIE-11 6B62 Trastorno de trance y posesión), se reemplaza la identidad usual por el 'espíritu' o convicción delirante, ocurriendo esto sin aceptación o deseo cultural prestando profundo malestar e inhabilitación y ocurriendo repetitivamente fuera de ritos."
+        }
+      ]
     },
     {
       "term_id": "CNT_001",
@@ -10678,8 +10684,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Negación psicológica (denial)",
+          "external_reference": "Negación psicológica (denial)",
+          "pending_term_creation": true,
           "reason": "La negación psicológica protege de la angustia de estar enfermo; la anosognosia es una 'ceguera' cognitiva real al defecto, sin angustia asociada."
         },
         {
@@ -11363,8 +11369,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Depresión comórbida simple",
+          "term_id": "AFF_013",
+          "canonical_name": "Depresión",
           "reason": "La condición afectiva en este fenómeno está mecánicamente ligada a la adquisición del insight."
         }
       ],
@@ -11795,8 +11801,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Amnesia anterógrada orgánica",
+          "term_id": "MEM_002",
+          "canonical_name": "Amnesia anterógrada",
           "reason": "La disociativa carece de sustrato neurológico y muestra inconsistencias en perfil de errores."
         },
         {
@@ -12206,8 +12212,8 @@
           "reason": "La espontánea emerge sin ser elicitada; la provocada aparece en respuesta a preguntas directas."
         },
         {
-          "term_id": "",
-          "canonical_name": "Mentira patológica (pseudología fantástica)",
+          "external_reference": "Mentira patológica (pseudología fantástica)",
+          "pending_term_creation": true,
           "reason": "En la confabulación no hay intención de engaño ni beneficio secundario."
         },
         {
@@ -12387,13 +12393,7 @@
           "context": ""
         }
       ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Plagio consciente",
-          "reason": "El plagio implica conocimiento de la fuente e intención de apropiación; la criptomnesia carece de ambos."
-        }
-      ],
+      "exclusions": [],
       "alerts": [],
       "teaching_notes": [
         "Explorar si el paciente reconoce al confrontarlo suavemente que la idea o relato pudo originarse en una lectura, conversación o sueño previo.",
@@ -12412,7 +12412,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Plagio consciente",
+          "reason": "El plagio implica conocimiento de la fuente e intención de apropiación; la criptomnesia carece de ambos."
+        }
+      ]
     },
     {
       "term_id": "MEM_011",
@@ -12499,18 +12505,7 @@
           "context": ""
         }
       ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Demencia",
-          "reason": "La demencia es crónica, progresiva; el delirium es agudo y fluctuante."
-        },
-        {
-          "term_id": "",
-          "canonical_name": "Esquizofrenia",
-          "reason": "En esquizofrenia no hay fluctuación de conciencia ni causa médica aguda."
-        }
-      ],
+      "exclusions": [],
       "alerts": [
         {
           "type": "medical_emergency",
@@ -12536,7 +12531,17 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Demencia",
+          "reason": "La demencia es crónica, progresiva; el delirium es agudo y fluctuante."
+        },
+        {
+          "concept": "Esquizofrenia",
+          "reason": "En esquizofrenia no hay fluctuación de conciencia ni causa médica aguda."
+        }
+      ]
     },
     {
       "term_id": "MEM_012",
@@ -12692,11 +12697,6 @@
           "reason": "El jamais vu es la extrañeza de lo conocido; el déjà vu es la familiaridad de lo nuevo."
         },
         {
-          "term_id": "",
-          "canonical_name": "Aura epiléptica",
-          "reason": "El déjà vu epiléptico se repite estereotipadamente, frecuentemente con automatismos."
-        },
-        {
           "term_id": "MEM_012",
           "canonical_name": "Déjà senti",
           "reason": "El déjà vu es familiaridad perceptivo-situacional externa; el déjà senti es familiaridad interna con un estado emocional o pensamiento."
@@ -12725,7 +12725,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Aura epiléptica",
+          "reason": "El déjà vu epiléptico se repite estereotipadamente, frecuentemente con automatismos."
+        }
+      ]
     },
     {
       "term_id": "MEM_015",
@@ -12910,11 +12916,6 @@
           "term_id": "MEM_004",
           "canonical_name": "Amnesia disociativa",
           "reason": "La fuga es un sub-especificador de la amnesia disociativa que incluye el desplazamiento físico."
-        },
-        {
-          "term_id": "",
-          "canonical_name": "Trastorno disociativo de identidad",
-          "reason": "En la fuga la fragmentación de identidad es episódica y no hay alternancia sistemática entre estados-ego."
         }
       ],
       "alerts": [
@@ -12952,7 +12953,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Trastorno disociativo de identidad",
+          "reason": "En la fuga la fragmentación de identidad es episódica y no hay alternancia sistemática entre estados-ego."
+        }
+      ]
     },
     {
       "term_id": "MEM_018",
@@ -13194,8 +13201,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Amnesia por intoxicación",
+          "external_reference": "Amnesia por intoxicación",
+          "pending_term_creation": true,
           "reason": "La amnesia por intoxicación implica fallo de codificación; la memoria dependiente del estado implica dificultad de recuperación inter-estados con codificación preservada."
         }
       ],
@@ -13480,8 +13487,8 @@
           "reason": "Capgras afecta a personas (impostores), la paramnesia reduplicativa afecta a lugares u objetos."
         },
         {
-          "term_id": "",
-          "canonical_name": "Confabulación simple",
+          "term_id": "COG_002",
+          "canonical_name": "Confabulación",
           "reason": "La paramnesia reduplicativa tiene estructura temática específica (duplicación) y no es un relleno mnésico general."
         },
         {
@@ -13579,13 +13586,7 @@
           "context": ""
         }
       ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Anomia orgánica",
-          "reason": "La anomia orgánica implica pérdida de la representación léxica; el presque vu implica acceso bloqueado con representación preservada."
-        }
-      ],
+      "exclusions": [],
       "alerts": [],
       "teaching_notes": [
         "Observar frecuencia del bloqueo de recuperación léxica durante el habla espontánea y si genera frustración clínica significativa.",
@@ -13604,7 +13605,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Anomia orgánica",
+          "reason": "La anomia orgánica implica pérdida de la representación léxica; el presque vu implica acceso bloqueado con representación preservada."
+        }
+      ]
     },
     {
       "term_id": "MEM_025",
@@ -13779,14 +13786,9 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Amnesia anterógrada simple",
+          "term_id": "MEM_002",
+          "canonical_name": "Amnesia anterógrada",
           "reason": "Korsakoff incluye confabulación sistemática y es un síndrome con sustrato tiamínico definido."
-        },
-        {
-          "term_id": "",
-          "canonical_name": "Demencia",
-          "reason": "En Korsakoff los dominios cognitivos distintos a la memoria están relativamente preservados en fases iniciales."
         },
         {
           "term_id": "MEM_002",
@@ -13820,7 +13822,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Demencia",
+          "reason": "En Korsakoff los dominios cognitivos distintos a la memoria están relativamente preservados en fases iniciales."
+        }
+      ]
     },
     {
       "term_id": "MEM_027",
@@ -14841,13 +14849,7 @@
           "context": ""
         }
       ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Fobia Social / TEPT",
-          "reason": "El fóbico siente altísimo terror orgánico (sudor, pánico, hiperarousal afectivo de miedo) a la evaluación social pero tiene vivo el hambre y deseo natural interno de interaccionar (aunque lo castre su fobia agudamente y llore); en la Asocialidad Esquizofrénica base, el constructo/motor o 'chip' del drive subyacente social (relacionarse, conectar) se ha apagado o dañado. El individuo se apartó progresiva y completamente y no desea el lazo de ninguna clase."
-        }
-      ],
+      "exclusions": [],
       "alerts": [],
       "teaching_notes": [
         "Explorar trayectoria longitudinal desde el nivel premórbido (\"¿cuándo dejó de ver a sus amigos?\") y si el aislamiento cursa con indiferencia o deseo frustrado.",
@@ -14864,7 +14866,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Fobia Social / TEPT",
+          "reason": "El fóbico siente altísimo terror orgánico (sudor, pánico, hiperarousal afectivo de miedo) a la evaluación social pero tiene vivo el hambre y deseo natural interno de interaccionar (aunque lo castre su fobia agudamente y llore); en la Asocialidad Esquizofrénica base, el constructo/motor o 'chip' del drive subyacente social (relacionarse, conectar) se ha apagado o dañado. El individuo se apartó progresiva y completamente y no desea el lazo de ninguna clase."
+        }
+      ]
     },
     {
       "term_id": "NEG_002",
@@ -14923,14 +14931,19 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Bradipsiquia",
+          "term_id": "CNS_006",
+          "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
           "reason": "El bradipsiquico si fluye, aunque lentísimo y con cansancio vital y se llega a un constructo. El paciente Alógico no tiene una gran lentitud por sí per se si le sacas una palabra, simplemente la maquinaria ideativo-discursante conversacional carece del andamiaje profundo de contenido nuevo a manifestar que enlazar. Tácitamente bloqueando el discurso argumental creativo del intercambio conversacional bidireccional humano."
         },
         {
-          "term_id": "",
-          "canonical_name": "Afasia o Mutismo Psicógeno Selectivo",
-          "reason": "En la afasia cortical broca se aprecia discurrir con la falla en el polo expresivo sintáctico y lo reportan dolorosamente por la falla focal estricta de base. En este mutismo/pobreza esquizoideo, yace el desapego fundamental y falta del fondo de intercurso de pensamiento o social de ser humano sin el distrés típico en base focal expresiva."
+          "term_id": "SPE_012",
+          "canonical_name": "Afasia",
+          "reason": "En la afasia cortical (p. ej. Broca) se aprecia discurrir con falla en el polo expresivo sintáctico y el paciente la reporta con malestar por la falla focal; en la alogia yace el desapego y pobreza ideativa sin distrés focal expresivo."
+        },
+        {
+          "term_id": "SPE_007",
+          "canonical_name": "Mutismo",
+          "reason": "En el mutismo selectivo/psicógeno la inhibición del habla es situacional o reactiva manteniendo el fondo ideativo intacto; en la alogia hay empobrecimiento ideativo-discursivo estructural."
         },
         {
           "term_id": "CNS_006",
@@ -15023,13 +15036,7 @@
           "context": ""
         }
       ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Negligencia en Melancolía Severa Aguda o de TOC paralizante Agudo",
-          "reason": "El abandono transitorio en la fase melancólica o ansiosa incapacitante es temporal al ciclo de brote base; en la esquizofrenia esto representa el deterioro deficitario crónico estabilizado que 'corroía/emborronaba' inexorable y silenciosamente la capacidad ejecutiva premórbida previa."
-        }
-      ],
+      "exclusions": [],
       "alerts": [
         {
           "type": "safety_critical",
@@ -15053,7 +15060,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Negligencia en Melancolía Severa Aguda o de TOC paralizante Agudo",
+          "reason": "El abandono transitorio en la fase melancólica o ansiosa incapacitante es temporal al ciclo de brote base; en la esquizofrenia esto representa el deterioro deficitario crónico estabilizado que 'corroía/emborronaba' inexorable y silenciosamente la capacidad ejecutiva premórbida previa."
+        }
+      ]
     },
     {
       "term_id": "NEU_001",
@@ -25852,8 +25865,8 @@
           "reason": "La apatía es falta de motivación/interés; la abulia es la incapacidad ejecutiva de la acción voluntaria (pueden coexistir)."
         },
         {
-          "term_id": "",
-          "canonical_name": "Retardo psicomotor",
+          "external_reference": "Retardo psicomotor",
+          "pending_term_creation": true,
           "reason": "El retardo es lentitud generalizada; la abulia es la falla específica en la iniciación/sostenimiento del acto voluntario."
         },
         {
@@ -25936,13 +25949,7 @@
           "context": ""
         }
       ],
-      "exclusions": [
-        {
-          "term_id": "",
-          "canonical_name": "Bloqueo motor parkinsoniano (freezing)",
-          "reason": "El freezing es puramente motor; la ambitendencia tiene un componente de intencionalidad vacilante observable mentalmente."
-        }
-      ],
+      "exclusions": [],
       "alerts": [],
       "teaching_notes": [
         "Observar vacilaciones motoras repetidas (acercar y retirar la mano, iniciar un paso y frenar) o parálisis decisional ante tareas simples.",
@@ -25961,7 +25968,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Bloqueo motor parkinsoniano (freezing)",
+          "reason": "El freezing es puramente motor; la ambitendencia tiene un componente de intencionalidad vacilante observable mentalmente."
+        }
+      ]
     },
     {
       "term_id": "VOL_003",
@@ -26022,11 +26035,6 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Imitación social (mirroring)",
-          "reason": "El mirroring es sutil y facilita el rapport; la ecopraxia es burda, grosera y no contextual."
-        },
-        {
           "term_id": "CAT_005",
           "canonical_name": "Obediencia automática",
           "reason": "En la ecopraxia se copia la acción visualizada; en la obediencia automática se sigue la orden verbal sin vacilar."
@@ -26050,7 +26058,13 @@
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
         "date": "2026-12-02"
-      }
+      },
+      "differential_context": [
+        {
+          "concept": "Imitación social (mirroring)",
+          "reason": "El mirroring es sutil y facilita el rapport; la ecopraxia es burda, grosera y no contextual."
+        }
+      ]
     },
     {
       "term_id": "VOL_004",
@@ -26110,8 +26124,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Rigidez en rueda dentada",
+          "external_reference": "Rigidez en rueda dentada",
+          "pending_term_creation": true,
           "reason": "La patología extrapiramidal (parkinsonismo) tiene cata escalonada por temblor superpuesto, distinto de la plasticidad constante de la cera."
         },
         {
@@ -26219,8 +26233,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Agitación psicomotora",
+          "external_reference": "Agitación psicomotora",
+          "pending_term_creation": true,
           "reason": "La hiperbulia implica acciones dirigidas a metas (aunque desorganizadas); la agitación son movimientos sin propósito."
         }
       ],
@@ -26483,8 +26497,8 @@
       ],
       "exclusions": [
         {
-          "term_id": "",
-          "canonical_name": "Oposicionismo",
+          "external_reference": "Oposicionismo",
+          "pending_term_creation": true,
           "reason": "El oposicionismo (ej. trastorno negativista desafiante) tiene intención interpersonal, rebeldía y carga afectiva irritable; el negativismo catatónico es frío, automático y psicomotor."
         }
       ],

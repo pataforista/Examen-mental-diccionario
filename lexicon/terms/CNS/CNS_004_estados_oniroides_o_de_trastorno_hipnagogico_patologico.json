@@ -55,8 +55,8 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Onirismo o Delirio y/o parasomnias (T. Comportamiento sueños REM)",
+      "term_id": "MEM_022",
+      "canonical_name": "Onirismo",
       "reason": "Su cualidad temporal subyace estricto al momento liminar al descanso y puede el individuo mantener recordatorios fidedignos vividos y precisos a posteriori muy dolorosos en la cognición despierta."
     }
   ],
@@ -76,7 +76,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "f47d291db9c961b1",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "content_hash": "33428965faf97990",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
   }
 }

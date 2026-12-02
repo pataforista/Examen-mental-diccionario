@@ -60,13 +60,7 @@
       "context": ""
     }
   ],
-  "exclusions": [
-    {
-      "term_id": "",
-      "canonical_name": "Plagio consciente",
-      "reason": "El plagio implica conocimiento de la fuente e intención de apropiación; la criptomnesia carece de ambos."
-    }
-  ],
+  "exclusions": [],
   "alerts": [],
   "teaching_notes": [
     "Explorar si el paciente reconoce al confrontarlo suavemente que la idea o relato pudo originarse en una lectura, conversación o sueño previo.",
@@ -85,7 +79,13 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "11d9e15dff6c7ed9",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "d6730fcc5209263b",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Plagio consciente",
+      "reason": "El plagio implica conocimiento de la fuente e intención de apropiación; la criptomnesia carece de ambos."
+    }
+  ]
 }

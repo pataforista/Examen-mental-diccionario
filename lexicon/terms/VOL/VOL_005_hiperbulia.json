@@ -57,8 +57,8 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Agitación psicomotora",
+      "external_reference": "Agitación psicomotora",
+      "pending_term_creation": true,
       "reason": "La hiperbulia implica acciones dirigidas a metas (aunque desorganizadas); la agitación son movimientos sin propósito."
     }
   ],
@@ -78,7 +78,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "404a93d258ffa695",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "content_hash": "c689cb8322ae20e9",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
   }
 }

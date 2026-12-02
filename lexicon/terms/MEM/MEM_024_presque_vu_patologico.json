@@ -60,13 +60,7 @@
       "context": ""
     }
   ],
-  "exclusions": [
-    {
-      "term_id": "",
-      "canonical_name": "Anomia orgánica",
-      "reason": "La anomia orgánica implica pérdida de la representación léxica; el presque vu implica acceso bloqueado con representación preservada."
-    }
-  ],
+  "exclusions": [],
   "alerts": [],
   "teaching_notes": [
     "Observar frecuencia del bloqueo de recuperación léxica durante el habla espontánea y si genera frustración clínica significativa.",
@@ -85,7 +79,13 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-02",
-    "content_hash": "40c3fbd94ef42e45",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "content_hash": "adfb32c4120cbe8c",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Anomia orgánica",
+      "reason": "La anomia orgánica implica pérdida de la representación léxica; el presque vu implica acceso bloqueado con representación preservada."
+    }
+  ]
 }

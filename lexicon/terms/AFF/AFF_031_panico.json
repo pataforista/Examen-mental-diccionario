@@ -63,11 +63,6 @@
   ],
   "exclusions": [
     {
-      "term_id": "",
-      "canonical_name": "Crisis autonómica médica",
-      "reason": "Descartar causas médicas (arritmias, hipoglucemia, feocromocitoma) antes de codificar como pánico."
-    },
-    {
       "term_id": "AFF_007",
       "canonical_name": "Ansiedad",
       "reason": "El pánico es una crisis paroxística y discreta que alcanza su pico en minutos; la ansiedad es un estado de aprensión y preocupación más sostenido."
@@ -98,8 +93,14 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "ea7972b411f946a9",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
-  }
+    "date": "2026-12-02",
+    "content_hash": "868f1d0d3b154e87",
+    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+  },
+  "differential_context": [
+    {
+      "concept": "Crisis autonómica médica",
+      "reason": "Descartar causas médicas (arritmias, hipoglucemia, feocromocitoma) antes de codificar como pánico."
+    }
+  ]
 }

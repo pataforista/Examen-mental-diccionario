@@ -177,9 +177,10 @@
 
 - **28 observables del discurso/habla reclasificados `síntoma → signo`:** `THO_*` (8, incluido `THO_003`), `TALD_*` objetivos (11) y `SPE_*` (9).
 - **3 cuadros afectivos sindrómicos reclasificados `síntoma → síndrome`:** `AFF_013` (*Depresión*), `AFF_019` (*Hipomanía*) y `AFF_027` (*Manía*).
-- **`ARC_*`:** `ARC_003` (*Bouffée délirante*, `6A23`) pasa de `estado → síndrome` (mantiene `w=1` por vigencia clínica en la tradición francesa y assert de Commit D); `ARC_012` (*Locura de la duda*) y `ARC_018` (*Paranoia querulans*) pasan a `concepto_historico` y `w=0` (por regla `concepto_historico => risk_weight: 0`). Pendiente anotado para pasada posterior: revisar `ARC_004` y `ARC_013` (actualmente `estado`, `w=0`).
+- **`ARC_*`:** `ARC_003` (*Bouffée délirante*, `6A23`) pasa a `concepto_historico` y `w=0` (corregido en `emd-o5d-fix` / `emd-ccd` por coherencia con `ARC_002/006/009/012/015/017/018/019` y su modelado como precursor histórico sin alerta clínica); `ARC_012` (*Locura de la duda*) y `ARC_018` (*Paranoia querulans*) pasan a `concepto_historico` y `w=0` (por regla `concepto_historico => risk_weight: 0`). Pendiente anotado para pasada posterior: revisar `ARC_004` y `ARC_013` (actualmente `estado`, `w=0`).
 - **Normalización de nombres:** `CNS_004` → `"Estados oniroides / hipnagógicos patológicos"` (sincronizado en `MEM_022`) y `CNS_006` → `"Lentitud del pensamiento (bradipsiquia)"` (sincronizado en `NEG_002`, `PHM_004`, `SPE_004`, `TALD_017`).
-- **Distribución final `risk_weight` 0..5:** **`110 / 109 / 43 / 5 / 3 / 7`** (**277 términos activos**, los 41 modificados re-firmados → **277/277 vigentes**).
+- **Excepción `taquilalia` (`emd-uff`):** `taquilalia` no enlaza a `SPE_010` (*Presión de habla*): conceptos distintos (aceleración del habla vs presión). Excepción explícita en `DOM-05.velocidad_y_ritmo.no_link` y soporte en `scripts/lexicon_checks.js`.
+- **Distribución final `risk_weight` 0..5:** **`111 / 108 / 43 / 5 / 3 / 7`** (**277 términos activos**, **277/277 vigentes**).
 
 
 
