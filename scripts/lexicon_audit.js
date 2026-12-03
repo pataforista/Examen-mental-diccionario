@@ -64,7 +64,7 @@ const TOPICS = [
     decide: [
       "**El dominio lo lista, pero el término no lo declara:** decide la relación (expresión principal, signo asociado, contexto de riesgo…) y agrégala al término.",
       "**Posible enlace por sinónimo:** enlaza solo si es el mismo concepto. Ejemplo: la taquilalia (habla rápida) no equivale a la presión del habla.",
-      "**No figura en las listas de su dominio:** decide si el Integrador debe ofrecerlo como opción al redactar. No todo término del diccionario es un descriptor útil para redactar; muchos conceptos históricos o teóricos no lo son. Anota «no aplica» cuando sea así."
+      "**No figura en las listas de su dominio (`fuera-de-listas`, informativo):** el Integrador solo enlaza descriptores operativos con correspondencia 1:1. Quedan aceptados como **ruido legítimo** (sin forzar `accepted_terms` ni `term_links` artificiales): síndromes, dimensiones o términos paraguas desglosados en grados/subtipos, variantes fenoménicas específicas y conceptos históricos o teóricos (`emd-l40`)."
     ],
     fix: "Relación del término: `domain_links` en su archivo. Listas: `npm run term:new … --lista DOM-xx/subcomponente` para términos nuevos, o en el archivo del dominio `accepted_terms` (respetando el orden clínico) más `term_links`."
   },

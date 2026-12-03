@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-02T01:05:29.710Z",
+  "generated_at": "2026-12-03T00:39:58.474Z",
   "total_terms": 285,
   "terms": [
     {
@@ -4146,7 +4146,7 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-11",
+          "domain_id": "DOM-01",
           "relation": "historical_precursor",
           "context": "estados_confusionales"
         }
@@ -4192,7 +4192,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-03"
       }
     },
     {
@@ -4510,7 +4510,7 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-11",
+          "domain_id": "DOM-10",
           "relation": "primary_expression",
           "context": "memoria_y_conciencia"
         }
@@ -4556,7 +4556,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-03"
       }
     },
     {
@@ -4593,7 +4593,7 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-11",
+          "domain_id": "DOM-10",
           "relation": "primary_expression",
           "context": "memoria"
         }
@@ -4639,7 +4639,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-03"
       }
     },
     {
@@ -4779,7 +4779,7 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-03",
+          "domain_id": "DOM-09",
           "relation": "historical_precursor",
           "context": "trastorno_bipolar"
         }
@@ -4826,7 +4826,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-03"
       }
     },
     {
@@ -4959,7 +4959,7 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-03",
+          "domain_id": "DOM-09",
           "relation": "historical_precursor",
           "context": "depresion_y_melancolia"
         }
@@ -4999,7 +4999,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-03"
       }
     },
     {
@@ -6156,8 +6156,8 @@
       "domain_links": [
         {
           "domain_id": "DOM-10",
-          "relation": "primary_expression",
-          "context": ""
+          "relation": "secondary_expression",
+          "context": "abolicion_actividad_cognitiva"
         },
         {
           "domain_id": "DOM-01",
@@ -6205,7 +6205,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       "differential_context": [
         {
@@ -6272,8 +6272,8 @@
         },
         {
           "domain_id": "DOM-10",
-          "relation": "primary_expression",
-          "context": ""
+          "relation": "secondary_expression",
+          "context": "amnesia_del_episodio"
         }
       ],
       "exclusions": [
@@ -6307,7 +6307,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       }
     },
     {
@@ -6668,8 +6668,8 @@
         },
         {
           "domain_id": "DOM-10",
-          "relation": "primary_expression",
-          "context": ""
+          "relation": "secondary_expression",
+          "context": "hipoprosexia_secundaria"
         }
       ],
       "exclusions": [
@@ -6701,7 +6701,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       "differential_context": [
         {
@@ -6855,8 +6855,8 @@
         },
         {
           "domain_id": "DOM-10",
-          "relation": "primary_expression",
-          "context": ""
+          "relation": "secondary_expression",
+          "context": "recuperacion_cognitiva_rapida"
         }
       ],
       "exclusions": [],
@@ -6884,7 +6884,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       "differential_context": [
         {
@@ -11916,7 +11916,7 @@
         },
         {
           "domain_id": "DOM-10",
-          "relation": "primary_expression",
+          "relation": "secondary_expression",
           "context": "funciones_cognitivas"
         }
       ],
@@ -11951,7 +11951,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-03"
       }
     },
     {
@@ -12819,9 +12819,14 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-10",
+          "domain_id": "DOM-01",
           "relation": "primary_expression",
-          "context": ""
+          "context": "conciencia_y_orientacion"
+        },
+        {
+          "domain_id": "DOM-10",
+          "relation": "secondary_expression",
+          "context": "atencion_y_cognicion"
         }
       ],
       "exclusions": [
@@ -12855,7 +12860,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       "differential_context": [
         {
@@ -13120,8 +13125,8 @@
         },
         {
           "domain_id": "DOM-10",
-          "relation": "primary_expression",
-          "context": ""
+          "relation": "secondary_expression",
+          "context": "desorientacion_e_inatencion"
         }
       ],
       "exclusions": [
@@ -13150,7 +13155,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       }
     },
     {
@@ -13228,12 +13233,12 @@
         {
           "domain_id": "DOM-10",
           "relation": "primary_expression",
-          "context": ""
+          "context": "amnesia_autobiografica"
         },
         {
-          "domain_id": "DOM-11",
-          "relation": "primary_expression",
-          "context": "conciencia_y_identidad"
+          "domain_id": "DOM-01",
+          "relation": "secondary_expression",
+          "context": "estrechamiento_disociativo_conciencia"
         }
       ],
       "exclusions": [
@@ -13277,7 +13282,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       "differential_context": [
         {
@@ -14291,11 +14296,6 @@
           "domain_id": "DOM-10",
           "relation": "primary_expression",
           "context": "paramnesias_y_reconocimiento"
-        },
-        {
-          "domain_id": "DOM-11",
-          "relation": "primary_expression",
-          "context": "conciencia_del_yo"
         }
       ],
       "exclusions": [
@@ -14344,7 +14344,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-03"
       }
     },
     {
@@ -15644,11 +15644,6 @@
           "context": "pobreza_del_lenguaje"
         },
         {
-          "domain_id": "DOM-09",
-          "relation": "primary_expression",
-          "context": ""
-        },
-        {
           "domain_id": "DOM-06",
           "relation": "secondary_expression",
           "context": "pobreza_ideativa"
@@ -15708,7 +15703,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       }
     },
     {
@@ -15754,11 +15749,6 @@
           "domain_id": "DOM-02",
           "relation": "primary_expression",
           "context": "higiene_y_autocuidado"
-        },
-        {
-          "domain_id": "DOM-09",
-          "relation": "primary_expression",
-          "context": ""
         }
       ],
       "exclusions": [],
@@ -15784,7 +15774,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       },
       "differential_context": [
         {
@@ -23342,7 +23332,7 @@
         },
         {
           "domain_id": "DOM-03",
-          "relation": "primary_expression",
+          "relation": "secondary_expression",
           "context": "comunicación"
         },
         {
@@ -23414,7 +23404,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-03"
       }
     },
     {

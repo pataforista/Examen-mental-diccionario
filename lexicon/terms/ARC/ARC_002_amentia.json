@@ -39,7 +39,7 @@
   },
   "domain_links": [
     {
-      "domain_id": "DOM-11",
+      "domain_id": "DOM-01",
       "relation": "historical_precursor",
       "context": "estados_confusionales"
     }
@@ -85,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "455ea0ec49e1a49a",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-03",
+    "content_hash": "31fd8f08bd860880",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   }
 }

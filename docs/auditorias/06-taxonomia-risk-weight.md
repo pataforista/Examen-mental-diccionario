@@ -207,6 +207,11 @@
 - **`DOM-09.animo_subjetivo` — `"expansivo"` y compuestos:** no se enlaza `"expansivo"` a `AFF_036` (*Ánimo elevado*) por ser faceta parcial (`"euforico"` ya enlaza a `AFF_016`), ni se enlazan compuestos 2 en 1 (`"ansioso_o_angustiado"`, `"hipomimia_o_embotamiento"`).
 - **`DOM-12` — Excepción puntual justificada + selectividad 1:1:** añadidos 3 `accepted_terms` nucleares de evaluación de riesgo suicida (C-SSRS) y sus `term_links` (`"acceso_a_medios_letales" → RSK_002`, `"conducta_suicida_preparatoria" → RSK_005`, `"intento_suicida_previo" → RSK_007`) para cerrar la desconexión estructural del dominio de riesgo con sus términos críticos `w=4–5`. Los demás subcomponentes de `DOM-12` contienen gradaciones o subtipos parciales y se mantienen sin `term_links` artificiales (Opción A estricta).
 - **`DOM-02` (`Apariencia general`):** 0 enlaces 1:1 añadidos; los 3 términos que declaran `DOM-02` (`APP_002`, `APP_004`, `NEG_003`) son dimensiones paraguas o síndrome deficitario específico, no descriptores de gradación equivalentes.
+- **Fase 2 (`17 domain_links` corregidos + 17 re-firmas):**
+  - Dominios equivocados corregidos: `ARC_007` y `ARC_008` (`DOM-11 → DOM-10`), `ARC_002` (`DOM-11 → DOM-01`), `ARC_011` y `ARC_013` (`DOM-03 → DOM-09`).
+  - Dominio primario real añadido: `MEM_011` (*Delirium* → `DOM-01:primary_expression` + `DOM-10:secondary_expression`).
+  - Dobles `primary_expression` resueltos (11): `CNS_002`, `CNS_003`, `CNS_007`, `CNS_009`, `MEM_001` y `MEM_015` degradan `DOM-10` a `secondary_expression`; `MEM_017` reemplaza `DOM-11` bogus por `DOM-01:secondary_expression`; `MEM_028` elimina `DOM-11` bogus; `NEG_002` y `NEG_003` eliminan `DOM-09` residual; `SPE_007` degrada `DOM-03` a `secondary_expression`.
+- **Fase 3 (cierre documentado de `emd-l40`):** los `fuera-de-listas` informativos restantes corresponden a ruido legítimo aceptado (síndromes, dimensiones/paraguas desglosadas en grados o subtipos, variantes específicas y conceptos teóricos), documentado permanentemente en `scripts/lexicon_audit.js` y `03-dominios.md`. *(Nota técnica: `domain_links[].context` es actualmente opcional en 58 términos heredados; si en el futuro se exige poblarlo, hacerlo en un issue específico).*
 
 
 

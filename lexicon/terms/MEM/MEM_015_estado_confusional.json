@@ -60,8 +60,8 @@
     },
     {
       "domain_id": "DOM-10",
-      "relation": "primary_expression",
-      "context": ""
+      "relation": "secondary_expression",
+      "context": "desorientacion_e_inatencion"
     }
   ],
   "exclusions": [
@@ -90,8 +90,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "0f3536f513fefd93",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "date": "2026-12-03",
+    "content_hash": "77fee798165b30ba",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   }
 }

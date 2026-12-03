@@ -41,11 +41,6 @@
       "domain_id": "DOM-10",
       "relation": "primary_expression",
       "context": "paramnesias_y_reconocimiento"
-    },
-    {
-      "domain_id": "DOM-11",
-      "relation": "primary_expression",
-      "context": "conciencia_del_yo"
     }
   ],
   "exclusions": [
@@ -94,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "d2efb265af31e4d4",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-03",
+    "content_hash": "4e8228804d4bbe4e",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   }
 }

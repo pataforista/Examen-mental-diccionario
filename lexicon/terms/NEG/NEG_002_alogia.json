@@ -43,11 +43,6 @@
       "context": "pobreza_del_lenguaje"
     },
     {
-      "domain_id": "DOM-09",
-      "relation": "primary_expression",
-      "context": ""
-    },
-    {
       "domain_id": "DOM-06",
       "relation": "secondary_expression",
       "context": "pobreza_ideativa"
@@ -107,8 +102,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "511fc29180ee36b4",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-03",
+    "content_hash": "f6df8ca92a3a8a3e",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   }
 }

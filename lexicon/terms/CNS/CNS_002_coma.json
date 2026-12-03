@@ -57,8 +57,8 @@
   "domain_links": [
     {
       "domain_id": "DOM-10",
-      "relation": "primary_expression",
-      "context": ""
+      "relation": "secondary_expression",
+      "context": "abolicion_actividad_cognitiva"
     },
     {
       "domain_id": "DOM-01",
@@ -106,9 +106,9 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "b7cfaf9f69e28ffa",
-    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
+    "date": "2026-12-03",
+    "content_hash": "0247c82490f661ed",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   },
   "differential_context": [
     {

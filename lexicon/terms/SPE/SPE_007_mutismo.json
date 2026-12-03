@@ -58,7 +58,7 @@
     },
     {
       "domain_id": "DOM-03",
-      "relation": "primary_expression",
+      "relation": "secondary_expression",
       "context": "comunicación"
     },
     {
@@ -130,8 +130,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "f47aca2411ff562a",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-03",
+    "content_hash": "474f3d0c5fbcd479",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   }
 }

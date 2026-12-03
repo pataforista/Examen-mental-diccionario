@@ -14,7 +14,7 @@ Un término mal ubicado no aparece donde el clínico lo busca, y un descriptor e
 
 - **El dominio lo lista, pero el término no lo declara:** decide la relación (expresión principal, signo asociado, contexto de riesgo…) y agrégala al término.
 - **Posible enlace por sinónimo:** enlaza solo si es el mismo concepto. Ejemplo: la taquilalia (habla rápida) no equivale a la presión del habla.
-- **No figura en las listas de su dominio:** decide si el Integrador debe ofrecerlo como opción al redactar. No todo término del diccionario es un descriptor útil para redactar; muchos conceptos históricos o teóricos no lo son. Anota «no aplica» cuando sea así.
+- **No figura en las listas de su dominio (`fuera-de-listas`, informativo):** el Integrador solo enlaza descriptores operativos con correspondencia 1:1. Quedan aceptados como **ruido legítimo** (sin forzar `accepted_terms` ni `term_links` artificiales): síndromes, dimensiones o términos paraguas desglosados en grados/subtipos, variantes fenoménicas específicas y conceptos históricos o teóricos (`emd-l40`).
 
 ## Cómo corregir
 
@@ -22,9 +22,9 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (160)
+## Casos pendientes (159)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (160)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (159)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
@@ -50,17 +50,16 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | APP_002 · Aliño e higiene <!-- k:c00d37c4e7 --> | expresión principal en DOM-02, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | APP_003 · Contacto visual <!-- k:ba0cfc5cfe --> | expresión principal en DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | APP_004 · Facies y mímica <!-- k:24057c02e3 --> | expresión principal en DOM-02, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| ARC_007 · Ecmnesia <!-- k:a87cfddaeb --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| ARC_008 · Hipermnesia <!-- k:2fe320054f --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| ARC_007 · Ecmnesia <!-- k:b81ab964fd --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| ARC_008 · Hipermnesia <!-- k:3c4db2095a --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CAT_001 · Catatonia maligna <!-- k:9325cc19ed --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CAT_003 · Mitmachen y Mitgehen <!-- k:4cad69cbe2 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CAT_004 · Mutismo catatónico <!-- k:4d9bb9deb5 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| CNS_002 · Coma <!-- k:47522b0de0 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| CNS_003 · Estado crepuscular <!-- k:79837813bf --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_003 · Estado crepuscular <!-- k:a3c558d339 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_004 · Estados oniroides / hipnagógicos patológicos <!-- k:9490eb8460 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_005 · Estupor psiquiátrico <!-- k:6875018e0b --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| CNS_007 · Letargo <!-- k:4d534282f7 --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| CNS_009 · Síncope <!-- k:5a59fb3b65 --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_007 · Letargo <!-- k:672ec497d0 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| CNS_009 · Síncope <!-- k:5206b228d3 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_010 · Trance <!-- k:db35259732 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNS_011 · Estupor orgánico <!-- k:01cfd6ed75 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | CNT_001 · Idea sobrevalorada <!-- k:a1d97fc877 --> | expresión principal en DOM-07, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -95,20 +94,20 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | INS_011 · Negación psicológica <!-- k:a4fe78731a --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | JUD_001 · Juicio <!-- k:cd7fa95cea --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | JUD_002 · Juicio de realidad <!-- k:a87cff9227 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| MEM_001 · Alteración de conciencia <!-- k:6130ed6e5b --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| MEM_001 · Alteración de conciencia <!-- k:5c47d5b582 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_003 · Amnesia anterógrada disociativa <!-- k:91a81d6204 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_004 · Amnesia disociativa <!-- k:55a65ff56c --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_005 · Amnesia global transitoria <!-- k:232b7fe3d0 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| MEM_011 · Delirium <!-- k:1b0ca06891 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| MEM_015 · Estado confusional <!-- k:c22c57345d --> | expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| MEM_017 · Fuga disociativa <!-- k:59e9c1dceb --> | expresión principal en DOM-10, DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| MEM_011 · Delirium <!-- k:830a889819 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| MEM_015 · Estado confusional <!-- k:b9380273d1 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| MEM_017 · Fuga disociativa <!-- k:7a5077ada9 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_018 · Inatención <!-- k:e82a089d9f --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_022 · Onirismo <!-- k:9cb78fd0c1 --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_023 · Paramnesia reduplicativa <!-- k:c1152efd6c --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_025 · Sopor <!-- k:5add522d8f --> | expresión principal en DOM-01, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_026 · Síndrome de Korsakoff <!-- k:bdd7cc25be --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_027 · Hipermnesia traumática <!-- k:d4655a677d --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| MEM_028 · Paramnesia del espejo <!-- k:5c31ffd664 --> | expresión principal en DOM-10, DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| MEM_028 · Paramnesia del espejo <!-- k:67f8277e9f --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_029 · Pseudología fantástica <!-- k:18ae8c3e77 --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MEM_030 · Amnesia por intoxicación <!-- k:3b4d24992f --> | expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MOT_001 · Apraxia constructiva <!-- k:8ec614eef4 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -118,8 +117,8 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | MOT_005 · Discinesia <!-- k:12be23ceba --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MOT_007 · Estereotipia <!-- k:fb1d451a8b --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality) <!-- k:1d50411b96 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| NEG_002 · Alogia <!-- k:d2854897f3 --> | expresión principal en DOM-05, DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto) <!-- k:dd67f3349c --> | expresión principal en DOM-02, DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| NEG_002 · Alogia <!-- k:d56f8b094a --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto) <!-- k:50cd95f8e2 --> | expresión principal en DOM-02, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEU_003 · Síndrome de Charles Bonnet <!-- k:a4b79fa5fe --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEU_004 · Alucinosis peduncular <!-- k:04cc9be2fc --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEU_005 · Síndrome de la mano alienígena <!-- k:ad835b1a54 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -163,7 +162,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | SPE_001 · Aprosodia <!-- k:6fe54cb8c5 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_004 · Latencia de respuesta aumentada <!-- k:0b8fd793b2 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_005 · Logoclonia <!-- k:597e9bb6f0 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| SPE_007 · Mutismo <!-- k:8877a03496 --> | expresión principal en DOM-05, DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| SPE_007 · Mutismo <!-- k:d0ede1c1b3 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_008 · Palilalia <!-- k:d1d11a3309 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_009 · Pararrespuestas (Vorbeireden) <!-- k:e218f5478c --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SPE_010 · Presión de habla <!-- k:f8388090c6 --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -191,6 +190,20 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-12-03 · SPE_007 · Mutismo: expresión principal en DOM-05, DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto): expresión principal en DOM-02, DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · NEG_002 · Alogia: expresión principal en DOM-05, DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · MEM_028 · Paramnesia del espejo: expresión principal en DOM-10, DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · MEM_017 · Fuga disociativa: expresión principal en DOM-10, DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · MEM_015 · Estado confusional: expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · MEM_011 · Delirium: expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · MEM_001 · Alteración de conciencia: expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · CNS_009 · Síncope: expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · CNS_007 · Letargo: expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · CNS_003 · Estado crepuscular: expresión principal en DOM-01, DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · CNS_002 · Coma: expresión principal en DOM-10, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · ARC_008 · Hipermnesia: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · ARC_007 · Ecmnesia: expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-03 · RSK_007 · Intento suicida: expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-03 · RSK_005 · Conducta suicida preparatoria: expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-03 · RSK_002 · Acceso a medios letales: expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

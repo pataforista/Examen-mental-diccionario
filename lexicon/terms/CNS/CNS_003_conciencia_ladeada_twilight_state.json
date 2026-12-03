@@ -56,8 +56,8 @@
     },
     {
       "domain_id": "DOM-10",
-      "relation": "primary_expression",
-      "context": ""
+      "relation": "secondary_expression",
+      "context": "amnesia_del_episodio"
     }
   ],
   "exclusions": [
@@ -91,8 +91,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "0456f8d9f9eaea6d",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "date": "2026-12-03",
+    "content_hash": "fa92d089548f77f4",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   }
 }

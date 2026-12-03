@@ -56,8 +56,8 @@
     },
     {
       "domain_id": "DOM-10",
-      "relation": "primary_expression",
-      "context": ""
+      "relation": "secondary_expression",
+      "context": "recuperacion_cognitiva_rapida"
     }
   ],
   "exclusions": [],
@@ -85,9 +85,9 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "fe699b250e474387",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-03",
+    "content_hash": "7b56c6a05af5b45b",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   },
   "differential_context": [
     {

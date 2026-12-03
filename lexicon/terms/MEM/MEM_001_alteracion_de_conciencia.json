@@ -38,7 +38,7 @@
     },
     {
       "domain_id": "DOM-10",
-      "relation": "primary_expression",
+      "relation": "secondary_expression",
       "context": "funciones_cognitivas"
     }
   ],
@@ -73,8 +73,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "95dc99919263137c",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-03",
+    "content_hash": "6b2ecd3edee82715",
+    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   }
 }
