@@ -40,8 +40,16 @@
         "ideacion_con_metodos_inespecificos",
         "ideacion_con_metodo_determinado",
         "plan_estructurado_y_letal",
-        "intencionalidad_declarada"
+        "intencionalidad_declarada",
+        "acceso_a_medios_letales",
+        "conducta_suicida_preparatoria",
+        "intento_suicida_previo"
       ],
+      "term_links": {
+        "acceso_a_medios_letales": "RSK_002",
+        "conducta_suicida_preparatoria": "RSK_005",
+        "intento_suicida_previo": "RSK_007"
+      },
       "notes": "Escala: Pasivo -> Activo -> Método -> Plan -> Intención. La transición al 'método' exige evaluar accesibilidad a medios."
     },
     {

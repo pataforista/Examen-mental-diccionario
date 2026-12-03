@@ -1,6 +1,6 @@
 # Auditoría: Dominios y listas del Integrador
 
-> Generado con `npm run lexicon:audit` el 2026-12-02. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
+> Generado con `npm run lexicon:audit` el 2026-12-03. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
 
 ## Qué revisa
 
@@ -22,37 +22,29 @@ Relación del término: `domain_links` en su archivo. Listas: `npm run term:new 
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (171)
+## Casos pendientes (160)
 
-### No figura en las listas de su dominio (Integrador y vista Dominios) (171)
+### No figura en las listas de su dominio (Integrador y vista Dominios) (160)
 
 | Término o campo | Hallazgo | Decisión |
 |---|---|---|
-| AFF_001 · Afecto constreñido <!-- k:5cc7ffb9ce --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_002 · Alexitimia <!-- k:794c6176f5 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_003 · Ambivalencia <!-- k:e04f741a06 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_005 · Angustia <!-- k:9a7b7de532 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| AFF_006 · Anhedonia <!-- k:d88f9d8fed --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_007 · Ansiedad <!-- k:a2272a2128 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| AFF_009 · Apatía <!-- k:307ef4408b --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_011 · Atimia <!-- k:d88c669bc2 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_012 · Culpa patológica <!-- k:7607a84a36 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_013 · Depresión <!-- k:65a5643de8 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| AFF_014 · Disforia <!-- k:bec00733b9 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_015 · Embotamiento afectivo <!-- k:bb10e1ea49 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| AFF_016 · Euforia <!-- k:0a42deb925 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_019 · Hipomanía <!-- k:8f91893400 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_020 · Hipotimia <!-- k:05e26dadc0 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| AFF_021 · Incongruencia afectiva <!-- k:abaa0a7d4d --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_023 · Ira <!-- k:bf54cb756e --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| AFF_024 · Irritabilidad <!-- k:d3180ed148 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_027 · Manía <!-- k:016a49f3b1 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_028 · Miedo <!-- k:2afc3923a8 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_031 · Pánico <!-- k:1270a11063 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_032 · Raptus <!-- k:ea8786ddc0 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_033 · Rigidez afectiva <!-- k:208529c433 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_034 · Sentimientos impuestos <!-- k:64d69f6447 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| AFF_035 · Ánimo depresivo <!-- k:e4367f368b --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | AFF_036 · Ánimo elevado <!-- k:e1d4eed8a3 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | APP_001 · Actitud hacia el entrevistador <!-- k:383fd7ca05 --> | expresión principal en DOM-03, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | APP_002 · Aliño e higiene <!-- k:c00d37c4e7 --> | expresión principal en DOM-02, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -151,11 +143,8 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | PHM_007 · Interocepción aberrante <!-- k:249d17064f --> | expresión principal en DOM-14, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | PHM_008 · Anomalías del sentido de pertenencia <!-- k:030ff37702 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | RSK_001 · Riesgo autolítico (general) <!-- k:928a066e98 --> | expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| RSK_002 · Acceso a medios letales <!-- k:26af2b6f5f --> | expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | RSK_004 · Capacidad de colaboración para seguridad <!-- k:1494ce7b79 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| RSK_005 · Conducta suicida preparatoria <!-- k:c9d9ec2cff --> | expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | RSK_006 · Ideación suicida <!-- k:27d563b3ed --> | expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| RSK_007 · Intento suicida <!-- k:41ce76e414 --> | expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | RSK_008 · Riesgo de violencia hacia otros <!-- k:3a4d28d2a6 --> | expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SELF_001 · Actos impuestos (pasividad volitiva) <!-- k:c1a8a913b6 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | SELF_002 · Anosognosia cognitiva <!-- k:f7e31eb4e3 --> | expresión principal en DOM-11, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
@@ -202,6 +191,17 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 
 ## Resueltos
 
+- 2026-12-03 · RSK_007 · Intento suicida: expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · RSK_005 · Conducta suicida preparatoria: expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · RSK_002 · Acceso a medios letales: expresión principal en DOM-12, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · AFF_035 · Ánimo depresivo: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · AFF_024 · Irritabilidad: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · AFF_021 · Incongruencia afectiva: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · AFF_016 · Euforia: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · AFF_014 · Disforia: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · AFF_009 · Apatía: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · AFF_006 · Anhedonia: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
+- 2026-12-03 · AFF_001 · Afecto constreñido: expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-02 · PER_023 · Sonorización del pensamiento (Gedankenlautwerden): expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-02 · PER_017 · Metamorfopsia: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio
 - 2026-12-02 · PER_007 · Alucinación extracampina: expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio

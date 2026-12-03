@@ -35,6 +35,15 @@
         "anhedonico",
         "sentimiento_de_vacio"
       ],
+      "term_links": {
+        "eutimico": "AFF_017",
+        "triste_o_depresivo": "AFF_035",
+        "irritable": "AFF_024",
+        "euforico": "AFF_016",
+        "disforico": "AFF_014",
+        "apatico": "AFF_009",
+        "anhedonico": "AFF_006"
+      },
       "notes": "Ánimo: estado emocional subjetivo y sostenido (semanas). Sentimiento de vacío: ausencia de significado o conexión emocional. La alexitimia (dificultad para identificar emociones) se consigna como cualidad transversal."
     },
     {
@@ -77,6 +86,9 @@
         "rango_restringido",
         "rango_pobre"
       ],
+      "term_links": {
+        "rango_restringido": "AFF_001"
+      },
       "notes": "Variedad de emociones expresadas durante la entrevista."
     },
     {
@@ -101,6 +113,9 @@
         "congruente",
         "incongruente_o_paratimico"
       ],
+      "term_links": {
+        "incongruente_o_paratimico": "AFF_021"
+      },
       "notes": "Paratimia: discordancia ideo-afectiva (p. ej., reír al relatar hechos tristes)."
     }
   ],

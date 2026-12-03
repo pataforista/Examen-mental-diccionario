@@ -204,6 +204,9 @@
 ## Decisiones de selectividad en `03-dominios` (`emd-l40`)
 
 - **`DOM-07.ideas_delirantes` — `"delirio_mistico_religioso"`:** no se enlaza a `DEL_008`: `"delirio_mistico_religioso"` es un tema, no un constructo unitario, mientras que `DEL_008` (*Delirio místico-religioso de mandato*) exige instrucciones divinas que dirigen la conducta. Los constructos específicos ya quedan cubiertos por `DEL_007` (grandioso), `DEL_008` (de mandato) y `DEL_026` (revelación). Si en el futuro se requiere un constructo genérico de delirio religioso, crear término propio.
+- **`DOM-09.animo_subjetivo` — `"expansivo"` y compuestos:** no se enlaza `"expansivo"` a `AFF_036` (*Ánimo elevado*) por ser faceta parcial (`"euforico"` ya enlaza a `AFF_016`), ni se enlazan compuestos 2 en 1 (`"ansioso_o_angustiado"`, `"hipomimia_o_embotamiento"`).
+- **`DOM-12` — Excepción puntual justificada + selectividad 1:1:** añadidos 3 `accepted_terms` nucleares de evaluación de riesgo suicida (C-SSRS) y sus `term_links` (`"acceso_a_medios_letales" → RSK_002`, `"conducta_suicida_preparatoria" → RSK_005`, `"intento_suicida_previo" → RSK_007`) para cerrar la desconexión estructural del dominio de riesgo con sus términos críticos `w=4–5`. Los demás subcomponentes de `DOM-12` contienen gradaciones o subtipos parciales y se mantienen sin `term_links` artificiales (Opción A estricta).
+- **`DOM-02` (`Apariencia general`):** 0 enlaces 1:1 añadidos; los 3 términos que declaran `DOM-02` (`APP_002`, `APP_004`, `NEG_003`) son dimensiones paraguas o síndrome deficitario específico, no descriptores de gradación equivalentes.
 
 
 
