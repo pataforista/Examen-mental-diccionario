@@ -101,7 +101,7 @@ e) Conocimiento (Gnosias, info general)`,example:`Memoria y atención conservada
                     </div>
                 </div>
             </div>
-        `,this.nodes.termOfTheDay.classList.remove(`hidden`)},shareTerm:async function(e){let t=this.data.terms.find(t=>t.term_id===e);if(t){this.utils.haptic();try{let n=await this.utils.generateShareCard(t),r=`MSE_${this.utils.humanize(t.canonical_name).replace(/[\\/:*?"<>|]+/g,`-`).replace(/\s+/g,`_`)}.png`,i=new File([n],r,{type:`image/png`});if(navigator.share&&(!navigator.canShare||navigator.canShare({files:[i]})))await navigator.share({title:`Diccionario MSE: ${t.canonical_name}`,text:`Definición de ${t.canonical_name}: ${t.definition_clinical?.core}`,url:this.utils.getTermUrl(e),files:[i]});else{let e=URL.createObjectURL(n),t=document.createElement(`a`);t.href=e,t.download=r,document.body.appendChild(t),t.click(),t.remove(),setTimeout(()=>URL.revokeObjectURL(e),1e3),App.toast.show(`Tarjeta descargada en tu dispositivo`,`success`)}}catch(n){if(n&&n.name===`AbortError`)return;console.error(`Error sharing:`,n),navigator.share?navigator.share({title:`Diccionario MSE: ${t.canonical_name}`,text:`${t.canonical_name}: ${t.definition_clinical?.core}`,url:this.utils.getTermUrl(e)}).catch(()=>{}):App.toast.show(`No se pudo compartir. Copia el enlace manualmente.`,`warning`)}}},viewTerm:function(e,t=!1){try{let n=this.data.terms.find(t=>t.term_id===e);if(!n)return;this.utils.haptic(),t||history.pushState({view:`term`,termId:e},``,`#term/${e}`),this.addToRecent(n);let r=n.teaching_notes||[],i=n.alerts||[],a=n.examples||[],o=new Set(this.data.domains.map(e=>e.domain_id)),c=(n.domain_links||[]).filter(e=>o.has(e.domain_id)),l=e=>this.utils.sanitizeHTML(e),u=this.utils.riskMeta(n.risk_weight),d=u.tier!==`none`;this.nodes.termView.innerHTML=`
+        `,this.nodes.termOfTheDay.classList.remove(`hidden`)},shareTerm:async function(e){let t=this.data.terms.find(t=>t.term_id===e);if(t){this.utils.haptic();try{let n=await this.utils.generateShareCard(t),r=`MSE_${this.utils.humanize(t.canonical_name).replace(/[\\/:*?"<>|]+/g,`-`).replace(/\s+/g,`_`)}.png`,i=new File([n],r,{type:`image/png`});if(navigator.share&&(!navigator.canShare||navigator.canShare({files:[i]})))await navigator.share({title:`Diccionario MSE: ${t.canonical_name}`,text:`Definición de ${t.canonical_name}: ${t.definition_clinical?.core}`,url:this.utils.getTermUrl(e),files:[i]});else{let e=URL.createObjectURL(n),t=document.createElement(`a`);t.href=e,t.download=r,document.body.appendChild(t),t.click(),t.remove(),setTimeout(()=>URL.revokeObjectURL(e),1e3),App.toast.show(`Tarjeta descargada en tu dispositivo`,`success`)}}catch(n){if(n&&n.name===`AbortError`)return;console.error(`Error sharing:`,n),navigator.share?navigator.share({title:`Diccionario MSE: ${t.canonical_name}`,text:`${t.canonical_name}: ${t.definition_clinical?.core}`,url:this.utils.getTermUrl(e)}).catch(()=>{}):App.toast.show(`No se pudo compartir. Copia el enlace manualmente.`,`warning`)}}},viewTerm:function(e,t=!1){try{let n=this.data.terms.find(t=>t.term_id===e);if(!n)return;this.utils.haptic(),t||history.pushState({view:`term`,termId:e},``,`#term/${e}`),this.addToRecent(n);let r=n.teaching_notes||[],i=n.exclusions||[],a=n.differential_context||[],o=n.alerts||[],c=n.examples||[],l=new Set(this.data.domains.map(e=>e.domain_id)),u=(n.domain_links||[]).filter(e=>l.has(e.domain_id)),d=e=>this.utils.sanitizeHTML(e),f=this.utils.riskMeta(n.risk_weight),p=f.tier!==`none`;this.nodes.termView.innerHTML=`
             <div class="view-actions-header">
                 <button class="btn-back" onclick="App.closeTerm()">${s(`arrow-left`)} Volver</button>
                 <div class="view-actions">
@@ -111,38 +111,38 @@ e) Conocimiento (Gnosias, info general)`,example:`Memoria y atención conservada
             </div>
             <div class="card">
                 <div class="term-head">
-                    <span class="badge ${u.badgeClass}">${l(this.utils.humanize(n.term_kind||`término`))}${u.badgeLabel?` · ${u.badgeLabel}`:``}</span>
+                    <span class="badge ${f.badgeClass}">${d(this.utils.humanize(n.term_kind||`término`))}${f.badgeLabel?` · ${f.badgeLabel}`:``}</span>
                 </div>
-                <h2 class="term-title">${l(n.canonical_name)}</h2>
-                ${n.review?.status===`revisado`?`<p class="term-reviewed">${s(`check`)} Revisado clínicamente por ${l(n.review.reviewer)} · ${l(this._formatDate(n.review.date))}</p>`:``}
+                <h2 class="term-title">${d(n.canonical_name)}</h2>
+                ${n.review?.status===`revisado`?`<p class="term-reviewed">${s(`check`)} Revisado clínicamente por ${d(n.review.reviewer)} · ${d(this._formatDate(n.review.date))}</p>`:``}
 
-                ${d?`
-                    <div class="${u.bannerClass}" role="note">
-                        <div class="alert-critical-header">${s(`alert`)} ${u.bannerTitle}</div>
+                ${p?`
+                    <div class="${f.bannerClass}" role="note">
+                        <div class="alert-critical-header">${s(`alert`)} ${f.bannerTitle}</div>
                         <p class="alert-critical-text">
-                            ${l((typeof i[0]==`string`?i[0]:i[0]?.message)||`Este término implica un riesgo de seguridad o manejo crítico.`)}
+                            ${d((typeof o[0]==`string`?o[0]:o[0]?.message)||`Este término implica un riesgo de seguridad o manejo crítico.`)}
                         </p>
                     </div>
                 `:``}
 
                 <div class="definition-section">
                     <span class="section-label">Definición clínica</span>
-                    <p>${l(n.definition_clinical?.core||`Sin definición disponible.`)}</p>
+                    <p>${d(n.definition_clinical?.core||`Sin definición disponible.`)}</p>
                 </div>
 
                 ${n.definition_clinical?.subjective_marker?`
                     <div class="definition-section">
                         <span class="section-label">Marcador subjetivo</span>
-                        <p><em>"${l(n.definition_clinical.subjective_marker)}"</em></p>
+                        <p><em>"${d(n.definition_clinical.subjective_marker)}"</em></p>
                     </div>
                 `:``}
 
                 <div class="definition-section">
                     <span class="section-label">Dominios asociados</span>
                     <div class="tag-container">
-                        ${c.length>0?c.map(e=>{let t=this.data.domains.find(t=>t.domain_id===e.domain_id)?.label_es||this.utils.humanize(this.getDomainSlug(e.domain_id),!0);return`
+                        ${u.length>0?u.map(e=>{let t=this.data.domains.find(t=>t.domain_id===e.domain_id)?.label_es||this.utils.humanize(this.getDomainSlug(e.domain_id),!0);return`
                                 <button class="tag" onclick="event.stopPropagation(); App.viewDomainDetails('${e.domain_id}')">
-                                    ${this.getDomainIcon(e.domain_id)} ${l(t)}
+                                    ${this.getDomainIcon(e.domain_id)} ${d(t)}
                                 </button>`}).join(``):`<span class="muted-note">No categorizado</span>`}
                     </div>
                 </div>
@@ -151,19 +151,37 @@ e) Conocimiento (Gnosias, info general)`,example:`Memoria y atención conservada
                 <div class="definition-section">
                     <span class="section-label">Docencia y perlas</span>
                     <ul class="notes-list">
-                        ${r.map(e=>`<li>${l(e)}</li>`).join(``)}
+                        ${r.map(e=>`<li>${d(e)}</li>`).join(``)}
                     </ul>
                 </div>
                 `:``}
 
-                ${a.length>0?`
+                ${i.length>0||a.length>0?`
+                <div class="definition-section">
+                    <span class="section-label">Diagnóstico diferencial</span>
+                    <div class="differential-list">
+                        ${i.map(e=>{let t=e.term_id&&this.data.terms.find(t=>t.term_id===e.term_id),n=d(t?t.canonical_name:e.canonical_name||e.external_reference||e.term_id||``);return`
+                            <div class="differential-item">
+                                ${t?`<button type="button" class="tag tag--term" onclick="App.viewTerm('${d(t.term_id)}')" aria-label="Ver ficha de ${n}">${n} ${s(`arrow-right`)}</button>`:`<span class="tag">${n}</span>`}
+                                ${e.reason?`<p class="differential-reason">${d(e.reason)}</p>`:``}
+                            </div>`}).join(``)}
+                        ${a.map(e=>`
+                            <div class="differential-item">
+                                <span class="tag">${d(e.concept)}</span>
+                                ${e.reason?`<p class="differential-reason">${d(e.reason)}</p>`:``}
+                            </div>`).join(``)}
+                    </div>
+                </div>
+                `:``}
+
+                ${c.length>0?`
                     <div class="definition-section">
                         <span class="section-label">Ejemplos clínicos</span>
                         <div class="examples-container">
-                            ${a.map(e=>`
+                            ${c.map(e=>`
                                 <div class="example-item">
                                     ${e.type===`patient_quote`?`<span class="example-type-badge example-type-badge--patient">${s(`quote`)} Paciente</span>`:`<span class="example-type-badge example-type-badge--observation">${s(`eye`)} Observación</span>`}
-                                    <p>${e.type===`patient_quote`?`<em>"${l(e.text)}"</em>`:l(e.text)}</p>
+                                    <p>${e.type===`patient_quote`?`<em>"${d(e.text)}"</em>`:d(e.text)}</p>
                                 </div>
                             `).join(``)}
                         </div>

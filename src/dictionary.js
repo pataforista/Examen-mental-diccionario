@@ -490,6 +490,8 @@ export const dictionary = {
       }
       this.addToRecent(term);
       const teachingNotes = term.teaching_notes || [];
+      const exclusions = term.exclusions || [];
+      const differentialContext = term.differential_context || [];
       const alerts = term.alerts || [];
       const examples = term.examples || [];
       const knownDomainIds = new Set(this.data.domains.map(d => d.domain_id));
@@ -553,6 +555,31 @@ export const dictionary = {
                     <ul class="notes-list">
                         ${teachingNotes.map(note => `<li>${sanitize(note)}</li>`).join("")}
                     </ul>
+                </div>
+                ` : ""}
+
+                ${(exclusions.length > 0 || differentialContext.length > 0) ? `
+                <div class="definition-section">
+                    <span class="section-label">Diagnóstico diferencial</span>
+                    <div class="differential-list">
+                        ${exclusions.map(ex => {
+        const target = ex.term_id && this.data.terms.find(t => t.term_id === ex.term_id);
+        const label = sanitize(target ? target.canonical_name : (ex.canonical_name || ex.external_reference || ex.term_id || ""));
+        const head = target
+          ? `<button type="button" class="tag tag--term" onclick="App.viewTerm('${sanitize(target.term_id)}')" aria-label="Ver ficha de ${label}">${label} ${getIcon("arrow-right")}</button>`
+          : `<span class="tag">${label}</span>`;
+        return `
+                            <div class="differential-item">
+                                ${head}
+                                ${ex.reason ? `<p class="differential-reason">${sanitize(ex.reason)}</p>` : ""}
+                            </div>`;
+      }).join("")}
+                        ${differentialContext.map(ctx => `
+                            <div class="differential-item">
+                                <span class="tag">${sanitize(ctx.concept)}</span>
+                                ${ctx.reason ? `<p class="differential-reason">${sanitize(ctx.reason)}</p>` : ""}
+                            </div>`).join("")}
+                    </div>
                 </div>
                 ` : ""}
 
