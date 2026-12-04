@@ -36,7 +36,8 @@
     }
   ],
   "teaching_notes": [
-    "Ilustra cómo teorías anatómicas erróneas influyeron en la psiquiatría."
+    "Ilustra cómo teorías anatómicas erróneas influyeron en la psiquiatría.",
+    "Concepto obsoleto y sesgado de género del siglo XIX; su utilidad actual es estrictamente historiográfica y no tiene validez descriptiva en el examen mental moderno."
   ],
   "cognitive_pitfalls": [],
   "examples": [],
@@ -55,8 +56,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "1d4c258f9c79f5eb",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "5418df459a3c0424",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

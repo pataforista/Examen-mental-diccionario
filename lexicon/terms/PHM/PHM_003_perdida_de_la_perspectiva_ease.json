@@ -53,7 +53,8 @@
   ],
   "alerts": [],
   "teaching_notes": [
-    "Se relaciona con la alteración de la teoría de la mente en esquizofrenia."
+    "Se relaciona con la alteración de la teoría de la mente en esquizofrenia.",
+    "Explorar si el paciente siente que pierde su punto de vista centrado en primera persona o se confunde con la perspectiva ajena; diferenciar de despersonalización (SELF_005) y transitivismo (SELF_011)."
   ],
   "cognitive_pitfalls": [
     "Confundir con falta de empatía o egocentrismo normal."
@@ -79,8 +80,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "c75d670bedff5659",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "7081117c5ad033d4",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

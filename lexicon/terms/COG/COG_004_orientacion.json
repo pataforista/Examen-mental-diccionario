@@ -46,7 +46,8 @@
     }
   ],
   "teaching_notes": [
-    "Valorar las tres dimensiones en orden (tiempo, lugar, persona) y registrar el patrón de error."
+    "Valorar las tres dimensiones en orden (tiempo, lugar, persona) y registrar el patrón de error.",
+    "La desorientación temporal suele aparecer primero en delirium y demencias; la desorientación aislada en persona con tiempo y lugar intactos orienta a causa disociativa o simulación."
   ],
   "cognitive_pitfalls": [
     "Confundir desorientación con falta de cooperación sin corroborar nivel de conciencia."
@@ -75,8 +76,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "e7e1a7d4560d67aa",
-    "notes": "Lote 7A emd-y9e (CNS_* + COG_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "149f76670d6a8077",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

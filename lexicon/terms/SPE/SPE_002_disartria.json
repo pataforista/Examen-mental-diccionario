@@ -93,7 +93,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar de la dislalia (problema de aprendizaje articulatorio en la infancia) y de la afasia."
+    "Diferenciar de la dislalia (problema de aprendizaje articulatorio en la infancia) y de la afasia.",
+    "Evaluar articulación con frases de prueba ('tres tristes tigres', 'pa-ta-ka') y buscar signos bulbares o cerebelosos; en intoxicación aguda o iatrogenia (litio, benzodiacepinas) aparece de forma aguda."
   ],
   "cognitive_pitfalls": [
     "Asumir que el paciente tiene un déficit intelectual porque habla de forma borrosa.",
@@ -125,8 +126,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "0b98fd90aea8ba9e",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "b395410ca85505c4",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

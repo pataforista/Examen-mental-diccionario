@@ -84,7 +84,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar la ecolalia funcional (usada para procesar lenguaje en TEA) de la ecológica o psicótica (automática e irrelevante)."
+    "Diferenciar la ecolalia funcional (usada para procesar lenguaje en TEA) de la ecológica o psicótica (automática e irrelevante).",
+    "Diferenciar la repetición involuntaria en espejo del interlocutor (ecolalia) de la palilalia (SPE_008, repetición de las propias palabras finales) y verificar si forma parte de un síndrome catatónico."
   ],
   "cognitive_pitfalls": [
     "Confundir con una respuesta afirmativa si el paciente repite la última palabra de una pregunta cerrada."
@@ -116,8 +117,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "7306c4bf108bc42b",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "8f36ff7c6f9e847b",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

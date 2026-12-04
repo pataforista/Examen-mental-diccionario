@@ -80,7 +80,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar de la perseveración post-afásica donde el paciente intenta comunicarse pero se queda 'pegado' en una palabra."
+    "Diferenciar de la perseveración post-afásica donde el paciente intenta comunicarse pero se queda 'pegado' en una palabra.",
+    "Diferenciar la repetición monótona y vacía de frases estereotipadas (frecuente en catatonia y esquizofrenia crónica) de la perseveración temática (THO_009) con contenido adaptado al contexto."
   ],
   "cognitive_pitfalls": [
     "Interpretar como una respuesta deliberada a la entrevista."
@@ -108,8 +109,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "1436ca6c0035e61b",
-    "notes": "Lote 6 emd-y9e (SPE_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "c85ab0b94131a0cc",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

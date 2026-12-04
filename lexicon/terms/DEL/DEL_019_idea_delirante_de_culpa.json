@@ -45,7 +45,8 @@
     }
   ],
   "teaching_notes": [
-    "Frecuente en la depresión psicótica o melancólica."
+    "Frecuente en la depresión psicótica o melancólica.",
+    "Diferenciar de la culpa patológica no delirante (AFF_012) evaluando si existe certeza inmodificable de haber causado catástrofes imposibles o de merecer castigo extremo; explorar siempre riesgo suicida."
   ],
   "cognitive_pitfalls": [
     "Confundir con remordimiento normal o culpa reactiva proprocionada."
@@ -75,8 +76,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "e5d19eefee9dc13b",
-    "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "8341196baa49b3e0",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

@@ -59,7 +59,8 @@
     }
   ],
   "teaching_notes": [
-    "La separación del par suele resolver el cuadro en el sujeto inducido."
+    "La separación del par suele resolver el cuadro en el sujeto inducido.",
+    "Evaluar siempre el grado de asimetría de poder o aislamiento social del par (caso índice dominante vs sujeto inducido) y descartar riesgo compartido de suicidio o violencia."
   ],
   "cognitive_pitfalls": [
     "No confundir con creencias compartidas culturalmente o por sectas sin base delirante."
@@ -94,8 +95,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "eba0f5427be11324",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "189717dc086c19ba",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

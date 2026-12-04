@@ -72,7 +72,8 @@
   ],
   "alerts": [],
   "teaching_notes": [
-    "La interocepción aumentada es típica en el trastorno de pánico; la disminuida, en la anorexia nerviosa."
+    "La interocepción aumentada es típica en el trastorno de pánico; la disminuida, en la anorexia nerviosa.",
+    "Preguntar por la percepción de latidos, respiración o saciedad corporal y diferenciar la hipervigilancia interoceptiva ansiosa de las alucinaciones cenestésicas (PER_004) o delirios somáticos (DEL_014)."
   ],
   "cognitive_pitfalls": [
     "Atribuir a quejas somáticas inespecíficas sin explorar la dimensión perceptiva."
@@ -100,8 +101,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "b6f7a8888111d301",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "cdaea56ec4428b63",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

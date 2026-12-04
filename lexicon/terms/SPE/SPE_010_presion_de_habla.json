@@ -60,7 +60,8 @@
     }
   ],
   "teaching_notes": [
-    "Signo cardinal de manía o hipomanía."
+    "Signo cardinal de manía o hipomanía.",
+    "Observar si resulta difícil o imposible interrumpir al paciente y si el volumen/urgencia del habla se acompaña de fuga de ideas (THO_006); diferenciar de la taquilalia ansiosa simple (interrumpible)."
   ],
   "cognitive_pitfalls": [
     "Sobregeneralizar el término sin evidencia clínica suficiente.",
@@ -96,8 +97,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "89421a0627d9240a",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "4f62931fbf320ea9",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

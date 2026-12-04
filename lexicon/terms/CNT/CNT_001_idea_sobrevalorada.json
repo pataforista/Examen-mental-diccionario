@@ -61,7 +61,8 @@
   ],
   "alerts": [],
   "teaching_notes": [
-    "A diferencia del delirio, existe algún grado de criticidad o plausibilidad cultural."
+    "A diferencia del delirio, existe algún grado de criticidad o plausibilidad cultural.",
+    "Explore si el paciente admite cierta duda o debate racional cuando se presentan argumentos alternativos; en la idea sobrevalorada la convicción es intensa pero no irreductible como en el delirio."
   ],
   "cognitive_pitfalls": [
     "Confundir ideas sobrevaloradas con delirios cuando la creencia es culturalmente compartida."
@@ -80,8 +81,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "9db27c098d4e14cb",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "b654d8b16db20dd3",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

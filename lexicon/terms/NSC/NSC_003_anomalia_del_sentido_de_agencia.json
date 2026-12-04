@@ -73,7 +73,8 @@
     }
   ],
   "teaching_notes": [
-    "Se distingue de la despersonalización porque ésta afecta al yo global, no específicamente a la agencia motora."
+    "Se distingue de la despersonalización porque ésta afecta al yo global, no específicamente a la agencia motora.",
+    "Explorar en qué medida el paciente se siente autor de sus acciones e intenciones; en estados prodrómicos aparece como extrañeza sutil sin elaboración delirante de control externo (DEL_017)."
   ],
   "cognitive_pitfalls": [
     "Interpretar como mera torpeza motora o falta de coordinación."
@@ -101,8 +102,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "24c68c7aecc8f532",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "20cffe89650b2d7e",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

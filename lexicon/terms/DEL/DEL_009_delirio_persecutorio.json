@@ -47,7 +47,8 @@
     }
   ],
   "teaching_notes": [
-    "Registrar grado de convicción y nivel de sistematización del delirio."
+    "Registrar grado de convicción y nivel de sistematización del delirio.",
+    "Diferenciar del recelo adaptativo o persecución real verificando fuentes colaterales y evaluando si existen autorreferencias o interpretaciones delirantes de hechos neutros."
   ],
   "cognitive_pitfalls": [
     "Confundir sospecha razonable en contextos reales con delirio."
@@ -97,8 +98,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "fd94b351b453adfb",
-    "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "d453607d24efb2ff",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

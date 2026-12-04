@@ -52,7 +52,8 @@
     }
   ],
   "teaching_notes": [
-    "Registrar la lógica de la respuesta más que la literalidad."
+    "Registrar la lógica de la respuesta más que la literalidad.",
+    "Evaluar con escenarios cotidianos concretos (qué haría si huele a gas, manejo de dinero o medicación) distinguiendo juicio práctico, juicio social y juicio de realidad (JUD_002)."
   ],
   "cognitive_pitfalls": [
     "Interpretar respuestas culturalmente distintas como juicio pobre sin contexto."
@@ -71,8 +72,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "f0e8718e9aee0e76",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "de5911d57191308a",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

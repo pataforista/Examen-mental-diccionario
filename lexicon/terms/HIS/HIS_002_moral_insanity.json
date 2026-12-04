@@ -57,7 +57,8 @@
     }
   ],
   "teaching_notes": [
-    "Influyó en el desarrollo de los conceptos de 'psicopatía' (Cleckley, Hare) y 'trastorno antisocial de la personalidad' (DSM)."
+    "Influyó en el desarrollo de los conceptos de 'psicopatía' (Cleckley, Hare) y 'trastorno antisocial de la personalidad' (DSM).",
+    "Concepto histórico de Prichard (1835) útil para comprender la evolución hacia el trastorno antisocial; en la clínica actual no debe usarse como etiqueta diagnóstica ni en informes forenses."
   ],
   "cognitive_pitfalls": [
     "No usar como diagnóstico actual; solo referencia histórica."
@@ -82,8 +83,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "8fc0de5b63c6333d",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "7bc34facd106cdba",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

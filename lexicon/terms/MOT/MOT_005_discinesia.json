@@ -63,7 +63,8 @@
     }
   ],
   "teaching_notes": [
-    "Usar escala AIMS para cuantificar severidad."
+    "Usar escala AIMS para cuantificar severidad.",
+    "Diferenciar las discinesias tardías (movimientos coreoatetósicos bucolinguofaciales o distales tras exposición crónica a bloqueadores D2) de los tics voluntarios/suprimibles (MOT_010) y de la acatisia (AKT_001)."
   ],
   "cognitive_pitfalls": [
     "No confundir con manierismos o tics; la discinesia es coreo-atetoide y no tiene finalidad aparente."
@@ -88,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "7dc16a42bb34751b",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "e4ab44cd92d8c928",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

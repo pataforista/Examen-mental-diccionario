@@ -52,7 +52,8 @@
   ],
   "alerts": [],
   "teaching_notes": [
-    "Se diferencia de los fenómenos de pasividad porque no hay agente externo."
+    "Se diferencia de los fenómenos de pasividad porque no hay agente externo.",
+    "Explorar si el paciente siente sus pensamientos o cuerpo como 'propios pero distantes o sin calor de familiaridad' (dimensión de ipseidad) frente a la inserción o pasividad franca (DEL_022/DEL_017)."
   ],
   "cognitive_pitfalls": [
     "No confundir con falta de interés por el propio cuerpo."
@@ -78,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "96d9102979441c9f",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "9903091bc82cf50c",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

@@ -74,7 +74,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar de rasgos de personalidad perfeccionista o ansiedad social (donde el detalle es por precisión) frente a síntoma psicopatológico (donde se pierde la jerarquía)."
+    "Diferenciar de rasgos de personalidad perfeccionista o ansiedad social (donde el detalle es por precisión) frente a síntoma psicopatológico (donde se pierde la jerarquía).",
+    "Observe si el paciente finalmente responde a la pregunta tras los rodeos excesivos; si nunca llega al punto original, reclasificar como tangencialidad (THO_010)."
   ],
   "cognitive_pitfalls": [
     "Interrumpir precozmente y no verificar si el paciente alcanza la meta (meta-direction)."
@@ -105,8 +106,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "a65b31822cf883bf",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "ba2189239813bca3",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

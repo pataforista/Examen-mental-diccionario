@@ -52,7 +52,8 @@
     }
   ],
   "teaching_notes": [
-    "El insight completo incluye comprensión intelectual y aceptación emocional del trastorno."
+    "El insight completo incluye comprensión intelectual y aceptación emocional del trastorno.",
+    "Evitar confundir la mera repetición verbal de un diagnóstico ('tengo depresión porque me lo dijo el médico', insight intelectual) con la integración emocional y adherencia real al tratamiento."
   ],
   "cognitive_pitfalls": [
     "Asumir insight completo solo por cumplimiento momentáneo en urgencias."
@@ -71,8 +72,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "c122576a017bf15c",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "fb6993fe088d731d",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

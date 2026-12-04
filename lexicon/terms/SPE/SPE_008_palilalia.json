@@ -88,7 +88,8 @@
     }
   ],
   "teaching_notes": [
-    "Se diferencia del tartamudeo comercial por la ubicación de la repetición (final de frase/palabra) y la aceleración."
+    "Se diferencia del tartamudeo común por la ubicación de la repetición (final de frase o palabra) y la aceleración progresiva.",
+    "Observar si el paciente repite sus propias palabras o frases finales con volumen decreciente y velocidad creciente (palilalia afónica); orienta a patología extrapiramidal o neurocognitiva."
   ],
   "cognitive_pitfalls": [
     "Confundir con logoclonia (repetición de sílabas solamente)."
@@ -116,8 +117,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "9bd9b6a15137b3d4",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "c57cb90a9c48ec01",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

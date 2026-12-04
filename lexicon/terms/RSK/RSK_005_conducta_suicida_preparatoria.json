@@ -105,7 +105,8 @@
     }
   ],
   "teaching_notes": [
-    "Es el mejor predictor clínico cuando el paciente niega ideación por vergüenza o temor a hospitalización."
+    "Es el mejor predictor clínico cuando el paciente niega ideación por vergüenza o temor a hospitalización.",
+    "Preguntar explícitamente por cierre de asuntos, cartas de despedida, regalos de objetos personales, búsqueda de métodos o ensayos previos aunque niegue ideación actual."
   ],
   "cognitive_pitfalls": [
     "Confiar en negación verbal sin explorar conducta preparatoria y acceso a medios.",
@@ -132,8 +133,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "0f81b0a00b755cbc",
-    "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "c0e8eac8b922be00",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

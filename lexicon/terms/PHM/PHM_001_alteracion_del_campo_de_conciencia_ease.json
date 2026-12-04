@@ -62,7 +62,8 @@
     }
   ],
   "teaching_notes": [
-    "Relacionado con la pérdida de la 'evidencia natural' (Blankenburg)."
+    "Relacionado con la pérdida de la 'evidencia natural' (Blankenburg).",
+    "Preguntar si siente que su atención o presencia 'se estrecha' o queda absorbida en detalles irrelevantes del entorno; útil en la detección temprana de trastornos del espectro esquizofrénico (escala EASE)."
   ],
   "cognitive_pitfalls": [
     "No confundir con ansiedad o fatiga atencional."
@@ -90,8 +91,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "4f4574a3b417ea05",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "7bc8817d2be18723",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

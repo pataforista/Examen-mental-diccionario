@@ -62,7 +62,8 @@
     }
   ],
   "teaching_notes": [
-    "Se diferencia de la fuga disociativa por la ausencia de asunción de nueva identidad y por el componente de impulsividad irrefrenable."
+    "Se diferencia de la fuga disociativa por la ausencia de asunción de nueva identidad y por el componente de impulsividad irrefrenable.",
+    "En la evaluación contemporánea, toda deambulación impulsiva súbita obliga a descartar fuga disociativa (MEM_017), automatismos epilépticos crepusculares (CNS_003) y manía aguda."
   ],
   "cognitive_pitfalls": [
     "No confundir con conductas de evitación fóbica o con deambulación en demencias."
@@ -88,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "3245ee0ecaed61c8",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "b057723bb8f65aa5",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

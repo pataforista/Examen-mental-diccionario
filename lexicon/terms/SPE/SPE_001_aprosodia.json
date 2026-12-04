@@ -74,7 +74,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar aprosodia motora (dificultad para producir tono) de aprosodia sensorial (dificultad para entender el tono ajeno)."
+    "Diferenciar aprosodia motora (dificultad para producir tono) de aprosodia sensorial (dificultad para entender el tono ajeno).",
+    "Evaluar tanto la entonación espontánea al hablar de temas emotivos como la capacidad de reconocer emoción en la voz del entrevistador; descartar lesión del hemisferio derecho, parkinsonismo y depresión grave."
   ],
   "cognitive_pitfalls": [
     "Interpretar como desinterés, aburrimiento o falta de empatía del paciente.",
@@ -103,8 +104,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "49c682f3eebb4f4d",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "3a93d2f4e36728fb",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

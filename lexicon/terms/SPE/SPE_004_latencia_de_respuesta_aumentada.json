@@ -54,7 +54,8 @@
     }
   ],
   "teaching_notes": [
-    "Frecuente en depresión melancólica, esquizofrenia (síntomas negativos) o estados confusionales."
+    "Frecuente en depresión melancólica, esquizofrenia (síntomas negativos) o estados confusionales.",
+    "Medir el tiempo real desde el fin de la pregunta hasta el inicio de la respuesta; diferenciar bloqueo del pensamiento (THO_003, interrupción súbita a mitad de frase) de latencia prolongada constante."
   ],
   "cognitive_pitfalls": [
     "Sobregeneralizar el término sin evidencia clínica suficiente.",
@@ -82,8 +83,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "bdda400720b5f34e",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "6592ba9867bcf6d5",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

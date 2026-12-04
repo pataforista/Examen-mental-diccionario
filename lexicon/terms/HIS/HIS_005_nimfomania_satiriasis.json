@@ -57,7 +57,8 @@
     }
   ],
   "teaching_notes": [
-    "La hipersexualidad puede ser secundaria a trastorno bipolar (manía), lesiones neurológicas, o trastorno del control de impulsos primario."
+    "La hipersexualidad puede ser secundaria a trastorno bipolar (manía), lesiones neurológicas, o trastorno del control de impulsos primario.",
+    "Ante un incremento brusco de la conducta sexual en adulto mayor o sin antecedente afectivo, descartar lesión frontal/temporal, fármacos dopaminérgicos y episodio maníaco antes de atribuirlo a rasgo."
   ],
   "cognitive_pitfalls": [
     "Patologizar una libido alta normal; debe causar malestar o deterioro."
@@ -83,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "62b3aa9848170ebd",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "674dec68b5e6e6ec",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

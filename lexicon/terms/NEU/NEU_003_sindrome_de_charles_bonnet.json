@@ -64,7 +64,8 @@
     }
   ],
   "teaching_notes": [
-    "El insight suele estar intacto, pero en algunos casos puede haber duda inicial."
+    "El insight suele estar intacto, pero en algunos casos puede haber duda inicial.",
+    "Explorar siempre agudeza visual (cataratas, degeneración macular) y tranquilizar al paciente sobre la naturaleza benigna y no psicótica del fenómeno cuando el juicio de realidad está conservado."
   ],
   "cognitive_pitfalls": [
     "Diagnosticar psicosis o demencia por las alucinaciones sin explorar la agudeza visual."
@@ -100,8 +101,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "f53b2ee2942e9b04",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "f7c56bef8e88066a",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

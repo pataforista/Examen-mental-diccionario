@@ -41,7 +41,8 @@
     }
   ],
   "teaching_notes": [
-    "Freud la distinguió de la 'neurastenia' (fatiga) y de la 'neurosis obsesiva'."
+    "Freud la distinguió de la 'neurastenia' (fatiga) y de la 'neurosis obsesiva'.",
+    "En el examen mental actual, los cuadros agrupados antes bajo 'neurosis de angustia' se diferencian específicamente entre trastorno de pánico (AFF_031), ansiedad generalizada (AFF_007) y somatización."
   ],
   "cognitive_pitfalls": [],
   "examples": [],
@@ -60,8 +61,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "959e8eeb2d2ead8e",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "d9f50062dfa6a1a8",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

@@ -56,7 +56,8 @@
     }
   ],
   "teaching_notes": [
-    "La hipermnesia traumática es un recuerdo, no una alucinación."
+    "La hipermnesia traumática es un recuerdo, no una alucinación.",
+    "Diferenciar del flashback (PER_013) evaluando si el paciente mantiene conciencia de estar recordando el pasado frente a revivirlo sensorialmente como si ocurriera en el presente."
   ],
   "cognitive_pitfalls": [
     "Diagnosticar psicosis por la vividez del recuerdo sin explorar la conciencia de irrealidad."
@@ -83,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "d5f47807f5134d5e",
-    "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "5baa201d9da564f7",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

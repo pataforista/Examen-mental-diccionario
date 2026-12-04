@@ -46,7 +46,8 @@
     }
   ],
   "teaching_notes": [
-    "Anotar si son motores o vocales, simples o complejos."
+    "Anotar si son motores o vocales, simples o complejos.",
+    "Preguntar por la sensación premonitoria de tensión y el alivio tras ejecutar el tic, así como por la capacidad de suprimirlo brevemente de forma voluntaria (lo que los distingue de mioclonías o corea)."
   ],
   "cognitive_pitfalls": [
     "Confundir tics con estereotipias (éstas son rítmicas)."
@@ -65,8 +66,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "ae991577c0859d9f",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "d0c4c0bf1535e067",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

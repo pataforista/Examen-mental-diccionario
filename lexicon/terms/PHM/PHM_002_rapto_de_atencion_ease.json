@@ -57,7 +57,8 @@
     }
   ],
   "teaching_notes": [
-    "Se diferencia de la distractibilidad en la manía (donde hay cambio rápido de interés) por la cualidad de 'imposición' y la dificultad de desenganche."
+    "Se diferencia de la distractibilidad en la manía (donde hay cambio rápido de interés) por la cualidad de 'imposición' y la dificultad de desenganche.",
+    "Explorar si objetos o estímulos neutros 'atrapan' la atención de manera pasiva e involuntaria impidiendo continuar la conversación, y distinguirlo de obsesiones o fuga de ideas."
   ],
   "cognitive_pitfalls": [
     "Atribuir a falta de interés o aburrimiento."
@@ -83,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "0dae8260755f6656",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "7523b8367db761e1",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

@@ -62,7 +62,8 @@
     }
   ],
   "teaching_notes": [
-    "El paciente con prosopagnosia puede saber si un rostro es humano o no, pero no distinguir identidades."
+    "El paciente con prosopagnosia puede saber si un rostro es humano o no, pero no distinguir identidades.",
+    "Preguntar si reconoce a familiares por la voz, la vestimenta o la forma de caminar; diferenciar del síndrome de Capgras (DEL_028), donde sí reconoce el rostro pero cree que es un impostor."
   ],
   "cognitive_pitfalls": [
     "Atribuir a falta de atención o demencia sin pruebas específicas."
@@ -93,8 +94,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "56ab868b60592143",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "91964f6a0a27102a",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

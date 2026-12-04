@@ -63,7 +63,8 @@
     }
   ],
   "teaching_notes": [
-    "Las alucinaciones suelen ser más floridas y con mayor insight que en el delirium."
+    "Las alucinaciones suelen ser más floridas y con mayor insight que en el delirium.",
+    "Requiere neuroimagen urgente (RM cerebral) por su asociación clásica a lesiones mesencefálicas, talámicas o pontinas (vasculares, tumorales o desmielinizantes)."
   ],
   "cognitive_pitfalls": [
     "Atribuir a psicosis funcional y retrasar el diagnóstico neurológico."
@@ -95,8 +96,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "1e4c8e9416d8d641",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "255b756153ccf1f6",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

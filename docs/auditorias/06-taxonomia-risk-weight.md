@@ -217,6 +217,7 @@
 
 - **`ARC_004` (*Degeneracionismo*) y `ARC_013` (*Lypemanía*):** reclasificados de `estado → concepto_historico` (conservan `w=0` y `time_relation: ["historico"]`; distribución `111/114/43/6/4/7` sin cambios).
 - **`domain_links[].context` (58 términos heredados):** poblados con contexto semántico de su dominio (`estado_afectivo_y_animo`, `funciones_cognitivas`, `insight_y_conciencia_de_enfermedad`, `volicion_y_psicomotricidad`) y re-firmados los 60 términos modificados (**285/285 vigentes**).
+- **Cobertura docente completa (`emd-d4n`):** añadida la segunda nota en `teaching_notes` a los 63 términos que tenían 1 sola (corrigiendo erratas menores en `APP_004`, `MOT_008` y `SPE_008`), alcanzando **≥ 2 `teaching_notes` en el 100 % del léxico (285/285)** y re-firmando los 63 términos.
 
 
 

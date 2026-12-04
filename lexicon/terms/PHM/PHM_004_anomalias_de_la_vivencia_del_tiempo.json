@@ -67,7 +67,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferente de la aceleración maníaca (donde el tiempo 'vuela' subjetivamente) porque incluye fenómenos de fragmentación o detención."
+    "Diferente de la aceleración maníaca (donde el tiempo 'vuela' subjetivamente) porque incluye fenómenos de fragmentación o detención.",
+    "Preguntar directamente cómo percibe el paso del tiempo ('¿siente que se detiene, se fragmenta o va distinto?') y distinguirlo de la lentitud subjetiva depresiva o la desorientación temporal orgánica."
   ],
   "cognitive_pitfalls": [
     "Atribuir a simple aburrimiento o impaciencia."
@@ -93,8 +94,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "51c0d6c643066f48",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "fe102daf2bef168f",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

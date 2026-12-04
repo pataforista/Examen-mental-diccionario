@@ -84,7 +84,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar del descarrilamiento (donde se pierde el hilo por completo) y de la ensalada de palabras (desorganización total)."
+    "Diferenciar del descarrilamiento (donde se pierde el hilo por completo) y de la ensalada de palabras (desorganización total).",
+    "Explorar si las respuestas aproximadas ('2+2=5', 'el caballo tiene 5 patas') muestran comprensión tácita de la pregunta (típico del síndrome de Ganser) frente a la incoherencia o afasia receptiva."
   ],
   "cognitive_pitfalls": [
     "Creer que el paciente se está burlando del examinador.",
@@ -127,8 +128,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "ae96b376556cd091",
-    "notes": "Lote 6 emd-y9e (SPE_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "746c34e4396fe637",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

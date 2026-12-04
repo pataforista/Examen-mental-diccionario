@@ -56,7 +56,8 @@
     }
   ],
   "teaching_notes": [
-    "Fue una categoría muy influyente en el movimiento de la templanza y en la psiquiatría forense del siglo XIX."
+    "Fue una categoría muy influyente en el movimiento de la templanza y en la psiquiatría forense del siglo XIX.",
+    "Diferenciar su uso histórico (crisis periódicas de ingesta alcohólica impulsiva) de los criterios actuales de trastorno por consumo de alcohol o episodios maníacos con desinhibición."
   ],
   "cognitive_pitfalls": [
     "No debe confundirse con la dependencia al alcohol diaria continua."
@@ -82,8 +83,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "48a4d9b086fe0a26",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "84e47db23c666d0c",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

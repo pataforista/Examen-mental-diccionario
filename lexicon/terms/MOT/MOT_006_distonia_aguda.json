@@ -52,7 +52,8 @@
     }
   ],
   "teaching_notes": [
-    "Típico efecto secundario extrapiramidal temprano por bloqueo D2."
+    "Típico efecto secundario extrapiramidal temprano por bloqueo D2.",
+    "Urgencia incómoda y reversible: preguntar por inicio reciente o aumento de antipsicóticos/antieméticos y evaluar compromiso laríngeo o crisis oculógiras; responde rápido a anticolinérgicos parenterales."
   ],
   "cognitive_pitfalls": [
     "Confundir distonía con agitación o conducta psicótica, llevando a aumentar el antipsicótico causante."
@@ -71,8 +72,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "95f97c7419f66c07",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "7adc633120f66557",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

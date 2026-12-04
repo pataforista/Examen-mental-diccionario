@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-04T00:45:09.184Z",
+  "generated_at": "2026-12-04T01:00:17.563Z",
   "total_terms": 285,
   "terms": [
     {
@@ -3635,7 +3635,8 @@
         }
       ],
       "teaching_notes": [
-        "Registrar conductas específicas que sustentan la etiqueta de actitud."
+        "Registrar conductas específicas que sustentan la etiqueta de actitud.",
+        "Diferenciar la actitud hacia el entrevistador (patrón relacional observado en consulta) de rasgos estables de personalidad o de déficits cognitivos/sensoriales (p. ej. hipoacusia o delirium)."
       ],
       "cognitive_pitfalls": [
         "Inferir rasgos de personalidad sin evidencia longitudinal."
@@ -3660,7 +3661,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -3727,7 +3728,8 @@
         }
       ],
       "teaching_notes": [
-        "Describir la apariencia sin atribuir causas diagnósticas."
+        "Describir la apariencia sin atribuir causas diagnósticas.",
+        "El deterioro súbito del aliño orienta a episodio agudo (depresión grave, manía, psicosis o delirium), mientras que el abandono crónico insidioso sugiere síndrome negativo o deterioro neurocognitivo."
       ],
       "cognitive_pitfalls": [
         "Asumir psicosis o depresión sin corroborar factores contextuales (p. ej., pobreza, barreras de acceso)."
@@ -3752,7 +3754,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -3803,7 +3805,8 @@
         }
       ],
       "teaching_notes": [
-        "Describir el patrón de contacto visual sin asumir significado afectivo sin otros datos."
+        "Describir el patrón de contacto visual sin asumir significado afectivo sin otros datos.",
+        "Diferenciar la evitación ansiosa o cultural de la mirada (respeto, timidez, fobia social) del contacto visual esquivo por suspicacia paranoide o de la mirada fija catatónica."
       ],
       "cognitive_pitfalls": [
         "Interpretar evitación visual como hostilidad sin considerar ansiedad, vergüenza o factores culturales."
@@ -3828,7 +3831,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -3884,7 +3887,8 @@
         }
       ],
       "teaching_notes": [
-        "Registrar si la expresión is congruente o incongruente con el humor reportado."
+        "Registrar si la expresión es congruente o incongruente con el humor reportado.",
+        "Observe la movilidad facial espontánea (parpadeo, sonrisa social, expresión de dolor): la hipomimia simétrica sugiere parkinsonismo o depresión melancólica; la discordancia con el relato orienta a incongruencia afectiva."
       ],
       "cognitive_pitfalls": [
         "Atribuir diagnósticos a partir de la facies sin integrar otros dominios."
@@ -3909,7 +3913,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -7151,7 +7155,8 @@
       ],
       "alerts": [],
       "teaching_notes": [
-        "A diferencia del delirio, existe algún grado de criticidad o plausibilidad cultural."
+        "A diferencia del delirio, existe algún grado de criticidad o plausibilidad cultural.",
+        "Explore si el paciente admite cierta duda o debate racional cuando se presentan argumentos alternativos; en la idea sobrevalorada la convicción es intensa pero no irreductible como en el delirio."
       ],
       "cognitive_pitfalls": [
         "Confundir ideas sobrevaloradas con delirios cuando la creencia es culturalmente compartida."
@@ -7170,7 +7175,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -7231,7 +7236,8 @@
       ],
       "alerts": [],
       "teaching_notes": [
-        "Distinguir de la inserción del pensamiento: en la obsesión se reconoce como propio."
+        "Distinguir de la inserción del pensamiento: en la obsesión se reconoce como propio.",
+        "Pregunte por el esfuerzo activo por resistirse o neutralizar el pensamiento (compulsiones) y el malestar egodistónico; esto la distingue de la rumiación depresiva (egosintónica) y del delirio."
       ],
       "cognitive_pitfalls": [
         "Confundir rumiación depresiva con obsesiones sin explorar intrusividad y egodistonía."
@@ -7250,7 +7256,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -7301,7 +7307,8 @@
         }
       ],
       "teaching_notes": [
-        "Registrar si el paciente inicia la tarea pero no la sostiene (concentración) o si no logra enfocarse (atención)."
+        "Registrar si el paciente inicia la tarea pero no la sostiene (concentración) o si no logra enfocarse (atención).",
+        "Para evaluar atención sostenida use series inversas (meses del año al revés o 100 menos 7); observe si el fallo es por fatigabilidad, ansiedad intensa o fluctuación de conciencia (delirium)."
       ],
       "cognitive_pitfalls": [
         "Interpretar bajo rendimiento sin considerar escolaridad o ansiedad situacional."
@@ -7320,7 +7327,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -7479,7 +7486,8 @@
         }
       ],
       "teaching_notes": [
-        "Dígitos hacia atrás es una prueba rápida y sensible para memoria de trabajo."
+        "Dígitos hacia atrás es una prueba rápida y sensible para memoria de trabajo.",
+        "Diferenciar el fallo de memoria de trabajo (bucle fonológico/manipulación inmediata) de la amnesia anterógrada episódica: el paciente puede fallar en dígitos inversos pero recordar eventos del día."
       ],
       "cognitive_pitfalls": [
         "Confundir falla por baja escolaridad con déficit de memoria de trabajo sin apoyo contextual."
@@ -7498,7 +7506,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -7549,7 +7557,8 @@
         }
       ],
       "teaching_notes": [
-        "Valorar las tres dimensiones en orden (tiempo, lugar, persona) y registrar el patrón de error."
+        "Valorar las tres dimensiones en orden (tiempo, lugar, persona) y registrar el patrón de error.",
+        "La desorientación temporal suele aparecer primero en delirium y demencias; la desorientación aislada en persona con tiempo y lugar intactos orienta a causa disociativa o simulación."
       ],
       "cognitive_pitfalls": [
         "Confundir desorientación con falta de cooperación sin corroborar nivel de conciencia."
@@ -7578,7 +7587,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -8427,7 +8436,8 @@
         }
       ],
       "teaching_notes": [
-        "Registrar grado de convicción y nivel de sistematización del delirio."
+        "Registrar grado de convicción y nivel de sistematización del delirio.",
+        "Diferenciar del recelo adaptativo o persecución real verificando fuentes colaterales y evaluando si existen autorreferencias o interpretaciones delirantes de hechos neutros."
       ],
       "cognitive_pitfalls": [
         "Confundir sospecha razonable en contextos reales con delirio."
@@ -8477,7 +8487,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-04"
       }
     },
     {
@@ -9165,7 +9175,8 @@
         }
       ],
       "teaching_notes": [
-        "Frecuente en la depresión psicótica o melancólica."
+        "Frecuente en la depresión psicótica o melancólica.",
+        "Diferenciar de la culpa patológica no delirante (AFF_012) evaluando si existe certeza inmodificable de haber causado catástrofes imposibles o de merecer castigo extremo; explorar siempre riesgo suicida."
       ],
       "cognitive_pitfalls": [
         "Confundir con remordimiento normal o culpa reactiva proprocionada."
@@ -9195,7 +9206,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10116,7 +10127,8 @@
         }
       ],
       "teaching_notes": [
-        "La separación del par suele resolver el cuadro en el sujeto inducido."
+        "La separación del par suele resolver el cuadro en el sujeto inducido.",
+        "Evaluar siempre el grado de asimetría de poder o aislamiento social del par (caso índice dominante vs sujeto inducido) y descartar riesgo compartido de suicidio o violencia."
       ],
       "cognitive_pitfalls": [
         "No confundir con creencias compartidas culturalmente o por sectas sin base delirante."
@@ -10151,7 +10163,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10213,7 +10225,8 @@
         }
       ],
       "teaching_notes": [
-        "Influyó en el desarrollo de los conceptos de 'psicopatía' (Cleckley, Hare) y 'trastorno antisocial de la personalidad' (DSM)."
+        "Influyó en el desarrollo de los conceptos de 'psicopatía' (Cleckley, Hare) y 'trastorno antisocial de la personalidad' (DSM).",
+        "Concepto histórico de Prichard (1835) útil para comprender la evolución hacia el trastorno antisocial; en la clínica actual no debe usarse como etiqueta diagnóstica ni en informes forenses."
       ],
       "cognitive_pitfalls": [
         "No usar como diagnóstico actual; solo referencia histórica."
@@ -10238,7 +10251,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10299,7 +10312,8 @@
         }
       ],
       "teaching_notes": [
-        "Fue una categoría muy influyente en el movimiento de la templanza y en la psiquiatría forense del siglo XIX."
+        "Fue una categoría muy influyente en el movimiento de la templanza y en la psiquiatría forense del siglo XIX.",
+        "Diferenciar su uso histórico (crisis periódicas de ingesta alcohólica impulsiva) de los criterios actuales de trastorno por consumo de alcohol o episodios maníacos con desinhibición."
       ],
       "cognitive_pitfalls": [
         "No debe confundirse con la dependencia al alcohol diaria continua."
@@ -10325,7 +10339,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10392,7 +10406,8 @@
         }
       ],
       "teaching_notes": [
-        "Se diferencia de la fuga disociativa por la ausencia de asunción de nueva identidad y por el componente de impulsividad irrefrenable."
+        "Se diferencia de la fuga disociativa por la ausencia de asunción de nueva identidad y por el componente de impulsividad irrefrenable.",
+        "En la evaluación contemporánea, toda deambulación impulsiva súbita obliga a descartar fuga disociativa (MEM_017), automatismos epilépticos crepusculares (CNS_003) y manía aguda."
       ],
       "cognitive_pitfalls": [
         "No confundir con conductas de evitación fóbica o con deambulación en demencias."
@@ -10418,7 +10433,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10480,7 +10495,8 @@
         }
       ],
       "teaching_notes": [
-        "La hipersexualidad puede ser secundaria a trastorno bipolar (manía), lesiones neurológicas, o trastorno del control de impulsos primario."
+        "La hipersexualidad puede ser secundaria a trastorno bipolar (manía), lesiones neurológicas, o trastorno del control de impulsos primario.",
+        "Ante un incremento brusco de la conducta sexual en adulto mayor o sin antecedente afectivo, descartar lesión frontal/temporal, fármacos dopaminérgicos y episodio maníaco antes de atribuirlo a rasgo."
       ],
       "cognitive_pitfalls": [
         "Patologizar una libido alta normal; debe causar malestar o deterioro."
@@ -10506,7 +10522,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10547,7 +10563,8 @@
         }
       ],
       "teaching_notes": [
-        "Ilustra cómo teorías anatómicas erróneas influyeron en la psiquiatría."
+        "Ilustra cómo teorías anatómicas erróneas influyeron en la psiquiatría.",
+        "Concepto obsoleto y sesgado de género del siglo XIX; su utilidad actual es estrictamente historiográfica y no tiene validez descriptiva en el examen mental moderno."
       ],
       "cognitive_pitfalls": [],
       "examples": [],
@@ -10566,7 +10583,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10628,7 +10645,8 @@
         }
       ],
       "teaching_notes": [
-        "Pinel observó que algunos pacientes en Bicêtre tenían furia pero razonaban bien."
+        "Pinel observó que algunos pacientes en Bicêtre tenían furia pero razonaban bien.",
+        "Pinel describió cuadros con preservación del juicio formal junto a descontrol afectivo/impulsivo; hoy estos síntomas se desglosan entre manía sin psicosis, impulsividad y trastornos de conducta."
       ],
       "cognitive_pitfalls": [],
       "examples": [],
@@ -10646,7 +10664,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10692,7 +10710,8 @@
         }
       ],
       "teaching_notes": [
-        "Su eliminación refleja el cambio hacia criterios más operativos y la necesidad de síntomas positivos para el diagnóstico de esquizofrenia."
+        "Su eliminación refleja el cambio hacia criterios más operativos y la necesidad de síntomas positivos para el diagnóstico de esquizofrenia.",
+        "En la clínica moderna, un deterioro funcional progresivo con síntomas negativos prominentes y sin psicosis previa obliga a descartar depresión mayor crónica, espectro autista o demencia frontotemporal."
       ],
       "cognitive_pitfalls": [],
       "examples": [],
@@ -10710,7 +10729,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10755,7 +10774,8 @@
         }
       ],
       "teaching_notes": [
-        "Bonhoeffer describió las 'psicosis exógenas' como un grupo limitado de reacciones (delirium, amnesia, estupor, etc.) independientemente del agente causal."
+        "Bonhoeffer describió las 'psicosis exógenas' como un grupo limitado de reacciones (delirium, amnesia, estupor, etc.) independientemente del agente causal.",
+        "El legado de Bonhoeffer sigue vigente: ante cualquier psicosis de inicio agudo con desorientación o alucinaciones visuales, priorizar cribado tóxico-metabólico como si fuera un delirium."
       ],
       "cognitive_pitfalls": [],
       "examples": [],
@@ -10774,7 +10794,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -10820,7 +10840,8 @@
         }
       ],
       "teaching_notes": [
-        "Freud la distinguió de la 'neurastenia' (fatiga) y de la 'neurosis obsesiva'."
+        "Freud la distinguió de la 'neurastenia' (fatiga) y de la 'neurosis obsesiva'.",
+        "En el examen mental actual, los cuadros agrupados antes bajo 'neurosis de angustia' se diferencian específicamente entre trastorno de pánico (AFF_031), ansiedad generalizada (AFF_007) y somatización."
       ],
       "cognitive_pitfalls": [],
       "examples": [],
@@ -10839,7 +10860,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       }
     },
     {
@@ -11166,7 +11187,8 @@
         }
       ],
       "teaching_notes": [
-        "El insight completo incluye comprensión intelectual y aceptación emocional del trastorno."
+        "El insight completo incluye comprensión intelectual y aceptación emocional del trastorno.",
+        "Evitar confundir la mera repetición verbal de un diagnóstico ('tengo depresión porque me lo dijo el médico', insight intelectual) con la integración emocional y adherencia real al tratamiento."
       ],
       "cognitive_pitfalls": [
         "Asumir insight completo solo por cumplimiento momentáneo en urgencias."
@@ -11185,7 +11207,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -11433,7 +11455,8 @@
         }
       ],
       "teaching_notes": [
-        "Explorar discrepancia entre relato del paciente y reportes colaterales."
+        "Explorar discrepancia entre relato del paciente y reportes colaterales.",
+        "Diferenciar de la negación psicológica (INS_011) observando si hay angustia defensiva al confrontar el déficit, y de la anosognosia neurológica (INS_001) en déficits motores o mnésicos focales."
       ],
       "cognitive_pitfalls": [
         "Confundir desconfianza situacional con anosognosia estructurada."
@@ -11452,7 +11475,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -11765,7 +11788,8 @@
         }
       ],
       "teaching_notes": [
-        "Registrar la lógica de la respuesta más que la literalidad."
+        "Registrar la lógica de la respuesta más que la literalidad.",
+        "Evaluar con escenarios cotidianos concretos (qué haría si huele a gas, manejo de dinero o medicación) distinguiendo juicio práctico, juicio social y juicio de realidad (JUD_002)."
       ],
       "cognitive_pitfalls": [
         "Interpretar respuestas culturalmente distintas como juicio pobre sin contexto."
@@ -11784,7 +11808,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -14223,7 +14247,8 @@
         }
       ],
       "teaching_notes": [
-        "La hipermnesia traumática es un recuerdo, no una alucinación."
+        "La hipermnesia traumática es un recuerdo, no una alucinación.",
+        "Diferenciar del flashback (PER_013) evaluando si el paciente mantiene conciencia de estar recordando el pasado frente a revivirlo sensorialmente como si ocurriera en el presente."
       ],
       "cognitive_pitfalls": [
         "Diagnosticar psicosis por la vividez del recuerdo sin explorar la conciencia de irrealidad."
@@ -14250,7 +14275,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -14317,7 +14342,8 @@
         }
       ],
       "teaching_notes": [
-        "Se diferencia de la prosopagnosia porque aquí la imagen es reconocida como humana pero no como uno mismo."
+        "Se diferencia de la prosopagnosia porque aquí la imagen es reconocida como humana pero no como uno mismo.",
+        "Explorar el reconocimiento ante el espejo junto con pruebas de prosopagnosia familiar y descartar deterioro cognitivo parietal derecho, demencia avanzada o síndrome de Capgras (DEL_028)."
       ],
       "cognitive_pitfalls": [
         "No confundir con alucinación visual (el reflejo es real, la interpretación es errónea)."
@@ -14344,7 +14370,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "date": "2026-12-04"
       }
     },
     {
@@ -14972,7 +14998,8 @@
         }
       ],
       "teaching_notes": [
-        "Usar escala AIMS para cuantificar severidad."
+        "Usar escala AIMS para cuantificar severidad.",
+        "Diferenciar las discinesias tardías (movimientos coreoatetósicos bucolinguofaciales o distales tras exposición crónica a bloqueadores D2) de los tics voluntarios/suprimibles (MOT_010) y de la acatisia (AKT_001)."
       ],
       "cognitive_pitfalls": [
         "No confundir con manierismos o tics; la discinesia es coreo-atetoide y no tiene finalidad aparente."
@@ -14997,7 +15024,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -15054,7 +15081,8 @@
         }
       ],
       "teaching_notes": [
-        "Típico efecto secundario extrapiramidal temprano por bloqueo D2."
+        "Típico efecto secundario extrapiramidal temprano por bloqueo D2.",
+        "Urgencia incómoda y reversible: preguntar por inicio reciente o aumento de antipsicóticos/antieméticos y evaluar compromiso laríngeo o crisis oculógiras; responde rápido a anticolinérgicos parenterales."
       ],
       "cognitive_pitfalls": [
         "Confundir distonía con agitación o conducta psicótica, llevando a aumentar el antipsicótico causante."
@@ -15073,7 +15101,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -15217,7 +15245,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar manerismos de estereotipias o tics por su intencionalidad aparente."
+        "Diferenciar manierismos de estereotipias o tics por su intencionalidad aparente.",
+        "Pregunte al paciente si el gesto cumple algún propósito o ritual y observe si aparece dentro de un cuadro psicótico o catatónico (p. ej. habla manierista TALD_009 o catatonia)."
       ],
       "cognitive_pitfalls": [
         "Asumir automáticamente desorganización psicótica sin explorar contexto cultural."
@@ -15244,7 +15273,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -15295,7 +15324,8 @@
         }
       ],
       "teaching_notes": [
-        "Anotar si son motores o vocales, simples o complejos."
+        "Anotar si son motores o vocales, simples o complejos.",
+        "Preguntar por la sensación premonitoria de tensión y el alivio tras ejecutar el tic, así como por la capacidad de suprimirlo brevemente de forma voluntaria (lo que los distingue de mioclonías o corea)."
       ],
       "cognitive_pitfalls": [
         "Confundir tics con estereotipias (éstas son rítmicas)."
@@ -15314,7 +15344,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -15847,7 +15877,8 @@
         }
       ],
       "teaching_notes": [
-        "Se divide en aperceptiva (no integra la forma) y asociativa (ve la forma pero no la identifica)."
+        "Se divide en aperceptiva (no integra la forma) y asociativa (ve la forma pero no la identifica).",
+        "Comprobar que la agudeza visual y los campos visuales están conservados y verificar si el paciente reconoce el objeto al tocarlo (estereognosia) o escucharlo para confirmar modalidad exclusivamente visual."
       ],
       "cognitive_pitfalls": [
         "Confundir con afasia óptica (donde falla el nombrar pero puede demostrar uso gestual)."
@@ -15883,7 +15914,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -15950,7 +15981,8 @@
         }
       ],
       "teaching_notes": [
-        "El paciente con prosopagnosia puede saber si un rostro es humano o no, pero no distinguir identidades."
+        "El paciente con prosopagnosia puede saber si un rostro es humano o no, pero no distinguir identidades.",
+        "Preguntar si reconoce a familiares por la voz, la vestimenta o la forma de caminar; diferenciar del síndrome de Capgras (DEL_028), donde sí reconoce el rostro pero cree que es un impostor."
       ],
       "cognitive_pitfalls": [
         "Atribuir a falta de atención o demencia sin pruebas específicas."
@@ -15981,7 +16013,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -16050,7 +16082,8 @@
         }
       ],
       "teaching_notes": [
-        "El insight suele estar intacto, pero en algunos casos puede haber duda inicial."
+        "El insight suele estar intacto, pero en algunos casos puede haber duda inicial.",
+        "Explorar siempre agudeza visual (cataratas, degeneración macular) y tranquilizar al paciente sobre la naturaleza benigna y no psicótica del fenómeno cuando el juicio de realidad está conservado."
       ],
       "cognitive_pitfalls": [
         "Diagnosticar psicosis o demencia por las alucinaciones sin explorar la agudeza visual."
@@ -16086,7 +16119,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -16154,7 +16187,8 @@
         }
       ],
       "teaching_notes": [
-        "Las alucinaciones suelen ser más floridas y con mayor insight que en el delirium."
+        "Las alucinaciones suelen ser más floridas y con mayor insight que en el delirium.",
+        "Requiere neuroimagen urgente (RM cerebral) por su asociación clásica a lesiones mesencefálicas, talámicas o pontinas (vasculares, tumorales o desmielinizantes)."
       ],
       "cognitive_pitfalls": [
         "Atribuir a psicosis funcional y retrasar el diagnóstico neurológico."
@@ -16186,7 +16220,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -16253,7 +16287,8 @@
         }
       ],
       "teaching_notes": [
-        "Se diferencia de la apraxia ideomotora porque los movimientos son complejos y propositivos, aunque no deseados."
+        "Se diferencia de la apraxia ideomotora porque los movimientos son complejos y propositivos, aunque no deseados.",
+        "Diferenciar de los actos impuestos psicóticos (SELF_001): en la mano alienígena el paciente reconoce el movimiento anómalo como neurológico ('mi mano actúa sola') sin atribuirlo a un agente externo delirante."
       ],
       "cognitive_pitfalls": [
         "Confundir con discinesia o corea; en mano alienígena los movimientos son más organizados."
@@ -16286,7 +16321,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -16347,7 +16382,8 @@
         }
       ],
       "teaching_notes": [
-        "Es una forma de 'desinhibición conductual' relacionada con el fenómeno de 'dependencia ambiental'."
+        "Es una forma de 'desinhibición conductual' relacionada con el fenómeno de 'dependencia ambiental'.",
+        "Evaluar colocando objetos cotidianos (peine, bolígrafo, vaso) al alcance sin dar instrucciones y observar si el paciente los manipula compulsivamente; orienta a disfunción prefrontal."
       ],
       "cognitive_pitfalls": [
         "Interpretar como oposicionismo o negativismo; es todo lo contrario: obediencia exagerada al objeto."
@@ -16378,7 +16414,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -16444,7 +16480,8 @@
         }
       ],
       "teaching_notes": [
-        "Es un signo de 'dependencia ambiental' del tono muscular."
+        "Es un signo de 'dependencia ambiental' del tono muscular.",
+        "Explorar pidiendo al paciente que relaje el brazo mientras se moviliza pasivamente a distintas velocidades; la resistencia aumenta proporcionalmente al intento de mover la extremidad, a diferencia de la rueda dentada (NEU_008)."
       ],
       "cognitive_pitfalls": [
         "Confundir con rigidez extrapiramidal (parkinsoniana) donde la resistencia es constante (cogwheel)."
@@ -16476,7 +16513,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -16743,7 +16780,8 @@
       ],
       "alerts": [],
       "teaching_notes": [
-        "Su déficit es central en la esquizofrenia (pobre insight) y en el TOC (metacogniciones disfuncionales)."
+        "Su déficit es central en la esquizofrenia (pobre insight) y en el TOC (metacogniciones disfuncionales).",
+        "Evaluar preguntando cómo monitorea sus propios pensamientos ('¿cómo sabe cuándo está seguro de una idea?') y distinguir déficit metacognitivo de simple bajo nivel educativo."
       ],
       "cognitive_pitfalls": [
         "Confundir con inteligencia general; un paciente inteligente puede tener pobre metacognición."
@@ -16771,7 +16809,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -16849,7 +16887,8 @@
         }
       ],
       "teaching_notes": [
-        "Se distingue de la despersonalización porque ésta afecta al yo global, no específicamente a la agencia motora."
+        "Se distingue de la despersonalización porque ésta afecta al yo global, no específicamente a la agencia motora.",
+        "Explorar en qué medida el paciente se siente autor de sus acciones e intenciones; en estados prodrómicos aparece como extrañeza sutil sin elaboración delirante de control externo (DEL_017)."
       ],
       "cognitive_pitfalls": [
         "Interpretar como mera torpeza motora o falta de coordinación."
@@ -16877,7 +16916,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -19347,7 +19386,8 @@
         }
       ],
       "teaching_notes": [
-        "Relacionado con la pérdida de la 'evidencia natural' (Blankenburg)."
+        "Relacionado con la pérdida de la 'evidencia natural' (Blankenburg).",
+        "Preguntar si siente que su atención o presencia 'se estrecha' o queda absorbida en detalles irrelevantes del entorno; útil en la detección temprana de trastornos del espectro esquizofrénico (escala EASE)."
       ],
       "cognitive_pitfalls": [
         "No confundir con ansiedad o fatiga atencional."
@@ -19375,7 +19415,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -19437,7 +19477,8 @@
         }
       ],
       "teaching_notes": [
-        "Se diferencia de la distractibilidad en la manía (donde hay cambio rápido de interés) por la cualidad de 'imposición' y la dificultad de desenganche."
+        "Se diferencia de la distractibilidad en la manía (donde hay cambio rápido de interés) por la cualidad de 'imposición' y la dificultad de desenganche.",
+        "Explorar si objetos o estímulos neutros 'atrapan' la atención de manera pasiva e involuntaria impidiendo continuar la conversación, y distinguirlo de obsesiones o fuga de ideas."
       ],
       "cognitive_pitfalls": [
         "Atribuir a falta de interés o aburrimiento."
@@ -19463,7 +19504,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -19521,7 +19562,8 @@
       ],
       "alerts": [],
       "teaching_notes": [
-        "Se relaciona con la alteración de la teoría de la mente en esquizofrenia."
+        "Se relaciona con la alteración de la teoría de la mente en esquizofrenia.",
+        "Explorar si el paciente siente que pierde su punto de vista centrado en primera persona o se confunde con la perspectiva ajena; diferenciar de despersonalización (SELF_005) y transitivismo (SELF_011)."
       ],
       "cognitive_pitfalls": [
         "Confundir con falta de empatía o egocentrismo normal."
@@ -19547,7 +19589,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -19619,7 +19661,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferente de la aceleración maníaca (donde el tiempo 'vuela' subjetivamente) porque incluye fenómenos de fragmentación o detención."
+        "Diferente de la aceleración maníaca (donde el tiempo 'vuela' subjetivamente) porque incluye fenómenos de fragmentación o detención.",
+        "Preguntar directamente cómo percibe el paso del tiempo ('¿siente que se detiene, se fragmenta o va distinto?') y distinguirlo de la lentitud subjetiva depresiva o la desorientación temporal orgánica."
       ],
       "cognitive_pitfalls": [
         "Atribuir a simple aburrimiento o impaciencia."
@@ -19645,7 +19688,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -19713,7 +19756,8 @@
         }
       ],
       "teaching_notes": [
-        "Se relaciona con el concepto de 'insight' pero es más amplio (incluye regulación emocional y toma de perspectiva)."
+        "Se relaciona con el concepto de 'insight' pero es más amplio (incluye regulación emocional y toma de perspectiva).",
+        "Diferenciar la dificultad para reflexionar sobre estados mentales propios o ajenos (déficit metacognitivo) de la falta específica de conciencia de enfermedad (insight, INS_008)."
       ],
       "cognitive_pitfalls": [
         "Confundir con baja inteligencia o falta de educación."
@@ -19741,7 +19785,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -19799,7 +19843,8 @@
       ],
       "alerts": [],
       "teaching_notes": [
-        "En esquizofrenia, el déficit de teoría de la mente se asocia a síntomas paranoides (sobreinterpretación de intenciones hostiles)."
+        "En esquizofrenia, el déficit de teoría de la mente se asocia a síntomas paranoides (sobreinterpretación de intenciones hostiles).",
+        "Evaluar mediante preguntas sobre las intenciones o emociones del entrevistador o terceros (falsa creencia, ironía, metáforas) y distinguir déficit primario de suspicacia paranoide reactiva."
       ],
       "cognitive_pitfalls": [
         "No confundir con falta de inteligencia; la teoría de la mente es un dominio específico."
@@ -19829,7 +19874,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -19906,7 +19951,8 @@
       ],
       "alerts": [],
       "teaching_notes": [
-        "La interocepción aumentada es típica en el trastorno de pánico; la disminuida, en la anorexia nerviosa."
+        "La interocepción aumentada es típica en el trastorno de pánico; la disminuida, en la anorexia nerviosa.",
+        "Preguntar por la percepción de latidos, respiración o saciedad corporal y diferenciar la hipervigilancia interoceptiva ansiosa de las alucinaciones cenestésicas (PER_004) o delirios somáticos (DEL_014)."
       ],
       "cognitive_pitfalls": [
         "Atribuir a quejas somáticas inespecíficas sin explorar la dimensión perceptiva."
@@ -19934,7 +19980,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -19991,7 +20037,8 @@
       ],
       "alerts": [],
       "teaching_notes": [
-        "Se diferencia de los fenómenos de pasividad porque no hay agente externo."
+        "Se diferencia de los fenómenos de pasividad porque no hay agente externo.",
+        "Explorar si el paciente siente sus pensamientos o cuerpo como 'propios pero distantes o sin calor de familiaridad' (dimensión de ipseidad) frente a la inserción o pasividad franca (DEL_022/DEL_017)."
       ],
       "cognitive_pitfalls": [
         "No confundir con falta de interés por el propio cuerpo."
@@ -20017,7 +20064,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -20081,14 +20128,15 @@
         }
       ],
       "teaching_notes": [
-        "Término paraguas que incluye desde ideación suicida pasiva hasta intento suicida. Útil cuando no se puede o no se ha especificado el nivel exacto de riesgo."
+        "Término paraguas que incluye desde ideación suicida pasiva hasta intento suicida. Útil cuando no se puede o no se ha especificado el nivel exacto de riesgo.",
+        "Nunca cerrar la evaluación de riesgo con una etiqueta general: desglosar siempre ideación (RSK_006), acceso a medios (RSK_002), conducta preparatoria (RSK_005), intentos previos (RSK_007) y red de apoyo (RSK_004)."
       ],
       "cognitive_pitfalls": [],
       "version": "1.0.0",
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-04"
       }
     },
     {
@@ -20612,7 +20660,8 @@
         }
       ],
       "teaching_notes": [
-        "Es el mejor predictor clínico cuando el paciente niega ideación por vergüenza o temor a hospitalización."
+        "Es el mejor predictor clínico cuando el paciente niega ideación por vergüenza o temor a hospitalización.",
+        "Preguntar explícitamente por cierre de asuntos, cartas de despedida, regalos de objetos personales, búsqueda de métodos o ensayos previos aunque niegue ideación actual."
       ],
       "cognitive_pitfalls": [
         "Confiar en negación verbal sin explorar conducta preparatoria y acceso a medios.",
@@ -20639,7 +20688,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-04"
       }
     },
     {
@@ -20920,7 +20969,8 @@
         }
       ],
       "teaching_notes": [
-        "Separar letalidad médica de intención evita errores: métodos de baja letalidad pueden tener intención alta, y viceversa."
+        "Separar letalidad médica de intención evita errores: métodos de baja letalidad pueden tener intención alta, y viceversa.",
+        "Diferenciar siempre intento suicida (presencia de cualquier grado de intención de morir) de autolesión no suicida (RSK_003, regulación afectiva sin intención letal), evaluando circunstancias de rescate."
       ],
       "cognitive_pitfalls": [
         "Inferir intención solo por el método (falacia).",
@@ -20947,7 +20997,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-04"
       }
     },
     {
@@ -21975,7 +22025,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar de las compulsiones del TOC, donde el impulso es propio pero indeseado (egodistónico); aquí es ajeno (no-yo)."
+        "Diferenciar de las compulsiones del TOC, donde el impulso es propio pero indeseado (egodistónico); aquí es ajeno (no-yo).",
+        "Explorar si el paciente percibe una fuerza o agente externo que impone el impulso (síntoma de primer rango de Schneider) frente a un impulso propio que rechaza con angustia."
       ],
       "cognitive_pitfalls": [
         "Malinterpretar como falta de control de impulsos común.",
@@ -22003,7 +22054,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -22716,7 +22767,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar aprosodia motora (dificultad para producir tono) de aprosodia sensorial (dificultad para entender el tono ajeno)."
+        "Diferenciar aprosodia motora (dificultad para producir tono) de aprosodia sensorial (dificultad para entender el tono ajeno).",
+        "Evaluar tanto la entonación espontánea al hablar de temas emotivos como la capacidad de reconocer emoción en la voz del entrevistador; descartar lesión del hemisferio derecho, parkinsonismo y depresión grave."
       ],
       "cognitive_pitfalls": [
         "Interpretar como desinterés, aburrimiento o falta de empatía del paciente.",
@@ -22745,7 +22797,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -22843,7 +22895,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar de la dislalia (problema de aprendizaje articulatorio en la infancia) y de la afasia."
+        "Diferenciar de la dislalia (problema de aprendizaje articulatorio en la infancia) y de la afasia.",
+        "Evaluar articulación con frases de prueba ('tres tristes tigres', 'pa-ta-ka') y buscar signos bulbares o cerebelosos; en intoxicación aguda o iatrogenia (litio, benzodiacepinas) aparece de forma aguda."
       ],
       "cognitive_pitfalls": [
         "Asumir que el paciente tiene un déficit intelectual porque habla de forma borrosa.",
@@ -22875,7 +22928,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -22964,7 +23017,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar la ecolalia funcional (usada para procesar lenguaje en TEA) de la ecológica o psicótica (automática e irrelevante)."
+        "Diferenciar la ecolalia funcional (usada para procesar lenguaje en TEA) de la ecológica o psicótica (automática e irrelevante).",
+        "Diferenciar la repetición involuntaria en espejo del interlocutor (ecolalia) de la palilalia (SPE_008, repetición de las propias palabras finales) y verificar si forma parte de un síndrome catatónico."
       ],
       "cognitive_pitfalls": [
         "Confundir con una respuesta afirmativa si el paciente repite la última palabra de una pregunta cerrada."
@@ -22996,7 +23050,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -23055,7 +23109,8 @@
         }
       ],
       "teaching_notes": [
-        "Frecuente en depresión melancólica, esquizofrenia (síntomas negativos) o estados confusionales."
+        "Frecuente en depresión melancólica, esquizofrenia (síntomas negativos) o estados confusionales.",
+        "Medir el tiempo real desde el fin de la pregunta hasta el inicio de la respuesta; diferenciar bloqueo del pensamiento (THO_003, interrupción súbita a mitad de frase) de latencia prolongada constante."
       ],
       "cognitive_pitfalls": [
         "Sobregeneralizar el término sin evidencia clínica suficiente.",
@@ -23083,7 +23138,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -23147,7 +23202,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar del tartamudeo (espasmopemia) que suele ocurrir al inicio de la palabra."
+        "Diferenciar del tartamudeo (espasmopemia) que suele ocurrir al inicio de la palabra.",
+        "Observar si la iteración recae específicamente sobre la última sílaba de las palabras; orienta fuertemente a deterioro neurológico avanzado (demencia, parkinsonismo, lesiones subcorticales)."
       ],
       "cognitive_pitfalls": [
         "Atribuir erróneamente a 'nerviosismo' o ansiedad social."
@@ -23174,7 +23230,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -23371,7 +23427,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar mutismo acinético (orgánico, por lesiones frontales/diencefálicas) de mutismo catatónico (psiquiátrico) y mutismo selectivo (ansioso)."
+        "Diferenciar mutismo acinético (orgánico, por lesiones frontales/diencefálicas) de mutismo catatónico (psiquiátrico) y mutismo selectivo (ansioso).",
+        "Evaluar si existe comunicación no verbal preservada (escritura, señas, contacto visual) y descartar causas orgánicas urgentes (mutismo acinético, afasia motora grave, estupor orgánico CNS_011) antes de asumir origen psiquiátrico."
       ],
       "cognitive_pitfalls": [
         "Asumir que el paciente es 'obstinado' o que no quiere hablar a propósito sin evaluar estados de estupor.",
@@ -23404,7 +23461,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "date": "2026-12-04"
       }
     },
     {
@@ -23497,7 +23554,8 @@
         }
       ],
       "teaching_notes": [
-        "Se diferencia del tartamudeo comercial por la ubicación de la repetición (final de frase/palabra) y la aceleración."
+        "Se diferencia del tartamudeo común por la ubicación de la repetición (final de frase o palabra) y la aceleración progresiva.",
+        "Observar si el paciente repite sus propias palabras o frases finales con volumen decreciente y velocidad creciente (palilalia afónica); orienta a patología extrapiramidal o neurocognitiva."
       ],
       "cognitive_pitfalls": [
         "Confundir con logoclonia (repetición de sílabas solamente)."
@@ -23525,7 +23583,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -23614,7 +23672,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar del descarrilamiento (donde se pierde el hilo por completo) y de la ensalada de palabras (desorganización total)."
+        "Diferenciar del descarrilamiento (donde se pierde el hilo por completo) y de la ensalada de palabras (desorganización total).",
+        "Explorar si las respuestas aproximadas ('2+2=5', 'el caballo tiene 5 patas') muestran comprensión tácita de la pregunta (típico del síndrome de Ganser) frente a la incoherencia o afasia receptiva."
       ],
       "cognitive_pitfalls": [
         "Creer que el paciente se está burlando del examinador.",
@@ -23657,7 +23716,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -23722,7 +23781,8 @@
         }
       ],
       "teaching_notes": [
-        "Signo cardinal de manía o hipomanía."
+        "Signo cardinal de manía o hipomanía.",
+        "Observar si resulta difícil o imposible interrumpir al paciente y si el volumen/urgencia del habla se acompaña de fuga de ideas (THO_006); diferenciar de la taquilalia ansiosa simple (interrumpible)."
       ],
       "cognitive_pitfalls": [
         "Sobregeneralizar el término sin evidencia clínica suficiente.",
@@ -23758,7 +23818,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -23843,7 +23903,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar de la perseveración post-afásica donde el paciente intenta comunicarse pero se queda 'pegado' en una palabra."
+        "Diferenciar de la perseveración post-afásica donde el paciente intenta comunicarse pero se queda 'pegado' en una palabra.",
+        "Diferenciar la repetición monótona y vacía de frases estereotipadas (frecuente en catatonia y esquizofrenia crónica) de la perseveración temática (THO_009) con contenido adaptado al contexto."
       ],
       "cognitive_pitfalls": [
         "Interpretar como una respuesta deliberada a la entrevista."
@@ -23871,7 +23932,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-04"
       }
     },
     {
@@ -26064,7 +26125,8 @@
         }
       ],
       "teaching_notes": [
-        "Diferenciar de rasgos de personalidad perfeccionista o ansiedad social (donde el detalle es por precisión) frente a síntoma psicopatológico (donde se pierde la jerarquía)."
+        "Diferenciar de rasgos de personalidad perfeccionista o ansiedad social (donde el detalle es por precisión) frente a síntoma psicopatológico (donde se pierde la jerarquía).",
+        "Observe si el paciente finalmente responde a la pregunta tras los rodeos excesivos; si nunca llega al punto original, reclasificar como tangencialidad (THO_010)."
       ],
       "cognitive_pitfalls": [
         "Interrumpir precozmente y no verificar si el paciente alcanza la meta (meta-direction)."
@@ -26095,7 +26157,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {
@@ -26575,7 +26637,8 @@
         }
       ],
       "teaching_notes": [
-        "Dato clave: ¿Se respondió la pregunta original? Si no, y hay vínculo con el tema: tangencialidad."
+        "Dato clave: ¿Se respondió la pregunta original? Si no, y hay vínculo con el tema: tangencialidad.",
+        "Diferenciar de la circunstancialidad (THO_004, donde sí regresa al objetivo), de la evasividad deliberada y de las pararrespuestas (SPE_009)."
       ],
       "cognitive_pitfalls": [
         "Confundir con oposicionismo; en tangencialidad hay intento de respuesta pero descarrilado semánticamente."
@@ -26605,7 +26668,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-04"
       }
     },
     {

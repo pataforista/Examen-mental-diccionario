@@ -46,7 +46,8 @@
     }
   ],
   "teaching_notes": [
-    "Registrar si el paciente inicia la tarea pero no la sostiene (concentración) o si no logra enfocarse (atención)."
+    "Registrar si el paciente inicia la tarea pero no la sostiene (concentración) o si no logra enfocarse (atención).",
+    "Para evaluar atención sostenida use series inversas (meses del año al revés o 100 menos 7); observe si el fallo es por fatigabilidad, ansiedad intensa o fluctuación de conciencia (delirium)."
   ],
   "cognitive_pitfalls": [
     "Interpretar bajo rendimiento sin considerar escolaridad o ansiedad situacional."
@@ -65,8 +66,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "1c16bc9bbff74b4d",
-    "notes": "Lote 7A emd-y9e (CNS_* + COG_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "e02c465aad739d18",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

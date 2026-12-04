@@ -97,7 +97,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar mutismo acinético (orgánico, por lesiones frontales/diencefálicas) de mutismo catatónico (psiquiátrico) y mutismo selectivo (ansioso)."
+    "Diferenciar mutismo acinético (orgánico, por lesiones frontales/diencefálicas) de mutismo catatónico (psiquiátrico) y mutismo selectivo (ansioso).",
+    "Evaluar si existe comunicación no verbal preservada (escritura, señas, contacto visual) y descartar causas orgánicas urgentes (mutismo acinético, afasia motora grave, estupor orgánico CNS_011) antes de asumir origen psiquiátrico."
   ],
   "cognitive_pitfalls": [
     "Asumir que el paciente es 'obstinado' o que no quiere hablar a propósito sin evaluar estados de estupor.",
@@ -130,8 +131,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-03",
-    "content_hash": "474f3d0c5fbcd479",
-    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "4e72e274714dd907",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

@@ -57,7 +57,8 @@
     }
   ],
   "teaching_notes": [
-    "Dígitos hacia atrás es una prueba rápida y sensible para memoria de trabajo."
+    "Dígitos hacia atrás es una prueba rápida y sensible para memoria de trabajo.",
+    "Diferenciar el fallo de memoria de trabajo (bucle fonológico/manipulación inmediata) de la amnesia anterógrada episódica: el paciente puede fallar en dígitos inversos pero recordar eventos del día."
   ],
   "cognitive_pitfalls": [
     "Confundir falla por baja escolaridad con déficit de memoria de trabajo sin apoyo contextual."
@@ -76,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "1a42b17dd8584184",
-    "notes": "Lote 7A emd-y9e (CNS_* + COG_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "ab7e34d04487d8b8",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

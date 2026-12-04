@@ -69,7 +69,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar de las compulsiones del TOC, donde el impulso es propio pero indeseado (egodistónico); aquí es ajeno (no-yo)."
+    "Diferenciar de las compulsiones del TOC, donde el impulso es propio pero indeseado (egodistónico); aquí es ajeno (no-yo).",
+    "Explorar si el paciente percibe una fuerza o agente externo que impone el impulso (síntoma de primer rango de Schneider) frente a un impulso propio que rechaza con angustia."
   ],
   "cognitive_pitfalls": [
     "Malinterpretar como falta de control de impulsos común.",
@@ -97,8 +98,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "6329eb18dc6290e7",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "da4921f75566a5ba",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

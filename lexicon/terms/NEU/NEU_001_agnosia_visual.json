@@ -62,7 +62,8 @@
     }
   ],
   "teaching_notes": [
-    "Se divide en aperceptiva (no integra la forma) y asociativa (ve la forma pero no la identifica)."
+    "Se divide en aperceptiva (no integra la forma) y asociativa (ve la forma pero no la identifica).",
+    "Comprobar que la agudeza visual y los campos visuales están conservados y verificar si el paciente reconoce el objeto al tocarlo (estereognosia) o escucharlo para confirmar modalidad exclusivamente visual."
   ],
   "cognitive_pitfalls": [
     "Confundir con afasia óptica (donde falla el nombrar pero puede demostrar uso gestual)."
@@ -98,8 +99,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "24fd61334bf857a0",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "2db12822649bc13d",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

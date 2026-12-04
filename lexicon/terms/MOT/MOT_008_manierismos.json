@@ -52,7 +52,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar manerismos de estereotipias o tics por su intencionalidad aparente."
+    "Diferenciar manierismos de estereotipias o tics por su intencionalidad aparente.",
+    "Pregunte al paciente si el gesto cumple algún propósito o ritual y observe si aparece dentro de un cuadro psicótico o catatónico (p. ej. habla manierista TALD_009 o catatonia)."
   ],
   "cognitive_pitfalls": [
     "Asumir automáticamente desorganización psicótica sin explorar contexto cultural."
@@ -79,8 +80,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "83ab1ad05352598a",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "29001a652142aa44",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

@@ -56,7 +56,8 @@
     }
   ],
   "teaching_notes": [
-    "Es una forma de 'desinhibición conductual' relacionada con el fenómeno de 'dependencia ambiental'."
+    "Es una forma de 'desinhibición conductual' relacionada con el fenómeno de 'dependencia ambiental'.",
+    "Evaluar colocando objetos cotidianos (peine, bolígrafo, vaso) al alcance sin dar instrucciones y observar si el paciente los manipula compulsivamente; orienta a disfunción prefrontal."
   ],
   "cognitive_pitfalls": [
     "Interpretar como oposicionismo o negativismo; es todo lo contrario: obediencia exagerada al objeto."
@@ -87,8 +88,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "f426f121d3466d6e",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "ac4fd92de41ed812",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

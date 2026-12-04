@@ -65,7 +65,8 @@
     }
   ],
   "teaching_notes": [
-    "Dato clave: ¿Se respondió la pregunta original? Si no, y hay vínculo con el tema: tangencialidad."
+    "Dato clave: ¿Se respondió la pregunta original? Si no, y hay vínculo con el tema: tangencialidad.",
+    "Diferenciar de la circunstancialidad (THO_004, donde sí regresa al objetivo), de la evasividad deliberada y de las pararrespuestas (SPE_009)."
   ],
   "cognitive_pitfalls": [
     "Confundir con oposicionismo; en tangencialidad hay intento de respuesta pero descarrilado semánticamente."
@@ -95,8 +96,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "c8b3bcf6410b86a8",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "c1cd1f21b9b52c72",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

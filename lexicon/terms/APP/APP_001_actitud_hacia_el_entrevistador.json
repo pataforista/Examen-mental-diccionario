@@ -46,7 +46,8 @@
     }
   ],
   "teaching_notes": [
-    "Registrar conductas específicas que sustentan la etiqueta de actitud."
+    "Registrar conductas específicas que sustentan la etiqueta de actitud.",
+    "Diferenciar la actitud hacia el entrevistador (patrón relacional observado en consulta) de rasgos estables de personalidad o de déficits cognitivos/sensoriales (p. ej. hipoacusia o delirium)."
   ],
   "cognitive_pitfalls": [
     "Inferir rasgos de personalidad sin evidencia longitudinal."
@@ -71,8 +72,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "741a0295f79b2bb7",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "d71e7cd1700dddaf",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

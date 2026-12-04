@@ -62,7 +62,8 @@
     }
   ],
   "teaching_notes": [
-    "Se diferencia de la apraxia ideomotora porque los movimientos son complejos y propositivos, aunque no deseados."
+    "Se diferencia de la apraxia ideomotora porque los movimientos son complejos y propositivos, aunque no deseados.",
+    "Diferenciar de los actos impuestos psicóticos (SELF_001): en la mano alienígena el paciente reconoce el movimiento anómalo como neurológico ('mi mano actúa sola') sin atribuirlo a un agente externo delirante."
   ],
   "cognitive_pitfalls": [
     "Confundir con discinesia o corea; en mano alienígena los movimientos son más organizados."
@@ -95,8 +96,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "3a6c1bde8fecf82f",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "20e119264e81cb87",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

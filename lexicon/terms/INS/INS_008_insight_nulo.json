@@ -72,7 +72,8 @@
     }
   ],
   "teaching_notes": [
-    "Explorar discrepancia entre relato del paciente y reportes colaterales."
+    "Explorar discrepancia entre relato del paciente y reportes colaterales.",
+    "Diferenciar de la negación psicológica (INS_011) observando si hay angustia defensiva al confrontar el déficit, y de la anosognosia neurológica (INS_001) en déficits motores o mnésicos focales."
   ],
   "cognitive_pitfalls": [
     "Confundir desconfianza situacional con anosognosia estructurada."
@@ -91,8 +92,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "ad65e6da34ad99ac",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "21f21b23e2913dc9",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

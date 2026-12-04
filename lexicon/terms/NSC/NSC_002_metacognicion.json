@@ -59,7 +59,8 @@
   ],
   "alerts": [],
   "teaching_notes": [
-    "Su déficit es central en la esquizofrenia (pobre insight) y en el TOC (metacogniciones disfuncionales)."
+    "Su déficit es central en la esquizofrenia (pobre insight) y en el TOC (metacogniciones disfuncionales).",
+    "Evaluar preguntando cómo monitorea sus propios pensamientos ('¿cómo sabe cuándo está seguro de una idea?') y distinguir déficit metacognitivo de simple bajo nivel educativo."
   ],
   "cognitive_pitfalls": [
     "Confundir con inteligencia general; un paciente inteligente puede tener pobre metacognición."
@@ -87,8 +88,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "a4722a5a6fc4eb99",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "385408487373dab1",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

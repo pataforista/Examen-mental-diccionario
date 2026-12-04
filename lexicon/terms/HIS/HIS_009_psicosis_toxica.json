@@ -40,7 +40,8 @@
     }
   ],
   "teaching_notes": [
-    "Bonhoeffer describió las 'psicosis exógenas' como un grupo limitado de reacciones (delirium, amnesia, estupor, etc.) independientemente del agente causal."
+    "Bonhoeffer describió las 'psicosis exógenas' como un grupo limitado de reacciones (delirium, amnesia, estupor, etc.) independientemente del agente causal.",
+    "El legado de Bonhoeffer sigue vigente: ante cualquier psicosis de inicio agudo con desorientación o alucinaciones visuales, priorizar cribado tóxico-metabólico como si fuera un delirium."
   ],
   "cognitive_pitfalls": [],
   "examples": [],
@@ -59,8 +60,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "9bdb4a96dbcce049",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "24012808771415c9",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

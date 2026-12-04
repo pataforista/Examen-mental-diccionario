@@ -41,7 +41,8 @@
     }
   ],
   "teaching_notes": [
-    "Su eliminación refleja el cambio hacia criterios más operativos y la necesidad de síntomas positivos para el diagnóstico de esquizofrenia."
+    "Su eliminación refleja el cambio hacia criterios más operativos y la necesidad de síntomas positivos para el diagnóstico de esquizofrenia.",
+    "En la clínica moderna, un deterioro funcional progresivo con síntomas negativos prominentes y sin psicosis previa obliga a descartar depresión mayor crónica, espectro autista o demencia frontotemporal."
   ],
   "cognitive_pitfalls": [],
   "examples": [],
@@ -59,8 +60,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "8a6a11ec681762f3",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "76eaa05768064976",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

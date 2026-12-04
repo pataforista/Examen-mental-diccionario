@@ -57,7 +57,8 @@
     }
   ],
   "teaching_notes": [
-    "Pinel observó que algunos pacientes en Bicêtre tenían furia pero razonaban bien."
+    "Pinel observó que algunos pacientes en Bicêtre tenían furia pero razonaban bien.",
+    "Pinel describió cuadros con preservación del juicio formal junto a descontrol afectivo/impulsivo; hoy estos síntomas se desglosan entre manía sin psicosis, impulsividad y trastornos de conducta."
   ],
   "cognitive_pitfalls": [],
   "examples": [],
@@ -75,8 +76,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "992e6fc5c5c99b32",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "4eb153015734a13c",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

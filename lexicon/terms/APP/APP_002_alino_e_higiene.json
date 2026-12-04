@@ -62,7 +62,8 @@
     }
   ],
   "teaching_notes": [
-    "Describir la apariencia sin atribuir causas diagnósticas."
+    "Describir la apariencia sin atribuir causas diagnósticas.",
+    "El deterioro súbito del aliño orienta a episodio agudo (depresión grave, manía, psicosis o delirium), mientras que el abandono crónico insidioso sugiere síndrome negativo o deterioro neurocognitivo."
   ],
   "cognitive_pitfalls": [
     "Asumir psicosis o depresión sin corroborar factores contextuales (p. ej., pobreza, barreras de acceso)."
@@ -87,8 +88,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "3f1f661e6c8fbbbd",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "20762025255d72f5",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

@@ -51,7 +51,8 @@
     }
   ],
   "teaching_notes": [
-    "Registrar si la expresión is congruente o incongruente con el humor reportado."
+    "Registrar si la expresión es congruente o incongruente con el humor reportado.",
+    "Observe la movilidad facial espontánea (parpadeo, sonrisa social, expresión de dolor): la hipomimia simétrica sugiere parkinsonismo o depresión melancólica; la discordancia con el relato orienta a incongruencia afectiva."
   ],
   "cognitive_pitfalls": [
     "Atribuir diagnósticos a partir de la facies sin integrar otros dominios."
@@ -76,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "5a22d5f5df1db1c3",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "25c0e0c117333517",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

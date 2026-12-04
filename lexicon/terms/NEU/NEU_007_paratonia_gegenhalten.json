@@ -61,7 +61,8 @@
     }
   ],
   "teaching_notes": [
-    "Es un signo de 'dependencia ambiental' del tono muscular."
+    "Es un signo de 'dependencia ambiental' del tono muscular.",
+    "Explorar pidiendo al paciente que relaje el brazo mientras se moviliza pasivamente a distintas velocidades; la resistencia aumenta proporcionalmente al intento de mover la extremidad, a diferencia de la rueda dentada (NEU_008)."
   ],
   "cognitive_pitfalls": [
     "Confundir con rigidez extrapiramidal (parkinsoniana) donde la resistencia es constante (cogwheel)."
@@ -93,8 +94,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "47830080510c26a4",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "2249c49a61fabbb0",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

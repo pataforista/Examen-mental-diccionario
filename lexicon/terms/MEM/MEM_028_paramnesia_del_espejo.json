@@ -62,7 +62,8 @@
     }
   ],
   "teaching_notes": [
-    "Se diferencia de la prosopagnosia porque aquí la imagen es reconocida como humana pero no como uno mismo."
+    "Se diferencia de la prosopagnosia porque aquí la imagen es reconocida como humana pero no como uno mismo.",
+    "Explorar el reconocimiento ante el espejo junto con pruebas de prosopagnosia familiar y descartar deterioro cognitivo parietal derecho, demencia avanzada o síndrome de Capgras (DEL_028)."
   ],
   "cognitive_pitfalls": [
     "No confundir con alucinación visual (el reflejo es real, la interpretación es errónea)."
@@ -89,8 +90,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-03",
-    "content_hash": "4e8228804d4bbe4e",
-    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "71e680ba21370314",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

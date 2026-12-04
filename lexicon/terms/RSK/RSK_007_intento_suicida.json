@@ -119,7 +119,8 @@
     }
   ],
   "teaching_notes": [
-    "Separar letalidad médica de intención evita errores: métodos de baja letalidad pueden tener intención alta, y viceversa."
+    "Separar letalidad médica de intención evita errores: métodos de baja letalidad pueden tener intención alta, y viceversa.",
+    "Diferenciar siempre intento suicida (presencia de cualquier grado de intención de morir) de autolesión no suicida (RSK_003, regulación afectiva sin intención letal), evaluando circunstancias de rescate."
   ],
   "cognitive_pitfalls": [
     "Inferir intención solo por el método (falacia).",
@@ -146,8 +147,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "41f13916a50037d5",
-    "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "d851d99715f5d7ae",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

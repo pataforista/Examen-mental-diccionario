@@ -56,7 +56,8 @@
   ],
   "alerts": [],
   "teaching_notes": [
-    "Distinguir de la inserción del pensamiento: en la obsesión se reconoce como propio."
+    "Distinguir de la inserción del pensamiento: en la obsesión se reconoce como propio.",
+    "Pregunte por el esfuerzo activo por resistirse o neutralizar el pensamiento (compulsiones) y el malestar egodistónico; esto la distingue de la rumiación depresiva (egosintónica) y del delirio."
   ],
   "cognitive_pitfalls": [
     "Confundir rumiación depresiva con obsesiones sin explorar intrusividad y egodistonía."
@@ -75,8 +76,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "ed4076198d2aa274",
-    "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "17efef6c897042d1",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

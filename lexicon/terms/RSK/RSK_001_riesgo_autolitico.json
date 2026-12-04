@@ -59,15 +59,16 @@
     }
   ],
   "teaching_notes": [
-    "Término paraguas que incluye desde ideación suicida pasiva hasta intento suicida. Útil cuando no se puede o no se ha especificado el nivel exacto de riesgo."
+    "Término paraguas que incluye desde ideación suicida pasiva hasta intento suicida. Útil cuando no se puede o no se ha especificado el nivel exacto de riesgo.",
+    "Nunca cerrar la evaluación de riesgo con una etiqueta general: desglosar siempre ideación (RSK_006), acceso a medios (RSK_002), conducta preparatoria (RSK_005), intentos previos (RSK_007) y red de apoyo (RSK_004)."
   ],
   "cognitive_pitfalls": [],
   "version": "1.0.0",
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "41e8fbbf4627f469",
-    "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "9100de2d017e667a",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

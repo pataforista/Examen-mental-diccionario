@@ -59,7 +59,8 @@
     }
   ],
   "teaching_notes": [
-    "Diferenciar del tartamudeo (espasmopemia) que suele ocurrir al inicio de la palabra."
+    "Diferenciar del tartamudeo (espasmopemia) que suele ocurrir al inicio de la palabra.",
+    "Observar si la iteración recae específicamente sobre la última sílaba de las palabras; orienta fuertemente a deterioro neurológico avanzado (demencia, parkinsonismo, lesiones subcorticales)."
   ],
   "cognitive_pitfalls": [
     "Atribuir erróneamente a 'nerviosismo' o ansiedad social."
@@ -86,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "d7647fd2505b7299",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "3d890acec08f3fc3",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

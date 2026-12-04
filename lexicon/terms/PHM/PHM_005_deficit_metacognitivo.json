@@ -63,7 +63,8 @@
     }
   ],
   "teaching_notes": [
-    "Se relaciona con el concepto de 'insight' pero es más amplio (incluye regulación emocional y toma de perspectiva)."
+    "Se relaciona con el concepto de 'insight' pero es más amplio (incluye regulación emocional y toma de perspectiva).",
+    "Diferenciar la dificultad para reflexionar sobre estados mentales propios o ajenos (déficit metacognitivo) de la falta específica de conciencia de enfermedad (insight, INS_008)."
   ],
   "cognitive_pitfalls": [
     "Confundir con baja inteligencia o falta de educación."
@@ -91,8 +92,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "b5926e3992f2ac9e",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-04",
+    "content_hash": "cf363c9ad6e8c9a6",
+    "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }
