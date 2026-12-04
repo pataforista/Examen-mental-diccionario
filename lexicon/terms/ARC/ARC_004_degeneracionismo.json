@@ -13,7 +13,7 @@
       "locale": "es"
     }
   ],
-  "term_kind": "estado",
+  "term_kind": "concepto_historico",
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
@@ -78,8 +78,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "104ee72e24fa67ff",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-04",
+    "content_hash": "5d89fedbb837586e",
+    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
   }
 }

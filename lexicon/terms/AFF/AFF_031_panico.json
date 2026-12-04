@@ -58,7 +58,7 @@
     {
       "domain_id": "DOM-09",
       "relation": "primary_expression",
-      "context": ""
+      "context": "estado_afectivo_y_animo"
     }
   ],
   "exclusions": [
@@ -93,9 +93,9 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "868f1d0d3b154e87",
-    "notes": "Re-firmado por emd-ccd/emd-o5d-fix (resolucion de placeholders A/B/C y ARC_003). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "278ce3d2faa47411",
+    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
   },
   "differential_context": [
     {

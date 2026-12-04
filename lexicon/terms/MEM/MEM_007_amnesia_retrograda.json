@@ -52,7 +52,7 @@
     {
       "domain_id": "DOM-10",
       "relation": "primary_expression",
-      "context": ""
+      "context": "funciones_cognitivas"
     }
   ],
   "exclusions": [
@@ -87,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "e0789ad611e71164",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "c4e11f9cea8c3716",
+    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
   }
 }

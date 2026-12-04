@@ -52,7 +52,7 @@
     {
       "domain_id": "DOM-04",
       "relation": "primary_expression",
-      "context": ""
+      "context": "volicion_y_psicomotricidad"
     }
   ],
   "exclusions": [
@@ -77,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "93edb0ad5c4eb9d5",
-    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
+    "date": "2026-12-04",
+    "content_hash": "ea8ef986aa586bf9",
+    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
   }
 }

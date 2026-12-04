@@ -211,7 +211,12 @@
   - Dominios equivocados corregidos: `ARC_007` y `ARC_008` (`DOM-11 → DOM-10`), `ARC_002` (`DOM-11 → DOM-01`), `ARC_011` y `ARC_013` (`DOM-03 → DOM-09`).
   - Dominio primario real añadido: `MEM_011` (*Delirium* → `DOM-01:primary_expression` + `DOM-10:secondary_expression`).
   - Dobles `primary_expression` resueltos (11): `CNS_002`, `CNS_003`, `CNS_007`, `CNS_009`, `MEM_001` y `MEM_015` degradan `DOM-10` a `secondary_expression`; `MEM_017` reemplaza `DOM-11` bogus por `DOM-01:secondary_expression`; `MEM_028` elimina `DOM-11` bogus; `NEG_002` y `NEG_003` eliminan `DOM-09` residual; `SPE_007` degrada `DOM-03` a `secondary_expression`.
-- **Fase 3 (cierre documentado de `emd-l40`):** los `fuera-de-listas` informativos restantes corresponden a ruido legítimo aceptado (síndromes, dimensiones/paraguas desglosadas en grados o subtipos, variantes específicas y conceptos teóricos), documentado permanentemente en `scripts/lexicon_audit.js` y `03-dominios.md`. *(Nota técnica: `domain_links[].context` es actualmente opcional en 58 términos heredados; si en el futuro se exige poblarlo, hacerlo en un issue específico).*
+- **Fase 3 (cierre documentado de `emd-l40`):** los `fuera-de-listas` informativos restantes corresponden a ruido legítimo aceptado (síndromes, dimensiones/paraguas desglosadas en grados o subtipos, variantes específicas y conceptos teóricos), documentado permanentemente en `scripts/lexicon_audit.js` y `03-dominios.md`. *(Nota técnica: `domain_links[].context` quedó poblado al 100 % en `emd-43o`).*
+
+## Cierre de deuda técnica menor (`emd-43o`)
+
+- **`ARC_004` (*Degeneracionismo*) y `ARC_013` (*Lypemanía*):** reclasificados de `estado → concepto_historico` (conservan `w=0` y `time_relation: ["historico"]`; distribución `111/114/43/6/4/7` sin cambios).
+- **`domain_links[].context` (58 términos heredados):** poblados con contexto semántico de su dominio (`estado_afectivo_y_animo`, `funciones_cognitivas`, `insight_y_conciencia_de_enfermedad`, `volicion_y_psicomotricidad`) y re-firmados los 60 términos modificados (**285/285 vigentes**).
 
 
 

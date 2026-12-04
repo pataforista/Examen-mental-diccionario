@@ -57,7 +57,7 @@
     {
       "domain_id": "DOM-11",
       "relation": "baseline_reference",
-      "context": ""
+      "context": "insight_y_conciencia_de_enfermedad"
     }
   ],
   "exclusions": [
@@ -84,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "206c13d098c3ec0f",
-    "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
+    "date": "2026-12-04",
+    "content_hash": "a25f81be6c7c28aa",
+    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
   }
 }
