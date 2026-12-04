@@ -84,8 +84,8 @@
   "version": "1.1.0",
   "mappings": {
     "cie11": {
-      "code": "",
-      "label": ""
+      "code": "MB20.0",
+      "label": "Stupor"
     },
     "snomed_ct": {
       "concept_id": "",
@@ -108,8 +108,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "8109084baa9d4824",
-    "notes": "Firmado en emd-nad (creacion de termino B)."
+    "date": "2026-12-03",
+    "content_hash": "c01c90f446078c2b",
+    "notes": "Re-firmado por emd-u0e (codigo CIE-11 MMS verificado). Contenido clinico nuclear sin cambios."
   }
 }

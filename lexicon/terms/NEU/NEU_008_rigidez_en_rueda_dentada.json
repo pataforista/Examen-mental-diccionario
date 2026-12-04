@@ -69,8 +69,8 @@
   "version": "1.1.0",
   "mappings": {
     "cie11": {
-      "code": "",
-      "label": ""
+      "code": "MB47.8",
+      "label": "Muscular hypertonia"
     },
     "snomed_ct": {
       "concept_id": "",
@@ -92,8 +92,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "9c92f876bb82f615",
-    "notes": "Firmado en emd-nad (creacion de termino B)."
+    "date": "2026-12-03",
+    "content_hash": "83dc9a48c071b2e0",
+    "notes": "Re-firmado por emd-u0e (codigo CIE-11 MMS verificado). Contenido clinico nuclear sin cambios."
   }
 }

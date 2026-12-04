@@ -69,8 +69,8 @@
   "version": "1.1.0",
   "mappings": {
     "cie11": {
-      "code": "",
-      "label": ""
+      "code": "MB23.N",
+      "label": "Psychomotor retardation"
     },
     "snomed_ct": {
       "concept_id": "",
@@ -93,8 +93,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "820cef19a79709db",
-    "notes": "Firmado en emd-nad (creacion de termino B)."
+    "date": "2026-12-03",
+    "content_hash": "faf2d6b0b59c440b",
+    "notes": "Re-firmado por emd-u0e (codigo CIE-11 MMS verificado). Contenido clinico nuclear sin cambios."
   }
 }

@@ -193,7 +193,7 @@
   - `NEU_008` (*Rigidez en rueda dentada*, `signo`, `DOM-04`, **`w=1`**, `iatrogenic_risk`; recíproca con `VOL_004`).
   - `MOT_012` (*Agitación psicomotora*, `signo`, `DOM-04`, **`w=3`**, `safety_critical`; recíproca con `VOL_005`, `AKT_001`, `VOL_007`, `MEM_011`).
   - `APP_005` (*Oposicionismo*, `signo`, `DOM-03`, **`w=1`**; recíproca con `VOL_009`, sin exclusión con `CAT_005` por ser opuestos).
-- **CIE-11:** vacíos con nota `"Sin código hoja verificado"` (pendiente de verificación contra MMS si aplica).
+- **CIE-11:** verificados en `emd-u0e` contra CIE-11 MMS (`icd.who.int`): asignados `CNS_011 → MB20.0` (*Stupor*), `MOT_011 → MB23.N` (*Psychomotor retardation*), `MOT_012 → MB23.M` (*Psychomotor agitation*) y `NEU_008 → MB47.8` (*Muscular hypertonia*, incluye rigidez en rueda dentada). Permanecen vacíos sin código hoja propio en MMS: `INS_011` (mecanismo defensivo, distinto de `MB21.2`), `MEM_029` (sin código en MMS), `MEM_030` (`MB21.10` corresponde a `MEM_002`; la intoxicación se codifica por sustancia) y `APP_005` (`MB23.8` y `6C90` son más amplios o nosológicos).
 - **Distribución final `risk_weight` 0..5:** **`111 / 114 / 43 / 6 / 4 / 7`** (**285 términos activos**, **285/285 vigentes**).
 
 ## Decisión sobre `SPE_013` *Mutismo selectivo* (`emd-daa` — no aplica)
