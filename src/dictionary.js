@@ -606,6 +606,7 @@ export const dictionary = {
             </div>
             `;
       this.renderView("term");
+      document.title = `${term.canonical_name} | Diccionario MSE`;
       this.nodes.content.scrollTop = 0;
       this.donation.increment();
     } catch (e) {
@@ -819,6 +820,7 @@ export const dictionary = {
   closeDomainDetails: function () {
     document.getElementById("domain-detail-container").classList.add("hidden");
     document.getElementById("domain-grid-container").classList.remove("hidden");
+    document.title = "Dominios | Diccionario MSE";
     this.nodes.content.scrollTop = 0;
   },
   renderCases: function () {
@@ -946,6 +948,16 @@ export const dictionary = {
     if (viewName !== "game" && this.game && this.game.stopTimer) {
       this.game.stopTimer();
     }
+    const titles = {
+      dictionary: "Diccionario de Examen Mental | Semiología Psiquiátrica",
+      results: "Resultados | Diccionario MSE",
+      domain: "Dominios | Diccionario MSE",
+      cases: "Escenarios OSCE | Diccionario MSE",
+      integrator: "Integrador | Diccionario MSE",
+      game: "Práctica | Diccionario MSE",
+      about: "Acerca de | Diccionario MSE"
+    };
+    if (titles[viewName]) document.title = titles[viewName];
     const views = ["dictionary", "results", "term", "domain", "cases", "integrator", "about", "game"];
     views.forEach(v => {
       const node = this.nodes[`${v}View`];

@@ -754,7 +754,7 @@ html.pwa-guide-open { overflow: hidden; }
 main {
   flex: 1;
   overflow-y: auto;
-  padding: var(--space-5) max(16px, env(safe-area-inset-right, 0px)) calc(112px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  padding: var(--space-5) max(16px, env(safe-area-inset-right, 0px)) calc(136px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
   scroll-behavior: smooth;
   overscroll-behavior-y: contain;
   -webkit-overflow-scrolling: touch;
@@ -3005,7 +3005,7 @@ button,
   .icon-btn { width: 40px; height: 40px; }
 
   main {
-    padding: var(--space-4) max(16px, env(safe-area-inset-right, 0px)) calc(104px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    padding: var(--space-4) max(16px, env(safe-area-inset-right, 0px)) calc(128px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
   }
 
   .card { padding: var(--space-4); }

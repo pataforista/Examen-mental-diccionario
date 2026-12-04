@@ -71,6 +71,8 @@ export const game = {
     this._bound = true;
     this.nodes.modeMcq.addEventListener("click", () => this.setMode("mcq"));
     this.nodes.modeDiff.addEventListener("click", () => this.setMode("diff"));
+    this.nodes.domainSelect.addEventListener("change", () => this.nextRound());
+    this.nodes.difficultySelect.addEventListener("change", () => this.nextRound());
     this.nodes.btnNext.addEventListener("click", () => this.nextRound());
     this.nodes.btnReset.addEventListener("click", () => this.resetStats());
     const helpBtn = document.getElementById("game-help-btn");
@@ -168,6 +170,9 @@ export const game = {
   },
   onTimeUp: function () {
     this.stopTimer();
+    this.stats.wrong = (this.stats.wrong || 0) + 1;
+    this._markAnswer(null, false, true);
+    this.saveStats();
     this.loseLife("¡Tiempo agotado!");
   },
   loseLife: function (reason) {
@@ -183,13 +188,14 @@ export const game = {
     this.renderStats();
     if (this.arcade.lives <= 0) {
       this.gameOver();
-    } else if (this.currentMode === "mcq") {
+    } else if (this.currentMode === "mcq" || this.diffPhase === 2) {
       this.disableOptions();
     }
   },
   gameOver: function () {
     this.arcade.isGameOver = true;
     this.stopTimer();
+    if (this.nodes.btnNext) this.nodes.btnNext.classList.add("hidden");
     this.nodes.prompt.textContent = "";
     this.nodes.prompt.insertAdjacentHTML("beforeend", `<span class="game-over">Fin de la partida</span>`);
     this.nodes.subprompt.textContent = `Puntaje final: ${this.stats.score}`;
@@ -203,6 +209,7 @@ export const game = {
     this.arcade.isGameOver = false;
     this.stats.score = 0;
     this.stats.streak = 0;
+    if (this.nodes.btnNext) this.nodes.btnNext.classList.remove("hidden");
     this.saveStats();
     this.nextRound();
   },
@@ -250,6 +257,7 @@ export const game = {
     this.clearFeedback();
     this.nodes.options.textContent = "";
     this.nodes.hint.textContent = "";
+    if (this.nodes.btnNext) this.nodes.btnNext.classList.remove("hidden");
     const manual = document.getElementById("game-manual-text");
     const domain = this.nodes.domainSelect.value;
     const diff = this.nodes.difficultySelect.value;
@@ -264,7 +272,7 @@ export const game = {
       this.currentRound = this.buildDiffRound(domain, diff);
       this.renderDiffPhase1(this.currentRound);
     }
-    if (!this.arcade.isGameOver) this.startTimer();
+    if (!this.currentRound?.error && !this.arcade.isGameOver) this.startTimer();
   },
   toggleInstructions: function () {
     const el = document.getElementById("game-instructions");
@@ -319,6 +327,7 @@ export const game = {
       const prevScore = this.stats.score;
       this.stats.score += (10 + timeBonus) * this.arcade.multiplier;
       this.stats.streak += 1;
+      this.stats.correct = (this.stats.correct || 0) + 1;
       if (this.stats.streak % 3 === 0) this.arcade.multiplier++;
       if (("vibrate" in navigator)) try {
         navigator.vibrate([10, 30, 10]);
@@ -336,6 +345,7 @@ export const game = {
         navigator.vibrate([40, 20, 40]);
       } catch(e) { console.warn(e); }
       // Marca la elegida como error y revela la correcta: sin esto la ronda no enseña nada.
+      this.stats.wrong = (this.stats.wrong || 0) + 1;
       this._markAnswer(chosenBtn, false, true);
       this.loseLife("Incorrecto. Abajo queda señalada la definición correcta.");
     }
@@ -443,12 +453,15 @@ export const game = {
           this.renderDiffPhase2(round);
         }, 500);
       } else {
+        this.stats.wrong = (this.stats.wrong || 0) + 1;
+        this.saveStats();
         this._markAnswer(btn, false);
         this.loseLife("Diagnóstico incorrecto. Prueba otra opción.");
       }
     });
   },
   renderDiffPhase2: function (round) {
+    this.diffPhase = 2;
     this.nodes.prompt.textContent = "Paso 2: elige el criterio que lo distingue";
     this.nodes.options.textContent = "";
     this.startTimer();
@@ -459,6 +472,7 @@ export const game = {
         const timeBonus = Math.floor(this.arcade.timeLeft / 10);
         this.stats.score += (20 + timeBonus) * this.arcade.multiplier;
         this.stats.streak += 1;
+        this.stats.correct = (this.stats.correct || 0) + 1;
         if (this.stats.streak % 3 === 0) this.arcade.multiplier++;
         if (("vibrate" in navigator)) try {
           navigator.vibrate([10, 30, 10]);
@@ -472,10 +486,11 @@ export const game = {
         this._animateScore(prevScore, this.stats.score);
         this.disableOptions();
       } else {
+        this.stats.wrong = (this.stats.wrong || 0) + 1;
         if (("vibrate" in navigator)) try {
           navigator.vibrate([60, 30, 60]);
         } catch(e) { console.warn(e); }
-        this._markAnswer(btn, false);
+        this._markAnswer(btn, false, true);
         this.loseLife(`Criterio incorrecto: es un ${opt.why ? opt.why.toLowerCase().replace(/\.$/, "") : "error común"}.`);
       }
       this.saveStats();
