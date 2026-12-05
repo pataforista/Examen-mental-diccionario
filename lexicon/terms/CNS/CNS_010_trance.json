@@ -12,7 +12,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Modificación transitoria del nivel y contenido de conciencia de inicio relativamente súbito, en la cual se pierde de forma focal el sentido de la identidad personal basal, con o sin limitación de la motricidad espontánea, en donde la persona entra al influjo focal y concentrado hiper-estrecho en un mandato (hipnosis), estímulo rítmico (danza ritual), místico (espiritual) o sugestión, perdiendo responsividad normal con el resto de estímulos periféricos del ambiente y a menudo cursando con obediencia automática o acciones estereotipadas preestablecidas. Es cultural e inintencionalmente auto o co-inducido en su mayor parte de eventos no patológicos (normal si el contexto lo espera y justifica y es controlado y reversible a voluntad de grupo; patológico si involuntario, reiterativo, disruptivo o crónico amnésico –Fuga Disociativa Severa/Trastorno de Posesión–)",
+    "core": "Alteración transitoria de la conciencia, de inicio relativamente brusco, con estrechamiento del campo de atención hacia un foco (una sugestión, un ritmo, una vivencia religiosa), menor respuesta al resto del entorno y pérdida parcial del sentido habitual de identidad; puede haber movimientos o conductas automáticas y amnesia parcial. Es normal cuando ocurre en un contexto cultural o religioso que lo espera y es voluntario y reversible; es patológico cuando es involuntario, recurrente, causa malestar o deterioro (trastorno de trance o de trance de posesión).",
     "required_features": [
       "alteración de sentido de identidad personal (disociación)",
       "focalización atencional estrechada sobre el estímulo o contexto inducente",

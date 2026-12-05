@@ -17,7 +17,7 @@
   "granularity": "atomic",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Afectación compleja del nivel funcional pero primariamente un trastorno comportamental / estado global del Yo donde predominan crónicamente una jocosidad inadaptada, superficial, fatua y persistente, caracterizada por la producción repetitiva de bromas insípidas, pueriles o de pobre gracia acompañadas de desinhibición franca y afecto inapropiado sin contenido de ánimo maníaco estricto verdadero ni componentes proactivos del mismo (no es manía primaria). Muy correlativa de lesión neurológica frontal/prefrontal focal (Etiologías típicas en demencia FrontoTemporal, Meningiomas frontales u orbitofrontales, Trauma o EM).",
+    "core": "Jocosidad persistente, pueril y superficial, con bromas insípidas o fuera de lugar, desinhibición y afecto inapropiado, sin el aumento de energía ni el ánimo expansivo de la manía. Se asocia a lesiones frontales u orbitofrontales: demencia frontotemporal, tumores (p. ej. meningiomas), traumatismos o esclerosis múltiple.",
     "required_features": [
       "afectación cualitativa global conductual en pro de una jovialidad/frikismo pueril inapropiada, continua y a-contextual (involuntario mal chiste y regocijo fatuo asociado)",
       "alteración a la par de las normas conductuales inhibidas sociales",

@@ -41,7 +41,7 @@
   "alerts": [
     {
       "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
     }
   ],
   "teaching_notes": [
@@ -60,11 +60,6 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "MB24.CZ",
-      "uri": "https://id.who.int/icd/entity/149830589",
-      "label": "Visual scale distortion"
-    },
     "snomed_ct": {
       "concept_id": "421801003",
       "preferred_term": "Micropsia (symptom)"

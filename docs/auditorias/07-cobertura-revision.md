@@ -1,6 +1,6 @@
 # Auditoría: Cobertura de la revisión clínica
 
-> Generado con `npm run lexicon:audit` el 2026-12-04. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
+> Generado con `npm run lexicon:audit` el 2026-12-05. La tabla se regenera con los datos actuales; **lo que escribas en «Decisión» se conserva**. Al corregirse, un caso pasa a «Resueltos» con su decisión.
 
 ## Qué revisa
 
@@ -21,9 +21,75 @@ La ficha solo muestra «Revisado clínicamente» cuando la revisión está vigen
 
 Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.
 
-## Casos pendientes (0)
+## Casos pendientes (63)
 
-Ninguno.
+### Desactualizadas (volver a revisar) (63)
+
+| Término o campo | Hallazgo | Decisión |
+|---|---|---|
+| AFF_001 · Afecto constreñido <!-- k:bb72967fbf --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 1/5 |  |
+| AKT_001 · Acatisia <!-- k:3bfc4dd5a3 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 2/5 |  |
+| APP_005 · Oposicionismo <!-- k:118b0b38f6 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 1/5 |  |
+| ARC_004 · Degeneracionismo <!-- k:8bf3216663 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 0/5 |  |
+| CAT_004 · Mutismo catatónico <!-- k:85eaab9bad --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 2/5 |  |
+| CNS_001 · Anergia <!-- k:a6781d51d9 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 1/5 |  |
+| CNS_004 · Estados oniroides / hipnagógicos patológicos <!-- k:1dc0d7b9fc --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 1/5 |  |
+| CNS_008 · Moria <!-- k:c9ee905490 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 1/5 |  |
+| CNS_009 · Síncope <!-- k:bd54ef6791 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 2/5 |  |
+| CNS_010 · Trance <!-- k:cacc608bd4 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 0/5 |  |
+| CNS_011 · Estupor orgánico <!-- k:b4fb94f6e5 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 4/5 |  |
+| COG_002 · Confabulación <!-- k:f92b0d0794 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 1/5 |  |
+| DEL_002 · BLIPS <!-- k:86fdac7c1a --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_003 · Celotipia (Síndrome de Otelo) <!-- k:00a690aefe --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 2/5 |  |
+| DEL_006 · Delirio de ruina/pobreza <!-- k:a050b6b6bb --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 2/5 |  |
+| DEL_009 · Delirio persecutorio <!-- k:6a4265be83 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 2/5 |  |
+| DEL_012 · Delirio querulante <!-- k:dac26fb2cd --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_013 · Delirio referencial <!-- k:2be858375a --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_014 · Delirio somático monotemático <!-- k:8131e3aa0d --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_016 · Erotomanía (Síndrome de Clérambault) <!-- k:e2b2f6184f --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_018 · Humor delirante (Wahnstimmung) <!-- k:c0c6d27c61 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_020 · Ideas de referencia <!-- k:18b5e6debe --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_023 · Intermetamorfosis <!-- k:d3a6cf59c1 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_024 · Interpretación delirante <!-- k:924a038994 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_025 · Perplejidad delirante <!-- k:ea165064eb --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_026 · Revelación delirante (intuición delirante) <!-- k:13393815cc --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_030 · Síndrome de Fregoli <!-- k:3290fb728d --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| DEL_031 · Síntomas positivos atenuados <!-- k:3a61e21d93 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-28) · riesgo 0/5 |  |
+| HIS_005 · Ninfomanía / Satiriasis <!-- k:464f67c0c2 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 0/5 |  |
+| HIS_007 · Locura lúcida <!-- k:9d4031b201 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 0/5 |  |
+| HIS_008 · Esquizofrenia simple (concepto histórico) <!-- k:71fbc9c989 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 0/5 |  |
+| INS_011 · Negación psicológica <!-- k:8ec5f71b92 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 1/5 |  |
+| MEM_001 · Alteración de conciencia <!-- k:a92a658c89 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 0/5 |  |
+| MEM_010 · Criptomnesia <!-- k:05c230283e --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 0/5 |  |
+| MEM_011 · Delirium <!-- k:e8d941889d --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 3/5 |  |
+| MEM_013 · Déjà vu <!-- k:47e5561f29 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 0/5 |  |
+| MEM_018 · Inatención <!-- k:eab7768edb --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 0/5 |  |
+| MEM_025 · Sopor <!-- k:043593c1eb --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 4/5 |  |
+| MEM_029 · Pseudología fantástica <!-- k:158dbe3e8d --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 1/5 |  |
+| MEM_030 · Amnesia por intoxicación <!-- k:e2ce2f989f --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 1/5 |  |
+| MOT_011 · Retardo psicomotor <!-- k:0110badcb7 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 1/5 |  |
+| MOT_012 · Agitación psicomotora <!-- k:543ac868ed --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 3/5 |  |
+| NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality) <!-- k:5fa3e0a8b4 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 1/5 |  |
+| NEG_002 · Alogia <!-- k:c31be1fa18 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 2/5 |  |
+| NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto) <!-- k:4a6263cad8 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 2/5 |  |
+| NEU_008 · Rigidez en rueda dentada <!-- k:9ea9e34ad0 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-03) · riesgo 1/5 |  |
+| PER_007 · Alucinación extracampina <!-- k:d343ffd754 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 1/5 |  |
+| PER_008 · Alucinación funcional <!-- k:bc9c869c68 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 1/5 |  |
+| PER_009 · Alucinación refleja <!-- k:86926ebaf3 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 1/5 |  |
+| PER_012 · Distorsión perceptiva visual <!-- k:1f118d11bf --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 1/5 |  |
+| PER_015 · Imagen eidética <!-- k:6edc80590e --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 0/5 |  |
+| PER_017 · Metamorfopsia <!-- k:127beb316e --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 0/5 |  |
+| PER_018 · Micropsia <!-- k:9186913249 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 0/5 |  |
+| PER_019 · Palinopsia <!-- k:2faf6406fe --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 0/5 |  |
+| PER_022 · Sentido de presencia <!-- k:b74125dea0 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 1/5 |  |
+| PER_023 · Sonorización del pensamiento (Gedankenlautwerden) <!-- k:6fbb064118 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 0/5 |  |
+| SELF_001 · Actos impuestos (pasividad volitiva) <!-- k:4f30e7436f --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 2/5 |  |
+| SELF_006 · Desrealización <!-- k:f93fbe8414 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 1/5 |  |
+| SELF_007 · Disminución de la autoafección <!-- k:d675daa1d2 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-11-29) · riesgo 0/5 |  |
+| SPE_009 · Pararrespuestas (Vorbeireden) <!-- k:c52af85fde --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 0/5 |  |
+| TALD_014 · Parafasia fonémica <!-- k:8c66f7d7c5 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 1/5 |  |
+| TALD_015 · Parafasia semántica <!-- k:74f1835a08 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-02) · riesgo 1/5 |  |
+| VOL_004 · Flexibilidad cérea <!-- k:0f3078d5e3 --> | Cambió después de revisarse (última firma: Dr. Cesar Celada, 2026-12-04) · riesgo 2/5 |  |
 
 ## Resueltos
 

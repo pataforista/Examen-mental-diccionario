@@ -86,10 +86,6 @@
     "cie11": {
       "code": "MB20.0",
       "label": "Stupor"
-    },
-    "snomed_ct": {
-      "concept_id": "",
-      "preferred_term": ""
     }
   },
   "clinical_assessment": {

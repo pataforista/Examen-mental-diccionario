@@ -12,7 +12,7 @@
   "granularity": "atomic",
   "risk_weight": 2,
   "definition_clinical": {
-    "core": "Manifestación nuclear negativa de la entidad patológica pura esquizofrénica (o demencias avanzadas) basada empíricamente y semiológicamente sobre una reducción masiva, global, observable y espontánea del fluir (cuantitativa) o contenido (cualitativa) expresado del pensamiento o lenguaje oral conversacional, infiriendo no un problema en el aparato fonador expresivo sino una verdadera pobreza central (Alogia significa etimológicamente la falta/ausencia del Logos - de la 'razón' y el pensamiento argumentativo interrelacionado con el ambiente conversante). Constituye el reflejo máximo sintomático negativo en el campo asociativo lógico.",
+    "core": "Empobrecimiento del pensamiento que se infiere del habla: reducción de la cantidad de habla espontánea (pobreza del habla) o de la información que transmite (pobreza del contenido), sin alteración del aparato fonador. Síntoma negativo nuclear de la esquizofrenia; también se observa en demencias avanzadas.",
     "required_features": [
       "1) defecto visible cuantitativo (producción pobre referida como 'pobreza del habla'): cantidad paupérrima en respuestas o iniciativa locutiva, y 2) defecto visible cualitativo ('pobreza del contenido'): producción verbonasal pero vacía repitiendo un loop sin hilar asociación nueva y resolutiva real."
     ],
@@ -50,19 +50,9 @@
   ],
   "exclusions": [
     {
-      "term_id": "CNS_006",
-      "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
-      "reason": "El bradipsiquico si fluye, aunque lentísimo y con cansancio vital y se llega a un constructo. El paciente Alógico no tiene una gran lentitud por sí per se si le sacas una palabra, simplemente la maquinaria ideativo-discursante conversacional carece del andamiaje profundo de contenido nuevo a manifestar que enlazar. Tácitamente bloqueando el discurso argumental creativo del intercambio conversacional bidireccional humano."
-    },
-    {
       "term_id": "SPE_012",
       "canonical_name": "Afasia",
-      "reason": "En la afasia cortical (p. ej. Broca) se aprecia discurrir con falla en el polo expresivo sintáctico y el paciente la reporta con malestar por la falla focal; en la alogia yace el desapego y pobreza ideativa sin distrés focal expresivo."
-    },
-    {
-      "term_id": "SPE_007",
-      "canonical_name": "Mutismo",
-      "reason": "En el mutismo selectivo/psicógeno la inhibición del habla es situacional o reactiva manteniendo el fondo ideativo intacto; en la alogia hay empobrecimiento ideativo-discursivo estructural."
+      "reason": "En la afasia hay una lesión focal del lenguaje con errores de expresión o comprensión, que el paciente suele vivir con malestar; en la alogia el sistema lingüístico está conservado y lo que falta es contenido ideativo, sin malestar por ello."
     },
     {
       "term_id": "CNS_006",

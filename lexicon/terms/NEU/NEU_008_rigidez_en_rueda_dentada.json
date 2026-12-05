@@ -71,10 +71,6 @@
     "cie11": {
       "code": "MB47.8",
       "label": "Muscular hypertonia"
-    },
-    "snomed_ct": {
-      "concept_id": "",
-      "preferred_term": ""
     }
   },
   "clinical_assessment": {

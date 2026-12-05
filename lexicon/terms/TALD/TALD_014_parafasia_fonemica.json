@@ -12,7 +12,7 @@
   "granularity": "atomic",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Pronunciación incorrecta (con respecto a la articulación fonética) de una palabra. El hablante suele reconocer su error e intenta corregirlo.",
+    "core": "Error en la selección o secuenciación de los fonemas de una palabra (sonidos o sílabas sustituidos, omitidos o transpuestos), con articulación motora conservada. El hablante suele reconocer su error e intenta corregirlo.",
     "required_features": [],
     "behavioral_marker": "Observable en la entrevista clínica"
   },

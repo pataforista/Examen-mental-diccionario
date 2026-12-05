@@ -27,7 +27,7 @@
   "granularity": "cluster",
   "risk_weight": 3,
   "definition_clinical": {
-    "core": "Síndrome neurocognitivo agudo caracterizado por inatención, alteración del nivel de conciencia, inicio agudo y curso fluctuante. Siempre secundario a causa médica identificable (metabólica, infecciosa, tóxica, etc.). Criterios DSM-5: inatención + alteración de cognición + inicio agudo + fluctuación + causa médica.",
+    "core": "Síndrome neurocognitivo agudo caracterizado por alteración de la atención y de la conciencia del entorno, inicio agudo y curso fluctuante. Requiere evidencia de una causa médica, tóxica o de abstinencia, a menudo multifactorial y que no siempre llega a identificarse. Criterios DSM-5: alteración de la atención y la conciencia + alteración cognitiva adicional + inicio agudo y fluctuación + evidencia de causa fisiológica.",
     "required_features": [
       "inatención prominente",
       "inicio agudo (horas a días)",

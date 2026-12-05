@@ -17,7 +17,7 @@
   "granularity": "cluster",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Un constructo cardinal negativo representativo, caracterizado por una disfunción o pérdida mantenida de toda motivación o capacidad subyacente de derivar sentido/vinculación e involucramiento en interacciones y contextos afectivo-sociales (familia, parejas, pares, sociedad en general). Tiende a ocurrir en ausencia pre-mórbida (un viraje notorio o gradual que lleva a vivir encerrado con desconexión psicosocial relacional dramática -'drift' de la sociedad general o familia a una individualidad aislada psiquiátricamente enferma-). Presente en fases prodrómicas, brotes y crónicas esquizo-espectrales y cuadros deficitario-depresivos complejos crónicos.",
+    "core": "Pérdida persistente del interés, la motivación y la capacidad de obtener satisfacción del contacto con otras personas (familia, pareja, amigos), con retirada progresiva de la vida social respecto al nivel previo. Síntoma negativo frecuente en el pródromo, los episodios y las fases crónicas del espectro esquizofrénico, y en cuadros depresivos crónicos.",
     "required_features": [
       "desvinculación activa o pasiva (por pérdida volitiva) del seno relacional familiar e interaccional esperado",
       "cronificación al avanzar sin respuesta funcional a incentivos psicosociales",

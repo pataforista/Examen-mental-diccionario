@@ -22,7 +22,7 @@
   "granularity": "atomic",
   "risk_weight": 2,
   "definition_clinical": {
-    "core": "Tono muscular característico donde el paciente permite ser moldeado por el examinador en posturas bizarras, ofreciendo una resistencia inicial leve, plástica y constante (como doblar un tubo de cera o plomo), manteniendo luego la postura antigravitatoria impuesta por tiempo prolongado. Signo patognomónico de catatonía.",
+    "core": "Tono muscular característico donde el paciente permite ser moldeado por el examinador en posturas bizarras, ofreciendo una resistencia inicial leve, plástica y constante (como moldear cera), manteniendo luego la postura antigravitatoria impuesta por tiempo prolongado. Signo muy característico de catatonía.",
     "required_features": [
       "resistencia plástica al movimiento pasivo inicial",
       "mantenimiento de la postura impuesta"
@@ -63,7 +63,7 @@
     {
       "term_id": "NEU_007",
       "canonical_name": "Paratonía (Gegenhalten)",
-      "reason": "La paratonía es un negativismo motor donde la resistencia del paciente aumenta en proporción a la fuerza del examinador."
+      "reason": "La paratonía es una resistencia involuntaria que aumenta en proporción a la fuerza aplicada por el examinador, sin oposición activa; la flexibilidad cérea ofrece una resistencia plástica constante y luego mantiene la postura impuesta."
     },
     {
       "term_id": "MOT_004",
@@ -84,7 +84,7 @@
   "alerts": [
     {
       "type": "safety_critical",
-      "message": "Signo patognomónico de catatonia: evaluar síndrome catatónico completo, descartar etiología médica o tóxica y vigilar riesgo de inmovilidad, deshidratación, tromboembolismo y catatonia maligna."
+      "message": "Signo muy característico de catatonia: evaluar síndrome catatónico completo, descartar etiología médica o tóxica y vigilar riesgo de inmovilidad, deshidratación, tromboembolismo y catatonia maligna."
     }
   ],
   "teaching_notes": [

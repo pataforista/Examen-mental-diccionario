@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-04T01:00:17.563Z",
+  "generated_at": "2026-12-05T03:12:29.713Z",
   "total_terms": 285,
   "terms": [
     {
@@ -22,7 +22,7 @@
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Reducción del rango e intensidad afectiva, menos severa que el embotamiento.",
+        "core": "Reducción leve del rango y de la intensidad de la expresión afectiva, menos marcada que en el embotamiento.",
         "required_features": [
           "rango emocional reducido",
           "reactividad presente",
@@ -85,7 +85,7 @@
         {
           "term_id": "AFF_015",
           "canonical_name": "Embotamiento afectivo",
-          "reason": "En el embotamiento la intensidad y reactividad están marcadamente reducidas; en el constreñido se conservan.",
+          "reason": "En el embotamiento la reducción de la intensidad y de la reactividad es marcada; en el afecto constreñido la reducción es leve y predomina la del rango.",
           "ref_status": "forward"
         },
         {
@@ -134,9 +134,7 @@
         }
       },
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -3560,7 +3558,7 @@
       ],
       "teaching_notes": [
         "Describir acatisia con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica and observación conductual."
+        "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
         "Sobregeneralizar el término sin evidencia clínica suficiente.",
@@ -3582,9 +3580,7 @@
         }
       },
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -3980,16 +3976,7 @@
         "Diferenciar de VOL_009 Negativismo catatónico (resistencia fría, automática y sin carga afectiva ni propósito interpersonal) y de CAT_005 Obediencia automática."
       ],
       "version": "1.1.0",
-      "mappings": {
-        "cie11": {
-          "code": "",
-          "label": ""
-        },
-        "snomed_ct": {
-          "concept_id": "",
-          "preferred_term": ""
-        }
-      },
+      "mappings": {},
       "clinical_assessment": {
         "recommended_scales": []
       },
@@ -4004,9 +3991,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -4351,11 +4336,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {},
-        "snomed_ct": {
-          "concept_id": "N/A",
-          "preferred_term": "Degeneration theory (historical)"
-        }
+        "cie11": {}
       },
       "clinical_assessment": {
         "recommended_scales": []
@@ -4371,9 +4352,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -5881,7 +5860,7 @@
       "alerts": [
         {
           "type": "diagnostic_warning",
-          "message": "Evaluar siempre con la prueba de la respuesta ante la presión (Mitmachen) para distinguir de simulaciones."
+          "message": "Explorar el resto de signos catatónicos (escala Bush-Francis) y considerar la prueba de lorazepam; descartar causa médica o neurológica antes de atribuirlo a simulación o a origen psicógeno."
         }
       ],
       "version": "1.1.0",
@@ -5912,9 +5891,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       },
       "teaching_notes": [
         "Evaluar si coexiste con otros signos de la escala Bush-Francis (estupor, posturas, negativismo, Mitmachen) y si se comunica por escritura o gestos.",
@@ -6034,7 +6011,7 @@
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Anergia se distingue clínicamente como el reporte de una falta paralizante y globalizada de energía física, vigor vital y fuerza interna necesaria para operar el curso diario de vivir (tanto en funciones mentales como corporales estamina-dependientes), sintiéndose inerme y agotado de raíz. Diferenciarlo de la anhedonia y de la apatía; esto no involucra inicialmente el interés, el anhelo o el aprecio o motivación hacia una meta, sino la absoluta sensación de carestía del 'combustible orgánico-psicológico' fisiológico requerido para realizarla. Síntoma de núcleo neurovegetativo de Depresiones (típicas y atípicas, junto con hipersomnia y letargo en Atípicas como plomización de los miembros –'leaden paralysis'–) y de Esquizofrenias.",
+        "core": "Falta global y persistente de energía física y mental, que el paciente vive como agotamiento incluso ante esfuerzos mínimos. A diferencia de la apatía y la anhedonia, no está reducido el interés ni la capacidad de disfrutar, sino el vigor necesario para actuar. Síntoma neurovegetativo de la depresión (en la atípica puede acompañarse de hipersomnia y pesadez de plomo en los miembros) y frecuente en la esquizofrenia.",
         "required_features": [
           "reporte vivencial patológico central a carecer de energía y vigor para existir o funcionar en lo elemental (agotamiento desde la base antes siquiera de arrancar a generar acción planeada)."
         ],
@@ -6090,9 +6067,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       },
       "differential_context": [
         {
@@ -6333,7 +6308,7 @@
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Estado de transición vigilia-sueño que se apodera patológicamente de la conciencia temporal sin llegar a dominarla en el pleno sueño profundo, provocando alucinaciones altamente vividas frecuentemente microzoopsias complejas de parásitos o alucinaciones táctiles terroríficas y alucinaciones de forma/movimiento antes de quedar plenamente dormido e intercalando fallas bruscas somnolientas que generan terror pánico (ej: parálisis del sueño patológica y vívida disrruptiva acompañando a este fenómeno en Narcolepsias u orgánico disociativo en Ansiedades o TEPT o de intoxicación-interrupción abstinencial por Alcoholismo previo o dependencias a Gabaérgicos).",
+        "core": "Alteración de la conciencia en la transición entre vigilia y sueño en la que irrumpen alucinaciones muy vívidas, sobre todo visuales y táctiles (p. ej. animales pequeños o parásitos), a menudo con terror y, a veces, parálisis del sueño. Se observa en narcolepsia, privación de sueño, trastornos de ansiedad y TEPT, y en la abstinencia de alcohol o de sedantes GABAérgicos.",
         "required_features": [
           "temporalidad peridormición obligatoria."
         ],
@@ -6373,7 +6348,7 @@
         {
           "term_id": "MEM_022",
           "canonical_name": "Onirismo",
-          "reason": "Su cualidad temporal subyace estricto al momento liminar al descanso y puede el individuo mantener recordatorios fidedignos vividos y precisos a posteriori muy dolorosos en la cognición despierta."
+          "reason": "Los estados oniroides se limitan a la transición entre vigilia y sueño y el paciente suele recordarlos con nitidez; el onirismo es una vivencia alucinatoria de tipo onírico en plena vigilia, típica del delirium (p. ej. delirium tremens)."
         }
       ],
       "alerts": [],
@@ -6389,9 +6364,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -6733,7 +6706,7 @@
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Afectación compleja del nivel funcional pero primariamente un trastorno comportamental / estado global del Yo donde predominan crónicamente una jocosidad inadaptada, superficial, fatua y persistente, caracterizada por la producción repetitiva de bromas insípidas, pueriles o de pobre gracia acompañadas de desinhibición franca y afecto inapropiado sin contenido de ánimo maníaco estricto verdadero ni componentes proactivos del mismo (no es manía primaria). Muy correlativa de lesión neurológica frontal/prefrontal focal (Etiologías típicas en demencia FrontoTemporal, Meningiomas frontales u orbitofrontales, Trauma o EM).",
+        "core": "Jocosidad persistente, pueril y superficial, con bromas insípidas o fuera de lugar, desinhibición y afecto inapropiado, sin el aumento de energía ni el ánimo expansivo de la manía. Se asocia a lesiones frontales u orbitofrontales: demencia frontotemporal, tumores (p. ej. meningiomas), traumatismos o esclerosis múltiple.",
         "required_features": [
           "afectación cualitativa global conductual en pro de una jovialidad/frikismo pueril inapropiada, continua y a-contextual (involuntario mal chiste y regocijo fatuo asociado)",
           "alteración a la par de las normas conductuales inhibidas sociales",
@@ -6796,9 +6769,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -6820,7 +6791,7 @@
       "granularity": "cluster",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Episodio súbito, transitorio y autolimitado de pérdida de la conciencia (con abolición transitoria del tono postural), producto de una hipoperfusión cerebral global y reversible (síncope reflejo neuromediado, vasovagal, arritmias, hipotensión ortostática). Generalmente recupera total lucidez en minutos u horas sin confusión prolongada intercurrente.",
+        "core": "Episodio súbito, transitorio y autolimitado de pérdida de la conciencia (con abolición transitoria del tono postural), producto de una hipoperfusión cerebral global y reversible (síncope reflejo neuromediado, vasovagal, arritmias, hipotensión ortostática). La recuperación es espontánea y completa en segundos o pocos minutos, sin confusión prolongada; una recuperación lenta o con confusión sostenida orienta a crisis epiléptica u otra causa.",
         "required_features": [
           "pérdida de conciencia súbita y breve",
           "recuperación completa y rápida ad integrum (sin confusión prolongada subsecuente)",
@@ -6886,9 +6857,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       },
       "differential_context": [
         {
@@ -6911,7 +6880,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Modificación transitoria del nivel y contenido de conciencia de inicio relativamente súbito, en la cual se pierde de forma focal el sentido de la identidad personal basal, con o sin limitación de la motricidad espontánea, en donde la persona entra al influjo focal y concentrado hiper-estrecho en un mandato (hipnosis), estímulo rítmico (danza ritual), místico (espiritual) o sugestión, perdiendo responsividad normal con el resto de estímulos periféricos del ambiente y a menudo cursando con obediencia automática o acciones estereotipadas preestablecidas. Es cultural e inintencionalmente auto o co-inducido en su mayor parte de eventos no patológicos (normal si el contexto lo espera y justifica y es controlado y reversible a voluntad de grupo; patológico si involuntario, reiterativo, disruptivo o crónico amnésico –Fuga Disociativa Severa/Trastorno de Posesión–)",
+        "core": "Alteración transitoria de la conciencia, de inicio relativamente brusco, con estrechamiento del campo de atención hacia un foco (una sugestión, un ritmo, una vivencia religiosa), menor respuesta al resto del entorno y pérdida parcial del sentido habitual de identidad; puede haber movimientos o conductas automáticas y amnesia parcial. Es normal cuando ocurre en un contexto cultural o religioso que lo espera y es voluntario y reversible; es patológico cuando es involuntario, recurrente, causa malestar o deterioro (trastorno de trance o de trance de posesión).",
         "required_features": [
           "alteración de sentido de identidad personal (disociación)",
           "focalización atencional estrechada sobre el estímulo o contexto inducente",
@@ -6968,9 +6937,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       },
       "differential_context": [
         {
@@ -7067,10 +7034,6 @@
         "cie11": {
           "code": "MB20.0",
           "label": "Stupor"
-        },
-        "snomed_ct": {
-          "concept_id": "",
-          "preferred_term": ""
         }
       },
       "clinical_assessment": {
@@ -7087,9 +7050,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -7390,7 +7351,7 @@
       "alerts": [
         {
           "type": "neurological_note",
-          "message": "Signo patognomónico del Síndrome de Korsakoff y lesiones bifrontales."
+          "message": "Característica del síndrome de Korsakoff, aunque no patognomónica: también aparece en lesiones frontales (p. ej. aneurisma de la comunicante anterior) y otras amnesias orgánicas."
         }
       ],
       "teaching_notes": [
@@ -7422,9 +7383,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -7854,7 +7813,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Episodios psicóticos breves y autolimitados o interrupciones transitorias del curso de pensamiento.",
+        "core": "Síntomas psicóticos francos, breves (menos de una semana) e intermitentes que remiten espontáneamente sin tratamiento antipsicótico (Brief Limited Intermittent Psychotic Symptoms; criterio de alto riesgo clínico de psicosis en PACE/CAARMS).",
         "required_features": [
           "presencia clínica de blips",
           "consistencia fenomenológica durante la entrevista",
@@ -7887,8 +7846,8 @@
         }
       ],
       "teaching_notes": [
-        "Describir blips with fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica and observación conductual."
+        "Describir blips con fenomenología y curso temporal.",
+        "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
         "Sobregeneralizar el término sin evidencia clínica suficiente.",
@@ -7908,9 +7867,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -7918,7 +7875,7 @@
       "canonical_name": "Celotipia (Síndrome de Otelo)",
       "term_kind": "síndrome",
       "definition_clinical": {
-        "core": "Delirio de infidelidad de la pareja sin base real.",
+        "core": "Convicción delirante de infidelidad de la pareja, sostenida por inferencias anómalas e irreductible a la argumentación; lo que la define es la vía de la creencia, no su falsedad (la pareja puede de hecho ser infiel).",
         "required_features": [
           "convicción delirante de traición"
         ],
@@ -7987,9 +7944,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -8185,7 +8140,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir delirio de ruina/pobreza with fenomenología y curso temporal.",
+        "Describir delirio de ruina/pobreza con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -8216,9 +8171,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -8454,11 +8407,6 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB20.1",
-          "uri": "https://id.who.int/icd/entity/12345678",
-          "label": "Delusion"
-        },
         "snomed_ct": {
           "concept_id": "71363004",
           "preferred_term": "Persecutory delusion (finding)"
@@ -8485,9 +8433,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -8612,6 +8558,10 @@
         {
           "type": "diagnostic_error",
           "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+        },
+        {
+          "type": "safety_attention",
+          "message": "Evaluar riesgo de acoso o amenazas a terceros (funcionarios, abogados, profesionales) y la escalada litigiosa."
         }
       ],
       "teaching_notes": [
@@ -8636,9 +8586,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -8694,7 +8642,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir delirio referencial with fenomenología y curso temporal.",
+        "Describir delirio referencial con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -8725,9 +8673,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -8777,7 +8723,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir delirio somático monotemático with fenomenología y curso temporal.",
+        "Describir delirio somático monotemático con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -8808,9 +8754,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -8937,10 +8881,14 @@
         {
           "type": "diagnostic_error",
           "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+        },
+        {
+          "type": "safety_attention",
+          "message": "Evaluar conductas de acercamiento, acoso o vigilancia hacia la persona objeto del delirio y el riesgo de violencia ante el rechazo."
         }
       ],
       "teaching_notes": [
-        "Describir erotomanía (síndrome de clérambault) with fenomenología y curso temporal.",
+        "Describir erotomanía (síndrome de clérambault) con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -8971,9 +8919,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -9102,7 +9048,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir humor delirante (wahnstimmung) with fenomenología y curso temporal.",
+        "Describir humor delirante (wahnstimmung) con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -9123,9 +9069,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -9262,7 +9206,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir ideas de referencia with fenomenología y curso temporal.",
+        "Describir ideas de referencia con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -9283,9 +9227,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -9427,7 +9369,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir intermetamorfosis with fenomenología y curso temporal.",
+        "Describir intermetamorfosis con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -9448,9 +9390,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -9500,7 +9440,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir interpretación delirante with fenomenología y curso temporal.",
+        "Describir interpretación delirante con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -9521,9 +9461,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -9573,7 +9511,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir perplejidad delirante with fenomenología y curso temporal.",
+        "Describir perplejidad delirante con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -9594,9 +9532,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -9646,7 +9582,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir revelación delirante (intuición delirante) with fenomenología y curso temporal.",
+        "Describir revelación delirante (intuición delirante) con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -9667,9 +9603,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -9967,7 +9901,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir síndrome de fregoli with fenomenología y curso temporal.",
+        "Describir síndrome de fregoli con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -9988,9 +9922,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -10040,7 +9972,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir síntomas positivos atenuados with fenomenología y curso temporal.",
+        "Describir síntomas positivos atenuados con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -10061,9 +9993,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -10455,7 +10385,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Términos históricos (siglos XVIII-XIX) para describir un deseo sexual incontrolable, excesivo y patológico en mujeres (nimfomanía) y hombres (satiriasis). Considerados hoy dentro de los trastornos del control de impulsos o la hipersexualidad (compulsión sexual).",
+        "core": "Términos históricos (siglos XVIII-XIX) para describir un deseo sexual incontrolable, excesivo y patológico en mujeres (ninfomanía) y hombres (satiriasis). Considerados hoy dentro de los trastornos del control de impulsos o la hipersexualidad (compulsión sexual).",
         "required_features": [
           "deseo sexual intenso, recurrente e incontrolable",
           "conductas sexuales desinhibidas y repetitivas",
@@ -10491,7 +10421,7 @@
       "alerts": [
         {
           "type": "historical_note",
-          "message": "Términos en desuso por su carga moral y de género. En CIE-11 se usa 'trastorno de control de impulsos con hipersexualidad' o 'compulsión sexual'."
+          "message": "Términos en desuso por su carga moral y de género. En la CIE-11 el cuadro clínico vigente es el trastorno por comportamiento sexual compulsivo (6C72), dentro de los trastornos del control de impulsos."
         }
       ],
       "teaching_notes": [
@@ -10520,9 +10450,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -10610,7 +10538,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Concepto de Pinel (manie sans délire) que describía a pacientes con conducta desordenada e impulsiva, sin alteración de las facultades intelectuales ni delirios. Precursor del trastorno antisocial de la personalidad y de los trastornos del control de impulsos.",
+        "core": "Término de Ulysse Trélat (La folie lucide, 1861), heredero de la «manía sin delirio» de Pinel (1801), que describía a pacientes con conducta desordenada e impulsiva, sin alteración de las facultades intelectuales ni delirios. Precursor del trastorno antisocial de la personalidad y de los trastornos del control de impulsos.",
         "required_features": [
           "excitación o impulsividad patológica",
           "ausencia de delirio o alucinaciones claros",
@@ -10641,7 +10569,7 @@
       "alerts": [
         {
           "type": "historical_note",
-          "message": "Término histórico, reemplazado por 'moral insanity' (Prichard) y luego por trastornos de personalidad."
+          "message": "Término histórico. La línea conceptual va de la manía sin delirio de Pinel (1801) a la moral insanity de Prichard (1835) y a la folie lucide de Trélat (1861), y luego a los trastornos de personalidad."
         }
       ],
       "teaching_notes": [
@@ -10662,9 +10590,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -10681,7 +10607,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Subtipo de esquizofrenia descrito por Bleuler que se caracterizaba por un inicio insidioso, predominio de síntomas negativos (abulia, anhedonia, retraimiento) sin episodios psicóticos francos. Eliminado de las clasificaciones modernas (DSM-5, CIE-11) por falta de especificidad y solapamiento con otros trastornos.",
+        "core": "Subtipo de esquizofrenia descrito por Diem (1903) e incorporado por Bleuler, que se caracterizaba por un inicio insidioso, predominio de síntomas negativos (abulia, anhedonia, retraimiento) sin episodios psicóticos francos. Eliminado de las clasificaciones modernas (DSM-5, CIE-11) por falta de especificidad y solapamiento con otros trastornos.",
         "required_features": [
           "síntomas negativos prominentes",
           "ausencia de delirios o alucinaciones claros",
@@ -10727,9 +10653,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -11705,16 +11629,7 @@
         "No confundir con INS_001 Anosognosia ni con INS_008 Insight nulo: el paciente en negación percibe la amenaza emocional y se defiende de ella, mientras que en la anosognosia hay una falta genuina de registro del déficit."
       ],
       "version": "1.1.0",
-      "mappings": {
-        "cie11": {
-          "code": "",
-          "label": ""
-        },
-        "snomed_ct": {
-          "concept_id": "",
-          "preferred_term": ""
-        }
-      },
+      "mappings": {},
       "clinical_assessment": {
         "recommended_scales": []
       },
@@ -11729,9 +11644,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -11952,7 +11865,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir alteración de conciencia with fenomenología y curso temporal.",
+        "Describir alteración de conciencia con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -11973,9 +11886,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -12698,7 +12609,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Fenómeno por el cual el sujeto recuerda como propio y original algo que en realidad había visto, leído o escuchado previamente, sin awareness de la fuente. No es plagio intencional. Puede ocurrir en sujetos sanos bajo carga cognitiva alta.",
+        "core": "Fenómeno por el cual el sujeto recuerda como propio y original algo que en realidad había visto, leído o escuchado previamente, sin conciencia de la fuente. No es plagio intencional. Puede ocurrir en sujetos sanos bajo carga cognitiva alta.",
         "required_features": [
           "atribución de creación original a material ajeno previo",
           "ausencia de conciencia de la fuente",
@@ -12752,9 +12663,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       },
       "differential_context": [
         {
@@ -12792,7 +12701,7 @@
       "granularity": "cluster",
       "risk_weight": 3,
       "definition_clinical": {
-        "core": "Síndrome neurocognitivo agudo caracterizado por inatención, alteración del nivel de conciencia, inicio agudo y curso fluctuante. Siempre secundario a causa médica identificable (metabólica, infecciosa, tóxica, etc.). Criterios DSM-5: inatención + alteración de cognición + inicio agudo + fluctuación + causa médica.",
+        "core": "Síndrome neurocognitivo agudo caracterizado por alteración de la atención y de la conciencia del entorno, inicio agudo y curso fluctuante. Requiere evidencia de una causa médica, tóxica o de abstinencia, a menudo multifactorial y que no siempre llega a identificarse. Criterios DSM-5: alteración de la atención y la conciencia + alteración cognitiva adicional + inicio agudo y fluctuación + evidencia de causa fisiológica.",
         "required_features": [
           "inatención prominente",
           "inicio agudo (horas a días)",
@@ -12882,9 +12791,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       },
       "differential_context": [
         {
@@ -13005,7 +12912,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Sensación subjetiva intensa de haber experimentado antes la situación presente, con conciencia simultánea de que es imposible. Transitorio (segundos). Patológico cuando es frecuente, intenso o prolongado (epilepsia temporal, depersonalización).",
+        "core": "Sensación subjetiva intensa de haber experimentado antes la situación presente, con conciencia simultánea de que es imposible. Transitorio (segundos). Patológico cuando es frecuente, intenso o prolongado (epilepsia temporal, despersonalización).",
         "required_features": [
           "familiaridad espuria ante situación nueva",
           "conciencia de imposibilidad",
@@ -13076,9 +12983,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       },
       "differential_context": [
         {
@@ -13368,7 +13273,7 @@
         }
       ],
       "teaching_notes": [
-        "Describir inatención with fenomenología y curso temporal.",
+        "Describir inatención con fenomenología y curso temporal.",
         "Corroborar con entrevista clínica y observación conductual."
       ],
       "cognitive_pitfalls": [
@@ -13389,9 +13294,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -14041,10 +13944,6 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB21.Z",
-          "label": "Symptoms or signs involving levels of consciousness"
-        },
         "snomed_ct": {
           "concept_id": "62944002",
           "preferred_term": "Sopor (finding)"
@@ -14069,9 +13968,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -14436,16 +14333,7 @@
         "Diferenciar de MEM_008 Confabulación espontánea (sin intención de engaño ni ganancia relacional, asociada a amnesia orgánica) y de un delirio estructurado (convicción fija no modulable por el interlocutor)."
       ],
       "version": "1.1.0",
-      "mappings": {
-        "cie11": {
-          "code": "",
-          "label": ""
-        },
-        "snomed_ct": {
-          "concept_id": "",
-          "preferred_term": ""
-        }
-      },
+      "mappings": {},
       "clinical_assessment": {
         "recommended_scales": []
       },
@@ -14460,9 +14348,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -14534,16 +14420,7 @@
         "Diferenciar de MEM_020 Memoria dependiente del estado (recuperación bloqueada por cambio de estado con codificación conservada) y de MEM_005 Amnesia global transitoria; en intoxicación aguda el fallo es de consolidación."
       ],
       "version": "1.1.0",
-      "mappings": {
-        "cie11": {
-          "code": "",
-          "label": ""
-        },
-        "snomed_ct": {
-          "concept_id": "",
-          "preferred_term": ""
-        }
-      },
+      "mappings": {},
       "clinical_assessment": {
         "recommended_scales": []
       },
@@ -14558,9 +14435,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -15420,10 +15295,6 @@
         "cie11": {
           "code": "MB23.N",
           "label": "Psychomotor retardation"
-        },
-        "snomed_ct": {
-          "concept_id": "",
-          "preferred_term": ""
         }
       },
       "clinical_assessment": {
@@ -15440,9 +15311,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -15528,10 +15397,6 @@
         "cie11": {
           "code": "MB23.M",
           "label": "Psychomotor agitation"
-        },
-        "snomed_ct": {
-          "concept_id": "",
-          "preferred_term": ""
         }
       },
       "clinical_assessment": {
@@ -15547,9 +15412,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -15571,7 +15434,7 @@
       "granularity": "cluster",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Un constructo cardinal negativo representativo, caracterizado por una disfunción o pérdida mantenida de toda motivación o capacidad subyacente de derivar sentido/vinculación e involucramiento en interacciones y contextos afectivo-sociales (familia, parejas, pares, sociedad en general). Tiende a ocurrir en ausencia pre-mórbida (un viraje notorio o gradual que lleva a vivir encerrado con desconexión psicosocial relacional dramática -'drift' de la sociedad general o familia a una individualidad aislada psiquiátricamente enferma-). Presente en fases prodrómicas, brotes y crónicas esquizo-espectrales y cuadros deficitario-depresivos complejos crónicos.",
+        "core": "Pérdida persistente del interés, la motivación y la capacidad de obtener satisfacción del contacto con otras personas (familia, pareja, amigos), con retirada progresiva de la vida social respecto al nivel previo. Síntoma negativo frecuente en el pródromo, los episodios y las fases crónicas del espectro esquizofrénico, y en cuadros depresivos crónicos.",
         "required_features": [
           "desvinculación activa o pasiva (por pérdida volitiva) del seno relacional familiar e interaccional esperado",
           "cronificación al avanzar sin respuesta funcional a incentivos psicosociales",
@@ -15618,9 +15481,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       },
       "differential_context": [
         {
@@ -15643,7 +15504,7 @@
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Manifestación nuclear negativa de la entidad patológica pura esquizofrénica (o demencias avanzadas) basada empíricamente y semiológicamente sobre una reducción masiva, global, observable y espontánea del fluir (cuantitativa) o contenido (cualitativa) expresado del pensamiento o lenguaje oral conversacional, infiriendo no un problema en el aparato fonador expresivo sino una verdadera pobreza central (Alogia significa etimológicamente la falta/ausencia del Logos - de la 'razón' y el pensamiento argumentativo interrelacionado con el ambiente conversante). Constituye el reflejo máximo sintomático negativo en el campo asociativo lógico.",
+        "core": "Empobrecimiento del pensamiento que se infiere del habla: reducción de la cantidad de habla espontánea (pobreza del habla) o de la información que transmite (pobreza del contenido), sin alteración del aparato fonador. Síntoma negativo nuclear de la esquizofrenia; también se observa en demencias avanzadas.",
         "required_features": [
           "1) defecto visible cuantitativo (producción pobre referida como 'pobreza del habla'): cantidad paupérrima en respuestas o iniciativa locutiva, y 2) defecto visible cualitativo ('pobreza del contenido'): producción verbonasal pero vacía repitiendo un loop sin hilar asociación nueva y resolutiva real."
         ],
@@ -15681,19 +15542,9 @@
       ],
       "exclusions": [
         {
-          "term_id": "CNS_006",
-          "canonical_name": "Lentitud del pensamiento (bradipsiquia)",
-          "reason": "El bradipsiquico si fluye, aunque lentísimo y con cansancio vital y se llega a un constructo. El paciente Alógico no tiene una gran lentitud por sí per se si le sacas una palabra, simplemente la maquinaria ideativo-discursante conversacional carece del andamiaje profundo de contenido nuevo a manifestar que enlazar. Tácitamente bloqueando el discurso argumental creativo del intercambio conversacional bidireccional humano."
-        },
-        {
           "term_id": "SPE_012",
           "canonical_name": "Afasia",
-          "reason": "En la afasia cortical (p. ej. Broca) se aprecia discurrir con falla en el polo expresivo sintáctico y el paciente la reporta con malestar por la falla focal; en la alogia yace el desapego y pobreza ideativa sin distrés focal expresivo."
-        },
-        {
-          "term_id": "SPE_007",
-          "canonical_name": "Mutismo",
-          "reason": "En el mutismo selectivo/psicógeno la inhibición del habla es situacional o reactiva manteniendo el fondo ideativo intacto; en la alogia hay empobrecimiento ideativo-discursivo estructural."
+          "reason": "En la afasia hay una lesión focal del lenguaje con errores de expresión o comprensión, que el paciente suele vivir con malestar; en la alogia el sistema lingüístico está conservado y lo que falta es contenido ideativo, sin malestar por ello."
         },
         {
           "term_id": "CNS_006",
@@ -15731,9 +15582,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -15750,7 +15599,7 @@
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Es un desenlace conductual clave derivado y representante del conglomerado general del déficit cognitivo/volitivo (Síntoma Negativo general Avocativo-Abúlico) de la psicosis severa, donde la función integradora de preservación del 'sí-mismo' básico social y de salud primigenio y corporal claudica total y crónicamente. El individuo, que en etapa premórbida conservaba su perfil social integrativo o su vestidura adaptada, cesa crónicamente debido al embotamiento orgánico psiquiátrico avanzado (o en grandes fases de letargo u otras de abandono activo) todo esfuerzo en aseo, alimentación balanceada basal higiénica de sus procesos corporales o manejo adaptativo estético ambiental de su cuerpo hasta niveles de alto disfuncionalismo o insalubridad general y de marginación evidente.",
+        "core": "Abandono persistente del aseo, la higiene, la alimentación y el cuidado de la apariencia, por falta de iniciativa y de interés (abulia, embotamiento), en una persona que antes se cuidaba. Signo del síndrome negativo o de defecto en psicosis graves; puede llevar a desnutrición, infecciones y marginación.",
         "required_features": [
           "negligencia global y crónica al status higiénico adaptativo funcional normativo previo y de la sociedad y del propio cuerpo (baño, ropaje, insalubres acumulaciones en su hogar por desorganización + abulia sin fin productivo o delusivo central)."
         ],
@@ -15802,9 +15651,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       },
       "differential_context": [
         {
@@ -16589,10 +16436,6 @@
         "cie11": {
           "code": "MB47.8",
           "label": "Muscular hypertonia"
-        },
-        "snomed_ct": {
-          "concept_id": "",
-          "preferred_term": ""
         }
       },
       "clinical_assessment": {
@@ -16608,9 +16451,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -17591,10 +17432,6 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB24.Z",
-          "label": "Symptoms or signs involving visual appearance"
-        },
         "snomed_ct": {
           "concept_id": "247670002",
           "preferred_term": "Extracampine hallucination (finding)"
@@ -17614,9 +17451,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -17687,7 +17522,6 @@
       "mappings": {
         "cie11": {
           "code": "MB27.Z",
-          "uri": "https://id.who.int/icd/entity/20703444",
           "label": "Hallucinations"
         },
         "snomed_ct": {
@@ -17715,9 +17549,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -17769,7 +17601,7 @@
       "alerts": [
         {
           "type": "toxicological_warning",
-          "message": "Altamente sugestivo de intoxicación por alucinógenos (LSD, mescalina) o patología del lóbulo temporal."
+          "message": "Se describe en intoxicación por alucinógenos (LSD, mescalina), patología del lóbulo temporal y esquizofrenia."
         }
       ],
       "teaching_notes": [
@@ -17804,9 +17636,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -18227,7 +18057,7 @@
         "Registrar duración, lateralidad y desencadenantes (sueño, estrés, sustancias)."
       ],
       "cognitive_pitfalls": [
-        "Asumir etiología central and retrasar evaluación oftalmológica en metamorfopsia aguda.",
+        "Asumir etiología central y retrasar evaluación oftalmológica en metamorfopsia aguda.",
         "Codificar como alucinación por no documentar estímulo real.",
         "Omitir historia de sustancias/fármacos en distorsiones persistentes."
       ],
@@ -18252,9 +18082,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -18546,11 +18374,6 @@
         }
       ],
       "mappings": {
-        "cie11": {
-          "code": "MB24.Z",
-          "uri": "https://id.who.int/icd/entity/57138379",
-          "label": "Symptoms or signs involving visual appearance"
-        },
         "snomed_ct": {
           "concept_id": "247659001",
           "preferred_term": "Eidetic imagery (finding)"
@@ -18571,9 +18394,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -18698,7 +18519,7 @@
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
         }
       ],
       "teaching_notes": [
@@ -18729,9 +18550,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -18777,7 +18596,7 @@
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
         }
       ],
       "teaching_notes": [
@@ -18796,11 +18615,6 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB24.CZ",
-          "uri": "https://id.who.int/icd/entity/149830589",
-          "label": "Visual scale distortion"
-        },
         "snomed_ct": {
           "concept_id": "421801003",
           "preferred_term": "Micropsia (symptom)"
@@ -18821,9 +18635,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -18869,7 +18681,11 @@
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+        },
+        {
+          "type": "neurological_warning",
+          "message": "Persistente o de inicio reciente obliga a descartar lesión occipitoparietal, crisis epilépticas, migraña o efecto de fármacos y alucinógenos (HPPD); valorar neuroimagen."
         }
       ],
       "teaching_notes": [
@@ -18900,9 +18716,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -19204,10 +19018,6 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB2Z",
-          "label": "Symptoms or signs involving the nervous system"
-        },
         "snomed_ct": {
           "concept_id": "247673000",
           "preferred_term": "Sense of presence (finding)"
@@ -19227,9 +19037,7 @@
       },
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -19286,7 +19094,7 @@
       "alerts": [
         {
           "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
         }
       ],
       "teaching_notes": [
@@ -19317,9 +19125,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -21235,7 +21041,7 @@
       "alerts": [
         {
           "type": "clinical_severity",
-          "message": "Es un síntoma de primer rango de Schneider. Altamente sugestivo de esquizofrenia o trastorno psicótico agudo."
+          "message": "Es un síntoma de primer rango de Schneider. Sugiere un trastorno psicótico (esquizofrenia u otros); los síntomas de primer rango tienen especificidad moderada y deben integrarse con el resto del cuadro."
         }
       ],
       "teaching_notes": [
@@ -21266,9 +21072,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -21695,7 +21499,7 @@
       "alerts": [
         {
           "type": "clinical_differentiation",
-          "message": "Diferenciar de distorsiones visuales (PER_014) donde hay cambios geométricos reales en la percepción. Aquí es la 'cualidad de realidad' lo que falla."
+          "message": "Diferenciar de distorsiones visuales (PER_012) donde hay cambios geométricos reales en la percepción. Aquí es la 'cualidad de realidad' lo que falla."
         }
       ],
       "teaching_notes": [
@@ -21731,9 +21535,7 @@
         }
       },
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -21760,7 +21562,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Pérdida del sentimiento inmediato, tácito y preclásico de ser el sujeto de la propia experiencia y de estar 'vivo' en el mundo.",
+        "core": "Pérdida del sentimiento inmediato, tácito y prerreflexivo de ser el sujeto de la propia experiencia y de estar 'vivo' en el mundo.",
         "required_features": [
           "sentimiento de falta de vitalidad en la conciencia",
           "pérdida del 'yo' como centro de gravedad de la experiencia",
@@ -21846,9 +21648,7 @@
       "status": "active",
       "mappings": {},
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -23668,7 +23468,7 @@
       "alerts": [
         {
           "type": "clinical_significance",
-          "message": "Es el signo patognomónico del Síndrome de Ganser (pseudodemencia histérica) y también se observa en esquizofrenia."
+          "message": "Es el rasgo definitorio del síndrome de Ganser (pseudodemencia histérica) y también se observa en esquizofrenia."
         }
       ],
       "teaching_notes": [
@@ -23714,9 +23514,7 @@
         ]
       },
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -24914,7 +24712,7 @@
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Pronunciación incorrecta (con respecto a la articulación fonética) de una palabra. El hablante suele reconocer su error e intenta corregirlo.",
+        "core": "Error en la selección o secuenciación de los fonemas de una palabra (sonidos o sílabas sustituidos, omitidos o transpuestos), con articulación motora conservada. El hablante suele reconocer su error e intenta corregirlo.",
         "required_features": [],
         "behavioral_marker": "Observable en la entrevista clínica"
       },
@@ -24984,9 +24782,7 @@
         ]
       },
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -25003,7 +24799,7 @@
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Sustitución de una palabra inapropiada por una que está semánticamente relacionada con la correcta. El hablante puede o no reconocer su error e intentar corregirlo.",
+        "core": "Sustitución de la palabra correcta por otra inapropiada pero semánticamente relacionada con ella. El hablante puede o no reconocer su error e intentar corregirlo.",
         "required_features": [],
         "behavioral_marker": "Observable en la entrevista clínica"
       },
@@ -25068,9 +24864,7 @@
         ]
       },
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "status": "revision_desactualizada"
       }
     },
     {
@@ -26965,7 +26759,7 @@
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Tono muscular característico donde el paciente permite ser moldeado por el examinador en posturas bizarras, ofreciendo una resistencia inicial leve, plástica y constante (como doblar un tubo de cera o plomo), manteniendo luego la postura antigravitatoria impuesta por tiempo prolongado. Signo patognomónico de catatonía.",
+        "core": "Tono muscular característico donde el paciente permite ser moldeado por el examinador en posturas bizarras, ofreciendo una resistencia inicial leve, plástica y constante (como moldear cera), manteniendo luego la postura antigravitatoria impuesta por tiempo prolongado. Signo muy característico de catatonía.",
         "required_features": [
           "resistencia plástica al movimiento pasivo inicial",
           "mantenimiento de la postura impuesta"
@@ -27006,7 +26800,7 @@
         {
           "term_id": "NEU_007",
           "canonical_name": "Paratonía (Gegenhalten)",
-          "reason": "La paratonía es un negativismo motor donde la resistencia del paciente aumenta en proporción a la fuerza del examinador."
+          "reason": "La paratonía es una resistencia involuntaria que aumenta en proporción a la fuerza aplicada por el examinador, sin oposición activa; la flexibilidad cérea ofrece una resistencia plástica constante y luego mantiene la postura impuesta."
         },
         {
           "term_id": "MOT_004",
@@ -27027,7 +26821,7 @@
       "alerts": [
         {
           "type": "safety_critical",
-          "message": "Signo patognomónico de catatonia: evaluar síndrome catatónico completo, descartar etiología médica o tóxica y vigilar riesgo de inmovilidad, deshidratación, tromboembolismo y catatonia maligna."
+          "message": "Signo muy característico de catatonia: evaluar síndrome catatónico completo, descartar etiología médica o tóxica y vigilar riesgo de inmovilidad, deshidratación, tromboembolismo y catatonia maligna."
         }
       ],
       "teaching_notes": [
@@ -27044,9 +26838,7 @@
       "version": "1.0.0",
       "status": "active",
       "review": {
-        "status": "revisado",
-        "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "status": "revision_desactualizada"
       }
     },
     {

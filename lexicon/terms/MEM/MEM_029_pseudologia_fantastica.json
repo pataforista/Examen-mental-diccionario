@@ -61,16 +61,7 @@
     "Diferenciar de MEM_008 Confabulación espontánea (sin intención de engaño ni ganancia relacional, asociada a amnesia orgánica) y de un delirio estructurado (convicción fija no modulable por el interlocutor)."
   ],
   "version": "1.1.0",
-  "mappings": {
-    "cie11": {
-      "code": "",
-      "label": ""
-    },
-    "snomed_ct": {
-      "concept_id": "",
-      "preferred_term": ""
-    }
-  },
+  "mappings": {},
   "clinical_assessment": {
     "recommended_scales": []
   },

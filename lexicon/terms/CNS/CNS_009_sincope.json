@@ -17,7 +17,7 @@
   "granularity": "cluster",
   "risk_weight": 2,
   "definition_clinical": {
-    "core": "Episodio súbito, transitorio y autolimitado de pérdida de la conciencia (con abolición transitoria del tono postural), producto de una hipoperfusión cerebral global y reversible (síncope reflejo neuromediado, vasovagal, arritmias, hipotensión ortostática). Generalmente recupera total lucidez en minutos u horas sin confusión prolongada intercurrente.",
+    "core": "Episodio súbito, transitorio y autolimitado de pérdida de la conciencia (con abolición transitoria del tono postural), producto de una hipoperfusión cerebral global y reversible (síncope reflejo neuromediado, vasovagal, arritmias, hipotensión ortostática). La recuperación es espontánea y completa en segundos o pocos minutos, sin confusión prolongada; una recuperación lenta o con confusión sostenida orienta a crisis epiléptica u otra causa.",
     "required_features": [
       "pérdida de conciencia súbita y breve",
       "recuperación completa y rápida ad integrum (sin confusión prolongada subsecuente)",

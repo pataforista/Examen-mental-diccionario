@@ -12,7 +12,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Episodios psicóticos breves y autolimitados o interrupciones transitorias del curso de pensamiento.",
+    "core": "Síntomas psicóticos francos, breves (menos de una semana) e intermitentes que remiten espontáneamente sin tratamiento antipsicótico (Brief Limited Intermittent Psychotic Symptoms; criterio de alto riesgo clínico de psicosis en PACE/CAARMS).",
     "required_features": [
       "presencia clínica de blips",
       "consistencia fenomenológica durante la entrevista",
@@ -45,8 +45,8 @@
     }
   ],
   "teaching_notes": [
-    "Describir blips with fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica and observación conductual."
+    "Describir blips con fenomenología y curso temporal.",
+    "Corroborar con entrevista clínica y observación conductual."
   ],
   "cognitive_pitfalls": [
     "Sobregeneralizar el término sin evidencia clínica suficiente.",

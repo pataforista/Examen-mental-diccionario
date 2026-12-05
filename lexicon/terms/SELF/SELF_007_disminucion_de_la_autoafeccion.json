@@ -22,7 +22,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Pérdida del sentimiento inmediato, tácito y preclásico de ser el sujeto de la propia experiencia y de estar 'vivo' en el mundo.",
+    "core": "Pérdida del sentimiento inmediato, tácito y prerreflexivo de ser el sujeto de la propia experiencia y de estar 'vivo' en el mundo.",
     "required_features": [
       "sentimiento de falta de vitalidad en la conciencia",
       "pérdida del 'yo' como centro de gravedad de la experiencia",

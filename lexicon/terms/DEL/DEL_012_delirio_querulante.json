@@ -42,6 +42,10 @@
     {
       "type": "diagnostic_error",
       "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+    },
+    {
+      "type": "safety_attention",
+      "message": "Evaluar riesgo de acoso o amenazas a terceros (funcionarios, abogados, profesionales) y la escalada litigiosa."
     }
   ],
   "teaching_notes": [

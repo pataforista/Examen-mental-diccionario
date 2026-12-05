@@ -104,11 +104,24 @@ export const game = {
     this.nodes.difficultySelect.classList.toggle("hidden", this.currentMode !== "diff");
   },
   loadStats: function () {
-    const saved = localStorage.getItem("mse_game_stats");
-    if (saved) this.stats = JSON.parse(saved);
+    // El almacenamiento puede estar bloqueado (modo privado) o guardar datos corruptos.
+    try {
+      const saved = JSON.parse(localStorage.getItem("mse_game_stats") || "null");
+      if (saved && typeof saved === "object" && !Array.isArray(saved)) {
+        for (const k of ["score", "streak", "correct", "wrong", "highScore"]) {
+          if (Number.isFinite(saved[k])) this.stats[k] = saved[k];
+        }
+      }
+    } catch (e) {
+      console.warn("Práctica: no se pudieron leer las estadísticas guardadas", e);
+    }
   },
   saveStats: function () {
-    localStorage.setItem("mse_game_stats", JSON.stringify(this.stats));
+    try {
+      localStorage.setItem("mse_game_stats", JSON.stringify(this.stats));
+    } catch (e) {
+      console.warn("Práctica: no se pudieron guardar las estadísticas", e);
+    }
     this.renderStats();
   },
   resetStats: function () {

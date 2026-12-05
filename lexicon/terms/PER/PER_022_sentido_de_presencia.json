@@ -65,10 +65,6 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "MB2Z",
-      "label": "Symptoms or signs involving the nervous system"
-    },
     "snomed_ct": {
       "concept_id": "247673000",
       "preferred_term": "Sense of presence (finding)"

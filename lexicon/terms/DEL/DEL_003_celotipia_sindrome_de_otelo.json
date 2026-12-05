@@ -3,7 +3,7 @@
   "canonical_name": "Celotipia (Síndrome de Otelo)",
   "term_kind": "síndrome",
   "definition_clinical": {
-    "core": "Delirio de infidelidad de la pareja sin base real.",
+    "core": "Convicción delirante de infidelidad de la pareja, sostenida por inferencias anómalas e irreductible a la argumentación; lo que la define es la vía de la creencia, no su falsedad (la pareja puede de hecho ser infiel).",
     "required_features": [
       "convicción delirante de traición"
     ],

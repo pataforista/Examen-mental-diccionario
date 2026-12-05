@@ -64,11 +64,6 @@
     }
   ],
   "mappings": {
-    "cie11": {
-      "code": "MB24.Z",
-      "uri": "https://id.who.int/icd/entity/57138379",
-      "label": "Symptoms or signs involving visual appearance"
-    },
     "snomed_ct": {
       "concept_id": "247659001",
       "preferred_term": "Eidetic imagery (finding)"

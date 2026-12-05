@@ -17,7 +17,7 @@
   "granularity": "atomic",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Reducción del rango e intensidad afectiva, menos severa que el embotamiento.",
+    "core": "Reducción leve del rango y de la intensidad de la expresión afectiva, menos marcada que en el embotamiento.",
     "required_features": [
       "rango emocional reducido",
       "reactividad presente",
@@ -80,7 +80,7 @@
     {
       "term_id": "AFF_015",
       "canonical_name": "Embotamiento afectivo",
-      "reason": "En el embotamiento la intensidad y reactividad están marcadamente reducidas; en el constreñido se conservan.",
+      "reason": "En el embotamiento la reducción de la intensidad y de la reactividad es marcada; en el afecto constreñido la reducción es leve y predomina la del rango.",
       "ref_status": "forward"
     },
     {

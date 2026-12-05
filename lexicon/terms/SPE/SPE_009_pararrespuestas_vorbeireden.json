@@ -80,7 +80,7 @@
   "alerts": [
     {
       "type": "clinical_significance",
-      "message": "Es el signo patognomónico del Síndrome de Ganser (pseudodemencia histérica) y también se observa en esquizofrenia."
+      "message": "Es el rasgo definitorio del síndrome de Ganser (pseudodemencia histérica) y también se observa en esquizofrenia."
     }
   ],
   "teaching_notes": [
