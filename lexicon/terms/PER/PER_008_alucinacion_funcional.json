@@ -66,7 +66,6 @@
   "mappings": {
     "cie11": {
       "code": "MB27.Z",
-      "uri": "https://id.who.int/icd/entity/20703444",
       "label": "Hallucinations"
     },
     "snomed_ct": {

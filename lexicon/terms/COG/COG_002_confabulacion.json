@@ -58,7 +58,7 @@
   "alerts": [
     {
       "type": "neurological_note",
-      "message": "Signo patognomónico del Síndrome de Korsakoff y lesiones bifrontales."
+      "message": "Característica del síndrome de Korsakoff, aunque no patognomónica: también aparece en lesiones frontales (p. ej. aneurisma de la comunicante anterior) y otras amnesias orgánicas."
     }
   ],
   "teaching_notes": [

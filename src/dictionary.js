@@ -617,8 +617,9 @@ export const dictionary = {
   loadRecentSearches: function () {
     try {
       const saved = localStorage.getItem("recentSearches");
-      if (saved) {
-        this.data.recentSearches = JSON.parse(saved);
+      const parsed = saved ? JSON.parse(saved) : null;
+      if (Array.isArray(parsed)) {
+        this.data.recentSearches = parsed.filter(id => typeof id === "string");
         this.renderRecentSearches();
       }
     } catch {
@@ -627,7 +628,11 @@ export const dictionary = {
   },
   addToRecent: function (term) {
     this.data.recentSearches = [term.term_id, ...this.data.recentSearches.filter(id => id !== term.term_id)].slice(0, 5);
-    localStorage.setItem("recentSearches", JSON.stringify(this.data.recentSearches));
+    try {
+      localStorage.setItem("recentSearches", JSON.stringify(this.data.recentSearches));
+    } catch (e) {
+      console.warn("Recientes: no se pudo guardar", e);
+    }
     this.renderRecentSearches();
   },
   renderRecentSearches: function () {
@@ -958,6 +963,8 @@ export const dictionary = {
       about: "Acerca de | Diccionario MSE"
     };
     if (titles[viewName]) document.title = titles[viewName];
+    // Permite a CSS ocultar elementos flotantes en vistas de trabajo (p. ej. el aviso de donativo).
+    document.body.dataset.view = viewName;
     const views = ["dictionary", "results", "term", "domain", "cases", "integrator", "about", "game"];
     views.forEach(v => {
       const node = this.nodes[`${v}View`];

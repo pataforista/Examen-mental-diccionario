@@ -17,7 +17,7 @@
   "granularity": "atomic",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Estado de transición vigilia-sueño que se apodera patológicamente de la conciencia temporal sin llegar a dominarla en el pleno sueño profundo, provocando alucinaciones altamente vividas frecuentemente microzoopsias complejas de parásitos o alucinaciones táctiles terroríficas y alucinaciones de forma/movimiento antes de quedar plenamente dormido e intercalando fallas bruscas somnolientas que generan terror pánico (ej: parálisis del sueño patológica y vívida disrruptiva acompañando a este fenómeno en Narcolepsias u orgánico disociativo en Ansiedades o TEPT o de intoxicación-interrupción abstinencial por Alcoholismo previo o dependencias a Gabaérgicos).",
+    "core": "Alteración de la conciencia en la transición entre vigilia y sueño en la que irrumpen alucinaciones muy vívidas, sobre todo visuales y táctiles (p. ej. animales pequeños o parásitos), a menudo con terror y, a veces, parálisis del sueño. Se observa en narcolepsia, privación de sueño, trastornos de ansiedad y TEPT, y en la abstinencia de alcohol o de sedantes GABAérgicos.",
     "required_features": [
       "temporalidad peridormición obligatoria."
     ],
@@ -57,7 +57,7 @@
     {
       "term_id": "MEM_022",
       "canonical_name": "Onirismo",
-      "reason": "Su cualidad temporal subyace estricto al momento liminar al descanso y puede el individuo mantener recordatorios fidedignos vividos y precisos a posteriori muy dolorosos en la cognición despierta."
+      "reason": "Los estados oniroides se limitan a la transición entre vigilia y sueño y el paciente suele recordarlos con nitidez; el onirismo es una vivencia alucinatoria de tipo onírico en plena vigilia, típica del delirium (p. ej. delirium tremens)."
     }
   ],
   "alerts": [],

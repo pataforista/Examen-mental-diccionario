@@ -12,7 +12,7 @@
   "granularity": "atomic",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Sustitución de una palabra inapropiada por una que está semánticamente relacionada con la correcta. El hablante puede o no reconocer su error e intentar corregirlo.",
+    "core": "Sustitución de la palabra correcta por otra inapropiada pero semánticamente relacionada con ella. El hablante puede o no reconocer su error e intentar corregirlo.",
     "required_features": [],
     "behavioral_marker": "Observable en la entrevista clínica"
   },

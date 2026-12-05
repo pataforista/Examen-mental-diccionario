@@ -22,7 +22,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Fenómeno por el cual el sujeto recuerda como propio y original algo que en realidad había visto, leído o escuchado previamente, sin awareness de la fuente. No es plagio intencional. Puede ocurrir en sujetos sanos bajo carga cognitiva alta.",
+    "core": "Fenómeno por el cual el sujeto recuerda como propio y original algo que en realidad había visto, leído o escuchado previamente, sin conciencia de la fuente. No es plagio intencional. Puede ocurrir en sujetos sanos bajo carga cognitiva alta.",
     "required_features": [
       "atribución de creación original a material ajeno previo",
       "ausencia de conciencia de la fuente",

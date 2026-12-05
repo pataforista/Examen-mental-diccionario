@@ -17,7 +17,7 @@
   "granularity": "atomic",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Anergia se distingue clínicamente como el reporte de una falta paralizante y globalizada de energía física, vigor vital y fuerza interna necesaria para operar el curso diario de vivir (tanto en funciones mentales como corporales estamina-dependientes), sintiéndose inerme y agotado de raíz. Diferenciarlo de la anhedonia y de la apatía; esto no involucra inicialmente el interés, el anhelo o el aprecio o motivación hacia una meta, sino la absoluta sensación de carestía del 'combustible orgánico-psicológico' fisiológico requerido para realizarla. Síntoma de núcleo neurovegetativo de Depresiones (típicas y atípicas, junto con hipersomnia y letargo en Atípicas como plomización de los miembros –'leaden paralysis'–) y de Esquizofrenias.",
+    "core": "Falta global y persistente de energía física y mental, que el paciente vive como agotamiento incluso ante esfuerzos mínimos. A diferencia de la apatía y la anhedonia, no está reducido el interés ni la capacidad de disfrutar, sino el vigor necesario para actuar. Síntoma neurovegetativo de la depresión (en la atípica puede acompañarse de hipersomnia y pesadez de plomo en los miembros) y frecuente en la esquizofrenia.",
     "required_features": [
       "reporte vivencial patológico central a carecer de energía y vigor para existir o funcionar en lo elemental (agotamiento desde la base antes siquiera de arrancar a generar acción planeada)."
     ],

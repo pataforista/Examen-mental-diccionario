@@ -41,7 +41,11 @@
   "alerts": [
     {
       "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico and con integración sindromática."
+      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+    },
+    {
+      "type": "neurological_warning",
+      "message": "Persistente o de inicio reciente obliga a descartar lesión occipitoparietal, crisis epilépticas, migraña o efecto de fármacos y alucinógenos (HPPD); valorar neuroimagen."
     }
   ],
   "teaching_notes": [

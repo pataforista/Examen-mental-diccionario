@@ -1,15 +1,25 @@
+// El almacenamiento puede estar bloqueado (modo privado) o lleno: nunca debe
+// interrumpir el arranque ni la apertura de fichas, que llaman a increment().
+function read(key) {
+  try { return localStorage.getItem(key); } catch { return null; }
+}
+function write(key, value) {
+  try { localStorage.setItem(key, value); } catch { /* sin persistencia */ }
+}
+
 export const donation = {
   SHOW_AFTER: 5,
   SNOOZE_FOR: 20,
   getCount: function () {
-    return parseInt(localStorage.getItem("mse-usage-count") || "0", 10);
+    const n = parseInt(read("mse-usage-count") || "0", 10);
+    return Number.isFinite(n) ? n : 0;
   },
   setCount: function (n) {
-    localStorage.setItem("mse-usage-count", String(n));
+    write("mse-usage-count", String(n));
   },
   getDismissedAt: function () {
-    const v = localStorage.getItem("mse-donation-dismissed-at");
-    return v !== null ? parseInt(v, 10) : null;
+    const v = parseInt(read("mse-donation-dismissed-at"), 10);
+    return Number.isFinite(v) ? v : null;
   },
   shouldShow: function (count) {
     if (count < this.SHOW_AFTER) return false;
@@ -24,7 +34,7 @@ export const donation = {
   dismiss: function () {
     const widget = document.getElementById("donation-widget");
     if (widget) widget.classList.add("hidden");
-    localStorage.setItem("mse-donation-dismissed-at", String(this.getCount()));
+    write("mse-donation-dismissed-at", String(this.getCount()));
   },
   increment: function () {
     const n = this.getCount() + 1;

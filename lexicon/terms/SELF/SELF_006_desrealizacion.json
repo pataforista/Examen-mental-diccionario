@@ -77,7 +77,7 @@
   "alerts": [
     {
       "type": "clinical_differentiation",
-      "message": "Diferenciar de distorsiones visuales (PER_014) donde hay cambios geométricos reales en la percepción. Aquí es la 'cualidad de realidad' lo que falla."
+      "message": "Diferenciar de distorsiones visuales (PER_012) donde hay cambios geométricos reales en la percepción. Aquí es la 'cualidad de realidad' lo que falla."
     }
   ],
   "teaching_notes": [

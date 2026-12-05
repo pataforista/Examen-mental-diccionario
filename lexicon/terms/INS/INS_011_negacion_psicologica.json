@@ -61,16 +61,7 @@
     "No confundir con INS_001 Anosognosia ni con INS_008 Insight nulo: el paciente en negación percibe la amenaza emocional y se defiende de ella, mientras que en la anosognosia hay una falta genuina de registro del déficit."
   ],
   "version": "1.1.0",
-  "mappings": {
-    "cie11": {
-      "code": "",
-      "label": ""
-    },
-    "snomed_ct": {
-      "concept_id": "",
-      "preferred_term": ""
-    }
-  },
+  "mappings": {},
   "clinical_assessment": {
     "recommended_scales": []
   },

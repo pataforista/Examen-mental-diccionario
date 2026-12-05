@@ -57,7 +57,7 @@
   "alerts": [
     {
       "type": "diagnostic_warning",
-      "message": "Evaluar siempre con la prueba de la respuesta ante la presión (Mitmachen) para distinguir de simulaciones."
+      "message": "Explorar el resto de signos catatónicos (escala Bush-Francis) y considerar la prueba de lorazepam; descartar causa médica o neurológica antes de atribuirlo a simulación o a origen psicógeno."
     }
   ],
   "version": "1.1.0",

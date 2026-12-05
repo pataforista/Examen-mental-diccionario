@@ -756,6 +756,9 @@ main {
   overflow-y: auto;
   padding: var(--space-5) max(16px, env(safe-area-inset-right, 0px)) calc(136px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
   scroll-behavior: smooth;
+  /* Al tabular, el elemento enfocado no debe quedar bajo la barra inferior fija (WCAG 2.4.11). */
+  scroll-padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
+  scroll-padding-top: var(--space-4);
   overscroll-behavior-y: contain;
   -webkit-overflow-scrolling: touch;
 }
@@ -2774,6 +2777,10 @@ button.tag:hover { background: var(--bg-hover); }
 
 .donation-close:hover { background: var(--bg-hover); color: var(--text-main); }
 .donation-close .icon { width: 16px; height: 16px; }
+
+/* En Práctica e Integrador el aviso flotante tapaba opciones de respuesta y botones. */
+body[data-view="game"] .donation-widget,
+body[data-view="integrator"] .donation-widget { display: none; }
 
 @keyframes donation-slide-in {
   from { opacity: 0; transform: translateY(10px); }

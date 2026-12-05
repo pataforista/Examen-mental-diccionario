@@ -12,7 +12,7 @@
   "granularity": "atomic",
   "risk_weight": 2,
   "definition_clinical": {
-    "core": "Es un desenlace conductual clave derivado y representante del conglomerado general del déficit cognitivo/volitivo (Síntoma Negativo general Avocativo-Abúlico) de la psicosis severa, donde la función integradora de preservación del 'sí-mismo' básico social y de salud primigenio y corporal claudica total y crónicamente. El individuo, que en etapa premórbida conservaba su perfil social integrativo o su vestidura adaptada, cesa crónicamente debido al embotamiento orgánico psiquiátrico avanzado (o en grandes fases de letargo u otras de abandono activo) todo esfuerzo en aseo, alimentación balanceada basal higiénica de sus procesos corporales o manejo adaptativo estético ambiental de su cuerpo hasta niveles de alto disfuncionalismo o insalubridad general y de marginación evidente.",
+    "core": "Abandono persistente del aseo, la higiene, la alimentación y el cuidado de la apariencia, por falta de iniciativa y de interés (abulia, embotamiento), en una persona que antes se cuidaba. Signo del síndrome negativo o de defecto en psicosis graves; puede llevar a desnutrición, infecciones y marginación.",
     "required_features": [
       "negligencia global y crónica al status higiénico adaptativo funcional normativo previo y de la sociedad y del propio cuerpo (baño, ropaje, insalubres acumulaciones en su hogar por desorganización + abulia sin fin productivo o delusivo central)."
     ],

@@ -76,7 +76,7 @@
   "alerts": [
     {
       "type": "clinical_severity",
-      "message": "Es un síntoma de primer rango de Schneider. Altamente sugestivo de esquizofrenia o trastorno psicótico agudo."
+      "message": "Es un síntoma de primer rango de Schneider. Sugiere un trastorno psicótico (esquizofrenia u otros); los síntomas de primer rango tienen especificidad moderada y deben integrarse con el resto del cuadro."
     }
   ],
   "teaching_notes": [

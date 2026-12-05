@@ -22,7 +22,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Concepto de Pinel (manie sans délire) que describía a pacientes con conducta desordenada e impulsiva, sin alteración de las facultades intelectuales ni delirios. Precursor del trastorno antisocial de la personalidad y de los trastornos del control de impulsos.",
+    "core": "Término de Ulysse Trélat (La folie lucide, 1861), heredero de la «manía sin delirio» de Pinel (1801), que describía a pacientes con conducta desordenada e impulsiva, sin alteración de las facultades intelectuales ni delirios. Precursor del trastorno antisocial de la personalidad y de los trastornos del control de impulsos.",
     "required_features": [
       "excitación o impulsividad patológica",
       "ausencia de delirio o alucinaciones claros",
@@ -53,7 +53,7 @@
   "alerts": [
     {
       "type": "historical_note",
-      "message": "Término histórico, reemplazado por 'moral insanity' (Prichard) y luego por trastornos de personalidad."
+      "message": "Término histórico. La línea conceptual va de la manía sin delirio de Pinel (1801) a la moral insanity de Prichard (1835) y a la folie lucide de Trélat (1861), y luego a los trastornos de personalidad."
     }
   ],
   "teaching_notes": [

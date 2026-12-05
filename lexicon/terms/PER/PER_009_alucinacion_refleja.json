@@ -47,7 +47,7 @@
   "alerts": [
     {
       "type": "toxicological_warning",
-      "message": "Altamente sugestivo de intoxicación por alucinógenos (LSD, mescalina) o patología del lóbulo temporal."
+      "message": "Se describe en intoxicación por alucinógenos (LSD, mescalina), patología del lóbulo temporal y esquizofrenia."
     }
   ],
   "teaching_notes": [

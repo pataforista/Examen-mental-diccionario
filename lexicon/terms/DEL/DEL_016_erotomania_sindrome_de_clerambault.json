@@ -42,10 +42,14 @@
     {
       "type": "diagnostic_error",
       "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+    },
+    {
+      "type": "safety_attention",
+      "message": "Evaluar conductas de acercamiento, acoso o vigilancia hacia la persona objeto del delirio y el riesgo de violencia ante el rechazo."
     }
   ],
   "teaching_notes": [
-    "Describir erotomanía (síndrome de clérambault) with fenomenología y curso temporal.",
+    "Describir erotomanía (síndrome de clérambault) con fenomenología y curso temporal.",
     "Corroborar con entrevista clínica y observación conductual."
   ],
   "cognitive_pitfalls": [

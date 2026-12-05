@@ -22,7 +22,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Sensación subjetiva intensa de haber experimentado antes la situación presente, con conciencia simultánea de que es imposible. Transitorio (segundos). Patológico cuando es frecuente, intenso o prolongado (epilepsia temporal, depersonalización).",
+    "core": "Sensación subjetiva intensa de haber experimentado antes la situación presente, con conciencia simultánea de que es imposible. Transitorio (segundos). Patológico cuando es frecuente, intenso o prolongado (epilepsia temporal, despersonalización).",
     "required_features": [
       "familiaridad espuria ante situación nueva",
       "conciencia de imposibilidad",
