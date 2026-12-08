@@ -11,6 +11,7 @@ const RUNTIME_FILES = [
   "manifest.json",
   "robots.txt",
   "sitemap.xml",
+  "googled0691b4cd5fdf202.html",
   "og-image.png",
   "icon-192.png",
   "icon-512.png",
