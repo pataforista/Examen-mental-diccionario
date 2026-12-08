@@ -234,7 +234,7 @@ export const game = {
     this.nodes.prompt.insertAdjacentHTML("beforeend", `<span class="game-over">Fin de la partida</span>`);
     this.nodes.subprompt.textContent = `Puntaje final: ${this.stats.score}`;
     this.nodes.options.textContent = "";
-    this.nodes.options.insertAdjacentHTML("beforeend", `<button class="btn primary" onclick="App.game.restart()">${getIcon("refresh")} Reiniciar partida</button>`);
+    this.nodes.options.insertAdjacentHTML("beforeend", `<button class="btn primary" data-action="gameRestart">${getIcon("refresh")} Reiniciar partida</button>`);
     this.playAudio("gameover");
   },
   restart: function () {

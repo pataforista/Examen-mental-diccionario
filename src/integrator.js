@@ -206,7 +206,7 @@ export const integrator = {
   renderStepsList: function () {
     this.nodes.stepsList.innerHTML = this.steps.map((step, index) => `
                 <li class="step-item ${index === this.currentStep ? "active" : ""} ${this.responses[step.id] ? "completed" : ""}" id="step-nav-${step.id}">
-                    <button type="button" class="step-item__btn" onclick="App.integrator.goToStep(${index})"${index === this.currentStep ? ' aria-current="step"' : ""}>
+                    <button type="button" class="step-item__btn" data-action="goToStep" data-arg="${index}"${index === this.currentStep ? ' aria-current="step"' : ""}>
                         <span class="step-number">${index + 1}</span>
                         <span class="step-text-label">${step.label}</span>
                     </button>
@@ -264,7 +264,7 @@ export const integrator = {
     }
     this.nodes.optionsContainer.innerHTML = terms.map(t => {
       const isSelected = this._tokens(this.responses[step.id]).includes(App.utils.humanize(t));
-      return `<button type="button" class="int-opt ${isSelected ? "selected" : ""}" aria-pressed="${isSelected ? "true" : "false"}" onclick="App.integrator.toggleTerm('${t}')">${App.utils.humanize(t)}</button>`;
+      return `<button type="button" class="int-opt ${isSelected ? "selected" : ""}" aria-pressed="${isSelected ? "true" : "false"}" data-action="toggleTerm" data-arg="${t}">${App.utils.humanize(t)}</button>`;
     }).join("");
   },
   toggleTerm: function (term) {
