@@ -7,6 +7,7 @@ import { donation } from './donation.js';
 import { pwa } from './pwa.js';
 import { toast } from './toast.js';
 import { dictionary } from './dictionary.js';
+import { bindActions } from './actions.js';
 
 const App = {
     data,
@@ -21,6 +22,7 @@ const App = {
 };
 
 window.App = App;
+bindActions(App);
 
 document.addEventListener('DOMContentLoaded', () => {
     App.init();

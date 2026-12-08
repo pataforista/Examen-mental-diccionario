@@ -360,7 +360,7 @@ export const pwa = {
         <div class="pwa-card__main">
           <span class="section-label">Instalar en tu dispositivo</span>
           <p class="pwa-card__text">Ábrela desde tu pantalla de inicio, a pantalla completa y sin conexión.</p>
-          <button class="btn primary" onclick="App.pwa.install()">${getIcon("download")} Cómo instalar</button>
+          <button class="btn primary" data-action="pwaInstall">${getIcon("download")} Cómo instalar</button>
         </div>
       </div>`;
   },

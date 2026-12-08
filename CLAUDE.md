@@ -39,6 +39,15 @@ Las aplica `scripts/check_blacklist.js` sobre `style.css` y `shared/humano-token
 - Usa tokens (`var(--accent)`, `--bg-surface`, `--space-*`, `--radius-*`) en lugar de colores fijos; así el modo oscuro funciona sin código extra. Contraste mínimo 4.5:1 (`npm run contrast`).
 - Animaciones: ya existe un bloque global de `prefers-reduced-motion`; no lo contradigas.
 
+## CSP (sin `'unsafe-inline'`)
+
+La política vive en la `<meta>` de `index.html` y en `_headers` (la cabecera añade `frame-ancestors 'none'`); `npm run csp` (parte de `npm test`) vigila que coincidan.
+
+- **Nada de `onclick="…"`, `onkeydown="…"` ni `style="…"` en el HTML ni en las plantillas de `src/`.** Se bloquean. Usa `data-action="nombre"` (+ `data-arg`, y `data-key="enter"|"enter-space"` para `role="button"`/`link` que no son `<button>`) y registra la acción en `src/actions.js`. Con elementos anidados gana el más interno (equivale al antiguo `stopPropagation`).
+- Estilos dinámicos: `element.style.x = …` sí está permitido (CSSOM); `setAttribute("style", …)` y `style="…"` en `innerHTML` no.
+- El script de tema en `index.html` va por hash. Si lo editas, `npm run csp` te da el hash nuevo para `script-src` (en la meta y en `_headers`).
+- Para probar de verdad: sirve `dist/` con la cabecera de `_headers` y revisa la consola en Chromium (el `preview` de Vite no aplica `_headers`).
+
 ## Diálogo de instalación PWA (`src/pwa.js`, `#pwa-guide`)
 
 Cada punto de esta lista corresponde a un error real que ocurrió y que `npm run test:pwa` vigila.

@@ -260,7 +260,7 @@ export const dictionary = {
                         <div class="empty-state__icon">${getIcon("alert")}</div>
                         <h3>Sin conexión</h3>
                         <p>No se pudo cargar el diccionario. Verifica tu conexión e intenta de nuevo.</p>
-                        <button class="btn secondary" onclick="window.location.reload()">${getIcon("refresh")} Reintentar</button>
+                        <button class="btn secondary" data-action="reload">${getIcon("refresh")} Reintentar</button>
                     </div>`;
       }
     }
@@ -365,10 +365,10 @@ export const dictionary = {
                         <strong>${getIcon("bulb")} Sabías que…</strong>
                         <p>${randomPearl}</p>
                     </div>
-                    <button class="btn primary btn-block" onclick="App.viewTerm(App.data.terms[Math.floor(Math.random()*App.data.terms.length)].term_id)">
+                    <button class="btn primary btn-block" data-action="randomTerm">
                         ${getIcon("shuffle")} Explorar un término al azar
                     </button>
-                    <p class="muted-note">O vuelve al <button class="link-btn" onclick="App.switchTab('nav-dictionary')">índice general</button></p>
+                    <p class="muted-note">O vuelve al <button class="link-btn" data-action="switchTab" data-arg="nav-dictionary">índice general</button></p>
                 </div>
             `;
       this.renderView("results");
@@ -379,7 +379,7 @@ export const dictionary = {
                     <span class="section-label">Resultados (${results.length})</span>
                 </div>
                 ${results.map(r => `
-                    <div class="card card--interactive result-card" role="button" tabindex="0" onclick="App.viewTerm('${r.item.term_id}')" onkeydown="if((event.key==='Enter' || event.key===' ') && event.target === this){event.preventDefault();App.viewTerm('${r.item.term_id}')}">
+                    <div class="card card--interactive result-card" role="button" tabindex="0" data-key="enter-space" data-action="viewTerm" data-arg="${r.item.term_id}">
                         <div class="result-card__head">
                             <span class="result-card__title">${this.utils.sanitizeHTML(r.item.canonical_name)}</span>
                             <span class="badge ${this.utils.riskMeta(r.item.risk_weight).badgeClass}">${this.utils.sanitizeHTML(this.utils.humanize(r.item.term_kind))}${r.item.risk_weight >= 5 ? " · Emergencia" : ""}</span>
@@ -421,7 +421,7 @@ export const dictionary = {
     const fullDef = dailyTerm.definition_clinical.core || "";
     const truncatedDef = fullDef.length > 160 ? fullDef.substring(0, 160).trim() + "…" : fullDef;
     this.nodes.termOfTheDay.innerHTML = `
-            <div class="totd-card" role="link" tabindex="0" onclick="App.viewTerm('${dailyTerm.term_id}')" onkeydown="if(event.key==='Enter' && event.target === this){App.viewTerm('${dailyTerm.term_id}')}">
+            <div class="totd-card" role="link" tabindex="0" data-key="enter" data-action="viewTerm" data-arg="${dailyTerm.term_id}">
                 <span class="totd-ribbon">${getIcon("bulb")} Término del día</span>
                 <div class="totd-content">
                     <h2 class="totd-title">${this.utils.sanitizeHTML(dailyTerm.canonical_name)}</h2>
@@ -430,7 +430,7 @@ export const dictionary = {
                     ${tipHtml}
                     <div class="totd-footer">
                         <span class="totd-action">Ver ficha completa ${getIcon("arrow-right")}</span>
-                        <button class="share-pill" onclick="event.stopPropagation(); App.shareTerm('${dailyTerm.term_id}')">
+                        <button class="share-pill" data-action="shareTerm" data-arg="${dailyTerm.term_id}">
                             ${getIcon("share")} Compartir
                         </button>
                     </div>
@@ -509,10 +509,10 @@ export const dictionary = {
       const hasRiskBanner = risk.tier !== "none";
       this.nodes.termView.innerHTML = `
             <div class="view-actions-header">
-                <button class="btn-back" onclick="App.closeTerm()">${getIcon("arrow-left")} Volver</button>
+                <button class="btn-back" data-action="closeTerm">${getIcon("arrow-left")} Volver</button>
                 <div class="view-actions">
-                    <button class="btn-icon" onclick="App.speakTerm('${term.term_id}')" title="Leer definición">${getIcon("volume")} Leer</button>
-                    <button class="btn-icon" onclick="App.shareTerm('${term.term_id}')" title="Compartir" aria-label="Compartir">${getIcon("share")}</button>
+                    <button class="btn-icon" data-action="speakTerm" data-arg="${term.term_id}" title="Leer definición">${getIcon("volume")} Leer</button>
+                    <button class="btn-icon" data-action="shareTerm" data-arg="${term.term_id}" title="Compartir" aria-label="Compartir">${getIcon("share")}</button>
                 </div>
             </div>
             <div class="card">
@@ -550,7 +550,7 @@ export const dictionary = {
         const domain = this.data.domains.find(d => d.domain_id === link.domain_id);
         const label = domain?.label_es || this.utils.humanize(this.getDomainSlug(link.domain_id), true);
         return `
-                                <button class="tag" onclick="event.stopPropagation(); App.viewDomainDetails('${link.domain_id}')">
+                                <button class="tag" data-action="viewDomainDetails" data-arg="${link.domain_id}">
                                     ${this.getDomainIcon(link.domain_id)} ${sanitize(label)}
                                 </button>`;
       }).join("") : '<span class="muted-note">No categorizado</span>'}
@@ -574,7 +574,7 @@ export const dictionary = {
         const target = ex.term_id && this.data.terms.find(t => t.term_id === ex.term_id);
         const label = sanitize(target ? target.canonical_name : (ex.canonical_name || ex.external_reference || ex.term_id || ""));
         const head = target
-          ? `<button type="button" class="tag tag--term" onclick="App.viewTerm('${sanitize(target.term_id)}')" aria-label="Ver ficha de ${label}">${label} ${getIcon("arrow-right")}</button>`
+          ? `<button type="button" class="tag tag--term" data-action="viewTerm" data-arg="${sanitize(target.term_id)}" aria-label="Ver ficha de ${label}">${label} ${getIcon("arrow-right")}</button>`
           : `<span class="tag">${label}</span>`;
         return `
                             <div class="differential-item">
@@ -652,12 +652,12 @@ export const dictionary = {
     this.nodes.recentList.innerHTML = this.data.recentSearches.map(id => {
       const term = this.data.terms.find(t => t.term_id === id);
       if (!term) return "";
-      return `<button type="button" class="recent-search-tag" onclick="App.viewTerm('${term.term_id}')">${this.utils.sanitizeHTML(term.canonical_name)}</button>`;
+      return `<button type="button" class="recent-search-tag" data-action="viewTerm" data-arg="${term.term_id}">${this.utils.sanitizeHTML(term.canonical_name)}</button>`;
     }).join("");
   },
   viewAbout: function () {
     this.nodes.aboutView.innerHTML = `
-            <button class="btn-back" onclick="App.switchTab('nav-dictionary')">${getIcon("arrow-left")} Volver</button>
+            <button class="btn-back" data-action="switchTab" data-arg="nav-dictionary">${getIcon("arrow-left")} Volver</button>
 
             <div class="about-grid">
                 <article class="profile-card">
@@ -731,7 +731,7 @@ export const dictionary = {
                 </div>
                 <div class="domain-grid">
                     ${this.data.domains.map(d => `
-                        <button class="domain-card ${this.getDomainCat(d.domain_id)}" onclick="App.viewDomainDetails('${d.domain_id}')">
+                        <button class="domain-card ${this.getDomainCat(d.domain_id)}" data-action="viewDomainDetails" data-arg="${d.domain_id}">
                             <span class="domain-icon">${this.getDomainIcon(d.domain_id)}</span>
                             <span>
                                 <span class="domain-title">${this.utils.sanitizeHTML(d.label_es || d.domain_name || d.domain_id)}</span>
@@ -767,7 +767,7 @@ export const dictionary = {
     document.title = `Dominio: ${domain.label_es || domain.domain_name} | Diccionario MSE`;
     const sanitize = v => this.utils.sanitizeHTML(v);
     detailContainer.innerHTML = `
-            <button class="btn-back" onclick="App.closeDomainDetails()">${getIcon("arrow-left")} Volver a dominios</button>
+            <button class="btn-back" data-action="closeDomainDetails">${getIcon("arrow-left")} Volver a dominios</button>
 
             <div class="domain-detail-header ${this.getDomainCat(domain.domain_id)}">
                 <h2 class="domain-detail-title">
@@ -790,7 +790,7 @@ export const dictionary = {
                               const target = linked && this.data.terms.find(t => t.term_id === linked);
                               const label = sanitize(this.utils.humanize(term));
                               return target
-                                ? `<button type="button" class="tag tag--term" onclick="App.viewTerm('${sanitize(target.term_id)}')" aria-label="${label}: ver ficha de ${sanitize(target.canonical_name)}">${label} ${getIcon("arrow-right")}</button>`
+                                ? `<button type="button" class="tag tag--term" data-action="viewTerm" data-arg="${sanitize(target.term_id)}" aria-label="${label}: ver ficha de ${sanitize(target.canonical_name)}">${label} ${getIcon("arrow-right")}</button>`
                                 : `<span class="tag">${label}</span>`;
                             }).join("") : ""}
                         </div>
@@ -811,7 +811,7 @@ export const dictionary = {
                 <h3 class="section-title">Términos en el diccionario</h3>
                 <div class="card list-card">
                     ${filteredTerms.length ? filteredTerms.map(t => `
-                        <button class="list-item" onclick="App.viewTerm('${t.term_id}')">
+                        <button class="list-item" data-action="viewTerm" data-arg="${t.term_id}">
                             <span>${sanitize(t.canonical_name)}</span>
                             <span class="list-item__meta">${sanitize(this.utils.humanize(t.term_kind))}</span>
                         </button>
@@ -845,7 +845,7 @@ export const dictionary = {
                 <p>Selecciona un caso para practicar el diagnóstico diferencial.</p>
             </div>
             ${this.data.cases.map(c => `
-                <div class="card card--interactive case-card" role="button" tabindex="0" onclick="App.renderCase('${c.case_id}')" onkeydown="if((event.key==='Enter' || event.key===' ') && event.target === this){event.preventDefault();App.renderCase('${c.case_id}')}">
+                <div class="card card--interactive case-card" role="button" tabindex="0" data-key="enter-space" data-action="renderCase" data-arg="${c.case_id}">
                     <div class="case-card__head">
                         <span class="badge">Nivel ${sanitize(String(c.level))}</span>
                         <code class="case-id">${sanitize(c.case_id)}</code>
@@ -875,7 +875,7 @@ export const dictionary = {
             `;
     }).join("");
     this.nodes.casesView.innerHTML = `
-            <button class="btn-back" onclick="App.renderCases()">${getIcon("arrow-left")} Volver a la lista de casos</button>
+            <button class="btn-back" data-action="renderCases">${getIcon("arrow-left")} Volver a la lista de casos</button>
             <div class="card case-detail-view">
                 <div class="case-head">
                     <span class="case-id">${sanitize(c.case_id.replace("_", " "))} · Nivel ${sanitize(String(c.level))}</span>
@@ -893,7 +893,7 @@ export const dictionary = {
                     <h3>Análisis clínico y diagnóstico</h3>
                     <p>Intenta formular tu diagnóstico antes de revelar la respuesta.</p>
 
-                    <button id="reveal-btn" class="btn primary" onclick="document.getElementById('analysis-content').classList.remove('hidden'); this.classList.add('hidden');">
+                    <button id="reveal-btn" class="btn primary" data-action="revealAnalysis">
                         ${getIcon("eye")} Revelar análisis
                     </button>
 
