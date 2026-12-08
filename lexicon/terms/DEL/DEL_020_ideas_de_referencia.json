@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Impresión o sensación de que estímulos neutros (miradas, comentarios, gestos) aluden a uno mismo.",
+      "Convicción parcial, fluctuante o susceptible de duda (no necesariamente irreductible).",
+      "Puede presentarse en ansiedad social, trastorno esquizotípico, depresión o pródromo psicótico.",
+      "Diferenciable del delirio referencial por el grado de convicción."
+    ],
+    "behavioral_marker": "El paciente comenta que siente que la gente en la calle lo mira o habla de él, aunque admite que podría estar equivocado."
   },
   "domain_links": [
     {
@@ -46,17 +53,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "Evaluar el grado de convicción y fijeza para distinguir ideas de referencia (con duda) de delirio referencial franco (DEL_013)."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Explorar contexto: ansiedad social, rasgos esquizotípicos (6A22), pródromo psicótico o consumo de estimulantes (6C40)."
     }
   ],
   "teaching_notes": [
-    "Describir ideas de referencia con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar '¿qué tan seguro está de que hablan de usted o podría ser coincidencia?'.",
+    "Diferencial: en la idea de referencia hay duda o atribución laxa; en el delirio referencial la convicción es plena e irreductible."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Etiquetar automáticamente como 'delirio' sin explorar si existe duda o corregibilidad.",
+    "Minimizar ideas de referencia persistentes sin valorar pródromo psicótico o riesgo."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -75,7 +86,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "10b1a6aeb58701b3",
+    "content_hash": "896d265419756f99",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

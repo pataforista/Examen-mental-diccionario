@@ -38,7 +38,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Incapacidad para recordar información personal traumática.",
+      "No explicable por olvido normal.",
+      "No explicable por causa orgánica.",
+      "Frecuente en trastornos disociativos."
+    ],
+    "behavioral_marker": "El paciente no recuerda un evento traumático y se muestra perplejo, sin déficit neurológico."
   },
   "domain_links": [
     {
@@ -66,17 +73,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Descartar amnesia orgánica (6D72), TCE (NA07) y epilepsia (8A60) antes de atribuir a disociación."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "No acusar de simulación; la amnesia disociativa es inconsciente."
     }
   ],
   "teaching_notes": [
-    "Describir amnesia disociativa con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar por 'vacíos' en la memoria de eventos traumáticos.",
+    "Diferencial: la amnesia disociativa es inconsciente; la simulación es voluntaria."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con simulación (no es voluntaria).",
+    "No descartar causa orgánica."
   ],
   "version": "1.1.0",
   "mappings": {
@@ -111,8 +122,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "5db59079c2602994",
+    "date": "2026-12-08",
+    "content_hash": "086edeab12ee9a33",
     "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
   }
 }

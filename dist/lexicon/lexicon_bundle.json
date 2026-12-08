@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-08T23:23:21.943Z",
+  "generated_at": "2026-12-08T23:25:13.959Z",
   "total_terms": 285,
   "terms": [
     {
@@ -3561,12 +3561,12 @@
         }
       ],
       "teaching_notes": [
-        "Describir acatisia con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'no puede estar quieto' y si 'mejora al caminar'.",
+        "Diferencial: la acatisia es un efecto extrapiramidal; la agitación es un síntoma psiquiátrico."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir acatisia con agitación psicomotora (en la acatisia el paciente mejora al moverse, no al cesar).",
+        "Atribuir a empeoramiento de la psicosis y aumentar el antipsicótico (empeora la acatisia)."
       ],
       "status": "active",
       "provenance": {
@@ -3632,8 +3632,12 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Una actitud hostil o evasiva puede reflejar suspicacia delirante, delirium o trastorno de personalidad; explorar la causa."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de rasgos culturales o de personalidad no patológicos."
         }
       ],
       "teaching_notes": [
@@ -3663,7 +3667,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -3725,8 +3729,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "El deterioro del aliño e higiene puede indicar depresión grave, esquizofrenia, demencia o abandono social; evaluar causa."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de elección personal o cultural."
         }
       ],
       "teaching_notes": [
@@ -3756,7 +3764,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -3802,8 +3810,12 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "La evitación del contacto visual puede observarse en autismo (6A02), depresión, esquizofrenia y trastorno de personalidad; no es patognomónica."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de timidez o de norma cultural."
         }
       ],
       "teaching_notes": [
@@ -3833,7 +3845,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -3884,8 +3896,12 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "La facies puede revelar parkinsonismo, hipertiroidismo, depresión o esquizofrenia; explorar el resto de signos."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de rasgos faciales familiares o culturales."
         }
       ],
       "teaching_notes": [
@@ -3915,7 +3931,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -7285,8 +7301,12 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "La alteración de atención y concentración es un signo de delirium (6D70) o de causa orgánica; descartar."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de distracción por ansiedad o falta de motivación."
         }
       ],
       "teaching_notes": [
@@ -7310,7 +7330,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -7464,8 +7484,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "El déficit de memoria de trabajo puede observarse en delirium, TDAH, depresión y demencia; evaluar causa."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de déficit de atención primario."
         }
       ],
       "teaching_notes": [
@@ -7489,7 +7513,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -7792,17 +7816,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La apofanía (atribución de significado anómalo a estímulos neutros) es frecuente en esquizofrenia (6A20) y en el pródromo psicótico; diferenciar de ideas de referencia no delirantes."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar consumo de estimulantes/alucinógenos (6C40) y delirium (6D70) antes de atribuirla a psicosis primaria."
         }
       ],
       "teaching_notes": [
-        "Describir apofanía con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'los demás hablan de él' o si 'la televisión le manda mensajes'.",
+        "Diferencial: la apofanía es más bizarra y persistente que la suspicacia ansiosa; su presencia orienta a espectro psicótico."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir apofanía con simple suspicacia o desconfianza reactiva.",
+        "No explorar el carácter autorreferencial (el paciente se siente aludido por estímulos neutros)."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -7820,7 +7848,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -7853,7 +7881,13 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Síntomas psicóticos francos (delirios o alucinaciones).",
+          "Duración menor de una semana.",
+          "Carácter intermitente (no continuo).",
+          "Remisión espontánea sin tratamiento antipsicótico."
+        ]
       },
       "domain_links": [
         {
@@ -7865,17 +7899,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Los BLIPS son criterio de alto riesgo clínico de psicosis (PACE/CAARMS), no un diagnóstico; no iniciar antipsicótico de mantenimiento de forma rutinaria."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Diferenciar de trastorno psicótico breve (6A23, >1 día y <1 mes) y de esquizofrenia (6A20, >1 mes)."
         }
       ],
       "teaching_notes": [
-        "Describir blips con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: cuantificar duración exacta (días, no semanas) y confirmar remisión sin fármacos.",
+        "Diferencial: si los síntomas persisten >1 semana, ya no son BLIPS; reconsiderar trastorno psicótico breve o esquizofrenia."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Iniciar tratamiento antipsicótico prolongado sin cumplir criterios de trastorno psicótico.",
+        "No documentar la remisión espontánea como criterio definitorio."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -7934,12 +7972,12 @@
         }
       ],
       "teaching_notes": [
-        "Describir celotipia (síndrome de otelo) con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por 'pruebas' de infidelidad y grado de convicción.",
+        "Diferencial: celos no delirantes (egosintónicos, proporcionales) vs. celotipia delirante (convicción irreductible, riesgo de homicidio)."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Asumir que la infidelidad real descarta el delirio (lo definitorio es la vía de la creencia, no la falsedad).",
+        "No evaluar riesgo de violencia hacia la pareja o terceros."
       ],
       "examples": [
         {
@@ -8005,7 +8043,13 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de capacidad, identidad o riqueza excepcionales.",
+          "Desproporción respecto a la realidad.",
+          "Convicción plena e irreductible.",
+          "Frecuente en manía (6A60) y esquizofrenia (6A20)."
+        ]
       },
       "domain_links": [
         {
@@ -8017,17 +8061,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Descartar episodio maníaco (6A60) y causa orgánica (TCE frontal, sífilis, hipertiroidismo) en primer episodio."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de autoestima elevada no delirante (hipomanía) y de grandiosidad culturalmente sancionada."
         }
       ],
       "teaching_notes": [
-        "Describir cristalización delirante con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por proyectos irreales (comprar un país, ser una deidad).",
+        "Diferencial: en manía suele acompañarse de fuga de ideas e insomnio; en esquizofrenia es más bizarro y desorganizado."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con autoestima elevada no delirante.",
+        "No descartar causa orgánica en un primer episodio de grandiosidad."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -8045,7 +8093,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -8151,7 +8199,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de ruina económica, social o física.",
+          "Humor depresivo acompañante.",
+          "Frecuente en depresión psicótica (6A70).",
+          "Riesgo suicida elevado."
+        ],
+        "behavioral_marker": "El paciente afirma estar en la miseria, regala sus bienes o se niega a comer por 'no tener dinero'."
       },
       "domain_links": [
         {
@@ -8168,12 +8223,12 @@
         }
       ],
       "teaching_notes": [
-        "Describir delirio de ruina/pobreza con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por 'ruina' y planes de subsistencia.",
+        "Diferencial: el delirio de ruina es típico de melancolía; su presencia obliga a evaluar riesgo suicida."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con preocupación económica no delirante.",
+        "No evaluar riesgo suicida (frecuente en melancolía)."
       ],
       "examples": [
         {
@@ -8234,7 +8289,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de haber cometido una falta grave.",
+          "Desproporción respecto a la realidad.",
+          "Humor depresivo acompañante.",
+          "Frecuente en melancolía/depresión psicótica (6A70)."
+        ],
+        "behavioral_marker": "El paciente se confiesa culpable de tragedias familiares, pide perdón de forma persistente o se autoagrede."
       },
       "domain_links": [
         {
@@ -8246,17 +8308,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "safety_critical",
+          "message": "Evaluar riesgo suicida de forma urgente; el delirio de culpa es un factor de alto riesgo."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de culpa no delirante (depresión leve) y de delirio de culpa en esquizofrenia."
         }
       ],
       "teaching_notes": [
-        "Describir delirio grandioso con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por 'pecados' o 'daños' cometidos.",
+        "Diferencial: el delirio de culpa es típico de melancolía; su presencia obliga a evaluar riesgo suicida."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con culpa no delirante (en depresión leve).",
+        "No evaluar riesgo suicida."
       ],
       "examples": [
         {
@@ -8284,7 +8350,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -8317,7 +8383,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de que el cuerpo está muerto, vacío o en descomposición.",
+          "Convicción de que el mundo ha dejado de existir.",
+          "Frecuente en melancolía y esquizofrenia.",
+          "Riesgo suicida elevado."
+        ],
+        "behavioral_marker": "El paciente afirma estar muerto, se niega a comer ('los muertos no comen') o pide que lo entierren."
       },
       "domain_links": [
         {
@@ -8334,12 +8407,12 @@
         }
       ],
       "teaching_notes": [
-        "Describir delirio místico-religioso de mandato con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'siente que está muerto' o si 'el mundo ya no existe'.",
+        "Diferencial: el síndrome de Cotard es raro pero grave; obliga a evaluar riesgo suicida y a considerar depresión psicótica o esquizofrenia."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con despersonalización (no delirante).",
+        "No evaluar riesgo suicida (alto en Cotard)."
       ],
       "examples": [
         {
@@ -8367,7 +8440,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -8507,7 +8580,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Creencia nueva y autóctona (no derivada de otra).",
+          "Convicción plena e irreductible.",
+          "Independiente del humor o de la cultura.",
+          "Frecuente en esquizofrenia (6A20)."
+        ],
+        "behavioral_marker": "El paciente expresa una convicción nueva y extraña ('me están controlando la mente') sin que se pueda reducir a otra idea."
       },
       "domain_links": [
         {
@@ -8519,17 +8599,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "El delirio primario es un síntoma de primer rango de Schneider; sugiere esquizofrenia, pero su especificidad es moderada y debe integrarse con el resto del cuadro."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar causa orgánica (delirium, epilepsia, tóxico) en primer episodio."
         }
       ],
       "teaching_notes": [
-        "Describir delirio primario (jaspers) con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por el 'momento' en que la idea apareció y si la siente 'propia'.",
+        "Diferencial: el delirio primario es autóctono; la idea sobrevalorada se origina en un rasgo de personalidad."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir delirio primario con idea sobrevalorada (ésta es menos firme y egosintónica).",
+        "No explorar la 'vivencia' de la creencia (certeza subjetiva)."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -8547,7 +8631,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -8580,7 +8664,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de haber sido agraviado o perjudicado.",
+          "Conducta litigiosa o reivindicativa persistente.",
+          "Convicción irreductible.",
+          "Riesgo de acoso o amenazas a terceros."
+        ],
+        "behavioral_marker": "El paciente interpone múltiples denuncias, escribe cartas a autoridades y amenaza a funcionarios por 'injusticias'."
       },
       "domain_links": [
         {
@@ -8592,21 +8683,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "safety_critical",
+          "message": "Evaluar riesgo de acoso o amenazas a terceros (funcionarios, abogados, profesionales) y la escalada litigiosa."
         },
         {
-          "type": "safety_attention",
-          "message": "Evaluar riesgo de acoso o amenazas a terceros (funcionarios, abogados, profesionales) y la escalada litigiosa."
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de reivindicación legítima y de trastorno paranoide de personalidad (6D10)."
         }
       ],
       "teaching_notes": [
-        "Describir delirio querulante con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por denuncias y 'pruebas' de la injusticia.",
+        "Diferencial: el delirio querulante es persistente e irreductible; la reivindicación legítima cesa si se resuelve el conflicto."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con reivindicación legítima.",
+        "No evaluar riesgo de violencia hacia terceros."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -8657,7 +8748,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de que estímulos neutros se refieren a uno mismo.",
+          "Convicción plena.",
+          "Frecuente en esquizofrenia (6A20).",
+          "Puede acompañarse de apofanía."
+        ],
+        "behavioral_marker": "El paciente cree que la televisión, la radio o los comentarios de desconocidos 'le mandan mensajes'."
       },
       "domain_links": [
         {
@@ -8675,17 +8773,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de suspicacia ansiosa y de ideas de referencia no delirantes (presentes en población general)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar delirium (6D70) y consumo de estimulantes (6C40)."
         }
       ],
       "teaching_notes": [
-        "Describir delirio referencial con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'los demás hablan de él' o si 'la televisión le manda mensajes'.",
+        "Diferencial: la idea de referencia delirante es más bizarra y persistente que la suspicacia ansiosa."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con suspicacia o desconfianza reactiva.",
+        "No explorar el carácter autorreferencial (el paciente se siente aludido por estímulos neutros)."
       ],
       "examples": [
         {
@@ -8746,7 +8848,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de tener una enfermedad o defecto físico.",
+          "Contenido monotemático (centrado en el cuerpo).",
+          "Convicción plena e irreductible.",
+          "Frecuente en esquizofrenia y trastorno delirante."
+        ],
+        "behavioral_marker": "El paciente se queja de un 'dolor' o 'deformidad' persistente sin correlato médico y busca múltiples opiniones."
       },
       "domain_links": [
         {
@@ -8758,17 +8867,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Descartar causa médica real antes de atribuir a delirio somático; solicitar estudios pertinentes."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de trastorno de síntomas somáticos (6C20) y de hipocondría (6B23)."
         }
       ],
       "teaching_notes": [
-        "Describir delirio somático monotemático con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por la 'causa' de la enfermedad y si cree que 'le están dañando' el cuerpo.",
+        "Diferencial: el delirio somático es monotemático e irreductible; la hipocondría es egodistónica y fluctuante."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "No descartar causa médica real.",
+        "Confundir con preocupación hipocondríaca (no delirante)."
       ],
       "examples": [
         {
@@ -8843,17 +8956,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La difusión del pensamiento es un síntoma de primer rango de Schneider; sugiere esquizofrenia (6A20), pero su especificidad es moderada."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar causa orgánica (epilepsia, delirium, tóxico) en primer episodio."
         }
       ],
       "teaching_notes": [
-        "Describir difusión del pensamiento con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'los demás pueden leerle el pensamiento' o si 'el pensamiento se le escapa'.",
+        "Diferencial: la difusión del pensamiento es un fenómeno de pasividad; el pensamiento en voz alta es voluntario."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con 'pensamiento en voz alta' o con la sensación de que otros 'adivinan' lo que piensa.",
+        "No explorar la convicción de que el pensamiento 'sale' y es 'captado' por otros."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -8876,7 +8993,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -8909,7 +9026,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de que otra persona (de estatus superior) está enamorada de él/ella.",
+          "Convicción plena e irreductible.",
+          "Conductas de acercamiento, vigilancia o acoso.",
+          "Riesgo de violencia ante el rechazo."
+        ],
+        "behavioral_marker": "El paciente escribe cartas, llama repetidamente o vigila a la persona objeto del delirio, convencido de que es amado."
       },
       "domain_links": [
         {
@@ -8921,21 +9045,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "safety_critical",
+          "message": "Evaluar conductas de acercamiento, acoso o vigilancia hacia la persona objeto del delirio y el riesgo de violencia ante el rechazo."
         },
         {
-          "type": "safety_attention",
-          "message": "Evaluar conductas de acercamiento, acoso o vigilancia hacia la persona objeto del delirio y el riesgo de violencia ante el rechazo."
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de enamoramiento no delirante y de trastorno delirante (6A24)."
         }
       ],
       "teaching_notes": [
-        "Describir erotomanía (síndrome de clérambault) con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por 'señales' de que la persona está enamorada.",
+        "Diferencial: la erotomanía es un delirio; el enamoramiento no delirante es egosintónico y proporcional."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con enamoramiento intenso no delirante.",
+        "No evaluar riesgo de violencia o acoso."
       ],
       "examples": [
         {
@@ -9006,17 +9130,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Los fenómenos de pasividad son síntomas de primer rango de Schneider; sugieren esquizofrenia (6A20)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar causa orgánica (epilepsia, delirium, tóxico) en primer episodio."
         }
       ],
       "teaching_notes": [
-        "Describir fenómenos de pasividad con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'le controlan los actos' o si 'le imponen emociones'.",
+        "Diferencial: los fenómenos de pasividad son un signo de psicosis; la influencia cultural es compartida y no egodistónica."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con 'influencia' cultural o religiosa.",
+        "No explorar la pérdida de propiedad del yo (los actos se sienten 'impuestos')."
       ],
       "examples": [
         {
@@ -9042,7 +9170,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -9087,17 +9215,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "El humor delirante (Wahnstimmung) es un estado de perplejidad y extrañeza que precede a la cristalización del delirio; su presencia obliga a evaluar riesgo de psicosis inminente."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de ansiedad intensa y de despersonalización/desrealización (6B66)."
         }
       ],
       "teaching_notes": [
-        "Describir humor delirante (wahnstimmung) con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'siente que algo extraño va a ocurrir' o si 'el mundo ha cambiado'.",
+        "Diferencial: el humor delirante es un pródromo psicótico; la ansiedad no psicótica no conlleva la convicción de una revelación inminente."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con ansiedad o perplejidad no psicótica.",
+        "No explorar la 'sensación de que algo va a pasar' o de 'extrañeza' del mundo."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9229,7 +9361,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Impresión o sensación de que estímulos neutros (miradas, comentarios, gestos) aluden a uno mismo.",
+          "Convicción parcial, fluctuante o susceptible de duda (no necesariamente irreductible).",
+          "Puede presentarse en ansiedad social, trastorno esquizotípico, depresión o pródromo psicótico.",
+          "Diferenciable del delirio referencial por el grado de convicción."
+        ],
+        "behavioral_marker": "El paciente comenta que siente que la gente en la calle lo mira o habla de él, aunque admite que podría estar equivocado."
       },
       "domain_links": [
         {
@@ -9247,17 +9386,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Evaluar el grado de convicción y fijeza para distinguir ideas de referencia (con duda) de delirio referencial franco (DEL_013)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Explorar contexto: ansiedad social, rasgos esquizotípicos (6A22), pródromo psicótico o consumo de estimulantes (6C40)."
         }
       ],
       "teaching_notes": [
-        "Describir ideas de referencia con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar '¿qué tan seguro está de que hablan de usted o podría ser coincidencia?'.",
+        "Diferencial: en la idea de referencia hay duda o atribución laxa; en el delirio referencial la convicción es plena e irreductible."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Etiquetar automáticamente como 'delirio' sin explorar si existe duda o corregibilidad.",
+        "Minimizar ideas de referencia persistentes sin valorar pródromo psicótico o riesgo."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9323,17 +9466,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La inserción del pensamiento es un síntoma de primer rango de Schneider; sugiere esquizofrenia (6A20)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar causa orgánica (epilepsia, delirium, tóxico) en primer episodio."
         }
       ],
       "teaching_notes": [
-        "Describir inserción del pensamiento con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'le meten pensamientos en la cabeza'.",
+        "Diferencial: la inserción del pensamiento es un fenómeno de pasividad; las obsesiones son egodistónicas y reconocidas como propias."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con 'pensamientos intrusivos' (obsesiones) o con 'inspiración' creativa.",
+        "No explorar la convicción de que el pensamiento es 'ajeno' e 'impuesto'."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9356,7 +9503,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -9389,7 +9536,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de que personas conocidas han sido sustituidas por impostores.",
+          "Convicción plena e irreductible.",
+          "Frecuente en esquizofrenia y demencia.",
+          "Puede acompañarse de Capgras o Fregoli."
+        ],
+        "behavioral_marker": "El paciente afirma que su familiar 'no es el mismo' y que 'le han cambiado' por un impostor."
       },
       "domain_links": [
         {
@@ -9412,17 +9566,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de prosopagnosia (déficit neurológico) y de delirio de Capgras/Fregoli."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar demencia (6D80) y causa orgánica en primer episodio."
         }
       ],
       "teaching_notes": [
-        "Describir intermetamorfosis con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'su familiar es realmente quien dice ser'.",
+        "Diferencial: la intermetamorfosis es un delirio; la prosopagnosia es un déficit neurológico sin convicción delirante."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con prosopagnosia (déficit de reconocimiento facial).",
+        "No explorar la convicción de 'sustitución'."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9473,7 +9631,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Atribución de significado anómalo a un estímulo real.",
+          "Convicción plena e irreductible.",
+          "Frecuente en esquizofrenia y trastorno delirante.",
+          "Puede ser autorreferencial o persecutorio."
+        ],
+        "behavioral_marker": "El paciente interpreta un comentario neutro como una 'amenaza' o una 'señal' dirigida a él."
       },
       "domain_links": [
         {
@@ -9485,17 +9650,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de interpretación no delirante (suspicacia) y de idea de referencia."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar delirium (6D70) y tóxico (6C40)."
         }
       ],
       "teaching_notes": [
-        "Describir interpretación delirante con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: pedir al paciente que explique 'qué significa' un estímulo neutro.",
+        "Diferencial: la interpretación delirante es irreductible; la suspicacia cede con la evidencia."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con suspicacia o interpretación no delirante.",
+        "No explorar el carácter 'irreductible' de la interpretación."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9546,7 +9715,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Sensación de perplejidad y extrañeza.",
+          "Convicción de que 'algo va a pasar' o de que 'el mundo ha cambiado'.",
+          "Precede a la cristalización del delirio.",
+          "Frecuente en pródromo psicótico."
+        ],
+        "behavioral_marker": "El paciente se muestra perplejo, con mirada extrañada, y refiere que 'todo le parece raro'."
       },
       "domain_links": [
         {
@@ -9558,17 +9734,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "La perplejidad delirante es un pródromo de psicosis; su presencia obliga a evaluar riesgo de descompensación."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de ansiedad y de desrealización (6B66)."
         }
       ],
       "teaching_notes": [
-        "Describir perplejidad delirante con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'siente que algo extraño va a ocurrir'.",
+        "Diferencial: la perplejidad delirante es un pródromo psicótico; la ansiedad no psicótica no conlleva la convicción de una revelación inminente."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con ansiedad o perplejidad no psicótica.",
+        "No explorar la 'sensación de revelación inminente'."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9619,7 +9799,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción súbita e intuitiva de una 'verdad' revelada.",
+          "Convicción plena e irreductible.",
+          "Sin evidencia previa.",
+          "Frecuente en esquizofrenia y trastorno delirante."
+        ],
+        "behavioral_marker": "El paciente afirma que 'de repente lo entendió todo' y que 'le fue revelada la verdad'."
       },
       "domain_links": [
         {
@@ -9631,17 +9818,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La revelación delirante es un delirio primario; sugiere esquizofrenia (6A20) o trastorno delirante (6A24)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar causa orgánica (epilepsia, delirium) en primer episodio."
         }
       ],
       "teaching_notes": [
-        "Describir revelación delirante (intuición delirante) con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar cómo 'llegó' a esa convicción (sin evidencia).",
+        "Diferencial: la revelación delirante es autóctona; el insight es un proceso reflexivo."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con 'insight' o comprensión súbita no delirante.",
+        "No explorar el carácter 'autóctono' de la revelación."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9707,17 +9898,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "El robo del pensamiento es un síntoma de primer rango de Schneider; sugiere esquizofrenia (6A20)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar causa orgánica (epilepsia, delirium, tóxico) en primer episodio."
         }
       ],
       "teaching_notes": [
-        "Describir robo del pensamiento con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'le roban los pensamientos' o si 'se quedan en blanco' de forma inexplicable.",
+        "Diferencial: el robo del pensamiento es un fenómeno de pasividad; el bloqueo es un síntoma de pensamiento."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con 'olvido' o 'bloqueo' no delirante.",
+        "No explorar la convicción de que el pensamiento es 'extraído' por otros."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9740,7 +9935,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -9792,12 +9987,12 @@
         }
       ],
       "teaching_notes": [
-        "Describir síndrome de capgras con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'su familiar es realmente quien dice ser'.",
+        "Diferencial: el síndrome de Capgras es un delirio; la prosopagnosia es un déficit neurológico sin convicción delirante."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con prosopagnosia (déficit neurológico).",
+        "No explorar la convicción de 'sustitución' por un impostor."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -9820,7 +10015,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -9929,7 +10124,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Convicción de que personas diferentes son en realidad la misma persona.",
+          "Convicción plena e irreductible.",
+          "Frecuente en esquizofrenia y demencia.",
+          "Puede acompañarse de Capgras."
+        ],
+        "behavioral_marker": "El paciente afirma que 'todos son la misma persona disfrazada'."
       },
       "domain_links": [
         {
@@ -9952,17 +10154,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de prosopagnosia y de delirio de Capgras."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar demencia (6D80) y causa orgánica."
         }
       ],
       "teaching_notes": [
-        "Describir síndrome de fregoli con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'diferentes personas son la misma'.",
+        "Diferencial: el síndrome de Fregoli es un delirio; la prosopagnosia es un déficit neurológico."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con prosopagnosia.",
+        "No explorar la convicción de 'identidad única'."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -10013,7 +10219,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Síntomas psicóticos atenuados (ideas de referencia, suspicacia, pensamiento mágico).",
+          "Convicción fluctuante o parcial.",
+          "Sin deterioro funcional grave.",
+          "Criterio de alto riesgo de psicosis."
+        ],
+        "behavioral_marker": "El paciente refiere 'sensaciones extrañas' o 'que la gente lo mira' sin convicción plena."
       },
       "domain_links": [
         {
@@ -10025,17 +10238,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Los síntomas positivos atenuados son criterio de alto riesgo (UHR); no constituyen un diagnóstico psicótico."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Diferenciar de trastorno esquizotípico (6A22) y de rasgos de personalidad."
         }
       ],
       "teaching_notes": [
-        "Describir síntomas positivos atenuados con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por 'experiencias raras' y su grado de convicción.",
+        "Diferencial: los síntomas atenuados son un criterio de riesgo; la psicosis franca cumple criterios de trastorno."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con psicosis franca.",
+        "No documentar el carácter atenuado/fluctuante."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -11172,8 +11389,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "El insight completo es un factor pronóstico favorable; su ausencia (insight parcial o ausente) obliga a evaluar adherencia y riesgo."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de 'conocimiento intelectual' sin aceptación emocional."
         }
       ],
       "teaching_notes": [
@@ -11197,7 +11418,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -11769,8 +11990,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "El juicio alterado puede reflejar psicosis, demencia, delirium o trastorno de personalidad; evaluar riesgo de daño."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de juicio culturalmente diferente o de decisiones vitales no patológicas."
         }
       ],
       "teaching_notes": [
@@ -11794,7 +12019,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -11916,7 +12141,13 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Cambio en el nivel de conciencia (somnolencia, estupor, coma).",
+          "O alteración en el contenido (delirium).",
+          "Respecto al estado basal.",
+          "No explicable por sueño fisiológico."
+        ]
       },
       "domain_links": [
         {
@@ -11933,17 +12164,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "safety_critical",
+          "message": "La alteración de conciencia es un signo de alarma; descartar delirium (6D70), hipoglucemia, TCE (NA07) y tóxico (6C40)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "No atribuir a causa psiquiátrica sin descartar organicidad."
         }
       ],
       "teaching_notes": [
-        "Describir alteración de conciencia con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: valorar orientación, atención y respuesta a estímulos.",
+        "Diferencial: la alteración de conciencia es un signo de alarma; la somnolencia fisiológica cede con el descanso."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con somnolencia fisiológica.",
+        "No descartar causa orgánica."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -12200,7 +12435,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Incapacidad para recordar información personal traumática.",
+          "No explicable por olvido normal.",
+          "No explicable por causa orgánica.",
+          "Frecuente en trastornos disociativos."
+        ],
+        "behavioral_marker": "El paciente no recuerda un evento traumático y se muestra perplejo, sin déficit neurológico."
       },
       "domain_links": [
         {
@@ -12228,17 +12470,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Descartar amnesia orgánica (6D72), TCE (NA07) y epilepsia (8A60) antes de atribuir a disociación."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "No acusar de simulación; la amnesia disociativa es inconsciente."
         }
       ],
       "teaching_notes": [
-        "Describir amnesia disociativa con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar por 'vacíos' en la memoria de eventos traumáticos.",
+        "Diferencial: la amnesia disociativa es inconsciente; la simulación es voluntaria."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con simulación (no es voluntaria).",
+        "No descartar causa orgánica."
       ],
       "version": "1.1.0",
       "mappings": {
@@ -12273,7 +12519,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -13330,7 +13576,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Dificultad para mantener la atención en una tarea.",
+          "Fácil distracción por estímulos irrelevantes.",
+          "Frecuente en delirium, TDAH y depresión.",
+          "Puede ser objetivable en pruebas."
+        ],
+        "behavioral_marker": "El paciente pierde el hilo de la conversación o no completa tareas por distraerse."
       },
       "domain_links": [
         {
@@ -13348,17 +13601,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Descartar delirium (6D70) y causa orgánica (hipoglucemia, tóxico)."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de distracción por ansiedad o falta de motivación."
         }
       ],
       "teaching_notes": [
-        "Describir inatención con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: valorar la capacidad de mantener la atención en una tarea de 5 minutos.",
+        "Diferencial: la inatención del delirium es fluctuante; la del TDAH es crónica."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con 'no querer prestar atención'.",
+        "No descartar causa orgánica."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -14560,7 +14817,13 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Dificultad para copiar figuras geométricas.",
+          "Dificultad para construir con bloques.",
+          "Sin déficit motor primario.",
+          "Frecuente en lesión parietal derecha."
+        ]
       },
       "domain_links": [
         {
@@ -14588,17 +14851,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "neurological_warning",
+          "message": "La apraxia constructiva sugiere lesión parietal derecha; descartar ictus, tumor o demencia."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Diferenciar de déficit motor o visual."
         }
       ],
       "teaching_notes": [
-        "Describir apraxia constructiva con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: pedir al paciente que copie un cubo o un reloj.",
+        "Diferencial: la apraxia constructiva es un déficit visuoespacial; el déficit motor afecta la ejecución."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con déficit motor.",
+        "No explorar la 'dificultad visuoespacial'."
       ],
       "examples": [
         {
@@ -14622,7 +14889,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -14655,7 +14922,13 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Dificultad para secuenciar actos complejos (vestirse, cocinar).",
+          "Sin déficit motor primario.",
+          "Frecuente en lesión frontal o difusa.",
+          "Puede acompañarse de apraxia ideomotora."
+        ]
       },
       "domain_links": [
         {
@@ -14678,17 +14951,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "neurological_warning",
+          "message": "La apraxia ideacional sugiere lesión frontal o demencia; descartar causa estructural."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Diferenciar de déficit motor y de apraxia ideomotora."
         }
       ],
       "teaching_notes": [
-        "Describir apraxia ideacional con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: pedir al paciente que 'prepare un café' o 'se ponga una camisa'.",
+        "Diferencial: la apraxia ideacional afecta la secuencia; la ideomotora afecta la ejecución de un acto aislado."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con déficit motor.",
+        "No explorar la 'secuenciación' de actos."
       ],
       "examples": [
         {
@@ -14712,7 +14989,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -14745,7 +15022,13 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Dificultad para ejecutar un acto aislado a la orden (saludar, adiós).",
+          "Sin déficit motor primario.",
+          "Frecuente en lesión parietal izquierda.",
+          "Puede mejorar con imitación."
+        ]
       },
       "domain_links": [
         {
@@ -14773,17 +15056,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "neurological_warning",
+          "message": "La apraxia ideomotora sugiere lesión parietal izquierda; descartar ictus o tumor."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Diferenciar de déficit motor y de apraxia ideacional."
         }
       ],
       "teaching_notes": [
-        "Describir apraxia ideomotora con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: pedir al paciente que 'haga adiós con la mano' o 'use un peine'.",
+        "Diferencial: la apraxia ideomotora mejora con imitación; el déficit motor no."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con déficit motor.",
+        "No explorar la 'ejecución a la orden'."
       ],
       "examples": [
         {
@@ -14807,7 +15094,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -15207,8 +15494,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Los manierismos son un signo catatónico; su presencia obliga a explorar el resto de signos (Bush-Francis) y a descartar catatonía (6A4Z)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Diferenciar de estereotipia y de tics."
         }
       ],
       "teaching_notes": [
@@ -15240,7 +15531,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -15286,8 +15577,12 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Los tics pueden ser transitorios o crónicos; descartar síndrome de Tourette (8A05.0) si hay tics motores y vocales."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de estereotipia y de manierismo."
         }
       ],
       "teaching_notes": [
@@ -15311,7 +15606,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -16894,7 +17189,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Percepción de sonido sin estímulo acústico.",
+          "Convicción de realidad.",
+          "No explicable por contexto cultural.",
+          "Frecuente en esquizofrenia y delirium."
+        ],
+        "behavioral_marker": "El paciente gira la cabeza o responde a sonidos inexistentes."
       },
       "domain_links": [
         {
@@ -16912,17 +17214,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Descartar delirium (6D70), epilepsia del lóbulo temporal (8A60) y tóxico (6C40)."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de ilusión auditiva (estímulo real distorsionado)."
         }
       ],
       "teaching_notes": [
-        "Describir acoasmas con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'escucha voces' y si 'está seguro de que son reales'.",
+        "Diferencial: la alucinación auditiva es sin estímulo; la ilusión distorsiona un sonido real."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con ilusión (en ésta hay estímulo real).",
+        "Asumir origen psiquiátrico sin descartar organicidad."
       ],
       "examples": [
         {
@@ -16946,7 +17252,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -16979,7 +17285,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Voces que comentan los actos del paciente.",
+          "Convicción de realidad.",
+          "Frecuente en esquizofrenia (6A20).",
+          "Puede ser imperativa."
+        ],
+        "behavioral_marker": "El paciente escucha voces que comentan lo que hace ('está lavándose las manos')."
       },
       "domain_links": [
         {
@@ -16997,17 +17310,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "safety_critical",
+          "message": "Explorar contenido imperativo (riesgo suicida/heteroagresivo)."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de alucinación funcional (evocada por estímulo real)."
         }
       ],
       "teaching_notes": [
-        "Describir alucinaciones auditivas comentadoras con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar qué dicen las voces y si 'le ordenan' algo.",
+        "Diferencial: las voces comentadoras son típicas de esquizofrenia; las funcionales aparecen solo con ruido de fondo."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "No explorar el contenido (imperativas = riesgo).",
+        "Asumir que toda alucinación auditiva es psicótica."
       ],
       "examples": [
         {
@@ -17050,7 +17367,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -17083,7 +17400,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Voces que dialogan entre sí.",
+          "Convicción de realidad.",
+          "Frecuente en esquizofrenia (6A20).",
+          "Puede ser angustiante."
+        ],
+        "behavioral_marker": "El paciente escucha dos o más voces que conversan entre ellas."
       },
       "domain_links": [
         {
@@ -17101,17 +17425,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Descartar delirium (6D70) y tóxico (6C40)."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de alucinación auditiva simple."
         }
       ],
       "teaching_notes": [
-        "Describir alucinaciones auditivas dialogantes con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'las voces hablan entre ellas'.",
+        "Diferencial: las voces dialogantes son un síntoma de esquizofrenia; el pensamiento en voz alta es voluntario."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con pensamiento en voz alta.",
+        "No explorar el carácter 'dialogante' de las voces."
       ],
       "examples": [
         {
@@ -17135,7 +17463,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -17168,7 +17496,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Sensación de alteración corporal sin estímulo.",
+          "Convicción de realidad.",
+          "Frecuente en esquizofrenia y delirium.",
+          "Puede ser dolorosa o extraña."
+        ],
+        "behavioral_marker": "El paciente se queja de 'corrientes eléctricas' o 'insectos' en el cuerpo."
       },
       "domain_links": [
         {
@@ -17180,17 +17515,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Descartar delirium (6D70), tóxico (6C40) y causa neurológica."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de alucinación táctil simple."
         }
       ],
       "teaching_notes": [
-        "Describir alucinaciones cenestésicas con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: pedir al paciente que describa la sensación ('como si...').",
+        "Diferencial: la alucinación cenestésica es bizarra; el dolor orgánico tiene correlato médico."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con dolor orgánico.",
+        "No explorar la naturaleza 'extraña' de la sensación."
       ],
       "examples": [
         {
@@ -17214,7 +17553,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -18381,8 +18720,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "La ilusión es una distorsión de un estímulo real; descartar causa orgánica (delirium, tóxico) si es persistente."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de alucinación (sin estímulo)."
         }
       ],
       "teaching_notes": [
@@ -18418,7 +18761,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -18543,7 +18886,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Percepción de objetos más grandes de lo real.",
+          "Convicción de realidad.",
+          "Frecuente en migraña, epilepsia y tóxico.",
+          "Puede ser transitoria."
+        ],
+        "behavioral_marker": "El paciente refiere que 'las cosas se ven gigantes'."
       },
       "domain_links": [
         {
@@ -18555,17 +18905,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "neurological_warning",
+          "message": "Descartar lesión occipitoparietal, epilepsia y migraña."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar tóxico (alucinógenos) y delirium."
         }
       ],
       "teaching_notes": [
-        "Describir macropsia con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'los objetos se ven más grandes'.",
+        "Diferencial: la macropsia es una distorsión visual; la ilusión distorsiona un objeto real."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con ilusión visual.",
+        "No descartar causa neurológica."
       ],
       "examples": [
         {
@@ -18589,7 +18943,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -18622,7 +18976,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Percepción de que los objetos cambian de forma o tamaño.",
+          "Convicción de realidad.",
+          "Frecuente en migraña, epilepsia y tóxico.",
+          "Puede ser transitoria."
+        ],
+        "behavioral_marker": "El paciente refiere que 'las caras se deforman' o 'las cosas se tuercen'."
       },
       "domain_links": [
         {
@@ -18634,17 +18995,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "neurological_warning",
+          "message": "Descartar lesión occipitoparietal, epilepsia y migraña."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar tóxico y delirium."
         }
       ],
       "teaching_notes": [
-        "Describir metamorfopsia con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'las formas cambian'.",
+        "Diferencial: la metamorfopsia es una distorsión visual; la ilusión distorsiona un objeto real."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con ilusión visual.",
+        "No descartar causa neurológica."
       ],
       "examples": [
         {
@@ -18701,7 +19066,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Percepción de objetos más pequeños de lo real.",
+          "Convicción de realidad.",
+          "Frecuente en migraña, epilepsia y tóxico.",
+          "Puede ser transitoria."
+        ],
+        "behavioral_marker": "El paciente refiere que 'las cosas se ven diminutas'."
       },
       "domain_links": [
         {
@@ -18713,17 +19085,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "neurological_warning",
+          "message": "Descartar lesión occipitoparietal, epilepsia y migraña."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar tóxico y delirium."
         }
       ],
       "teaching_notes": [
-        "Describir micropsia con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'los objetos se ven más pequeños'.",
+        "Diferencial: la micropsia es una distorsión visual; la ilusión distorsiona un objeto real."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con ilusión visual.",
+        "No descartar causa neurológica."
       ],
       "examples": [
         {
@@ -18792,7 +19168,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Persistencia de una imagen tras retirar el estímulo.",
+          "Convicción de realidad.",
+          "Frecuente en lesión occipitoparietal, epilepsia y tóxico.",
+          "Puede ser transitoria o persistente."
+        ],
+        "behavioral_marker": "El paciente sigue 'viendo' un objeto después de que ha desaparecido."
       },
       "domain_links": [
         {
@@ -18804,21 +19187,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
-        },
-        {
           "type": "neurological_warning",
           "message": "Persistente o de inicio reciente obliga a descartar lesión occipitoparietal, crisis epilépticas, migraña o efecto de fármacos y alucinógenos (HPPD); valorar neuroimagen."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar tóxico y delirium."
         }
       ],
       "teaching_notes": [
-        "Describir palinopsia con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'la imagen permanece' tras retirar el objeto.",
+        "Diferencial: la palinopsia patológica persiste minutos u horas; la imagen consecutiva normal dura segundos."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con imagen consecutiva normal (fisiológica).",
+        "No descartar causa neurológica."
       ],
       "examples": [
         {
@@ -19199,7 +19582,14 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Percepción de los propios pensamientos como audibles.",
+          "Convicción de que otros pueden oírlos.",
+          "Frecuente en esquizofrenia (6A20).",
+          "Síntoma de primer rango."
+        ],
+        "behavioral_marker": "El paciente afirma que 'sus pensamientos se oyen' o que 'los demás escuchan lo que piensa'."
       },
       "domain_links": [
         {
@@ -19222,17 +19612,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La sonorización del pensamiento es un síntoma de primer rango de Schneider; sugiere esquizofrenia (6A20)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar causa orgánica (epilepsia, delirium)."
         }
       ],
       "teaching_notes": [
-        "Describir sonorización del pensamiento (gedankenlautwerden) con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: preguntar si 'los demás pueden oír sus pensamientos'.",
+        "Diferencial: la sonorización es un fenómeno de pasividad; el pensamiento en voz alta es voluntario."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con 'pensar en voz alta' voluntario.",
+        "No explorar la convicción de que 'otros lo oyen'."
       ],
       "examples": [
         {
@@ -23051,8 +23445,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "La latencia de respuesta aumentada puede observarse en depresión, esquizofrenia y causas orgánicas (parkinsonismo, hipotiroidismo)."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de bradipsiquia orgánica y de inhibición psicomotora."
         }
       ],
       "teaching_notes": [
@@ -23060,8 +23458,8 @@
         "Medir el tiempo real desde el fin de la pregunta hasta el inicio de la respuesta; diferenciar bloqueo del pensamiento (THO_003, interrupción súbita a mitad de frase) de latencia prolongada constante."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con 'no querer responder'.",
+        "No descartar causa orgánica."
       ],
       "examples": [
         {
@@ -23085,7 +23483,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -23723,8 +24121,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La presión de habla es un síntoma de manía (6A60); su presencia obliga a evaluar episodio maníaco."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar tóxico (estimulantes) y delirium."
         }
       ],
       "teaching_notes": [
@@ -23732,8 +24134,8 @@
         "Observar si resulta difícil o imposible interrumpir al paciente y si el volumen/urgencia del habla se acompaña de fuga de ideas (THO_006); diferenciar de la taquilalia ansiosa simple (interrumpible)."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con locuacidad no patológica.",
+        "No evaluar el riesgo de impulsividad."
       ],
       "examples": [
         {
@@ -23765,7 +24167,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -25764,17 +26166,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "Las asociaciones laxas son un síntoma de desorganización del pensamiento; sugieren esquizofrenia (6A20) o manía (6A60)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar delirium (6D70) y tóxico (6C40)."
         }
       ],
       "teaching_notes": [
-        "Describir asociaciones laxas con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: valorar si el discurso 'se va por las ramas' sin llegar a una conclusión.",
+        "Diferencial: las asociaciones laxas son un signo de desorganización; el pensamiento creativo mantiene un hilo conductor."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con pensamiento creativo o culturalmente diferente.",
+        "No explorar la 'pérdida de finalidad' del discurso."
       ],
       "status": "active",
       "provenance": {
@@ -25794,7 +26200,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-08"
       }
     },
     {
@@ -25837,7 +26243,13 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Asociación de ideas por el sonido de las palabras (rimas, aliteraciones).",
+          "Pérdida del hilo conductor.",
+          "Frecuente en manía (6A60) y esquizofrenia (6A20).",
+          "Puede ser involuntario."
+        ]
       },
       "domain_links": [
         {
@@ -25860,17 +26272,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La asociación por consonancia (clang) es un signo de desorganización; sugiere manía o esquizofrenia."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar tóxico (estimulantes) y delirium."
         }
       ],
       "teaching_notes": [
-        "Describir asociación por consonancia (clang) con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: observar si el paciente 'rima' o 'alitera' sin sentido.",
+        "Diferencial: el clang es involuntario; el juego de palabras es voluntario y contextualizado."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con juego de palabras voluntario.",
+        "No explorar la 'pérdida de sentido' por el sonido."
       ],
       "examples": [
         {
@@ -25901,7 +26317,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-08"
       },
       "clinical_assessment": {
         "recommended_scales": [
@@ -25963,17 +26379,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "El bloqueo del pensamiento es un síntoma de esquizofrenia (6A20); puede confundirse con distracción."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar causa orgánica (epilepsia, delirium)."
         }
       ],
       "teaching_notes": [
-        "Describir bloqueo del pensamiento con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: observar si el paciente 'se queda en blanco' a mitad de frase.",
+        "Diferencial: el bloqueo es brusco y sin causa aparente; la distracción es por estímulo externo."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con distracción atencional.",
+        "No explorar la 'interrupción brusca' del discurso."
       ],
       "status": "active",
       "provenance": {
@@ -25993,7 +26413,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-08"
       }
     },
     {
@@ -26067,8 +26487,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La circunstancialidad es un trastorno del pensamiento que puede observarse en epilepsia, trastornos de personalidad y esquizofrenia; no es patognomónica."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar delirium y tóxico si es de inicio agudo."
         }
       ],
       "teaching_notes": [
@@ -26104,7 +26528,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -26172,17 +26596,21 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La fuga de ideas es un síntoma cardinal de manía (6A60); su presencia obliga a evaluar episodio maníaco."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar tóxico (estimulantes) y delirium."
         }
       ],
       "teaching_notes": [
-        "Describir fuga de ideas con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: valorar si el discurso 'salta' de un tema a otro sin pausa.",
+        "Diferencial: la fuga de ideas es involuntaria y con pérdida de meta; el pensamiento acelerado voluntario mantiene la meta."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con pensamiento acelerado no patológico.",
+        "No evaluar el riesgo de conductas impulsivas."
       ],
       "status": "active",
       "provenance": {
@@ -26202,7 +26630,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-08"
       }
     },
     {
@@ -26463,7 +26891,13 @@
         "time_relation": [
           "actual"
         ],
-        "pharmacological_link": false
+        "pharmacological_link": false,
+        "required_features": [
+          "Repetición persistente de la misma idea o palabra.",
+          "Sin capacidad de cambio de tema.",
+          "Frecuente en demencia, epilepsia y esquizofrenia.",
+          "Puede ser verbal o motor."
+        ]
       },
       "domain_links": [
         {
@@ -26475,17 +26909,21 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "La perseveración es un signo de disfunción frontal; descartar demencia (6D80), lesión frontal y epilepsia."
+        },
+        {
+          "type": "diagnostic_warning",
+          "message": "Diferenciar de estereotipia (movimiento repetitivo) y de obsesión (egodistónica)."
         }
       ],
       "teaching_notes": [
-        "Describir perseveración con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Exploración: observar si el paciente 'vuelve' a la misma idea una y otra vez.",
+        "Diferencial: la perseveración es involuntaria; la obsesión es egodistónica y reconocida como propia."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir con obsesión (egodistónica).",
+        "No descartar causa neurológica."
       ],
       "examples": [
         {
@@ -26514,7 +26952,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -26579,8 +27017,12 @@
       ],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "diagnostic_warning",
+          "message": "La tangencialidad es un trastorno del pensamiento que sugiere esquizofrenia (6A20) o manía (6A60)."
+        },
+        {
+          "type": "clinical_warning",
+          "message": "Descartar delirium y tóxico."
         }
       ],
       "teaching_notes": [
@@ -26615,7 +27057,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {

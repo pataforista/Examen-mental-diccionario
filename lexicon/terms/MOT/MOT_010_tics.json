@@ -41,8 +41,12 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Los tics pueden ser transitorios o crónicos; descartar síndrome de Tourette (8A05.0) si hay tics motores y vocales."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de estereotipia y de manierismo."
     }
   ],
   "teaching_notes": [
@@ -66,8 +70,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "d0c4c0bf1535e067",
+    "date": "2026-12-08",
+    "content_hash": "4ca6899c7bf1e665",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

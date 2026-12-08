@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción de que personas diferentes son en realidad la misma persona.",
+      "Convicción plena e irreductible.",
+      "Frecuente en esquizofrenia y demencia.",
+      "Puede acompañarse de Capgras."
+    ],
+    "behavioral_marker": "El paciente afirma que 'todos son la misma persona disfrazada'."
   },
   "domain_links": [
     {
@@ -51,17 +58,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de prosopagnosia y de delirio de Capgras."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar demencia (6D80) y causa orgánica."
     }
   ],
   "teaching_notes": [
-    "Describir síndrome de fregoli con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'diferentes personas son la misma'.",
+    "Diferencial: el síndrome de Fregoli es un delirio; la prosopagnosia es un déficit neurológico."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con prosopagnosia.",
+    "No explorar la convicción de 'identidad única'."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -80,7 +91,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "bfea4ba08f6eaf13",
+    "content_hash": "041c502069b94100",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

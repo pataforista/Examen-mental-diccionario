@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Percepción de los propios pensamientos como audibles.",
+      "Convicción de que otros pueden oírlos.",
+      "Frecuente en esquizofrenia (6A20).",
+      "Síntoma de primer rango."
+    ],
+    "behavioral_marker": "El paciente afirma que 'sus pensamientos se oyen' o que 'los demás escuchan lo que piensa'."
   },
   "domain_links": [
     {
@@ -51,17 +58,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La sonorización del pensamiento es un síntoma de primer rango de Schneider; sugiere esquizofrenia (6A20)."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar causa orgánica (epilepsia, delirium)."
     }
   ],
   "teaching_notes": [
-    "Describir sonorización del pensamiento (gedankenlautwerden) con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'los demás pueden oír sus pensamientos'.",
+    "Diferencial: la sonorización es un fenómeno de pasividad; el pensamiento en voz alta es voluntario."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con 'pensar en voz alta' voluntario.",
+    "No explorar la convicción de que 'otros lo oyen'."
   ],
   "examples": [
     {
@@ -86,7 +97,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "12ae8c62c0d5c8c3",
+    "content_hash": "01a2059e567d80f3",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

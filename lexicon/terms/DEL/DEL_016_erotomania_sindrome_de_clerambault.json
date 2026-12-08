@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción de que otra persona (de estatus superior) está enamorada de él/ella.",
+      "Convicción plena e irreductible.",
+      "Conductas de acercamiento, vigilancia o acoso.",
+      "Riesgo de violencia ante el rechazo."
+    ],
+    "behavioral_marker": "El paciente escribe cartas, llama repetidamente o vigila a la persona objeto del delirio, convencido de que es amado."
   },
   "domain_links": [
     {
@@ -40,21 +47,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "safety_critical",
+      "message": "Evaluar conductas de acercamiento, acoso o vigilancia hacia la persona objeto del delirio y el riesgo de violencia ante el rechazo."
     },
     {
-      "type": "safety_attention",
-      "message": "Evaluar conductas de acercamiento, acoso o vigilancia hacia la persona objeto del delirio y el riesgo de violencia ante el rechazo."
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de enamoramiento no delirante y de trastorno delirante (6A24)."
     }
   ],
   "teaching_notes": [
-    "Describir erotomanía (síndrome de clérambault) con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar por 'señales' de que la persona está enamorada.",
+    "Diferencial: la erotomanía es un delirio; el enamoramiento no delirante es egosintónico y proporcional."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con enamoramiento intenso no delirante.",
+    "No evaluar riesgo de violencia o acoso."
   ],
   "examples": [
     {
@@ -83,7 +90,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "a00b0d610495b202",
+    "content_hash": "344f367db495d76f",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

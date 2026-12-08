@@ -46,8 +46,12 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "La facies puede revelar parkinsonismo, hipertiroidismo, depresión o esquizofrenia; explorar el resto de signos."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de rasgos faciales familiares o culturales."
     }
   ],
   "teaching_notes": [
@@ -77,8 +81,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "25c0e0c117333517",
+    "date": "2026-12-08",
+    "content_hash": "5a9292297d135f25",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

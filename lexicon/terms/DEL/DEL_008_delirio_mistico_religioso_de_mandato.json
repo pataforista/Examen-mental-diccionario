@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción de que el cuerpo está muerto, vacío o en descomposición.",
+      "Convicción de que el mundo ha dejado de existir.",
+      "Frecuente en melancolía y esquizofrenia.",
+      "Riesgo suicida elevado."
+    ],
+    "behavioral_marker": "El paciente afirma estar muerto, se niega a comer ('los muertos no comen') o pide que lo entierren."
   },
   "domain_links": [
     {
@@ -45,12 +52,12 @@
     }
   ],
   "teaching_notes": [
-    "Describir delirio místico-religioso de mandato con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'siente que está muerto' o si 'el mundo ya no existe'.",
+    "Diferencial: el síndrome de Cotard es raro pero grave; obliga a evaluar riesgo suicida y a considerar depresión psicótica o esquizofrenia."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con despersonalización (no delirante).",
+    "No evaluar riesgo suicida (alto en Cotard)."
   ],
   "examples": [
     {
@@ -78,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "4a8d87c3ef95efd5",
+    "date": "2026-12-08",
+    "content_hash": "66966f8b744a18b3",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

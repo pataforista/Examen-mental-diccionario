@@ -38,17 +38,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "Los fenómenos de pasividad son síntomas de primer rango de Schneider; sugieren esquizofrenia (6A20)."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar causa orgánica (epilepsia, delirium, tóxico) en primer episodio."
     }
   ],
   "teaching_notes": [
-    "Describir fenómenos de pasividad con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'le controlan los actos' o si 'le imponen emociones'.",
+    "Diferencial: los fenómenos de pasividad son un signo de psicosis; la influencia cultural es compartida y no egodistónica."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con 'influencia' cultural o religiosa.",
+    "No explorar la pérdida de propiedad del yo (los actos se sienten 'impuestos')."
   ],
   "examples": [
     {
@@ -74,8 +78,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "0083846c5b0327bd",
+    "date": "2026-12-08",
+    "content_hash": "7dc1c569dcfb6994",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

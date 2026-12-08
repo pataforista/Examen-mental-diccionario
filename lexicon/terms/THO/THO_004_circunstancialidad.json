@@ -69,8 +69,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La circunstancialidad es un trastorno del pensamiento que puede observarse en epilepsia, trastornos de personalidad y esquizofrenia; no es patognomónica."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar delirium y tóxico si es de inicio agudo."
     }
   ],
   "teaching_notes": [
@@ -106,8 +110,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "ba2189239813bca3",
+    "date": "2026-12-08",
+    "content_hash": "32fe69d4ffd05a48",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

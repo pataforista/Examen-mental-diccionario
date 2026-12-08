@@ -28,7 +28,13 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción de capacidad, identidad o riqueza excepcionales.",
+      "Desproporción respecto a la realidad.",
+      "Convicción plena e irreductible.",
+      "Frecuente en manía (6A60) y esquizofrenia (6A20)."
+    ]
   },
   "domain_links": [
     {
@@ -40,17 +46,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Descartar episodio maníaco (6A60) y causa orgánica (TCE frontal, sífilis, hipertiroidismo) en primer episodio."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de autoestima elevada no delirante (hipomanía) y de grandiosidad culturalmente sancionada."
     }
   ],
   "teaching_notes": [
-    "Describir cristalización delirante con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar por proyectos irreales (comprar un país, ser una deidad).",
+    "Diferencial: en manía suele acompañarse de fuga de ideas e insomnio; en esquizofrenia es más bizarro y desorganizado."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con autoestima elevada no delirante.",
+    "No descartar causa orgánica en un primer episodio de grandiosidad."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -68,8 +78,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "f9c1e683fcebac25",
+    "date": "2026-12-08",
+    "content_hash": "37114e958272b0ee",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

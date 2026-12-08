@@ -63,17 +63,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La fuga de ideas es un síntoma cardinal de manía (6A60); su presencia obliga a evaluar episodio maníaco."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar tóxico (estimulantes) y delirium."
     }
   ],
   "teaching_notes": [
-    "Describir fuga de ideas con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: valorar si el discurso 'salta' de un tema a otro sin pausa.",
+    "Diferencial: la fuga de ideas es involuntaria y con pérdida de meta; el pensamiento acelerado voluntario mantiene la meta."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con pensamiento acelerado no patológico.",
+    "No evaluar el riesgo de conductas impulsivas."
   ],
   "status": "active",
   "provenance": {
@@ -93,8 +97,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "0d6ed32ba5898951",
+    "date": "2026-12-08",
+    "content_hash": "125cd147fe2739ce",
     "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

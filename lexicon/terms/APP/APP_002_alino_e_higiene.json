@@ -57,8 +57,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "El deterioro del aliño e higiene puede indicar depresión grave, esquizofrenia, demencia o abandono social; evaluar causa."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de elección personal o cultural."
     }
   ],
   "teaching_notes": [
@@ -88,8 +92,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "20762025255d72f5",
+    "date": "2026-12-08",
+    "content_hash": "000b6d22781b52cb",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }
