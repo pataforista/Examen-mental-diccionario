@@ -175,7 +175,7 @@ export const utils = {
     ctx.fillText("Diccionario de examen mental", 120, 950);
     ctx.fillStyle = indigo;
     ctx.font = '500 28px "Inter", sans-serif';
-    ctx.fillText("examenmental.pages.dev", 120, 990);
+    ctx.fillText("examen-mental.com", 120, 990);
     return new Promise(resolve => {
       canvas.toBlob(resolve, "image/png");
     });

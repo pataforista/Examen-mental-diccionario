@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://examenmental.pages.dev/sitemap.xml
+Sitemap: https://examen-mental.com/sitemap.xml
