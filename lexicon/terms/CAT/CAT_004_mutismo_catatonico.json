@@ -90,8 +90,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "c9c0ee9ec55fda35",
+    "date": "2026-12-08",
+    "content_hash": "ce38c2c07abc7b45",
     "notes": "Re-firmado por adicion de teaching_notes (emd-as2). Contenido clinico nuclear (core, risk_weight, exclusions, alerts) sin cambios."
   },
   "teaching_notes": [

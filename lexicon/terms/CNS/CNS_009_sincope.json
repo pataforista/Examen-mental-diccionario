@@ -69,7 +69,8 @@
   ],
   "teaching_notes": [
     "Recabar relato de testigos sobre pródromos (diaforesis, visión en túnel), duración de la pérdida postural y rapidez de recuperación de lucidez.",
-    "Diferenciar de crisis epiléptica generalizada (fase tónico-clónica, mordedura de lengua lateral, confusión postictal prolongada) y solicitar ECG para descartar causa cardiogénica."
+    "Diferenciar de crisis epiléptica generalizada (fase tónico-clónica, mordedura de lengua lateral, confusión postictal prolongada) y solicitar ECG para descartar causa cardiogénica.",
+    "El síncope convulsivo (breves mioclonías por hipoperfusión cerebral) puede simular una crisis epiléptica; el diferenciador sigue siendo la recuperación rápida y completa, sin confusión postictal prolongada."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -85,9 +86,9 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-03",
-    "content_hash": "7b56c6a05af5b45b",
-    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "87a6eb2f7b12289e",
+    "notes": "Sello CACB 2026-12-08: perlas docentes opcionales aplicadas (síncope convulsivo; contexto depresión/TOC/pródromo)"
   },
   "differential_context": [
     {

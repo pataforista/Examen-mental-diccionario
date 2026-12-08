@@ -6,7 +6,7 @@
 
 ## 0. Correcciones aplicadas (2026-12-05) y pendientes
 
-**Aplicado en 63 términos.** Todos quedan como «cambió tras revisarse» hasta que los firmes de nuevo; la ficha no muestra «Revisado» mientras tanto. Lista: `npm run term:review -- --listar`.
+**Aplicado en 63 términos y re-firmado el 2026-12-08.** Dictamen CACB 2026-12-08: *aprobado con observaciones menores*; verificado HIS_007 sin duplicar y esquema de mappings sin dependencia de campos vacíos. Se aplicaron además las dos perlas docentes opcionales del dictamen: CNS_009 (síncope convulsivo) y AFF_001 (contexto depresión/TOC/pródromo). `npm run validate`: 0 errores, 0 avisos. El documento de trabajo `revision-pendiente-2026-12.md` se eliminó por obsoleto (queda en el historial git).
 
 - Inglés mezclado («with», «and») traducido en 21 términos.
 - Errores conceptuales corregidos: AFF_001, CNS_009, COG_002, MEM_011, HIS_005, HIS_007, HIS_008, DEL_002, DEL_003, SELF_001, SELF_006, SPE_009, TALD_014, TALD_015, VOL_004 (incluida la contradicción con NEU_007), CAT_004 y PER_009.

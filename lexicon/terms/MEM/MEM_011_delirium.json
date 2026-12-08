@@ -119,8 +119,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-03",
-    "content_hash": "bcee8770308af582",
+    "date": "2026-12-08",
+    "content_hash": "41935b615bf9d23d",
     "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   },
   "differential_context": [
