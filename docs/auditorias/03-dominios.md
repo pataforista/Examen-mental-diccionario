@@ -116,7 +116,7 @@ Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar est
 | MOT_004 · Catalepsia <!-- k:e201d08154 --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MOT_005 · Discinesia <!-- k:12be23ceba --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | MOT_007 · Estereotipia <!-- k:fb1d451a8b --> | expresión principal en DOM-04, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
-| NEG_001 · Aislamiento/retraimiento social (social withdrawal/asociality) <!-- k:1d50411b96 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
+| NEG_001 · Aislamiento/retraimiento social <!-- k:1d50411b96 --> | expresión principal en DOM-09, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEG_002 · Alogia <!-- k:d56f8b094a --> | expresión principal en DOM-05, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEG_003 · Deterioro o descuido grave del autocuidado/higiene (síndrome negativo/defecto) <!-- k:50cd95f8e2 --> | expresión principal en DOM-02, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |
 | NEU_003 · Síndrome de Charles Bonnet <!-- k:a4b79fa5fe --> | expresión principal en DOM-08, sin entrada en sus listas. Para agregarla: npm run term:new … o term_links del dominio |  |

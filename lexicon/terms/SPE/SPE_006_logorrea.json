@@ -17,10 +17,10 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Aumento excesivo en la cantidad y velocidad del lenguaje hablado, que resulta difícil de interrumpir y a menudo asocia presión del habla.",
+    "core": "Aumento excesivo en la cantidad y velocidad del lenguaje hablado; suele coexistir con la presión del habla (SPE_010), que es la que añade la urgencia incoercible y la dificultad para interrumpir.",
     "required_features": [
       "flujo verbal continuo",
-      "dificultad para ser interrumpido",
+      "cantidad de habla muy por encima de la necesaria",
       "aceleración del ritmo"
     ],
     "subjective_marker": "El paciente siente una necesidad imperiosa de hablar sin parar.",
@@ -90,8 +90,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "6a9212c855d0e554",
-    "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "0f9aa00317354f24",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

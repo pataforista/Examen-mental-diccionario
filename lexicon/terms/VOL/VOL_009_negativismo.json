@@ -17,7 +17,7 @@
   "granularity": "atomic",
   "risk_weight": 2,
   "definition_clinical": {
-    "core": "Resistencia obstinada, inmotivada y frecuentemente automática a todas las instrucciones, sugerencias o intentos de movilización externa. Puede ser pasivo (hacer nada) o activo (hacer lo exactamente opuesto). Signo cardinal de la catatonía.",
+    "core": "Resistencia obstinada, inmotivada y frecuentemente automática a todas las instrucciones, sugerencias o intentos de movilización externa. Puede ser pasivo (hacer nada) o activo (hacer lo exactamente opuesto). Signo cardinal de la catatonia.",
     "required_features": [
       "resistencia a instrucciones/movimientos",
       "inmotivada (sin razón lógica aparente)",
@@ -84,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "a1de50fdea1c6d73",
-    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "656e6b78fae4051d",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

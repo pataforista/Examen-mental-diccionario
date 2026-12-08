@@ -25,6 +25,15 @@
 - Nombre canónico en inglés de NEG_001: cambiarlo afecta a las listas de dominios que enlazan por nombre.
 - OSCE: síndromes de 010/018 (abstinencia) y 014/015/035 (falta una categoría de impulsividad en el motor), y las comprobaciones de 034.
 
+**Decisiones de taxonomía/estilo aplicadas (2026-12-08, emd-950, aprobadas por el usuario):**
+- Ortografía: «catatonia» y «delirium» sin tilde en todo el léxico (7 archivos; los documentos históricos conservan su grafía).
+- DEL_012 y DEL_016: risk_weight 0 → 2 (alerta clínica/vigilancia estrecha). La escala 0-5 ya estaba definida en `taxonomy/controlled_vocabularies.json` (la nota «sigue pendiente la definición» de la sección 2 quedó obsoleta); ARC_018 permanece en 0 por ser concepto histórico.
+- ARC_016 → `concepto_historico`; PER_015 → `fenómeno`.
+- AKT_001: riesgo autolítico sacado de exclusiones (es complicación, no diferencial); el matiz se movió a la alerta `suicide_risk`.
+- INS_003: «disminuye casi a cero el insight» suavizado; SPE_006 sin «difícil de interrumpir» (rasgo exclusivo de SPE_010).
+- NEG_001: nombre canónico «Aislamiento/retraimiento social» (el inglés pasa a sinónimos); archivo renombrado.
+- Decisiones OSCE aprobadas (pendientes de implementar en emd-8g4): diferenciar los 4 pares duplicados; crear «síndrome tóxico/por abstinencia» (~90) y «síndrome externalizante/impulsivo» (~58) en `domains/syndrome_id_registry.json`.
+
 ## 1. Prioridad alta: errores que la ficha muestra hoy
 
 | ID | Término | Problema | Acción sugerida |

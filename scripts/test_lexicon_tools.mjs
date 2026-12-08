@@ -57,7 +57,7 @@ check(bad.code === 1 && /no se escribió nada/.test(bad.out), "un tipo fuera del
 
 fs.rmSync(dir, { recursive: true, force: true });
 
-// 4. Regresión de recalibración risk_weight (Commit D): 15 términos + distribución 0..5.
+// 4. Regresión de recalibración risk_weight (Commit D + emd-950: DEL_012/DEL_016 subidos 0→2): 15 términos + distribución 0..5.
 const bundle = JSON.parse(fs.readFileSync(path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../lexicon/lexicon_bundle.json"), "utf8"));
 const byId = Object.fromEntries(bundle.terms.map(t => [t.term_id, t]));
 const expectedRisk = {
@@ -69,7 +69,7 @@ const expectedRisk = {
 const riskDiffs = Object.entries(expectedRisk).filter(([id, w]) => byId[id]?.risk_weight !== w).map(([id, w]) => `${id}=${byId[id]?.risk_weight} (esperado ${w})`);
 check(riskDiffs.length === 0, "recalibración risk_weight de los 21 términos", riskDiffs.join(", "));
 const dist = [0, 1, 2, 3, 4, 5].map(w => bundle.terms.filter(t => t.risk_weight === w).length);
-check(dist.join("/") === "111/114/43/6/4/7", `distribución risk_weight 0..5 = ${dist.join("/")}`, "esperado 111/114/43/6/4/7");
+check(dist.join("/") === "109/114/45/6/4/7", `distribución risk_weight 0..5 = ${dist.join("/")}`, "esperado 109/114/45/6/4/7");
 
 // 5. Snapshot textual de 15 definiciones críticas (evita cambios accidentales en definition_clinical.core).
 const coreSnapshot = {

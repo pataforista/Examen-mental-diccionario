@@ -41,7 +41,7 @@ Lee el término en la página de revisión (o en su archivo). Para cada campo:
 | **Sinónimos** | De uso real (pacientes, colegas, tradición clínica). Ninguno debe ser el nombre de otro término; un tipo (micropsia) no es sinónimo de su categoría (distorsión perceptiva). |
 | **Dominios** | El dominio donde se expresa principalmente y, si aplica, los secundarios con su relación. |
 | **Exclusiones** | Los diferenciales que de verdad se confunden en clínica, cada uno con su razón. Comprueba que el ID lleve al término nombrado. |
-| **Riesgo (0–5)** | Coherente con el resto del diccionario. **Hoy la escala no tiene definición escrita para los niveles 3 a 5** (ver [taxonomía](auditorias/06-taxonomia.md)): hasta que se defina, anota en la nota de revisión si el nivel te parece discutible. |
+| **Riesgo (0–5)** | Coherente con el resto del diccionario. La escala está definida en `taxonomy/controlled_vocabularies.json` (`risk_weight_levels`, criterios 0–5): si el nivel te parece discutible, anótalo en la nota de revisión. |
 | **Alertas** | Para riesgo alto: una conducta concreta («si hay plan + acceso a medios + horizonte corto, escalar a…»), no una advertencia genérica. |
 | **Código CIE-11** | Verificado en el navegador oficial (icd.who.int/browse). Mejor vacío que un código genérico forzado. |
 | **Notas docentes y errores frecuentes** | Lo que un residente suele confundir o pasar por alto; perlas breves. |

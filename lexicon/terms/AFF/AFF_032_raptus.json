@@ -57,7 +57,7 @@
     }
   ],
   "teaching_notes": [
-    "Clásico en la melancolía grave ('raptus melancólico') y en la catatonía.",
+    "Clásico en la melancolía grave ('raptus melancólico') y en la catatonia.",
     "A menudo el paciente describe una amnesia parcial del momento exacto del acto."
   ],
   "version": "1.1.0",
@@ -87,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "fcd2a595b0d8871a",
-    "notes": "Lote 4B emd-y9e (AFF_019-AFF_036): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-08",
+    "content_hash": "3f9464ab5327872e",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-08T12:59:40.465Z",
+  "generated_at": "2026-12-08T14:02:51.787Z",
   "total_terms": 285,
   "terms": [
     {
@@ -2984,7 +2984,7 @@
         }
       ],
       "teaching_notes": [
-        "Clásico en la melancolía grave ('raptus melancólico') y en la catatonía.",
+        "Clásico en la melancolía grave ('raptus melancólico') y en la catatonia.",
         "A menudo el paciente describe una amnesia parcial del momento exacto del acto."
       ],
       "version": "1.1.0",
@@ -3014,7 +3014,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -3516,7 +3516,7 @@
         },
         {
           "type": "suicide_risk",
-          "message": "La acatisia severa se asocia a suicidio impulsivo incluso en ausencia de depresión."
+          "message": "La acatisia severa se asocia a suicidio impulsivo incluso en ausencia de depresión. Es una complicación, no un diagnóstico diferencial: evaluar el riesgo autolítico (RSK_001) y tratar la causa farmacológica sin subir la dosis."
         }
       ],
       "examples": [
@@ -3547,11 +3547,6 @@
           "term_id": "MOT_005",
           "canonical_name": "Discinesia",
           "reason": "La discinesia consiste en movimientos involuntarios anormales sin urgencia subjetiva; la acatisia combina inquietud interna penosa con necesidad imperiosa de moverse."
-        },
-        {
-          "term_id": "RSK_001",
-          "canonical_name": "Riesgo autolítico (general)",
-          "reason": "La acatisia severa puede desencadenar desesperación y conductas suicidas impulsivas; diferenciar el riesgo autolítico del cuadro motor para tratar la causa farmacológica sin subir la dosis."
         },
         {
           "term_id": "MOT_012",
@@ -5098,7 +5093,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -5165,7 +5160,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-08"
       }
     },
     {
@@ -6401,7 +6396,7 @@
       "granularity": "composite",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Estado caracterizado por una dramática y severa disminución de las reacciones o de la responsividad psicomotora hacia los estímulos ambientales, manteniendo simultáneamente la integridad básica y normalidad del nivel de alerta neurológico subyacente (el individuo parece estar despierto y consciente de su entorno, aunque no responde verbalmente y raramente interacciona o se mueve volitivamente de modo espontáneo). Frecuente en Catatonía profunda, Depresión Melancólica Extrema, Psicosis agudas masivas y cuadros disociativos profundos.",
+        "core": "Estado caracterizado por una dramática y severa disminución de las reacciones o de la responsividad psicomotora hacia los estímulos ambientales, manteniendo simultáneamente la integridad básica y normalidad del nivel de alerta neurológico subyacente (el individuo parece estar despierto y consciente de su entorno, aunque no responde verbalmente y raramente interacciona o se mueve volitivamente de modo espontáneo). Frecuente en Catatonia profunda, Depresión Melancólica Extrema, Psicosis agudas masivas y cuadros disociativos profundos.",
         "required_features": [
           "inmovilidad acinética casi total",
           "mutismo acompañante",
@@ -6492,7 +6487,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -8560,7 +8555,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 0,
+      "risk_weight": 2,
       "definition_clinical": {
         "core": "Convicción delirante de agravio que conduce a litigiosidad y quejas persistentes.",
         "required_features": [
@@ -8889,7 +8884,7 @@
       ],
       "term_kind": "síntoma",
       "granularity": "atomic",
-      "risk_weight": 0,
+      "risk_weight": 2,
       "definition_clinical": {
         "core": "Convicción delirante de que una persona (usualmente de estatus superior) está enamorada del paciente.",
         "required_features": [
@@ -10977,7 +10972,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Cualidad de un síntoma, impulso, idea o rasgo patológico por la cual el paciente lo percibe como aceptable, familiar, justificado y no conflictivo con su propia identidad, valores y auto-esquema subyacente. Fundamental en trastornos de personalidad, delirios y anorexia nerviosa. Disminuye casi a cero el insight.",
+        "core": "Cualidad de un síntoma, impulso, idea o rasgo patológico por la cual el paciente lo percibe como aceptable, familiar, justificado y no conflictivo con su propia identidad, valores y auto-esquema subyacente. Fundamental en trastornos de personalidad, delirios y anorexia nerviosa. Reduce de forma marcada el insight, aunque no de manera absoluta.",
         "required_features": [
           "concordancia entre el síntoma y la identidad del sujeto",
           "ausencia de conflicto interno",
@@ -11034,7 +11029,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -14850,7 +14845,7 @@
       "alerts": [
         {
           "type": "diagnostic_critical",
-          "message": "Signo cardinal de catatonía; requiere evaluación urgente de causas orgánicas o psiquiátricas graves."
+          "message": "Signo cardinal de catatonia; requiere evaluación urgente de causas orgánicas o psiquiátricas graves."
         }
       ],
       "teaching_notes": [
@@ -14887,7 +14882,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {
@@ -15503,8 +15498,18 @@
     },
     {
       "term_id": "NEG_001",
-      "canonical_name": "Aislamiento/retraimiento social (social withdrawal/asociality)",
+      "canonical_name": "Aislamiento/retraimiento social",
       "synonyms_and_slang": [
+        {
+          "term": "social withdrawal",
+          "context": "clinical_bilingual",
+          "locale": "en"
+        },
+        {
+          "term": "asociality",
+          "context": "clinical_bilingual",
+          "locale": "en"
+        },
         {
           "term": "Asocialidad primaria patológica",
           "context": "clínico",
@@ -18425,7 +18430,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "síntoma",
+      "term_kind": "fenómeno",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -22376,7 +22381,7 @@
         {
           "term_id": "CAT_001",
           "canonical_name": "Catatonia maligna",
-          "reason": "La catatonía maligna no requiere exposición a neurolépticos y suele presentar signos catatónicos nucleares."
+          "reason": "La catatonia maligna no requiere exposición a neurolépticos y suele presentar signos catatónicos nucleares."
         }
       ],
       "alerts": [
@@ -22387,7 +22392,7 @@
       ],
       "teaching_notes": [
         "El laboratorio (CPK) no sustituye el reconocimiento clínico, pero refuerza el diferencial frente a otras causas de fiebre y rigidez.",
-        "Considerar diferencial con catatonía maligna y causas infecciosas/metabólicas."
+        "Considerar diferencial con catatonia maligna y causas infecciosas/metabólicas."
       ],
       "cognitive_pitfalls": [
         "Atribuir la fiebre a infección y retrasar el reconocimiento del síndrome.",
@@ -22414,7 +22419,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -23172,10 +23177,10 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Aumento excesivo en la cantidad y velocidad del lenguaje hablado, que resulta difícil de interrumpir y a menudo asocia presión del habla.",
+        "core": "Aumento excesivo en la cantidad y velocidad del lenguaje hablado; suele coexistir con la presión del habla (SPE_010), que es la que añade la urgencia incoercible y la dificultad para interrumpir.",
         "required_features": [
           "flujo verbal continuo",
-          "dificultad para ser interrumpido",
+          "cantidad de habla muy por encima de la necesaria",
           "aceleración del ritmo"
         ],
         "subjective_marker": "El paciente siente una necesidad imperiosa de hablar sin parar.",
@@ -23245,7 +23250,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-08"
       }
     },
     {
@@ -26790,7 +26795,7 @@
       "granularity": "atomic",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Imitación automática, repetitiva y no intencional de los movimientos o posturas de otra persona. El sujeto no puede suprimir la tendencia a imitar, reflejando una falla en la inhibición frontal de los 'esquemas de acción' observados. Frecuente en catatonía, Tourette y delírium.",
+        "core": "Imitación automática, repetitiva y no intencional de los movimientos o posturas de otra persona. El sujeto no puede suprimir la tendencia a imitar, reflejando una falla en la inhibición frontal de los 'esquemas de acción' observados. Frecuente en catatonia, Tourette y delirium.",
         "required_features": [
           "imitación motora",
           "naturaleza automática/no voluntaria",
@@ -26852,7 +26857,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       },
       "differential_context": [
         {
@@ -26885,7 +26890,7 @@
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Tono muscular característico donde el paciente permite ser moldeado por el examinador en posturas bizarras, ofreciendo una resistencia inicial leve, plástica y constante (como moldear cera), manteniendo luego la postura antigravitatoria impuesta por tiempo prolongado. Signo muy característico de catatonía.",
+        "core": "Tono muscular característico donde el paciente permite ser moldeado por el examinador en posturas bizarras, ofreciendo una resistencia inicial leve, plástica y constante (como moldear cera), manteniendo luego la postura antigravitatoria impuesta por tiempo prolongado. Signo muy característico de catatonia.",
         "required_features": [
           "resistencia plástica al movimiento pasivo inicial",
           "mantenimiento de la postura impuesta"
@@ -27257,7 +27262,7 @@
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Resistencia obstinada, inmotivada y frecuentemente automática a todas las instrucciones, sugerencias o intentos de movilización externa. Puede ser pasivo (hacer nada) o activo (hacer lo exactamente opuesto). Signo cardinal de la catatonía.",
+        "core": "Resistencia obstinada, inmotivada y frecuentemente automática a todas las instrucciones, sugerencias o intentos de movilización externa. Puede ser pasivo (hacer nada) o activo (hacer lo exactamente opuesto). Signo cardinal de la catatonia.",
         "required_features": [
           "resistencia a instrucciones/movimientos",
           "inmotivada (sin razón lógica aparente)",
@@ -27324,7 +27329,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     }
   ]

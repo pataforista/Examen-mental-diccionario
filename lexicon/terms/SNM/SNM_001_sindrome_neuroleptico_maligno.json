@@ -78,7 +78,7 @@
     {
       "term_id": "CAT_001",
       "canonical_name": "Catatonia maligna",
-      "reason": "La catatonía maligna no requiere exposición a neurolépticos y suele presentar signos catatónicos nucleares."
+      "reason": "La catatonia maligna no requiere exposición a neurolépticos y suele presentar signos catatónicos nucleares."
     }
   ],
   "alerts": [
@@ -89,7 +89,7 @@
   ],
   "teaching_notes": [
     "El laboratorio (CPK) no sustituye el reconocimiento clínico, pero refuerza el diferencial frente a otras causas de fiebre y rigidez.",
-    "Considerar diferencial con catatonía maligna y causas infecciosas/metabólicas."
+    "Considerar diferencial con catatonia maligna y causas infecciosas/metabólicas."
   ],
   "cognitive_pitfalls": [
     "Atribuir la fiebre a infección y retrasar el reconocimiento del síndrome.",
@@ -116,8 +116,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "5c8a8f9dfc2c4f19",
-    "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-08",
+    "content_hash": "ef751b10458b3029",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

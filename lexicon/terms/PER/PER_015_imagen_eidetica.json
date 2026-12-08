@@ -13,7 +13,7 @@
       "locale": "es"
     }
   ],
-  "term_kind": "síntoma",
+  "term_kind": "fenómeno",
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
@@ -87,7 +87,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "a52bce6219d1d820",
-    "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
+    "content_hash": "6197405728ebeca9",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

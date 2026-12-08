@@ -48,7 +48,7 @@
   "alerts": [
     {
       "type": "diagnostic_critical",
-      "message": "Signo cardinal de catatonía; requiere evaluación urgente de causas orgánicas o psiquiátricas graves."
+      "message": "Signo cardinal de catatonia; requiere evaluación urgente de causas orgánicas o psiquiátricas graves."
     }
   ],
   "teaching_notes": [
@@ -85,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "915f7f72318962a6",
-    "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-08",
+    "content_hash": "06f085b83dc99540",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

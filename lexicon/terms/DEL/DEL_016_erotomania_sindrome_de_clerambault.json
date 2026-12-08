@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 0,
+  "risk_weight": 2,
   "definition_clinical": {
     "core": "Convicción delirante de que una persona (usualmente de estatus superior) está enamorada del paciente.",
     "required_features": [
@@ -83,7 +83,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "a00b0d610495b202",
-    "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
+    "content_hash": "c36930787197ae02",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

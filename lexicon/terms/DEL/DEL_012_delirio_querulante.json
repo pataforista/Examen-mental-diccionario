@@ -10,7 +10,7 @@
   ],
   "term_kind": "síntoma",
   "granularity": "atomic",
-  "risk_weight": 0,
+  "risk_weight": 2,
   "definition_clinical": {
     "core": "Convicción delirante de agravio que conduce a litigiosidad y quejas persistentes.",
     "required_features": [
@@ -73,7 +73,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "462cacd195aad575",
-    "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
+    "content_hash": "fcc78b95a87b3ff9",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

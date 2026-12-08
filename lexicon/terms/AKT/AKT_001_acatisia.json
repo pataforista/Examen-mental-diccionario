@@ -65,7 +65,7 @@
     },
     {
       "type": "suicide_risk",
-      "message": "La acatisia severa se asocia a suicidio impulsivo incluso en ausencia de depresión."
+      "message": "La acatisia severa se asocia a suicidio impulsivo incluso en ausencia de depresión. Es una complicación, no un diagnóstico diferencial: evaluar el riesgo autolítico (RSK_001) y tratar la causa farmacológica sin subir la dosis."
     }
   ],
   "examples": [
@@ -96,11 +96,6 @@
       "term_id": "MOT_005",
       "canonical_name": "Discinesia",
       "reason": "La discinesia consiste en movimientos involuntarios anormales sin urgencia subjetiva; la acatisia combina inquietud interna penosa con necesidad imperiosa de moverse."
-    },
-    {
-      "term_id": "RSK_001",
-      "canonical_name": "Riesgo autolítico (general)",
-      "reason": "La acatisia severa puede desencadenar desesperación y conductas suicidas impulsivas; diferenciar el riesgo autolítico del cuadro motor para tratar la causa farmacológica sin subir la dosis."
     },
     {
       "term_id": "MOT_012",
@@ -135,7 +130,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "83e349c108cb3ba8",
-    "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
+    "content_hash": "af6b1cb10193a073",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }

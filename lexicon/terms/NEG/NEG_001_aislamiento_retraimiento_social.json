@@ -1,7 +1,17 @@
 {
   "term_id": "NEG_001",
-  "canonical_name": "Aislamiento/retraimiento social (social withdrawal/asociality)",
+  "canonical_name": "Aislamiento/retraimiento social",
   "synonyms_and_slang": [
+    {
+      "term": "social withdrawal",
+      "context": "clinical_bilingual",
+      "locale": "en"
+    },
+    {
+      "term": "asociality",
+      "context": "clinical_bilingual",
+      "locale": "en"
+    },
     {
       "term": "Asocialidad primaria patológica",
       "context": "clínico",
@@ -67,8 +77,8 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "559ec63524a7e593",
-    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
+    "content_hash": "4195a967607497a6",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   },
   "differential_context": [
     {

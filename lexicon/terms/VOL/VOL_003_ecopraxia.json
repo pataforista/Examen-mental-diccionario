@@ -17,7 +17,7 @@
   "granularity": "atomic",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Imitación automática, repetitiva y no intencional de los movimientos o posturas de otra persona. El sujeto no puede suprimir la tendencia a imitar, reflejando una falla en la inhibición frontal de los 'esquemas de acción' observados. Frecuente en catatonía, Tourette y delírium.",
+    "core": "Imitación automática, repetitiva y no intencional de los movimientos o posturas de otra persona. El sujeto no puede suprimir la tendencia a imitar, reflejando una falla en la inhibición frontal de los 'esquemas de acción' observados. Frecuente en catatonia, Tourette y delirium.",
     "required_features": [
       "imitación motora",
       "naturaleza automática/no voluntaria",
@@ -79,9 +79,9 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "68424b39b2db3a8a",
-    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "05734dad0e02c22a",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   },
   "differential_context": [
     {

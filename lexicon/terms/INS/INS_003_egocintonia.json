@@ -17,7 +17,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Cualidad de un síntoma, impulso, idea o rasgo patológico por la cual el paciente lo percibe como aceptable, familiar, justificado y no conflictivo con su propia identidad, valores y auto-esquema subyacente. Fundamental en trastornos de personalidad, delirios y anorexia nerviosa. Disminuye casi a cero el insight.",
+    "core": "Cualidad de un síntoma, impulso, idea o rasgo patológico por la cual el paciente lo percibe como aceptable, familiar, justificado y no conflictivo con su propia identidad, valores y auto-esquema subyacente. Fundamental en trastornos de personalidad, delirios y anorexia nerviosa. Reduce de forma marcada el insight, aunque no de manera absoluta.",
     "required_features": [
       "concordancia entre el síntoma y la identidad del sujeto",
       "ausencia de conflicto interno",
@@ -74,8 +74,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "9855921784f1e7e4",
-    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "bd186c58a314edf8",
+    "notes": "emd-950: decisiones de taxonomia/estilo aprobadas y aplicadas 2026-12-08"
   }
 }
