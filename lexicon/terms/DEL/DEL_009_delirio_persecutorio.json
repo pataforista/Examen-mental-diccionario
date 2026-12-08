@@ -68,6 +68,10 @@
     "snomed_ct": {
       "concept_id": "71363004",
       "preferred_term": "Persecutory delusion (finding)"
+    },
+    "cie11": {
+      "code": "MB26.07",
+      "label": "Persecutory delusion"
     }
   },
   "clinical_assessment": {
@@ -94,7 +98,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "4b847d31dd98d54d",
+    "content_hash": "af5cdc93d8c3bd2e",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

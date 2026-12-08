@@ -67,7 +67,8 @@
     "snomed_ct": {
       "concept_id": "247659001",
       "preferred_term": "Eidetic imagery (finding)"
-    }
+    },
+    "cie11": {}
   },
   "clinical_assessment": {
     "recommended_scales": []
@@ -87,7 +88,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "a52bce6219d1d820",
+    "content_hash": "b9ef209c987ecfdb",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

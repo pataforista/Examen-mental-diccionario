@@ -63,6 +63,10 @@
     "snomed_ct": {
       "concept_id": "247670002",
       "preferred_term": "Extracampine hallucination (finding)"
+    },
+    "cie11": {
+      "code": "MB27.2Y",
+      "label": "Other specified hallucinations"
     }
   },
   "clinical_assessment": {
@@ -82,7 +86,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "fe2ee16fd230b725",
+    "content_hash": "e94000c7bd2acb82",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

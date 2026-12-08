@@ -90,7 +90,8 @@
   "cognitive_pitfalls": [],
   "mappings": {
     "cie11": {
-      "code": "MB24.5"
+      "code": "6A70",
+      "label": "Single episode depressive disorder"
     },
     "snomed_ct": {
       "concept_id": "35489007"
@@ -101,8 +102,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "7a0d24d17ca21e16",
+    "date": "2026-12-08",
+    "content_hash": "4aa1cda06fdd0bd1",
     "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
   }
 }

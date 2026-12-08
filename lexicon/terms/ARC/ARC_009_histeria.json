@@ -69,10 +69,7 @@
   "version": "1.1.0",
   "mappings": {
     "cie11": {},
-    "snomed_ct": {
-      "concept_id": "24982006",
-      "preferred_term": "Histrionic personality disorder (clinical semantic link)"
-    }
+    "snomed_ct": {}
   },
   "clinical_assessment": {
     "recommended_scales": []
@@ -91,8 +88,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "d1e702cb05caee7d",
+    "date": "2026-12-08",
+    "content_hash": "a6d84f70f84857e8",
     "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
   }
 }

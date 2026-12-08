@@ -81,7 +81,8 @@
   "mappings": {
     "cie11": {},
     "snomed_ct": {
-      "concept_id": "405533002"
+      "concept_id": "17842005",
+      "preferred_term": "Confabulation (finding)"
     }
   },
   "version": "1.0.0",
@@ -89,8 +90,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "5ac44341c2cb57c6",
+    "date": "2026-12-08",
+    "content_hash": "c5697d820c660fa8",
     "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
   }
 }

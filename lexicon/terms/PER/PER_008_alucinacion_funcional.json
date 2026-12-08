@@ -64,10 +64,7 @@
   ],
   "version": "1.1.0",
   "mappings": {
-    "cie11": {
-      "code": "MB27.Z",
-      "label": "Hallucinations"
-    },
+    "cie11": {},
     "snomed_ct": {
       "concept_id": "247671003",
       "preferred_term": "Functional hallucination (finding)"
@@ -96,7 +93,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "693f08a822140779",
+    "content_hash": "2c0b662c6d87544e",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

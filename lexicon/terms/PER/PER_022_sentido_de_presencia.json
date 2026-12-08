@@ -68,7 +68,8 @@
     "snomed_ct": {
       "concept_id": "247673000",
       "preferred_term": "Sense of presence (finding)"
-    }
+    },
+    "cie11": {}
   },
   "clinical_assessment": {
     "recommended_scales": []
@@ -87,7 +88,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "bf8b73ea1831f22a",
+    "content_hash": "6062262a25808deb",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

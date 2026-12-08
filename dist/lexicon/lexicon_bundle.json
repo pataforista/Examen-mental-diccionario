@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-08T23:06:37.213Z",
+  "generated_at": "2026-12-08T23:23:21.943Z",
   "total_terms": 285,
   "terms": [
     {
@@ -1232,7 +1232,8 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {
-          "code": "MB24.5"
+          "code": "6A70",
+          "label": "Single episode depressive disorder"
         },
         "snomed_ct": {
           "concept_id": "35489007"
@@ -1243,7 +1244,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -4705,10 +4706,7 @@
       "version": "1.1.0",
       "mappings": {
         "cie11": {},
-        "snomed_ct": {
-          "concept_id": "24982006",
-          "preferred_term": "Histrionic personality disorder (clinical semantic link)"
-        }
+        "snomed_ct": {}
       },
       "clinical_assessment": {
         "recommended_scales": []
@@ -4727,7 +4725,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-08"
       }
     },
     {
@@ -8442,6 +8440,10 @@
         "snomed_ct": {
           "concept_id": "71363004",
           "preferred_term": "Persecutory delusion (finding)"
+        },
+        "cie11": {
+          "code": "MB26.07",
+          "label": "Persecutory delusion"
         }
       },
       "clinical_assessment": {
@@ -12558,7 +12560,8 @@
       "mappings": {
         "cie11": {},
         "snomed_ct": {
-          "concept_id": "405533002"
+          "concept_id": "17842005",
+          "preferred_term": "Confabulation (finding)"
         }
       },
       "version": "1.0.0",
@@ -12566,7 +12569,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -12646,16 +12649,14 @@
       "cognitive_pitfalls": [],
       "mappings": {
         "cie11": {},
-        "snomed_ct": {
-          "concept_id": "405533002"
-        }
+        "snomed_ct": {}
       },
       "version": "1.0.0",
       "status": "active",
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -14028,6 +14029,10 @@
         "snomed_ct": {
           "concept_id": "62944002",
           "preferred_term": "Sopor (finding)"
+        },
+        "cie11": {
+          "code": "MB20.0",
+          "label": "Stupor"
         }
       },
       "clinical_assessment": {
@@ -17534,6 +17539,10 @@
         "snomed_ct": {
           "concept_id": "247670002",
           "preferred_term": "Extracampine hallucination (finding)"
+        },
+        "cie11": {
+          "code": "MB27.2Y",
+          "label": "Other specified hallucinations"
         }
       },
       "clinical_assessment": {
@@ -17621,10 +17630,7 @@
       ],
       "version": "1.1.0",
       "mappings": {
-        "cie11": {
-          "code": "MB27.Z",
-          "label": "Hallucinations"
-        },
+        "cie11": {},
         "snomed_ct": {
           "concept_id": "247671003",
           "preferred_term": "Functional hallucination (finding)"
@@ -18484,7 +18490,8 @@
         "snomed_ct": {
           "concept_id": "247659001",
           "preferred_term": "Eidetic imagery (finding)"
-        }
+        },
+        "cie11": {}
       },
       "clinical_assessment": {
         "recommended_scales": []
@@ -18729,6 +18736,10 @@
         "snomed_ct": {
           "concept_id": "421801003",
           "preferred_term": "Micropsia (symptom)"
+        },
+        "cie11": {
+          "code": "9D54",
+          "label": "Visual illusions"
         }
       },
       "clinical_assessment": {
@@ -19136,7 +19147,8 @@
         "snomed_ct": {
           "concept_id": "247673000",
           "preferred_term": "Sense of presence (finding)"
-        }
+        },
+        "cie11": {}
       },
       "clinical_assessment": {
         "recommended_scales": []
@@ -22292,13 +22304,18 @@
       },
       "mappings": {
         "cie11": {
-          "code": "EH60"
+          "code": "8D85",
+          "label": "Autonomic nervous system disorder due to substances"
+        },
+        "snomed_ct": {
+          "concept_id": "371089000",
+          "preferred_term": "Serotonin syndrome (disorder)"
         }
       },
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -22413,13 +22430,18 @@
       },
       "mappings": {
         "cie11": {
-          "code": "EH60"
+          "code": "8A0Y",
+          "label": "Other specified movement disorders"
+        },
+        "snomed_ct": {
+          "concept_id": "15244003",
+          "preferred_term": "Neuroleptic malignant syndrome (disorder)"
         }
       },
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
