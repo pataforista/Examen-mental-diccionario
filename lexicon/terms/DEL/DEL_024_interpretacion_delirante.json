@@ -68,8 +68,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "ceb6ff7d28ce32a6",
+    "date": "2026-12-08",
+    "content_hash": "5ba6aeac2b6a3b00",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

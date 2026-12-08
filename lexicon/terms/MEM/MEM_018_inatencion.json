@@ -74,8 +74,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "83756453f2f90768",
+    "date": "2026-12-08",
+    "content_hash": "ea8aea79f32e4627",
     "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
   }
 }

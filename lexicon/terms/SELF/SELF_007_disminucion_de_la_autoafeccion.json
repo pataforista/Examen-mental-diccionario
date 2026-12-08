@@ -110,8 +110,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "c7da5f5b76c992fe",
+    "date": "2026-12-08",
+    "content_hash": "5e211ab61c57ebf0",
     "notes": "Lote 9 emd-y9e (CNT/INS/JUD/SELF): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

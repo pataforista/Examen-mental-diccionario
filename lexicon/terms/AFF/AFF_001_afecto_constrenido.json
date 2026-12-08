@@ -98,7 +98,8 @@
   ],
   "teaching_notes": [
     "Es un estado intermedio en el gradiente de reducción afectiva.",
-    "Útil para seguimiento longitudinal más que para diagnóstico puntual."
+    "Útil para seguimiento longitudinal más que para diagnóstico puntual.",
+    "Frecuente en depresión, TOC y pródromo esquizofrénico; diferenciarlo del embotamiento afectivo, más intenso y con reactividad comprometida."
   ],
   "cognitive_pitfalls": [
     "Etiquetar como 'normal' una reducción clara del rango afectivo.",
@@ -131,8 +132,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "cba2f51d38950237",
-    "notes": "Lote 4A emd-y9e (AFF_001-AFF_018): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-08",
+    "content_hash": "adaad6105cf6e4ae",
+    "notes": "Sello CACB 2026-12-08: perlas docentes opcionales aplicadas (síncope convulsivo; contexto depresión/TOC/pródromo)"
   }
 }
