@@ -109,14 +109,19 @@
   },
   "mappings": {
     "cie11": {
-      "code": "EH60"
+      "code": "8D85",
+      "label": "Autonomic nervous system disorder due to substances"
+    },
+    "snomed_ct": {
+      "concept_id": "371089000",
+      "preferred_term": "Serotonin syndrome (disorder)"
     }
   },
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "8af196d2694c021e",
+    "date": "2026-12-08",
+    "content_hash": "51a012ffd1422a21",
     "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
   }
 }

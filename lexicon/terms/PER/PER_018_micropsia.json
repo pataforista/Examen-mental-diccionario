@@ -63,6 +63,10 @@
     "snomed_ct": {
       "concept_id": "421801003",
       "preferred_term": "Micropsia (symptom)"
+    },
+    "cie11": {
+      "code": "9D54",
+      "label": "Visual illusions"
     }
   },
   "clinical_assessment": {
@@ -83,7 +87,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "f4d6d52133a498c7",
+    "content_hash": "4d7c901f3ba9406d",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }
