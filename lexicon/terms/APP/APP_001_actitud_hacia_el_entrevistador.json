@@ -41,8 +41,12 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Una actitud hostil o evasiva puede reflejar suspicacia delirante, delirium o trastorno de personalidad; explorar la causa."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de rasgos culturales o de personalidad no patológicos."
     }
   ],
   "teaching_notes": [
@@ -72,8 +76,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "d71e7cd1700dddaf",
+    "date": "2026-12-08",
+    "content_hash": "493069abac578377",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

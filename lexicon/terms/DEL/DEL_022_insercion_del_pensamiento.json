@@ -43,17 +43,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La inserción del pensamiento es un síntoma de primer rango de Schneider; sugiere esquizofrenia (6A20)."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar causa orgánica (epilepsia, delirium, tóxico) en primer episodio."
     }
   ],
   "teaching_notes": [
-    "Describir inserción del pensamiento con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'le meten pensamientos en la cabeza'.",
+    "Diferencial: la inserción del pensamiento es un fenómeno de pasividad; las obsesiones son egodistónicas y reconocidas como propias."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con 'pensamientos intrusivos' (obsesiones) o con 'inspiración' creativa.",
+    "No explorar la convicción de que el pensamiento es 'ajeno' e 'impuesto'."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -76,8 +80,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "beb5f08e64da22a7",
+    "date": "2026-12-08",
+    "content_hash": "944e9fdc18535742",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

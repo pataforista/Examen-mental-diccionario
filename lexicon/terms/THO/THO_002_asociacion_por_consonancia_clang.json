@@ -38,7 +38,13 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Asociación de ideas por el sonido de las palabras (rimas, aliteraciones).",
+      "Pérdida del hilo conductor.",
+      "Frecuente en manía (6A60) y esquizofrenia (6A20).",
+      "Puede ser involuntario."
+    ]
   },
   "domain_links": [
     {
@@ -61,17 +67,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La asociación por consonancia (clang) es un signo de desorganización; sugiere manía o esquizofrenia."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar tóxico (estimulantes) y delirium."
     }
   ],
   "teaching_notes": [
-    "Describir asociación por consonancia (clang) con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: observar si el paciente 'rima' o 'alitera' sin sentido.",
+    "Diferencial: el clang es involuntario; el juego de palabras es voluntario y contextualizado."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con juego de palabras voluntario.",
+    "No explorar la 'pérdida de sentido' por el sonido."
   ],
   "examples": [
     {
@@ -102,8 +112,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "941ab12eef418937",
+    "date": "2026-12-08",
+    "content_hash": "a4df59cb146e0a70",
     "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   },
   "clinical_assessment": {

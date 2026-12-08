@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Voces que dialogan entre sí.",
+      "Convicción de realidad.",
+      "Frecuente en esquizofrenia (6A20).",
+      "Puede ser angustiante."
+    ],
+    "behavioral_marker": "El paciente escucha dos o más voces que conversan entre ellas."
   },
   "domain_links": [
     {
@@ -46,17 +53,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Descartar delirium (6D70) y tóxico (6C40)."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de alucinación auditiva simple."
     }
   ],
   "teaching_notes": [
-    "Describir alucinaciones auditivas dialogantes con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'las voces hablan entre ellas'.",
+    "Diferencial: las voces dialogantes son un síntoma de esquizofrenia; el pensamiento en voz alta es voluntario."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con pensamiento en voz alta.",
+    "No explorar el carácter 'dialogante' de las voces."
   ],
   "examples": [
     {
@@ -80,8 +91,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "a5edeafb02708ea7",
+    "date": "2026-12-08",
+    "content_hash": "47307d9ff762a0a4",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

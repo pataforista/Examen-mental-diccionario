@@ -47,8 +47,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "El juicio alterado puede reflejar psicosis, demencia, delirium o trastorno de personalidad; evaluar riesgo de daño."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de juicio culturalmente diferente o de decisiones vitales no patológicas."
     }
   ],
   "teaching_notes": [
@@ -72,8 +76,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "de5911d57191308a",
+    "date": "2026-12-08",
+    "content_hash": "1dc2b60d9fe1f09c",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

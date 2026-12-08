@@ -52,8 +52,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "El déficit de memoria de trabajo puede observarse en delirium, TDAH, depresión y demencia; evaluar causa."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de déficit de atención primario."
     }
   ],
   "teaching_notes": [
@@ -77,8 +81,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "ab7e34d04487d8b8",
+    "date": "2026-12-08",
+    "content_hash": "be712d5f6713104b",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

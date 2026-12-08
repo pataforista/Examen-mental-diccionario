@@ -63,8 +63,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "La ilusión es una distorsión de un estímulo real; descartar causa orgánica (delirium, tóxico) si es persistente."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de alucinación (sin estímulo)."
     }
   ],
   "teaching_notes": [
@@ -100,8 +104,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "2908ba894dc8ae64",
+    "date": "2026-12-08",
+    "content_hash": "c3e33a1d8859184f",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

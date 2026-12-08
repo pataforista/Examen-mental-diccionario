@@ -47,12 +47,12 @@
     }
   ],
   "teaching_notes": [
-    "Describir síndrome de capgras con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'su familiar es realmente quien dice ser'.",
+    "Diferencial: el síndrome de Capgras es un delirio; la prosopagnosia es un déficit neurológico sin convicción delirante."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con prosopagnosia (déficit neurológico).",
+    "No explorar la convicción de 'sustitución' por un impostor."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -75,8 +75,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "74100bbbf2b726ae",
+    "date": "2026-12-08",
+    "content_hash": "2cde2a1b75f4f79c",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

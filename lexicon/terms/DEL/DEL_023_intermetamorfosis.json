@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción de que personas conocidas han sido sustituidas por impostores.",
+      "Convicción plena e irreductible.",
+      "Frecuente en esquizofrenia y demencia.",
+      "Puede acompañarse de Capgras o Fregoli."
+    ],
+    "behavioral_marker": "El paciente afirma que su familiar 'no es el mismo' y que 'le han cambiado' por un impostor."
   },
   "domain_links": [
     {
@@ -51,17 +58,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de prosopagnosia (déficit neurológico) y de delirio de Capgras/Fregoli."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar demencia (6D80) y causa orgánica en primer episodio."
     }
   ],
   "teaching_notes": [
-    "Describir intermetamorfosis con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'su familiar es realmente quien dice ser'.",
+    "Diferencial: la intermetamorfosis es un delirio; la prosopagnosia es un déficit neurológico sin convicción delirante."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con prosopagnosia (déficit de reconocimiento facial).",
+    "No explorar la convicción de 'sustitución'."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -80,7 +91,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "9e754ab9aab1fb77",
+    "content_hash": "15c1ffbf195a8c4c",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

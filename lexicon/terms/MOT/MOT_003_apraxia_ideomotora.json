@@ -28,7 +28,13 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Dificultad para ejecutar un acto aislado a la orden (saludar, adiós).",
+      "Sin déficit motor primario.",
+      "Frecuente en lesión parietal izquierda.",
+      "Puede mejorar con imitación."
+    ]
   },
   "domain_links": [
     {
@@ -56,17 +62,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "neurological_warning",
+      "message": "La apraxia ideomotora sugiere lesión parietal izquierda; descartar ictus o tumor."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Diferenciar de déficit motor y de apraxia ideacional."
     }
   ],
   "teaching_notes": [
-    "Describir apraxia ideomotora con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: pedir al paciente que 'haga adiós con la mano' o 'use un peine'.",
+    "Diferencial: la apraxia ideomotora mejora con imitación; el déficit motor no."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con déficit motor.",
+    "No explorar la 'ejecución a la orden'."
   ],
   "examples": [
     {
@@ -90,8 +100,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "df072e4941537e3d",
+    "date": "2026-12-08",
+    "content_hash": "1704e8bf5005c1fe",
     "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

@@ -55,8 +55,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La presión de habla es un síntoma de manía (6A60); su presencia obliga a evaluar episodio maníaco."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar tóxico (estimulantes) y delirium."
     }
   ],
   "teaching_notes": [
@@ -64,8 +68,8 @@
     "Observar si resulta difícil o imposible interrumpir al paciente y si el volumen/urgencia del habla se acompaña de fuga de ideas (THO_006); diferenciar de la taquilalia ansiosa simple (interrumpible)."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con locuacidad no patológica.",
+    "No evaluar el riesgo de impulsividad."
   ],
   "examples": [
     {
@@ -97,8 +101,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "4f62931fbf320ea9",
+    "date": "2026-12-08",
+    "content_hash": "33ae3687e5d09502",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

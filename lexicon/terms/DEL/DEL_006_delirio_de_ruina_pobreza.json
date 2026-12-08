@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción de ruina económica, social o física.",
+      "Humor depresivo acompañante.",
+      "Frecuente en depresión psicótica (6A70).",
+      "Riesgo suicida elevado."
+    ],
+    "behavioral_marker": "El paciente afirma estar en la miseria, regala sus bienes o se niega a comer por 'no tener dinero'."
   },
   "domain_links": [
     {
@@ -45,12 +52,12 @@
     }
   ],
   "teaching_notes": [
-    "Describir delirio de ruina/pobreza con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar por 'ruina' y planes de subsistencia.",
+    "Diferencial: el delirio de ruina es típico de melancolía; su presencia obliga a evaluar riesgo suicida."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con preocupación económica no delirante.",
+    "No evaluar riesgo suicida (frecuente en melancolía)."
   ],
   "examples": [
     {
@@ -79,7 +86,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "d878e46cdf83c690",
+    "content_hash": "341891d19fe2731b",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

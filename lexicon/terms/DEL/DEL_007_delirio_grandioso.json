@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción de haber cometido una falta grave.",
+      "Desproporción respecto a la realidad.",
+      "Humor depresivo acompañante.",
+      "Frecuente en melancolía/depresión psicótica (6A70)."
+    ],
+    "behavioral_marker": "El paciente se confiesa culpable de tragedias familiares, pide perdón de forma persistente o se autoagrede."
   },
   "domain_links": [
     {
@@ -40,17 +47,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "safety_critical",
+      "message": "Evaluar riesgo suicida de forma urgente; el delirio de culpa es un factor de alto riesgo."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de culpa no delirante (depresión leve) y de delirio de culpa en esquizofrenia."
     }
   ],
   "teaching_notes": [
-    "Describir delirio grandioso con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar por 'pecados' o 'daños' cometidos.",
+    "Diferencial: el delirio de culpa es típico de melancolía; su presencia obliga a evaluar riesgo suicida."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con culpa no delirante (en depresión leve).",
+    "No evaluar riesgo suicida."
   ],
   "examples": [
     {
@@ -78,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "d507b10bc344ff79",
+    "date": "2026-12-08",
+    "content_hash": "545a115823b0f3c5",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

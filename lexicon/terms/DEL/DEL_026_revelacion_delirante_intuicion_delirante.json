@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción súbita e intuitiva de una 'verdad' revelada.",
+      "Convicción plena e irreductible.",
+      "Sin evidencia previa.",
+      "Frecuente en esquizofrenia y trastorno delirante."
+    ],
+    "behavioral_marker": "El paciente afirma que 'de repente lo entendió todo' y que 'le fue revelada la verdad'."
   },
   "domain_links": [
     {
@@ -40,17 +47,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La revelación delirante es un delirio primario; sugiere esquizofrenia (6A20) o trastorno delirante (6A24)."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar causa orgánica (epilepsia, delirium) en primer episodio."
     }
   ],
   "teaching_notes": [
-    "Describir revelación delirante (intuición delirante) con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar cómo 'llegó' a esa convicción (sin evidencia).",
+    "Diferencial: la revelación delirante es autóctona; el insight es un proceso reflexivo."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con 'insight' o comprensión súbita no delirante.",
+    "No explorar el carácter 'autóctono' de la revelación."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -69,7 +80,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "db413f9841677155",
+    "content_hash": "ece3a02a119a46b1",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

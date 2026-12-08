@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Percepción de que los objetos cambian de forma o tamaño.",
+      "Convicción de realidad.",
+      "Frecuente en migraña, epilepsia y tóxico.",
+      "Puede ser transitoria."
+    ],
+    "behavioral_marker": "El paciente refiere que 'las caras se deforman' o 'las cosas se tuercen'."
   },
   "domain_links": [
     {
@@ -40,17 +47,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "neurological_warning",
+      "message": "Descartar lesión occipitoparietal, epilepsia y migraña."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar tóxico y delirium."
     }
   ],
   "teaching_notes": [
-    "Describir metamorfopsia con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'las formas cambian'.",
+    "Diferencial: la metamorfopsia es una distorsión visual; la ilusión distorsiona un objeto real."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con ilusión visual.",
+    "No descartar causa neurológica."
   ],
   "examples": [
     {
@@ -75,7 +86,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "b5c80ad0254fb3ab",
+    "content_hash": "e2ab6f63caad45de",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

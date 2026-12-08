@@ -36,12 +36,12 @@
     }
   ],
   "teaching_notes": [
-    "Describir celotipia (síndrome de otelo) con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar por 'pruebas' de infidelidad y grado de convicción.",
+    "Diferencial: celos no delirantes (egosintónicos, proporcionales) vs. celotipia delirante (convicción irreductible, riesgo de homicidio)."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Asumir que la infidelidad real descarta el delirio (lo definitorio es la vía de la creencia, no la falsedad).",
+    "No evaluar riesgo de violencia hacia la pareja o terceros."
   ],
   "examples": [
     {
@@ -75,7 +75,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "c9174cd2422e35e6",
+    "content_hash": "b0d25f43a5565048",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

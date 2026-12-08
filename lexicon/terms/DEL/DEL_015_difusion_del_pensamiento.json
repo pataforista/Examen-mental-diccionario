@@ -42,17 +42,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La difusión del pensamiento es un síntoma de primer rango de Schneider; sugiere esquizofrenia (6A20), pero su especificidad es moderada."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar causa orgánica (epilepsia, delirium, tóxico) en primer episodio."
     }
   ],
   "teaching_notes": [
-    "Describir difusión del pensamiento con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'los demás pueden leerle el pensamiento' o si 'el pensamiento se le escapa'.",
+    "Diferencial: la difusión del pensamiento es un fenómeno de pasividad; el pensamiento en voz alta es voluntario."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con 'pensamiento en voz alta' o con la sensación de que otros 'adivinan' lo que piensa.",
+    "No explorar la convicción de que el pensamiento 'sale' y es 'captado' por otros."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -75,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "90f5234807aadc5c",
+    "date": "2026-12-08",
+    "content_hash": "1736ea448094960e",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

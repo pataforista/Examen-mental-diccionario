@@ -48,17 +48,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "El bloqueo del pensamiento es un síntoma de esquizofrenia (6A20); puede confundirse con distracción."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar causa orgánica (epilepsia, delirium)."
     }
   ],
   "teaching_notes": [
-    "Describir bloqueo del pensamiento con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: observar si el paciente 'se queda en blanco' a mitad de frase.",
+    "Diferencial: el bloqueo es brusco y sin causa aparente; la distracción es por estímulo externo."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con distracción atencional.",
+    "No explorar la 'interrupción brusca' del discurso."
   ],
   "status": "active",
   "provenance": {
@@ -78,8 +82,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "f894549e716eccd1",
+    "date": "2026-12-08",
+    "content_hash": "8687ddaba7b61626",
     "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

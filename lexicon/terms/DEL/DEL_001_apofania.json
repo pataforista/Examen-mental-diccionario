@@ -40,17 +40,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La apofanía (atribución de significado anómalo a estímulos neutros) es frecuente en esquizofrenia (6A20) y en el pródromo psicótico; diferenciar de ideas de referencia no delirantes."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar consumo de estimulantes/alucinógenos (6C40) y delirium (6D70) antes de atribuirla a psicosis primaria."
     }
   ],
   "teaching_notes": [
-    "Describir apofanía con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'los demás hablan de él' o si 'la televisión le manda mensajes'.",
+    "Diferencial: la apofanía es más bizarra y persistente que la suspicacia ansiosa; su presencia orienta a espectro psicótico."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir apofanía con simple suspicacia o desconfianza reactiva.",
+    "No explorar el carácter autorreferencial (el paciente se siente aludido por estímulos neutros)."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -68,8 +72,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "26b0c072a66a23b0",
+    "date": "2026-12-08",
+    "content_hash": "fd6bb44db05218d4",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

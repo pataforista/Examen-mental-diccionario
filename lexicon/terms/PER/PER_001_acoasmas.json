@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Percepción de sonido sin estímulo acústico.",
+      "Convicción de realidad.",
+      "No explicable por contexto cultural.",
+      "Frecuente en esquizofrenia y delirium."
+    ],
+    "behavioral_marker": "El paciente gira la cabeza o responde a sonidos inexistentes."
   },
   "domain_links": [
     {
@@ -46,17 +53,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Descartar delirium (6D70), epilepsia del lóbulo temporal (8A60) y tóxico (6C40)."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de ilusión auditiva (estímulo real distorsionado)."
     }
   ],
   "teaching_notes": [
-    "Describir acoasmas con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'escucha voces' y si 'está seguro de que son reales'.",
+    "Diferencial: la alucinación auditiva es sin estímulo; la ilusión distorsiona un sonido real."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con ilusión (en ésta hay estímulo real).",
+    "Asumir origen psiquiátrico sin descartar organicidad."
   ],
   "examples": [
     {
@@ -80,8 +91,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "0384fed2b8631ed8",
+    "date": "2026-12-08",
+    "content_hash": "c032f50591a07527",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

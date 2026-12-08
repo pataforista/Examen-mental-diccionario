@@ -60,8 +60,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "La tangencialidad es un trastorno del pensamiento que sugiere esquizofrenia (6A20) o manía (6A60)."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Descartar delirium y tóxico."
     }
   ],
   "teaching_notes": [
@@ -96,8 +100,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "c1cd1f21b9b52c72",
+    "date": "2026-12-08",
+    "content_hash": "b37f05fb41f28cc9",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

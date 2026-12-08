@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Sensación de perplejidad y extrañeza.",
+      "Convicción de que 'algo va a pasar' o de que 'el mundo ha cambiado'.",
+      "Precede a la cristalización del delirio.",
+      "Frecuente en pródromo psicótico."
+    ],
+    "behavioral_marker": "El paciente se muestra perplejo, con mirada extrañada, y refiere que 'todo le parece raro'."
   },
   "domain_links": [
     {
@@ -40,17 +47,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "La perplejidad delirante es un pródromo de psicosis; su presencia obliga a evaluar riesgo de descompensación."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de ansiedad y de desrealización (6B66)."
     }
   ],
   "teaching_notes": [
-    "Describir perplejidad delirante con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'siente que algo extraño va a ocurrir'.",
+    "Diferencial: la perplejidad delirante es un pródromo psicótico; la ansiedad no psicótica no conlleva la convicción de una revelación inminente."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con ansiedad o perplejidad no psicótica.",
+    "No explorar la 'sensación de revelación inminente'."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -69,7 +80,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "24ff6ecc11fb6d4e",
+    "content_hash": "86e8591949407da9",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

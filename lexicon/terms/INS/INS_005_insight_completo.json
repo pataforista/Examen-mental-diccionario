@@ -47,8 +47,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "El insight completo es un factor pronóstico favorable; su ausencia (insight parcial o ausente) obliga a evaluar adherencia y riesgo."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de 'conocimiento intelectual' sin aceptación emocional."
     }
   ],
   "teaching_notes": [
@@ -72,8 +76,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "fb6993fe088d731d",
+    "date": "2026-12-08",
+    "content_hash": "403a64e68096ccae",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

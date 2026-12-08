@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Voces que comentan los actos del paciente.",
+      "Convicción de realidad.",
+      "Frecuente en esquizofrenia (6A20).",
+      "Puede ser imperativa."
+    ],
+    "behavioral_marker": "El paciente escucha voces que comentan lo que hace ('está lavándose las manos')."
   },
   "domain_links": [
     {
@@ -46,17 +53,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "safety_critical",
+      "message": "Explorar contenido imperativo (riesgo suicida/heteroagresivo)."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de alucinación funcional (evocada por estímulo real)."
     }
   ],
   "teaching_notes": [
-    "Describir alucinaciones auditivas comentadoras con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar qué dicen las voces y si 'le ordenan' algo.",
+    "Diferencial: las voces comentadoras son típicas de esquizofrenia; las funcionales aparecen solo con ruido de fondo."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "No explorar el contenido (imperativas = riesgo).",
+    "Asumir que toda alucinación auditiva es psicótica."
   ],
   "examples": [
     {
@@ -99,8 +110,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "a02faff3f8d362cc",
+    "date": "2026-12-08",
+    "content_hash": "5dbf65a2ace8ffc5",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

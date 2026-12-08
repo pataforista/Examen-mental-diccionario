@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Convicción de tener una enfermedad o defecto físico.",
+      "Contenido monotemático (centrado en el cuerpo).",
+      "Convicción plena e irreductible.",
+      "Frecuente en esquizofrenia y trastorno delirante."
+    ],
+    "behavioral_marker": "El paciente se queja de un 'dolor' o 'deformidad' persistente sin correlato médico y busca múltiples opiniones."
   },
   "domain_links": [
     {
@@ -40,17 +47,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Descartar causa médica real antes de atribuir a delirio somático; solicitar estudios pertinentes."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de trastorno de síntomas somáticos (6C20) y de hipocondría (6B23)."
     }
   ],
   "teaching_notes": [
-    "Describir delirio somático monotemático con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar por la 'causa' de la enfermedad y si cree que 'le están dañando' el cuerpo.",
+    "Diferencial: el delirio somático es monotemático e irreductible; la hipocondría es egodistónica y fluctuante."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "No descartar causa médica real.",
+    "Confundir con preocupación hipocondríaca (no delirante)."
   ],
   "examples": [
     {
@@ -79,7 +90,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "aa18675f50b61841",
+    "content_hash": "e9b6ca7b6bc26463",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

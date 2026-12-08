@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Dificultad para mantener la atención en una tarea.",
+      "Fácil distracción por estímulos irrelevantes.",
+      "Frecuente en delirium, TDAH y depresión.",
+      "Puede ser objetivable en pruebas."
+    ],
+    "behavioral_marker": "El paciente pierde el hilo de la conversación o no completa tareas por distraerse."
   },
   "domain_links": [
     {
@@ -46,17 +53,21 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Descartar delirium (6D70) y causa orgánica (hipoglucemia, tóxico)."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de distracción por ansiedad o falta de motivación."
     }
   ],
   "teaching_notes": [
-    "Describir inatención con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: valorar la capacidad de mantener la atención en una tarea de 5 minutos.",
+    "Diferencial: la inatención del delirium es fluctuante; la del TDAH es crónica."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con 'no querer prestar atención'.",
+    "No descartar causa orgánica."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -75,7 +86,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "ea8aea79f32e4627",
+    "content_hash": "d8e7db2f6c72e82d",
     "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
   }
 }

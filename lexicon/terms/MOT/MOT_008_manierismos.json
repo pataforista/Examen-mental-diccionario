@@ -47,8 +47,12 @@
   ],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "diagnostic_warning",
+      "message": "Los manierismos son un signo catatónico; su presencia obliga a explorar el resto de signos (Bush-Francis) y a descartar catatonía (6A4Z)."
+    },
+    {
+      "type": "clinical_warning",
+      "message": "Diferenciar de estereotipia y de tics."
     }
   ],
   "teaching_notes": [
@@ -80,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "29001a652142aa44",
+    "date": "2026-12-08",
+    "content_hash": "82c77f513e2e1d62",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

@@ -28,7 +28,14 @@
     "time_relation": [
       "actual"
     ],
-    "pharmacological_link": false
+    "pharmacological_link": false,
+    "required_features": [
+      "Sensación de alteración corporal sin estímulo.",
+      "Convicción de realidad.",
+      "Frecuente en esquizofrenia y delirium.",
+      "Puede ser dolorosa o extraña."
+    ],
+    "behavioral_marker": "El paciente se queja de 'corrientes eléctricas' o 'insectos' en el cuerpo."
   },
   "domain_links": [
     {
@@ -40,17 +47,21 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Descartar delirium (6D70), tóxico (6C40) y causa neurológica."
+    },
+    {
+      "type": "diagnostic_warning",
+      "message": "Diferenciar de alucinación táctil simple."
     }
   ],
   "teaching_notes": [
-    "Describir alucinaciones cenestésicas con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: pedir al paciente que describa la sensación ('como si...').",
+    "Diferencial: la alucinación cenestésica es bizarra; el dolor orgánico tiene correlato médico."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir con dolor orgánico.",
+    "No explorar la naturaleza 'extraña' de la sensación."
   ],
   "examples": [
     {
@@ -74,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "e689efec2c7c00bf",
+    "date": "2026-12-08",
+    "content_hash": "c64a7bd46c7e3cbf",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

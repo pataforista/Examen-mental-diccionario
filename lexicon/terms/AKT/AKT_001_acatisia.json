@@ -109,12 +109,12 @@
     }
   ],
   "teaching_notes": [
-    "Describir acatisia con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Exploración: preguntar si 'no puede estar quieto' y si 'mejora al caminar'.",
+    "Diferencial: la acatisia es un efecto extrapiramidal; la agitación es un síntoma psiquiátrico."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir acatisia con agitación psicomotora (en la acatisia el paciente mejora al moverse, no al cesar).",
+    "Atribuir a empeoramiento de la psicosis y aumentar el antipsicótico (empeora la acatisia)."
   ],
   "status": "active",
   "provenance": {
@@ -135,7 +135,7 @@
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
     "date": "2026-12-08",
-    "content_hash": "83e349c108cb3ba8",
+    "content_hash": "58320a2ad4d96728",
     "notes": "Re-firmado en emd-nad (exclusion reciproca actualizada; pending_term_creation removido)."
   }
 }
