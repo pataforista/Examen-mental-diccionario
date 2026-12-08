@@ -41,9 +41,17 @@ export const dictionary = {
     let lastY = 0;
     main.addEventListener("scroll", () => {
       const y = main.scrollTop;
-      if (y > 60 && y > lastY) {
+      // Compactar el encabezado cambia la altura de <main> y, al fondo de la vista, el
+      // navegador reajusta scrollTop: sin esta zona muerta el encabezado alternaba
+      // compacto/normal en cada cuadro (parpadeo y botones imposibles de pulsar).
+      const nearBottom = y + main.clientHeight >= main.scrollHeight - 48;
+      if (y < 20) {
+        header.classList.remove("compact");
+      } else if (nearBottom || Math.abs(y - lastY) < 4) {
+        return;
+      } else if (y > 60 && y > lastY) {
         header.classList.add("compact");
-      } else if (y < lastY || y < 20) {
+      } else if (y < lastY) {
         header.classList.remove("compact");
       }
       lastY = y;
@@ -946,12 +954,12 @@ export const dictionary = {
       this.game.init();
       this.renderView("game");
     } else {
-      if (this.game && this.game.stopTimer) this.game.stopTimer();
+      if (this.game && this.game.pauseTimer) this.game.pauseTimer();
     }
   },
   renderView: function (viewName) {
-    if (viewName !== "game" && this.game && this.game.stopTimer) {
-      this.game.stopTimer();
+    if (viewName !== "game" && this.game && this.game.pauseTimer) {
+      this.game.pauseTimer();
     }
     const titles = {
       dictionary: "Diccionario de Examen Mental | Semiología Psiquiátrica",

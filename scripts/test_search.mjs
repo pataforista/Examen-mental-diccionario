@@ -17,6 +17,8 @@ const CASES = [
   ["despersonalizacion", "Despersonalización", 1],
   ["sindrome serotoninergico", "Síndrome serotoninérgico", 1],
   ["mania", "Manía", 1],
+  // Sinónimo exacto antes que nombres más cortos que empiezan igual
+  ["alucinacion", "Alucinación verdadera", 1],
   // Errores de escritura
   ["alusinacion", "Alucinación verdadera", 5],
   ["alucinasion", "Alucinación verdadera", 5],

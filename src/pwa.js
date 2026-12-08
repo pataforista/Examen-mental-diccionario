@@ -3,7 +3,7 @@ import { getIcon } from "./icons.js";
 const DISMISS_KEY = "mse-pwa-dismissed-at";
 const DISMISS_DAYS = 14;
 
-const APP_URL = "examenmental.pages.dev";
+const APP_URL = "examen-mental.com";
 
 // Maqueta de la barra del navegador: el elemento resaltado es el botón que hay que tocar.
 // Cada ítem es un nombre de ícono o { text } para la barra de direcciones.
@@ -53,7 +53,7 @@ const GUIDES = {
       },
       edge: {
         label: "Edge",
-        note: "Desde iOS 16.4. Si no encuentras la opción, usa Safari: es el camino más fiable en iOS.",
+        note: "Desde iOS 16.4. La app se abrirá dentro de Edge; para pantalla completa real, usa Safari.",
         steps: [
           { html: "Abre esta página en <strong>Edge</strong>." },
           { html: "Abre el menú del navegador y busca <strong>Compartir</strong>." },
@@ -106,7 +106,7 @@ const GUIDES = {
         steps: [
           { html: "Abre esta página en <strong>Edge</strong>." },
           { html: "Toca el menú <strong>⋯</strong> de la barra inferior." },
-          { html: "Elige <strong>Añadir al teléfono</strong> o <strong>Instalar</strong> y confirma." }
+          { html: "Elige <strong>Añadir al teléfono</strong> y luego <strong>Instalar</strong>. Si solo ofrece crear un acceso directo, la app se abrirá dentro de Edge; para instalarla de verdad, usa Chrome." }
         ]
       },
       other: {

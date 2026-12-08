@@ -26,6 +26,7 @@ export const game = {
     this.renderStats();
     this.initControlsToggle();
     if (!this.currentRound) this.nextRound();
+    else this.resumeTimer();
   },
   initControlsToggle: function () {
     const toggle = document.getElementById("game-config-toggle");
@@ -69,6 +70,10 @@ export const game = {
   bindEvents: function () {
     if (this._bound) return;
     this._bound = true;
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") this.pauseTimer();
+      else if (App.data.currentView === "game") this.resumeTimer();
+    });
     this.nodes.modeMcq.addEventListener("click", () => this.setMode("mcq"));
     this.nodes.modeDiff.addEventListener("click", () => this.setMode("diff"));
     this.nodes.domainSelect.addEventListener("change", () => this.nextRound());
@@ -152,15 +157,16 @@ export const game = {
       if (this.arcade.multiplier > 1) elMult.classList.add("combo-pop"); else elMult.classList.remove("combo-pop");
     }
   },
-  startTimer: function () {
+  startTimer: function (from = 100) {
     clearInterval(this.arcade.timerInterval);
-    this.arcade.timeLeft = 100;
+    this.arcade.paused = false;
+    this.arcade.timeLeft = from;
     const timerBar = document.getElementById("game-timer-bar");
     const timerContainer = document.getElementById("game-timer-container");
     if (timerContainer) timerContainer.classList.remove("hidden");
     if (timerBar) {
       timerBar.classList.remove("is-warn", "is-danger");
-      timerBar.style.transform = "scaleX(1)";
+      timerBar.style.transform = `scaleX(${from / 100})`;
     }
     const step = 100 / (this.arcade.maxTime * 10);
     this.arcade.timerInterval = setInterval(() => {
@@ -176,8 +182,23 @@ export const game = {
       }
     }, 100);
   },
+  // Al salir de la vista o de la app la ronda queda en pausa, no corre el reloj:
+  // antes se perdía una vida (o la partida) sin estar mirando.
+  pauseTimer: function () {
+    if (!this.arcade.timerInterval) return;
+    clearInterval(this.arcade.timerInterval);
+    this.arcade.timerInterval = null;
+    this.arcade.paused = true;
+  },
+  resumeTimer: function () {
+    if (!this.arcade.paused || this.arcade.isGameOver) return;
+    this.arcade.paused = false;
+    this.startTimer(this.arcade.timeLeft);
+  },
   stopTimer: function () {
     clearInterval(this.arcade.timerInterval);
+    this.arcade.timerInterval = null;
+    this.arcade.paused = false;
     const timerContainer = document.getElementById("game-timer-container");
     if (timerContainer) timerContainer.classList.add("hidden");
   },

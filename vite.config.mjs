@@ -7,6 +7,7 @@ import { defineConfig } from "vite";
 // data and the service worker and could not be deployed on its own.
 const RUNTIME_FILES = [
   "sw.js",
+  "_headers",
   "manifest.json",
   "robots.txt",
   "sitemap.xml",

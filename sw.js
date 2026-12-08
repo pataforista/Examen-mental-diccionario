@@ -1,4 +1,4 @@
-const CACHE_NAME = "em-clinical-pwa-v5.62";
+const CACHE_NAME = "em-clinical-pwa-v5.63";
 // Rutas relativas al propio sw.js, para que funcione en la raíz o bajo una subruta.
 // "index.html" no se precachea: Cloudflare Pages lo redirige (308) a "./", y una
 // respuesta redirigida servida a una navegación deja la página en blanco.
@@ -132,7 +132,8 @@ self.addEventListener("fetch", (event) => {
               }
               return networkResponse;
             })
-            .catch(() => cachedResponse);
+            // Sin red y sin copia: respondWith(undefined) lanza un error de red opaco.
+            .catch(() => cachedResponse || Response.error());
 
           return cachedResponse || fetchPromise;
         });
