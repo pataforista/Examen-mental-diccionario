@@ -55,7 +55,7 @@
   "alerts": [
     {
       "type": "historical_note",
-      "message": "Fue una de las categorías más discutidas de Kraepelin; hoy la mayoría de estos casos se clasifican como trastorno delirante o esquizofrenia residual."
+      "message": "Fue una de las categorías más discutidas de Kraepelin; hoy la mayoría de estos casos se clasifican como trastorno delirante o esquizofrenia de inicio tardío."
     }
   ],
   "teaching_notes": [
@@ -86,8 +86,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "74b0b7c4c8b8fa4b",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-08",
+    "content_hash": "6e79a7dacb887627",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   }
 }

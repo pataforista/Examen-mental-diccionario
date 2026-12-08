@@ -47,13 +47,13 @@
     {
       "term_id": "DEL_010",
       "canonical_name": "Delirio primario (Jaspers)",
-      "reason": "La monomanía es el término decimonónico para lo que hoy llamaríamos trastorno delirante."
+      "reason": "La monomanía es un constructo sindromático decimonónico (delirio parcial con facultades conservadas); el delirio primario de Jaspers designa la vivencia delirante incomprensible de inicio."
     }
   ],
   "alerts": [
     {
       "type": "historical_note",
-      "message": "Esquirol introdujo este término en 1810 para sustituir a la 'melancolía' cuando esta no implicaba tristeza."
+      "message": "Esquirol sistematizó este término hacia 1819 para sustituir a la 'melancolía' cuando no implicaba tristeza."
     }
   ],
   "teaching_notes": [
@@ -84,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-01",
-    "content_hash": "c37b79da29dabf6a",
-    "notes": "Lote 11 emd-y9e (ARC + HIS): revisados risk_weight, core, CIE-11, exclusions y alerts (cierre 277/277 = 100%)"
+    "date": "2026-12-08",
+    "content_hash": "fdb796a0997b6d39",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   }
 }

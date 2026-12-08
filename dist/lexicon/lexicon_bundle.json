@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-08T12:59:40.465Z",
+  "generated_at": "2026-12-08T23:06:37.213Z",
   "total_terms": 285,
   "terms": [
     {
@@ -5043,13 +5043,13 @@
         {
           "term_id": "DEL_010",
           "canonical_name": "Delirio primario (Jaspers)",
-          "reason": "La monomanía es el término decimonónico para lo que hoy llamaríamos trastorno delirante."
+          "reason": "La monomanía es un constructo sindromático decimonónico (delirio parcial con facultades conservadas); el delirio primario de Jaspers designa la vivencia delirante incomprensible de inicio."
         }
       ],
       "alerts": [
         {
           "type": "historical_note",
-          "message": "Esquirol introdujo este término en 1810 para sustituir a la 'melancolía' cuando esta no implicaba tristeza."
+          "message": "Esquirol sistematizó este término hacia 1819 para sustituir a la 'melancolía' cuando no implicaba tristeza."
         }
       ],
       "teaching_notes": [
@@ -5080,7 +5080,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-08"
       }
     },
     {
@@ -5098,7 +5098,7 @@
           "locale": "es"
         }
       ],
-      "term_kind": "estado",
+      "term_kind": "concepto_historico",
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
@@ -5165,7 +5165,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-08"
       }
     },
     {
@@ -5225,7 +5225,7 @@
       "alerts": [
         {
           "type": "historical_note",
-          "message": "Fue una de las categorías más discutidas de Kraepelin; hoy la mayoría de estos casos se clasifican como trastorno delirante o esquizofrenia residual."
+          "message": "Fue una de las categorías más discutidas de Kraepelin; hoy la mayoría de estos casos se clasifican como trastorno delirante o esquizofrenia de inicio tardío."
         }
       ],
       "teaching_notes": [
@@ -5256,7 +5256,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-01"
+        "date": "2026-12-08"
       }
     },
     {
@@ -8064,14 +8064,14 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Creencia fija de infestación corporal por parásitos u organismos sin evidencia médica.",
+        "core": "Convicción delirante fija e irreductible de estar infestado por parásitos u organismos cutáneos sin evidencia médica (síndrome de Ekbom clásico).",
         "required_features": [
-          "presencia clínica de delirio de infestación (ekbom)",
-          "consistencia fenomenológica durante la entrevista",
-          "impacto clínico observable o referido"
+          "convicción delirante de infestación parasitaria sin hallazgos médicos",
+          "sensaciones cutáneas referidas (p. ej. formicación) interpretadas como parásitos",
+          "conductas de rascado, desinfección o recolección de muestras ('signo de la caja de fósforos')"
         ],
         "subjective_marker": "Tengo parásitos metidos debajo de la piel; los siento caminar aunque los médicos digan que no hay nada.",
-        "behavioral_marker": "Se observan signos conductuales coherentes con delirio de infestación (ekbom) en contexto clínico."
+        "behavioral_marker": "Presenta frascos o sobres con restos cutáneos/pelusas como supuesta prueba ('signo de la caja de fósforos'), se rasca produciendo excoriaciones y desinfecta repetidamente."
       },
       "operationalization": {
         "detectable_by": [
@@ -8092,17 +8092,17 @@
       "exclusions": [],
       "alerts": [
         {
-          "type": "diagnostic_error",
-          "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+          "type": "clinical_warning",
+          "message": "Descartar parasitosis real, delirium, abstinencia alcohólica e intoxicación por estimulantes antes de atribuir a trastorno delirante somático."
         }
       ],
       "teaching_notes": [
-        "Describir delirio de infestación (ekbom) con fenomenología y curso temporal.",
-        "Corroborar con entrevista clínica y observación conductual."
+        "Preguntar si trae muestras ('signo de la caja de fósforos') y explorar consumo reciente de cocaína, metanfetaminas o fármacos dopaminérgicos.",
+        "Precisar siempre el epónimo: síndrome de Ekbom = delirio de parasitosis; síndrome de Willis-Ekbom = piernas inquietas."
       ],
       "cognitive_pitfalls": [
-        "Sobregeneralizar el término sin evidencia clínica suficiente.",
-        "No discriminar entre variación normal y hallazgo psicopatológico."
+        "Confundir el síndrome de Ekbom (delirio de parasitosis) con el síndrome de Willis-Ekbom (síndrome de piernas inquietas).",
+        "Descartar la queja sin exploración dermatológica básica ni cribado de estimulantes."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -8120,7 +8120,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -11550,8 +11550,13 @@
     },
     {
       "term_id": "INS_010",
-      "canonical_name": "Noesis de recuperación",
+      "canonical_name": "Depresión postpsicótica",
       "synonyms_and_slang": [
+        {
+          "term": "noesis de recuperación",
+          "context": "fenomenológico",
+          "locale": "es"
+        },
         {
           "term": "insight post-brote disparado",
           "context": "clínico",
@@ -11567,7 +11572,7 @@
       "granularity": "atomic",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Recuperación brusca y dolorosa del insight tras un episodio psicótico agudo. La súbita comprensión del desajuste con la realidad pasado y las consecuencias conductuales del brote, precipita frecuentemente el episodio depresivo post-esquizofrénico (riesgo suicida crítico). Concepto derivado de los hallazgos fenoménicos post-brote.",
+        "core": "Episodio depresivo que aparece tras la remisión de un brote psicótico agudo, al recuperarse el insight sobre el desajuste con la realidad y las pérdidas sufridas; conlleva riesgo suicida crítico y no debe confundirse con síntomas negativos.",
         "required_features": [
           "adquisición de insight rápida tras episodio psicótico",
           "angustia masiva secundaria",
@@ -11615,7 +11620,7 @@
       ],
       "teaching_notes": [
         "Vigilar la transición tras la remisión de psicosis aguda cuando el paciente toma conciencia súbita de lo ocurrido y de sus pérdidas o actos del brote.",
-        "Momento de altísimo riesgo de depresión post-psicótica y suicidio; requiere evaluación activa de ideación autolítica y soporte estrecho."
+        "Momento de altísimo riesgo de depresión postpsicótica y suicidio; diferenciar de síntomas negativos (sin tristeza ni culpa) y evaluar ideación autolítica activamente."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -11627,7 +11632,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -12293,7 +12298,7 @@
       "granularity": "cluster",
       "risk_weight": 1,
       "definition_clinical": {
-        "core": "Episodio agudo, autolimitado (< 24 h, típicamente 4-8 h) de amnesia anterógrada y retrógrada intensa, con identidad preservada. El paciente formula repetidamente las mismas preguntas. La causa más aceptada es isquemia venosa transitoria del hipocampo bilateral.",
+        "core": "Episodio agudo, autolimitado (< 24 h, típicamente 4-8 h) de amnesia anterógrada y retrógrada intensa, con identidad preservada. El paciente formula repetidamente las mismas preguntas. Su etiología exacta no está establecida (se han propuesto mecanismos vasculares/venosos, migrañosos y epilépticos).",
         "required_features": [
           "duración < 24 horas",
           "identidad preservada",
@@ -12342,7 +12347,7 @@
         {
           "term_id": "MEM_004",
           "canonical_name": "Amnesia disociativa",
-          "reason": "La AGT tiene sustrato neurológico vascular, duración autolimitada y no responde a trauma psíquico."
+          "reason": "La AGT tiene base neurológica transitoria, duración autolimitada (< 24 h) y preservación de identidad personal; la amnesia disociativa suele asociarse a trauma psíquico."
         },
         {
           "term_id": "MEM_011",
@@ -12375,7 +12380,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       }
     },
     {
@@ -13190,12 +13195,12 @@
       "granularity": "cluster",
       "risk_weight": 2,
       "definition_clinical": {
-        "core": "Episodio de viaje físico inesperado, alejándose del hogar o lugar habitual, con amnesia para el pasado y asunción de identidad nueva (parcial o completa). Inicio típicamente asociado a trauma severo o conflicto insoportable.",
+        "core": "Episodio de viaje físico o deambulación inesperada fuera del hogar o lugar habitual, acompañado de amnesia autobiográfica para el pasado; la asunción de una identidad nueva es infrecuente y no se exige en DSM-5-TR ni CIE-11.",
         "required_features": [
-          "viaje físico inesperado",
-          "amnesia para el pasado",
-          "asunción parcial o completa de nueva identidad",
-          "sin sustrato orgánico"
+          "viaje físico o deambulación inesperada",
+          "amnesia autobiográfica del episodio o del pasado",
+          "asunción de nueva identidad posible pero infrecuente (no exigible)",
+          "sin sustrato orgánico agudo que lo explique"
         ],
         "subjective_marker": "El paciente no puede explicar cómo llegó al lugar donde está ni quién era antes. Puede asumir nombre y profesión distintos.",
         "behavioral_marker": "Deambulación geográfica sin explicación; aparente normalidad superficial durante el episodio."
@@ -13258,7 +13263,7 @@
         }
       ],
       "teaching_notes": [
-        "Recabar historial de viajes inesperados, pérdida de memoria autobiográfica y posible asunción de nueva identidad tras estresor o trauma severo.",
+        "Recabar historial de viajes inesperados y amnesia autobiográfica tras estresor o trauma severo, recordando que la asunción de una nueva identidad es rara y no es requisito diagnóstico.",
         "Descartar siempre epilepsia del lóbulo temporal, traumatismo craneoencefálico, intoxicación o demencia con deambulación errática; evaluar vulnerabilidad del paciente."
       ],
       "cognitive_pitfalls": [],
@@ -13285,7 +13290,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-03"
+        "date": "2026-12-08"
       },
       "differential_context": [
         {
@@ -13881,7 +13886,7 @@
       "granularity": "atomic",
       "risk_weight": 0,
       "definition_clinical": {
-        "core": "Estado persistente de tener una palabra, nombre o recuerdo 'en la punta de la lengua' sin poder acceder a él, excediendo la frecuencia normal. Normal hasta 1-2 veces/semana; patológico cuando interfiere con comunicación o es fuente de angustia clínica.",
+        "core": "Estado persistente y angustiante de tener una palabra, nombre o recuerdo 'en la punta de la lengua' sin poder acceder a él, que excede la frecuencia cotidiana ocasional e interfiere con la comunicación o genera malestar clínico.",
         "required_features": [
           "conciencia de poseer la información",
           "incapacidad de recuperación",
@@ -13937,7 +13942,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-08"
       },
       "differential_context": [
         {
@@ -20218,7 +20223,7 @@
         "required_features": [
           "daño tisular directo autoinfligido",
           "ausencia de intención letal en el acto",
-          "función de regulación/alivio o autocastigo"
+          "múltiples funciones posibles (regulación afectiva/alivio, autocastigo, comunicación interpersonal)"
         ],
         "subjective_marker": "Dice hacerse daño para calmar tensión o vacío.",
         "behavioral_marker": "Cortes, quemaduras u otras lesiones autoinfligidas."
@@ -20328,8 +20333,8 @@
         }
       ],
       "teaching_notes": [
-        "No reducir NSSI a 'llamar la atención'. Suele ser regulación afectiva disfuncional.",
-        "Puede coexistir con ideación suicida: separar 'acto' vs 'estado mental' evita errores de disposición."
+        "No reducir la NSSI a 'llamar la atención' ni únicamente a alivio emocional: cumple funciones variadas (regulación afectiva, autocastigo, comunicación de malestar).",
+        "Puede coexistir con ideación suicida: separar 'acto' vs 'estado mental' e intención letal evita errores de disposición."
       ],
       "cognitive_pitfalls": [
         "Clasificar automáticamente como intento sin evaluar intención en el acto.",
@@ -20357,7 +20362,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
       }
     },
     {
@@ -22471,7 +22476,7 @@
         {
           "term_id": "DEL_014",
           "canonical_name": "Delirio somático monotemático",
-          "reason": "En la dismorfofobia persiste cierto grado de preocupación o idea sobrevalorada sobre la apariencia; en el delirio somático monotemático la convicción es delirante e irreductible."
+          "reason": "En DSM-5-TR el trastorno dismórfico corporal con insight ausente/creencias delirantes sobre un defecto físico sigue siendo TDC (no pasa a delirio somático); DEL_014 aplica a delirios somáticos no estéticos (enfermedad o ausencia de órgano)."
         }
       ],
       "alerts": [
@@ -22514,7 +22519,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     },
     {

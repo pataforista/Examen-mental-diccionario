@@ -12,14 +12,14 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Creencia fija de infestación corporal por parásitos u organismos sin evidencia médica.",
+    "core": "Convicción delirante fija e irreductible de estar infestado por parásitos u organismos cutáneos sin evidencia médica (síndrome de Ekbom clásico).",
     "required_features": [
-      "presencia clínica de delirio de infestación (ekbom)",
-      "consistencia fenomenológica durante la entrevista",
-      "impacto clínico observable o referido"
+      "convicción delirante de infestación parasitaria sin hallazgos médicos",
+      "sensaciones cutáneas referidas (p. ej. formicación) interpretadas como parásitos",
+      "conductas de rascado, desinfección o recolección de muestras ('signo de la caja de fósforos')"
     ],
     "subjective_marker": "Tengo parásitos metidos debajo de la piel; los siento caminar aunque los médicos digan que no hay nada.",
-    "behavioral_marker": "Se observan signos conductuales coherentes con delirio de infestación (ekbom) en contexto clínico."
+    "behavioral_marker": "Presenta frascos o sobres con restos cutáneos/pelusas como supuesta prueba ('signo de la caja de fósforos'), se rasca produciendo excoriaciones y desinfecta repetidamente."
   },
   "operationalization": {
     "detectable_by": [
@@ -40,17 +40,17 @@
   "exclusions": [],
   "alerts": [
     {
-      "type": "diagnostic_error",
-      "message": "Interpretar dentro del contexto psicopatológico y con integración sindromática."
+      "type": "clinical_warning",
+      "message": "Descartar parasitosis real, delirium, abstinencia alcohólica e intoxicación por estimulantes antes de atribuir a trastorno delirante somático."
     }
   ],
   "teaching_notes": [
-    "Describir delirio de infestación (ekbom) con fenomenología y curso temporal.",
-    "Corroborar con entrevista clínica y observación conductual."
+    "Preguntar si trae muestras ('signo de la caja de fósforos') y explorar consumo reciente de cocaína, metanfetaminas o fármacos dopaminérgicos.",
+    "Precisar siempre el epónimo: síndrome de Ekbom = delirio de parasitosis; síndrome de Willis-Ekbom = piernas inquietas."
   ],
   "cognitive_pitfalls": [
-    "Sobregeneralizar el término sin evidencia clínica suficiente.",
-    "No discriminar entre variación normal y hallazgo psicopatológico."
+    "Confundir el síndrome de Ekbom (delirio de parasitosis) con el síndrome de Willis-Ekbom (síndrome de piernas inquietas).",
+    "Descartar la queja sin exploración dermatológica básica ni cribado de estimulantes."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -68,8 +68,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "c00d098515c28e99",
-    "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-08",
+    "content_hash": "e4bfa6d99e2aa67f",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   }
 }
