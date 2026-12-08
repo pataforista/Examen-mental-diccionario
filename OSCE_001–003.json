@@ -7,7 +7,7 @@
       "setting": "urgencias_psiquiatricas",
       "age_range": "adulto_mayor",
       "sex": "femenino",
-      "contextual_notes": "traída por familiar por desorientación súbita"
+      "contextual_notes": "traída por familiar por desorientación súbita nocturna tras iniciar anticolinérgicos"
     },
     "domains": {
       "DOM-01": {
@@ -102,15 +102,27 @@
     "expected_engine_output": {
       "primary_syndrome": "sindrome_confusional",
       "confidence_band": "strong",
-      "critical_flags": ["delirium_probable"],
-      "mandatory_checks": ["DOM-10.atencion_compleja", "DOM-01.curso_temporal"]
+      "critical_flags": [
+        "delirium_probable"
+      ],
+      "mandatory_checks": [
+        "DOM-10.atencion_compleja",
+        "DOM-01.curso_temporal",
+        "DOM-01.claridad_del_sensorio"
+      ]
     },
     "assessment_keys": {
-      "errors_to_avoid": ["atribuir a demencia", "atribuir a depresion"],
-      "key_discriminators": ["curso_fluctuante", "hipoprosexia", "distractibilidad"]
+      "errors_to_avoid": [
+        "atribuir a demencia",
+        "añadir neurolépticos sin revisar carga anticolinérgica"
+      ],
+      "key_discriminators": [
+        "curso_fluctuante",
+        "hipoprosexia",
+        "inicio_tras_farmaco_anticolinergico"
+      ]
     }
   },
-
   {
     "case_id": "OSCE_002",
     "level": 3,
@@ -172,7 +184,9 @@
       },
       "DOM-08": {
         "tipo_de_fenomeno": "alucinacion_verdadera",
-        "modalidad_sensorial": ["visual"],
+        "modalidad_sensorial": [
+          "visual"
+        ],
         "caracteristicas_auditivas": "no_aplica",
         "caracteristicas_visuales_tactiles": "zoopsias",
         "distorsiones_perceptivas": "ausentes"
@@ -214,15 +228,26 @@
     "expected_engine_output": {
       "primary_syndrome": "sindrome_confusional",
       "confidence_band": "strong",
-      "critical_flags": ["delirium_probable"],
-      "mandatory_checks": ["DOM-01.curso_temporal", "DOM-10.atencion_compleja"]
+      "critical_flags": [
+        "delirium_probable"
+      ],
+      "mandatory_checks": [
+        "DOM-01.curso_temporal",
+        "DOM-10.atencion_compleja"
+      ]
     },
     "assessment_keys": {
-      "errors_to_avoid": ["diagnosticar psicosis primaria"],
-      "key_discriminators": ["zoopsias", "curso_fluctuante", "hipoprosexia", "contexto_medico"]
+      "errors_to_avoid": [
+        "diagnosticar psicosis primaria"
+      ],
+      "key_discriminators": [
+        "zoopsias",
+        "curso_fluctuante",
+        "hipoprosexia",
+        "contexto_medico"
+      ]
     }
   },
-
   {
     "case_id": "OSCE_003",
     "level": 3,
@@ -326,12 +351,27 @@
     "expected_engine_output": {
       "primary_syndrome": "sindrome_confusional",
       "confidence_band": "probable",
-      "critical_flags": ["riesgo_suicida_medio", "intoxicacion_sospechada"],
-      "mandatory_checks": ["DOM-01.claridad_del_sensorio", "DOM-12", "DOM-11.juicio_de_realidad"]
+      "critical_flags": [
+        "riesgo_suicida_medio",
+        "intoxicacion_sospechada"
+      ],
+      "mandatory_checks": [
+        "DOM-01.claridad_del_sensorio",
+        "DOM-12",
+        "DOM-11.juicio_de_realidad"
+      ]
     },
     "assessment_keys": {
-      "errors_to_avoid": ["tomar el riesgo como definitivo sin reevaluacion", "ignorar desinhibicion por alcohol"],
-      "key_discriminators": ["curso_fluctuante", "desinhibicion", "distractibilidad", "labilidad_afectiva"]
+      "errors_to_avoid": [
+        "tomar el riesgo como definitivo sin reevaluacion",
+        "ignorar desinhibicion por alcohol"
+      ],
+      "key_discriminators": [
+        "curso_fluctuante",
+        "desinhibicion",
+        "distractibilidad",
+        "labilidad_afectiva"
+      ]
     }
   }
 ]

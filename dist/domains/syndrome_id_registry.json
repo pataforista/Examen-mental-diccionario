@@ -1,5 +1,5 @@
 {
-  "registry_version": "1.1.0",
+  "registry_version": "1.2.0",
   "description": "Registro canónico de síndromes para el motor de inferencia del examen mental. Jerarquizado por prioridad clínica y seguridad. No corresponde a diagnósticos DSM/CIE.",
   "syndromes": [
     {
@@ -39,6 +39,18 @@
       "notes": "Emergencia médica potencial. 'Maligna' requiere datos de severidad sistémica (fiebre/inestabilidad autonómica/rigidez) si están disponibles."
     },
     {
+      "syndrome_id": "sindrome_toxico_abstinencia",
+      "label_es": "Síndrome tóxico / por abstinencia",
+      "category": "neuropsiquiatrico",
+      "priority": 90,
+      "variants": [
+        "abstinencia_alcoholica",
+        "intoxicacion_aguda",
+        "sindrome_anticolinergico_o_serotoninergico"
+      ],
+      "notes": "Cuadro médico-toxicológico con riesgo de progresión a convulsiones, delirium tremens o inestabilidad autonómica."
+    },
+    {
       "syndrome_id": "sindrome_psicotico",
       "label_es": "Síndrome psicótico",
       "category": "psiquiatrico",
@@ -75,6 +87,18 @@
         "irritable_disforico"
       ],
       "notes": "El estado mixto se asocia a mayor riesgo clínico; se integra con DOM-12 (riesgo) y DOM-04 (psicomotricidad)."
+    },
+    {
+      "syndrome_id": "sindrome_externalizante_impulsivo",
+      "label_es": "Síndrome externalizante / impulsivo",
+      "category": "psiquiatrico",
+      "priority": 58,
+      "variants": [
+        "descontrol_impulsos_episodico",
+        "hiperactividad_impulsividad_cronica",
+        "conducta_disocial"
+      ],
+      "notes": "Descontrol conductual, impulsividad o heteroagresión episódica sin criterios sindromáticos de manía ni psicosis primaria."
     },
     {
       "syndrome_id": "sindrome_disociativo",
