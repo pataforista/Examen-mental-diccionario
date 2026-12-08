@@ -671,11 +671,11 @@ export const dictionary = {
                 </article>
 
                 <div class="action-row">
-                    <a class="action-card cat-1" href="mailto:cesar.celada@gmail.com">
+                    <a class="action-card cat-1" href="mailto:miniappsminisoluciones@gmail.com">
                         <span class="action-card__icon">${getIcon("mail")}</span>
                         <span>
                             <span class="action-card__title">Contacto</span>
-                            <span class="action-card__sub">Aclaraciones y mejoras · cesar.celada@gmail.com</span>
+                            <span class="action-card__sub">Aclaraciones y mejoras · miniappsminisoluciones@gmail.com</span>
                         </span>
                     </a>
                     <a class="action-card cat-5" href="https://buymeacoffee.com/herramente" target="_blank" rel="noopener noreferrer">
