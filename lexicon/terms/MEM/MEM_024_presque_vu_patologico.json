@@ -22,7 +22,7 @@
   "granularity": "atomic",
   "risk_weight": 0,
   "definition_clinical": {
-    "core": "Estado persistente de tener una palabra, nombre o recuerdo 'en la punta de la lengua' sin poder acceder a él, excediendo la frecuencia normal. Normal hasta 1-2 veces/semana; patológico cuando interfiere con comunicación o es fuente de angustia clínica.",
+    "core": "Estado persistente y angustiante de tener una palabra, nombre o recuerdo 'en la punta de la lengua' sin poder acceder a él, que excede la frecuencia cotidiana ocasional e interfiere con la comunicación o genera malestar clínico.",
     "required_features": [
       "conciencia de poseer la información",
       "incapacidad de recuperación",
@@ -78,9 +78,9 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "a3f2f1b91f0e46de",
-    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "b2f34f8413c4da4c",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   },
   "differential_context": [
     {

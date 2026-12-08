@@ -22,7 +22,7 @@
   "granularity": "cluster",
   "risk_weight": 1,
   "definition_clinical": {
-    "core": "Episodio agudo, autolimitado (< 24 h, típicamente 4-8 h) de amnesia anterógrada y retrógrada intensa, con identidad preservada. El paciente formula repetidamente las mismas preguntas. La causa más aceptada es isquemia venosa transitoria del hipocampo bilateral.",
+    "core": "Episodio agudo, autolimitado (< 24 h, típicamente 4-8 h) de amnesia anterógrada y retrógrada intensa, con identidad preservada. El paciente formula repetidamente las mismas preguntas. Su etiología exacta no está establecida (se han propuesto mecanismos vasculares/venosos, migrañosos y epilépticos).",
     "required_features": [
       "duración < 24 horas",
       "identidad preservada",
@@ -71,7 +71,7 @@
     {
       "term_id": "MEM_004",
       "canonical_name": "Amnesia disociativa",
-      "reason": "La AGT tiene sustrato neurológico vascular, duración autolimitada y no responde a trauma psíquico."
+      "reason": "La AGT tiene base neurológica transitoria, duración autolimitada (< 24 h) y preservación de identidad personal; la amnesia disociativa suele asociarse a trauma psíquico."
     },
     {
       "term_id": "MEM_011",
@@ -104,8 +104,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "8f25b80e1a4b9655",
-    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "2cf37e65dc4469b8",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   }
 }

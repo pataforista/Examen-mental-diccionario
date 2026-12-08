@@ -26,7 +26,7 @@
     "required_features": [
       "daño tisular directo autoinfligido",
       "ausencia de intención letal en el acto",
-      "función de regulación/alivio o autocastigo"
+      "múltiples funciones posibles (regulación afectiva/alivio, autocastigo, comunicación interpersonal)"
     ],
     "subjective_marker": "Dice hacerse daño para calmar tensión o vacío.",
     "behavioral_marker": "Cortes, quemaduras u otras lesiones autoinfligidas."
@@ -136,8 +136,8 @@
     }
   ],
   "teaching_notes": [
-    "No reducir NSSI a 'llamar la atención'. Suele ser regulación afectiva disfuncional.",
-    "Puede coexistir con ideación suicida: separar 'acto' vs 'estado mental' evita errores de disposición."
+    "No reducir la NSSI a 'llamar la atención' ni únicamente a alivio emocional: cumple funciones variadas (regulación afectiva, autocastigo, comunicación de malestar).",
+    "Puede coexistir con ideación suicida: separar 'acto' vs 'estado mental' e intención letal evita errores de disposición."
   ],
   "cognitive_pitfalls": [
     "Clasificar automáticamente como intento sin evaluar intención en el acto.",
@@ -165,8 +165,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-28",
-    "content_hash": "50f416dee88f343e",
-    "notes": "Lote 1 emd-y9e: revisados risk_weight, core, exclusions y alerts"
+    "date": "2026-12-08",
+    "content_hash": "39a4feed0284ffd6",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   }
 }

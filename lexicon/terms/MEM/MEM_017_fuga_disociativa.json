@@ -27,12 +27,12 @@
   "granularity": "cluster",
   "risk_weight": 2,
   "definition_clinical": {
-    "core": "Episodio de viaje físico inesperado, alejándose del hogar o lugar habitual, con amnesia para el pasado y asunción de identidad nueva (parcial o completa). Inicio típicamente asociado a trauma severo o conflicto insoportable.",
+    "core": "Episodio de viaje físico o deambulación inesperada fuera del hogar o lugar habitual, acompañado de amnesia autobiográfica para el pasado; la asunción de una identidad nueva es infrecuente y no se exige en DSM-5-TR ni CIE-11.",
     "required_features": [
-      "viaje físico inesperado",
-      "amnesia para el pasado",
-      "asunción parcial o completa de nueva identidad",
-      "sin sustrato orgánico"
+      "viaje físico o deambulación inesperada",
+      "amnesia autobiográfica del episodio o del pasado",
+      "asunción de nueva identidad posible pero infrecuente (no exigible)",
+      "sin sustrato orgánico agudo que lo explique"
     ],
     "subjective_marker": "El paciente no puede explicar cómo llegó al lugar donde está ni quién era antes. Puede asumir nombre y profesión distintos.",
     "behavioral_marker": "Deambulación geográfica sin explicación; aparente normalidad superficial durante el episodio."
@@ -95,7 +95,7 @@
     }
   ],
   "teaching_notes": [
-    "Recabar historial de viajes inesperados, pérdida de memoria autobiográfica y posible asunción de nueva identidad tras estresor o trauma severo.",
+    "Recabar historial de viajes inesperados y amnesia autobiográfica tras estresor o trauma severo, recordando que la asunción de una nueva identidad es rara y no es requisito diagnóstico.",
     "Descartar siempre epilepsia del lóbulo temporal, traumatismo craneoencefálico, intoxicación o demencia con deambulación errática; evaluar vulnerabilidad del paciente."
   ],
   "cognitive_pitfalls": [],
@@ -122,9 +122,9 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-03",
-    "content_hash": "220796dbba419ce8",
-    "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "9927c55e2c65175a",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   },
   "differential_context": [
     {

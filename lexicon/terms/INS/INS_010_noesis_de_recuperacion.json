@@ -1,7 +1,12 @@
 {
   "term_id": "INS_010",
-  "canonical_name": "Noesis de recuperación",
+  "canonical_name": "Depresión postpsicótica",
   "synonyms_and_slang": [
+    {
+      "term": "noesis de recuperación",
+      "context": "fenomenológico",
+      "locale": "es"
+    },
     {
       "term": "insight post-brote disparado",
       "context": "clínico",
@@ -17,7 +22,7 @@
   "granularity": "atomic",
   "risk_weight": 2,
   "definition_clinical": {
-    "core": "Recuperación brusca y dolorosa del insight tras un episodio psicótico agudo. La súbita comprensión del desajuste con la realidad pasado y las consecuencias conductuales del brote, precipita frecuentemente el episodio depresivo post-esquizofrénico (riesgo suicida crítico). Concepto derivado de los hallazgos fenoménicos post-brote.",
+    "core": "Episodio depresivo que aparece tras la remisión de un brote psicótico agudo, al recuperarse el insight sobre el desajuste con la realidad y las pérdidas sufridas; conlleva riesgo suicida crítico y no debe confundirse con síntomas negativos.",
     "required_features": [
       "adquisición de insight rápida tras episodio psicótico",
       "angustia masiva secundaria",
@@ -65,7 +70,7 @@
   ],
   "teaching_notes": [
     "Vigilar la transición tras la remisión de psicosis aguda cuando el paciente toma conciencia súbita de lo ocurrido y de sus pérdidas o actos del brote.",
-    "Momento de altísimo riesgo de depresión post-psicótica y suicidio; requiere evaluación activa de ideación autolítica y soporte estrecho."
+    "Momento de altísimo riesgo de depresión postpsicótica y suicidio; diferenciar de síntomas negativos (sin tristeza ni culpa) y evaluar ideación autolítica activamente."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -77,8 +82,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-04",
-    "content_hash": "1245276a8bc69c75",
-    "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
+    "date": "2026-12-08",
+    "content_hash": "91ba90d3399eaa2b",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   }
 }

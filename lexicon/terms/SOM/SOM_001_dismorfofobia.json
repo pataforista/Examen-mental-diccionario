@@ -52,7 +52,7 @@
     {
       "term_id": "DEL_014",
       "canonical_name": "Delirio somático monotemático",
-      "reason": "En la dismorfofobia persiste cierto grado de preocupación o idea sobrevalorada sobre la apariencia; en el delirio somático monotemático la convicción es delirante e irreductible."
+      "reason": "En DSM-5-TR el trastorno dismórfico corporal con insight ausente/creencias delirantes sobre un defecto físico sigue siendo TDC (no pasa a delirio somático); DEL_014 aplica a delirios somáticos no estéticos (enfermedad o ausencia de órgano)."
     }
   ],
   "alerts": [
@@ -95,8 +95,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "233d33d3dbf88546",
-    "notes": "Lote 10 emd-y9e (APP/NEU/NSC/PHM/SOM): revisados risk_weight, core, CIE-11, exclusions y alerts"
+    "date": "2026-12-08",
+    "content_hash": "247caa926c656be1",
+    "notes": "Re-firmado por emd-wig (verificacion de literatura y fuentes primarias)."
   }
 }
