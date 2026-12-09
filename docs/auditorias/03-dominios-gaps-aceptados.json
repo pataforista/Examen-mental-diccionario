@@ -1,0 +1,1134 @@
+{
+  "schema_version": "1.2.0",
+  "updated": "2026-12-09",
+  "source": "Decisión clínica del Dr. Cesar Celada (2026-12-09) sobre la regla fuera-de-listas del validador. Este archivo es la fuente de verdad de la clasificación; scripts/lexicon_audit.js lo lee para anotar docs/auditorias/03-dominios.md.",
+  "references": [
+    {
+      "citation": "Laureys S. The neural correlate of (un)awareness: lessons from the vegetative state. Trends Cogn Sci. 2005;9(12):556-559.",
+      "scope": "DOM-01.nivel_de_conciencia",
+      "supports": [
+        "La conciencia tiene dos ejes: wakefulness/arousal (nivel) y awareness (contenido). La escala alerta → somnolencia → obnubilación → sopor → estupor → coma es una escala de wakefulness; el sopor es un punto de ese continuo, no un sinónimo de estupor.",
+        "La etiología es un eje distinto que se cruza con el nivel: en un mismo nivel bajo de wakefulness conviven causas orgánicas, psiquiátricas, tóxicas y postictales. Por eso el descriptor de escala no se divide por etiología.",
+        "nivel_de_conciencia no agota la conciencia: la awareness se evalúa en otros dominios (DOM-10 cognición, DOM-11 juicio e insight, y el subcomponente orientacion de DOM-01). Un paciente con wakefulness conservado y awareness ausente se registra combinando dominios, no con un solo término."
+      ],
+      "limits": "El artículo no define «sopor» (terminología clínica europea, no neuroscientífica) ni aborda la distinción sopor/estupor, que es clínica (arousability ante estímulos dolorosos). No contradice la decisión: la respalda y le pone límites."
+    }
+  ],
+  "classes": {
+    "ruido_legitimo": "El término no puede ni debe ser un descriptor del Integrador (es el eje de la dimensión, un síndrome, un término paraguas, un concepto histórico o un constructo fenomenológico). No es deuda.",
+    "gap_aceptado": "Existe un descriptor cercano pero se decidió deliberadamente NO enlazar: daría falsa precisión, rompería una escala observacional o exigiría migrar datos sin ganancia clínica.",
+    "deuda_real": "Debería resolverse: falta un descriptor que clínicamente sí corresponde."
+  },
+  "confidence_levels": {
+    "clinical_review": "Clasificación decidida explícitamente por el clínico, caso por caso. No requiere revisión adicional.",
+    "rule_based": "Clasificación asignada por regla (term_kind, granularity, prefijo o coincidencia con el subcomponente). Defendible bajo el criterio de emd-l40, pero no revisada clínicamente de forma individual: conviene verificarla cuando aparezca un caso de uso real que toque el término (OSCE nuevo, consumidor del Integrador, petición clínica), no en un barrido masivo."
+  },
+  "criterion": [
+    "Síndrome, estado, término paraguas o concepto histórico sin descriptor exacto en el Integrador → ruido_legitimo.",
+    "El término nombra la dimensión misma (el subcomponente) → ruido_legitimo: un eje nunca es valor de sí mismo.",
+    "Descriptor disyuntivo (X_o_Y) → gap_aceptado: representa una disyunción observacional de cribado, no el mapeo de un constructo.",
+    "Descriptor de escala observacional → gap_aceptado: no se divide por etiología; la etiología va en differential_context del término. La etiología es un eje distinto del nivel, no un valor del nivel (Laureys 2005).",
+    "Subtipo de un descriptor ya poseído por un término genérico → gap_aceptado: enlazar el genérico a un subtipo da falsa precisión.",
+    "Equivalencia dudosa entre término y descriptor → gap_aceptado: solo se enlaza si es el mismo concepto.",
+    "Falta un grado clínico real en la escala → deuda_real.",
+    "Alcance de nivel_de_conciencia: es una escala de wakefulness (nivel de alerta), no de awareness (contenido). No agota la conciencia; el contenido se evalúa en DOM-10, DOM-11 y el subcomponente orientacion de DOM-01. Un wakefulness conservado con awareness ausente se registra combinando dominios, no con un único término.",
+    "No se crean términos en lexicon/terms/ para síndromes clínicos que no sean signos del examen mental (p. ej. estado vegetativo, estado de conciencia mínima). Su lugar, si algún día hacen falta, es un campo related_disorders del término, igual que se decidió para SOM_001/SOM_002 en emd-ccd."
+  ],
+  "summary": {
+    "total": 153,
+    "por_clase": {
+      "gap_aceptado": 101,
+      "ruido_legitimo": 52
+    },
+    "por_confianza": {
+      "clinical_review": 18,
+      "rule_based": 135
+    },
+    "por_razon": {
+      "gap_aceptado/constructo_sin_descriptor": 1,
+      "gap_aceptado/descriptor_disyuntivo": 2,
+      "gap_aceptado/equivalencia_dudosa": 6,
+      "gap_aceptado/escala_observacional": 2,
+      "gap_aceptado/subtipo_de_generico": 6,
+      "gap_aceptado/variante_fenomenica": 84,
+      "ruido_legitimo/concepto_historico": 2,
+      "ruido_legitimo/constructo_fenomenologico": 19,
+      "ruido_legitimo/eje_de_dimension": 15,
+      "ruido_legitimo/eje_de_escala": 1,
+      "ruido_legitimo/sindrome_o_paraguas": 15
+    }
+  },
+  "terms": {
+    "AFF_002": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_003": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_005": {
+      "class": "gap_aceptado",
+      "reason": "descriptor_disyuntivo",
+      "confidence": "clinical_review",
+      "note": "DOM-09/animo_subjetivo/ansioso_o_angustiado es una disyunción observacional de cribado, no un constructo. Dividirlo obligaría a migrar 13 casos OSCE sin ganancia clínica.",
+      "domain": "DOM-09"
+    },
+    "AFF_007": {
+      "class": "gap_aceptado",
+      "reason": "descriptor_disyuntivo",
+      "confidence": "clinical_review",
+      "note": "Mismo descriptor disyuntivo ansioso_o_angustiado que AFF_005. No se enlaza a un solo término.",
+      "domain": "DOM-09"
+    },
+    "AFF_011": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-09"
+    },
+    "AFF_012": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_013": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-09"
+    },
+    "AFF_015": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_019": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-09"
+    },
+    "AFF_020": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_023": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_027": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-09"
+    },
+    "AFF_028": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_031": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_032": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_033": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_034": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-09"
+    },
+    "AFF_036": {
+      "class": "gap_aceptado",
+      "reason": "equivalencia_dudosa",
+      "confidence": "clinical_review",
+      "note": "Ánimo elevado (elación) y expansivo son constructos distintos en psicopatología clásica. No se enlaza.",
+      "domain": "DOM-09"
+    },
+    "APP_001": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-03"
+    },
+    "APP_002": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-02"
+    },
+    "APP_003": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-03"
+    },
+    "APP_004": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-02"
+    },
+    "ARC_007": {
+      "class": "ruido_legitimo",
+      "reason": "concepto_historico",
+      "confidence": "rule_based",
+      "note": "Concepto histórico o teórico: no es un descriptor observable del examen mental actual.",
+      "domain": "DOM-10"
+    },
+    "ARC_008": {
+      "class": "ruido_legitimo",
+      "reason": "concepto_historico",
+      "confidence": "rule_based",
+      "note": "Concepto histórico o teórico: no es un descriptor observable del examen mental actual.",
+      "domain": "DOM-10"
+    },
+    "CAT_001": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-04"
+    },
+    "CAT_003": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    },
+    "CAT_004": {
+      "class": "gap_aceptado",
+      "reason": "subtipo_de_generico",
+      "confidence": "clinical_review",
+      "note": "El descriptor DOM-04/fenomenos_catatonicos/mutismo ya pertenece a SPE_007 «Mutismo» (término genérico). Mutismo catatónico es un subtipo: no se enlaza al genérico.",
+      "domain": "DOM-04"
+    },
+    "CNS_003": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-01"
+    },
+    "CNS_004": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-01"
+    },
+    "CNS_005": {
+      "class": "gap_aceptado",
+      "reason": "escala_observacional",
+      "confidence": "clinical_review",
+      "note": "DOM-01/nivel_de_conciencia es una escala de profundidad (alerta→somnolencia→obnubilación→sopor→estupor→coma). Dividir «estupor» por etiología rompería la escala: se registra antes de conocer la causa. La etiología vive en differential_context.",
+      "domain": "DOM-01"
+    },
+    "CNS_007": {
+      "class": "gap_aceptado",
+      "reason": "equivalencia_dudosa",
+      "confidence": "clinical_review",
+      "note": "Letargo y somnolencia son grados distintos de alteración de conciencia; no son equivalentes. No se enlaza. Pendiente decidir si falta un término «Somnolencia» o un descriptor «letargo».",
+      "domain": "DOM-01"
+    },
+    "CNS_009": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-01"
+    },
+    "CNS_010": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-01"
+    },
+    "CNS_011": {
+      "class": "gap_aceptado",
+      "reason": "escala_observacional",
+      "confidence": "clinical_review",
+      "note": "Idem CNS_005: la etiología orgánica no divide un descriptor de escala observacional.",
+      "domain": "DOM-01"
+    },
+    "CNT_001": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-07"
+    },
+    "CNT_002": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-07"
+    },
+    "COG_001": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-10"
+    },
+    "COG_003": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-10"
+    },
+    "COG_004": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-01"
+    },
+    "COG_005": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-10"
+    },
+    "DEL_001": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_002": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_004": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_005": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_008": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_010": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_012": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_018": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_020": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_022": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_023": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_024": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_025": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_026": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "DEL_028": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-07"
+    },
+    "DEL_030": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-07"
+    },
+    "DEL_031": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "INS_001": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-11"
+    },
+    "INS_005": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "INS_009": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-11"
+    },
+    "INS_011": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-11"
+    },
+    "JUD_001": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-11"
+    },
+    "JUD_002": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-11"
+    },
+    "MEM_001": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-01"
+    },
+    "MEM_003": {
+      "class": "gap_aceptado",
+      "reason": "subtipo_de_generico",
+      "confidence": "clinical_review",
+      "note": "DOM-10/memoria/amnesia_anterograda ya pertenece a MEM_002 (término general). Enlazar un subtipo daría falsa precisión.",
+      "domain": "DOM-10"
+    },
+    "MEM_004": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-10"
+    },
+    "MEM_005": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-10"
+    },
+    "MEM_011": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-01"
+    },
+    "MEM_015": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-01"
+    },
+    "MEM_017": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-10"
+    },
+    "MEM_018": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-10"
+    },
+    "MEM_022": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-01"
+    },
+    "MEM_023": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-10"
+    },
+    "MEM_026": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-10"
+    },
+    "MEM_027": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-10"
+    },
+    "MEM_028": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-10"
+    },
+    "MEM_029": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-10"
+    },
+    "MEM_030": {
+      "class": "gap_aceptado",
+      "reason": "subtipo_de_generico",
+      "confidence": "clinical_review",
+      "note": "DOM-10/memoria/amnesia_anterograda ya pertenece a MEM_002. Amnesia por intoxicación es un subtipo etiológico.",
+      "domain": "DOM-10"
+    },
+    "MOT_001": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    },
+    "MOT_002": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    },
+    "MOT_003": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    },
+    "MOT_004": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    },
+    "NEG_001": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-09"
+    },
+    "NEG_002": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "NEG_003": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-02"
+    },
+    "NEU_003": {
+      "class": "gap_aceptado",
+      "reason": "subtipo_de_generico",
+      "confidence": "clinical_review",
+      "note": "El descriptor DOM-08/tipo_de_fenomeno/alucinosis ya pertenece a PER_011 «Alucinosis». Charles Bonnet es una etiología (liberación visual periférica), no el descriptor.",
+      "domain": "DOM-08"
+    },
+    "NEU_004": {
+      "class": "gap_aceptado",
+      "reason": "subtipo_de_generico",
+      "confidence": "clinical_review",
+      "note": "El descriptor alucinosis ya pertenece a PER_011. Alucinosis peduncular es una etiología (mesencefálica), no el descriptor.",
+      "domain": "DOM-08"
+    },
+    "NEU_005": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-04"
+    },
+    "NEU_006": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    },
+    "NEU_007": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    },
+    "NEU_008": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    },
+    "NSC_003": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "PER_008": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-08"
+    },
+    "PER_009": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-08"
+    },
+    "PER_012": {
+      "class": "gap_aceptado",
+      "reason": "equivalencia_dudosa",
+      "confidence": "clinical_review",
+      "note": "Distorsión perceptiva visual no equivale al descriptor de modalidad «visual».",
+      "domain": "DOM-08"
+    },
+    "PER_013": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-08"
+    },
+    "PER_015": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-08"
+    },
+    "PER_019": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-08"
+    },
+    "PER_020": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-08"
+    },
+    "PER_022": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-08"
+    },
+    "PHM_001": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "PHM_002": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "PHM_003": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "PHM_004": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "PHM_005": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "PHM_007": {
+      "class": "gap_aceptado",
+      "reason": "constructo_sin_descriptor",
+      "confidence": "clinical_review",
+      "note": "Reubicado de DOM-14 (docencia, output-only) a DOM-08 sensopercepción como primary_expression. DOM-08 no tiene descriptor de interocepción.",
+      "domain": "DOM-08"
+    },
+    "PHM_008": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "RSK_001": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_escala",
+      "confidence": "clinical_review",
+      "note": "DOM-12/riesgo_suicida_actual es una escala de niveles (riesgo_nulo…inminente), no un descriptor conceptual. RSK_001 es el eje de esa escala: no puede enlazarse a un grado.",
+      "domain": "DOM-12"
+    },
+    "RSK_004": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-11"
+    },
+    "RSK_006": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-12"
+    },
+    "RSK_008": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-12"
+    },
+    "SELF_001": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_002": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_004": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_005": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_006": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_007": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_008": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_009": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_010": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SELF_011": {
+      "class": "ruido_legitimo",
+      "reason": "constructo_fenomenologico",
+      "confidence": "rule_based",
+      "note": "Constructo fenomenológico o capacidad: se explora por entrevista dirigida, no tiene descriptor 1:1 en el Integrador.",
+      "domain": "DOM-11"
+    },
+    "SER_001": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-04"
+    },
+    "SNM_001": {
+      "class": "ruido_legitimo",
+      "reason": "sindrome_o_paraguas",
+      "confidence": "rule_based",
+      "note": "Síndrome o término paraguas desglosado en grados/subtipos: el Integrador registra los grados, no el síndrome.",
+      "domain": "DOM-04"
+    },
+    "SOM_001": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-07"
+    },
+    "SOM_002": {
+      "class": "gap_aceptado",
+      "reason": "equivalencia_dudosa",
+      "confidence": "clinical_review",
+      "note": "Hipocondría no es delirio hipocondríaco: en DSM-5 la forma no delirante sigue siendo hipocondríaca.",
+      "domain": "DOM-07"
+    },
+    "SPE_001": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "SPE_004": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "SPE_005": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "SPE_007": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "SPE_008": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "SPE_009": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "SPE_010": {
+      "class": "gap_aceptado",
+      "reason": "equivalencia_dudosa",
+      "confidence": "clinical_review",
+      "note": "Presión del habla ≠ taquilalia (el habla rápida): la presión incluye cantidad y urgencia. Ya advertido en el criterio de 03-dominios.",
+      "domain": "DOM-05"
+    },
+    "SPE_011": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "SPE_012": {
+      "class": "gap_aceptado",
+      "reason": "equivalencia_dudosa",
+      "confidence": "clinical_review",
+      "note": "Afasia es un síndrome del lenguaje; parafasias fonéticas es un signo. No son el mismo concepto.",
+      "domain": "DOM-05"
+    },
+    "TALD_001": {
+      "class": "gap_aceptado",
+      "reason": "subtipo_de_generico",
+      "confidence": "clinical_review",
+      "note": "El descriptor DOM-06/densidad_y_continuidad/bloqueo_del_pensamiento ya pertenece a THO_003. TALD_001 es el ítem de escala del mismo concepto.",
+      "domain": "DOM-06"
+    },
+    "TALD_002": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "TALD_004": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "TALD_005": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "TALD_006": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "TALD_007": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "TALD_009": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "TALD_011": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "TALD_014": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "TALD_015": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "TALD_017": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "TALD_018": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "TALD_020": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "TALD_021": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-05"
+    },
+    "TALD_022": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "TALD_023": {
+      "class": "ruido_legitimo",
+      "reason": "eje_de_dimension",
+      "confidence": "rule_based",
+      "note": "El término nombra la dimensión/subcomponente del dominio, no un valor observable dentro de ella.",
+      "domain": "DOM-07"
+    },
+    "TALD_024": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "THO_008": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-06"
+    },
+    "VOL_005": {
+      "class": "gap_aceptado",
+      "reason": "variante_fenomenica",
+      "confidence": "rule_based",
+      "note": "Variante fenoménica específica sin descriptor propio en el dominio; enlazarla a un descriptor más amplio daría falsa precisión.",
+      "domain": "DOM-04"
+    }
+  }
+}

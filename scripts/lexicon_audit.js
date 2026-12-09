@@ -11,6 +11,12 @@ const crypto = require("crypto");
 const { runChecks, reviewState, normalize, ROOT } = require("./lexicon_checks");
 
 const OUT_DIR = path.join(ROOT, "docs/auditorias");
+// Clasificación clínica de los casos fuera-de-listas. Vive fuera del script porque
+// es criterio del clínico, no del validador: sin ella el documento mostraría una
+// lista plana donde un síndrome histórico parece tanta deuda como un descriptor faltante.
+const GAPS_FILE = path.join(OUT_DIR, "03-dominios-gaps-aceptados.json");
+const gaps = fs.existsSync(GAPS_FILE) ? JSON.parse(fs.readFileSync(GAPS_FILE, "utf8")) : null;
+const gapOf = id => gaps?.terms?.[id] || null;
 const today = new Date().toISOString().slice(0, 10);
 const { findings, lexicon } = runChecks();
 const terms = lexicon.terms.map(t => t.term);
@@ -26,7 +32,7 @@ const who = id => (byId.has(id) ? `${id} · ${byId.get(id).canonical_name}` : do
 const fromRules = ids => () =>
   findings
     .filter(f => ids.includes(f.rule))
-    .map(f => ({ key: keyOf(f.rule, f.term_id, f.message), subject: who(f.term_id), finding: f.message, group: f.title }));
+    .map(f => ({ key: keyOf(f.rule, f.term_id, f.message), subject: who(f.term_id), finding: f.message, group: f.title, term_id: f.term_id }));
 
 const TOPICS = [
   {
@@ -223,6 +229,12 @@ for (const topic of TOPICS) {
     resolved.unshift(`- ${today} · ${prev.subject}: ${prev.finding}${decision}`);
   }
 
+  // Columnas nuevas, SIEMPRE al final de la fila. readPrevious() lee «Decisión» por
+  // posición fija (celda 3): insertar una columna en medio la desplaza y las decisiones
+  // anotadas a mano se pierden en silencio al regenerar la auditoría. Si algún día hace
+  // falta otro orden, versionar el formato en vez de reordenar las columnas.
+  const clasificar = r => { const g = gapOf(r.term_id); return g ? `\`${g.class}\` · ${g.reason}` : ""; };
+  const conClase = rows.some(r => clasificar(r));
   const groups = [...new Set(rows.map(r => r.group))];
   const tables = groups
     .map(g => {
@@ -230,12 +242,55 @@ for (const topic of TOPICS) {
       return [
         `### ${g} (${list.length})`,
         "",
-        "| Término o campo | Hallazgo | Decisión |",
-        "|---|---|---|",
-        ...list.map(r => `| ${cell(r.subject)} <!-- k:${r.key} --> | ${cell(r.finding)} | ${cell(decisions.get(r.key)?.decision || "")} |`)
+        `| Término o campo | Hallazgo | Decisión |${conClase ? " Clasificación |" : ""}`,
+        `|---|---|---|${conClase ? "---|" : ""}`,
+        ...list.map(r => `| ${cell(r.subject)} <!-- k:${r.key} --> | ${cell(r.finding)} | ${cell(decisions.get(r.key)?.decision || "")} |${conClase ? ` ${cell(clasificar(r))} |` : ""}`)
       ].join("\n");
     })
     .join("\n\n");
+
+  // Resumen de clasificación: separa lo que es deuda de lo que es criterio aceptado.
+  const resumenClase = new Map();
+  if (conClase) for (const r of rows) { const g = gapOf(r.term_id); if (g) { const k = `\`${g.class}\` · ${g.reason}`; resumenClase.set(k, (resumenClase.get(k) || 0) + 1); } }
+  const porClase = new Map();
+  const porConfianza = new Map();
+  for (const r of rows) {
+    const g = gapOf(r.term_id);
+    if (!g) continue;
+    porClase.set(g.class, (porClase.get(g.class) || 0) + 1);
+    if (g.confidence) porConfianza.set(g.confidence, (porConfianza.get(g.confidence) || 0) + 1);
+  }
+  const seccionClase = conClase && gaps ? [
+    "## Clasificación de los casos",
+    "",
+    `Criterio clínico registrado en \`${path.relative(ROOT, GAPS_FILE).split(path.sep).join("/")}\` (${gaps.updated}), fuente de verdad de esta tabla. Para reclasificar un término, edita ese archivo y vuelve a generar la auditoría; no se anota en los JSON de término porque es criterio editorial, no contenido clínico (evita re-firmas).`,
+    "",
+    ...Object.entries(gaps.classes).map(([k, v]) => `- **\`${k}\`** (${porClase.get(k) || 0}) — ${v}`),
+    "",
+    "| Clasificación | Casos |",
+    "|---|---:|",
+    ...[...resumenClase].sort().map(([k, n]) => `| ${k} | ${n} |`),
+    `| **Total** | **${rows.length}** |`,
+    "",
+    "### Procedencia de cada clasificación",
+    "",
+    ...Object.entries(gaps.confidence_levels || {}).map(([k, v]) => `- **\`${k}\`** (${porConfianza.get(k) || 0}) — ${v}`),
+    "",
+    "Criterios aplicados:",
+    "",
+    ...gaps.criterion.map(c => `- ${c}`),
+    ...(gaps.references?.length ? [
+      "",
+      "### Referencias que respaldan el criterio",
+      "",
+      ...gaps.references.flatMap(ref => [
+        `- ${ref.citation} — *ámbito: \`${ref.scope}\`*`,
+        ...ref.supports.map(s => `  - ${s}`),
+        ...(ref.limits ? [`  - **Límites:** ${ref.limits}`] : [])
+      ])
+    ] : []),
+    ""
+  ] : [];
 
   const doc = [
     `# Auditoría: ${topic.title}`,
@@ -260,6 +315,7 @@ for (const topic of TOPICS) {
     "",
     "Después de corregir: `npm run build:lexicon`, `npm test` y vuelve a generar esta auditoría.",
     "",
+    ...seccionClase,
     `## Casos pendientes (${rows.length})`,
     "",
     rows.length ? tables : "Ninguno.",
