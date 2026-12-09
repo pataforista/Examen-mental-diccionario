@@ -3,6 +3,8 @@
 > Revisión hecha con asistencia de IA el 2026-12-05 sobre el léxico vigente (285 términos), los 35 casos OSCE y la interfaz. **No sustituye la revisión clínica firmada**: ningún término se modificó ni se volvió a firmar. Corregir un término cambia su huella y lo deja como «cambió tras revisarse» hasta que lo firmes de nuevo con `npm run term:review`.
 >
 > Grado de certeza: lo marcado como **error** se apoya en una contradicción interna del propio léxico o en una fuente primaria conocida. Lo marcado como **verificar** es una sospecha razonable que conviene contrastar con la fuente (navegador CIE-11 de la OMS, SNOMED CT o el texto original).
+>
+> **Estado actualizado el 2026-12-09.** Las secciones 1 a 4 y el anexo son el **registro histórico** del hallazgo original y no se han reescrito: describen lo que se encontró el 2026-12-05 y la mayor parte ya está corregido. Antes de actuar sobre cualquier punto, consultar la **§ 0**, que es el único apartado con el estado vigente verificado término a término y el bead que lo rastrea.
 
 ## 0. Correcciones aplicadas (2026-12-05) y pendientes
 
@@ -13,17 +15,49 @@
 - Erratas: MEM_010, MEM_013 y SELF_007.
 - Alertas nuevas: DEL_016 Erotomanía, DEL_012 Querulante y PER_019 Palinopsia.
 - Reescritas en prosa clara, con el mismo contenido clínico: CNS_001, CNS_004, CNS_008, CNS_010, NEG_001, NEG_002 (sin exclusiones duplicadas) y NEG_003.
-- **Códigos CIE-11 retirados por erróneos** (no se pudo consultar a la OMS desde el entorno, así que no se pusieron otros en su lugar): DEL_009, MEM_025, PER_007, PER_015, PER_018 y PER_022; se quitó también la URI duplicada de PER_008. **Hay que recodificarlos.**
+- **Códigos CIE-11 retirados por erróneos** (no se pudo consultar a la OMS desde el entorno, así que no se pusieron otros en su lugar): DEL_009, MEM_025, PER_007, PER_015, PER_018 y PER_022; se quitó también la URI duplicada de PER_008. → **Recodificados por `emd-scs`**, verificado el 2026-12-09: DEL_009 `MB26.07` *Persecutory delusion* (+ SNOMED 71363004), MEM_025 `MB20.0` *Stupor* (+ SNOMED 62944002), PER_007 `MB27.2Y` *Other specified hallucinations*, PER_018 `9D54` *Visual illusions*. La URI duplicada de PER_002/PER_008 ya no existe (PER_002 conserva `MB27.20`). **PER_015 y PER_022 quedaron sin código CIE-11**, solo con SNOMED.
 - Códigos vacíos o «N/A» retirados: APP_005, ARC_004, CNS_011, INS_011, MEM_029, MEM_030, MOT_011, MOT_012 y NEU_008.
 - `scripts/test_lexicon_tools.mjs`: se actualizó la huella de MEM_011 en la instantánea de definiciones críticas (el cambio fue deliberado).
 
-**Pendiente de decisión clínica o de fuente:**
-- Recodificar en la CIE-11 los términos anteriores, y aclarar SER_001/SNM_001 (EH60 compartido) y AFF_013 (código del síntoma).
-- MEM_008 y MEM_009 comparten SNOMED; ARC_009 enlaza a trastorno histriónico.
-- INS_010 «Noesis de recuperación» (sin fuente), MEM_024 (umbral sin fuente), MEM_005, MEM_017, RSK_003, SOM_001, ARC_015, ARC_016 y ARC_017.
-- Texto de plantilla en unos 50 términos (rasgos requeridos, marcador conductual, trampas y notas genéricas): requiere redactar contenido específico de cada término.
-- Nombre canónico en inglés de NEG_001: cambiarlo afecta a las listas de dominios que enlazan por nombre.
-- OSCE: síndromes de 010/018 (abstinencia) y 014/015/035 (falta una categoría de impulsividad en el motor), y las comprobaciones de 034.
+### Estado de los pendientes — verificado término a término el 2026-12-09
+
+**Resueltos: ya no requieren acción.**
+
+| Pendiente original | Estado verificado | Bead |
+|---|---|---|
+| Recodificar DEL_009, MEM_025, PER_007, PER_015, PER_018, PER_022 | Cuatro recodificados; PER_015 y PER_022 sin CIE-11 pero con SNOMED correcto | `emd-scs` ✓ |
+| SER_001 / SNM_001 compartían `EH60` | Ya no: SER_001 `8D85`, SNM_001 `8A0Y` | `emd-scs` ✓ |
+| AFF_013 llevaba el código del síntoma (`MB24.5`) | AFF_013 ahora `6A70` *Single episode depressive disorder*; `MB24.5` queda en AFF_035 Ánimo depresivo, que es donde corresponde | `emd-scs` ✓ |
+| MEM_008 y MEM_009 compartían SNOMED | `17842005` queda solo en MEM_008; MEM_009 sin SNOMED | `emd-scs` ✓ |
+| ARC_009 enlazaba a trastorno histriónico | Enlace retirado (ARC_009 sin CIE-11 ni SNOMED) | `emd-scs` ✓ |
+| ARC_016 con `term_kind` «estado» siendo histórica | Corregido a `concepto_historico` | `emd-950` ✓ |
+| INS_010 «Noesis de recuperación» sin fuente | Renombrado a **«Depresión postpsicótica»**, que sí tiene literatura | `emd-wig` ✓ |
+| MEM_005, MEM_017, RSK_003, SOM_001, ARC_015, ARC_016, ARC_017 sin fuente | Verificados; MEM_017, RSK_003, SOM_001, ARC_015, ARC_016 y ARC_017 llevan `provenance` poblado | `emd-wig` ✓ |
+| OSCE_010 / 018 como síndrome ansioso-obsesivo | Ahora `sindrome_toxico_abstinencia` | `emd-8g4` ✓ |
+| OSCE_014 / 015 / 035 forzados en síndrome cognitivo | Ahora `sindrome_externalizante_impulsivo`; el motor ya tiene la categoría | `emd-8g4` ✓ |
+| OSCE_034 sin signos vitales ni descarte de catatonia maligna/SNM | Ambos figuran en `mandatory_checks` | `emd-8g4` ✓ |
+| Errata `urgencia_psiquiatricas` (plural) en OSCE_034 | Corregida a singular | `emd-8g4` ✓ |
+| 159 términos fuera de las listas de su dominio | Cerrado por decisión clínica: 6 enlaces reales ejecutados y los 153 restantes clasificados en `auditorias/03-dominios-gaps-aceptados.json` (0 `deuda_real`) | `emd-u7b`, `emd-ehs` ✓ |
+
+**Sigue pendiente, con bead abierto.**
+
+| Pendiente | Detalle verificado | Bead |
+|---|---|---|
+| Texto de plantilla | `emd-ek8` corrigió 61 términos pero quedan **62** con texto idéntico repetido: 34 con `required_features` de relleno («consistencia fenomenológica durante la entrevista», «impacto clínico observable o referido»), 20 TALD con marcadores y nota genéricos, 12 con `cognitive_pitfalls` duplicados. Incluye inglés mezclado en `domains/*.json` | `emd-9x3` (P3) |
+| Vocabulario de relaciones de dominio | `relations.vocab.json` declara 5; el léxico usa **27**. La regla `vocabulario` consulta la clave `domain_relation`, que no existe en `controlled_vocabularies.json`, así que la comprobación está desactivada | `emd-3ly` (P2) |
+
+**Sigue pendiente, sin bead hasta el 2026-12-09.**
+
+| Pendiente | Detalle verificado |
+|---|---|
+| Nombre canónico de NEG_001 con inglés | Sigue siendo `"Aislamiento/retraimiento social (social withdrawal/asociality)"`. Cambiarlo afecta al emparejamiento por nombre de `enlace-sugerido` |
+| `MB20.0` compartido por dos conceptos distintos | CNS_011 *Estupor orgánico* y MEM_025 *Sopor* llevan el mismo código específico. Efecto colateral de la recodificación de MEM_025 |
+| Otros mapeos compartidos | SNOMED `247859007` → AFF_032 Raptus / VOL_007 Impulsividad; SNOMED `416180004` → ARC_002 Amentia / MEM_022 Onirismo. Los otros 4 códigos CIE-11 compartidos son residuales (`.Y`/`.Z`), donde compartir es legítimo por diseño |
+| La auditoría no detecta códigos compartidos | `02-codificacion-cie11` solo aplica `cie11-conflicto` y reporta 0 pendientes con esos 5 códigos encima |
+| Política de mapping ausente sin ratificar | **205** términos sin CIE-11 y **190** sin SNOMED. Es consecuencia deliberada de retirar los vacíos, pero no hay criterio escrito que distinga «no tiene código en la clasificación» de «nadie lo buscó» |
+| Prefijo MEM en términos de conciencia | MEM_001 *Alteración de conciencia*, MEM_011 *Delirium* y MEM_025 *Sopor* siguen bajo MEM, no CNS. Renombrar IDs rompería todas las referencias cruzadas |
+| Escala de conciencia incompleta en el extremo leve | El descriptor `somnolencia` no tiene término, y `CNS_007 Letargo` no tiene descriptor (se decidió que no son equivalentes) |
+| `provenance` vacío en tres términos verificados | INS_010, MEM_024 y MEM_005 quedaron sin el campo poblado aunque `emd-wig` los dio por verificados en literatura |
 
 ## 1. Prioridad alta: errores que la ficha muestra hoy
 
