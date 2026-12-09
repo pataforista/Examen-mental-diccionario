@@ -52,8 +52,10 @@
       ],
       "term_links": {
         "acatisia": "AKT_001",
+        "discinesias": "MOT_005",
         "distonia_aguda": "MOT_006",
         "tics": "MOT_010",
+        "estereotipias": "MOT_007",
         "manierismos": "MOT_008"
       },
       "notes": "Si hay acatisia, especificar si es subjetiva (sensación interna) u objetiva (marcha tasikinética). Estereotipias: repetitivas, sin finalidad consciente. Manierismos: gestos peculiares con función aparente (ej. social or defensiva)."

@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-08T23:25:13.959Z",
+  "generated_at": "2026-12-09T01:04:18.816Z",
   "total_terms": 285,
   "terms": [
     {
@@ -20263,7 +20263,7 @@
       },
       "domain_links": [
         {
-          "domain_id": "DOM-14",
+          "domain_id": "DOM-08",
           "relation": "primary_expression",
           "context": "conciencia_corporal"
         },
@@ -20311,7 +20311,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-04"
+        "date": "2026-12-09"
       }
     },
     {

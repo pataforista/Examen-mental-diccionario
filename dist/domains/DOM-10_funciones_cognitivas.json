@@ -46,7 +46,8 @@
       ],
       "term_links": {
         "amnesia_anterograda": "MEM_002",
-        "amnesia_retrograda": "MEM_007"
+        "amnesia_retrograda": "MEM_007",
+        "confabulaciones": "COG_002"
       },
       "notes": "Diferenciar queja subjetiva (ansiedad/depresión) de confabulación o fallos objetivos (organicidad)."
     },

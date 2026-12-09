@@ -23,14 +23,16 @@
         "alerta",
         "somnolencia",
         "obnubilacion",
+        "sopor",
         "estupor",
         "coma"
       ],
       "term_links": {
         "obnubilacion": "MEM_021",
+        "sopor": "MEM_025",
         "coma": "CNS_002"
       },
-      "notes": "Describe el grado de vigilia clínica (wakefulness)."
+      "notes": "Describe el grado de vigilia clínica (wakefulness). Sopor y estupor comparten la ausencia de respuesta verbal: se distinguen por la capacidad de despertar (arousability), conservada en el sopor ante estímulos intensos o dolorosos y ausente en el estupor, donde solo quedan respuestas reflejas."
     },
     {
       "id": "claridad_del_sensorio",
