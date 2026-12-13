@@ -1,0 +1,19 @@
+{
+  "_comentario": [
+    "Códigos externos que varios términos comparten DE FORMA DELIBERADA y documentada.",
+    "La regla 'codigo-compartido' de scripts/lexicon_checks.js avisa cuando dos términos",
+    "llevan el mismo código CIE-11 o SNOMED, porque suele indicar que uno de los dos está mal.",
+    "Anotar aquí un código con su motivo silencia ese aviso: úsalo solo cuando la clasificación",
+    "no distinga los conceptos o cuando compartir el código sea clínicamente correcto.",
+    "",
+    "Los códigos CIE-11 residuales (terminados en Y = 'otros especificados', Z = 'no especificado')",
+    "NO necesitan anotarse aquí: la regla ya los excluye, porque están hechos para agrupar",
+    "varios conceptos por diseño de la propia CIE-11.",
+    "",
+    "Formato: la clave es el código y el valor es el motivo, con la fecha y quién lo decidió.",
+    "Ejemplo:",
+    "  \"cie11\": { \"MB20.0\": \"2026-12-09 Dr. Celada: la CIE-11 no tiene código propio para el sopor; MB20.0 Stupor es lo más cercano y aplica a CNS_011 y MEM_025.\" }"
+  ],
+  "cie11": {},
+  "snomed": {}
+}

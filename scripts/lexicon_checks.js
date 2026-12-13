@@ -16,6 +16,21 @@ const TERMS_DIR = path.join(ROOT, "lexicon/terms");
 const DOMAINS_DIR = path.join(ROOT, "domains");
 const MAPPINGS_DIR = path.join(ROOT, "lexicon/mappings");
 const VOCAB_PATH = path.join(ROOT, "taxonomy/controlled_vocabularies.json");
+const SHARED_CODES_PATH = path.join(ROOT, "taxonomy/codigos_compartidos_aceptados.json");
+
+// Códigos externos que varios términos comparten de forma deliberada y documentada.
+// Sin esta lista, compartir código siempre avisaría, incluso cuando la clasificación
+// no distingue los grados (p. ej. la CIE-11 no tiene código propio para el sopor).
+function loadSharedCodesAccepted() {
+  const empty = { cie11: {}, snomed: {} };
+  if (!fs.existsSync(SHARED_CODES_PATH)) return empty;
+  try {
+    const data = JSON.parse(fs.readFileSync(SHARED_CODES_PATH, "utf8"));
+    return { cie11: data.cie11 || {}, snomed: data.snomed || {} };
+  } catch {
+    return empty; // Un archivo ilegible no debe tumbar la validación: avisa como no aceptado.
+  }
+}
 
 const crypto = require("crypto");
 
@@ -134,6 +149,10 @@ function buildContext({ terms, domains, vocab, externalCodes }) {
   const idCount = new Map();
   const nameOwners = new Map();
   const synonymOwners = new Map();
+  // Qué términos comparten un mismo código externo: sirve para detectar dos conceptos
+  // distintos codificados igual, que es invisible si solo se mira término a término.
+  const cie11Owners = new Map(); // code → [term_id]
+  const snomedOwners = new Map(); // concept_id → [term_id]
   for (const { term } of terms) {
     idCount.set(term.term_id, (idCount.get(term.term_id) || 0) + 1);
     byId.set(term.term_id, term);
@@ -146,12 +165,19 @@ function buildContext({ terms, domains, vocab, externalCodes }) {
       owners.add(term.term_id);
       synonymOwners.set(k, owners);
     }
+    const cie = term.mappings?.cie11?.code;
+    if (cie) cie11Owners.set(cie, [...(cie11Owners.get(cie) || []), term.term_id]);
+    const snomed = term.mappings?.snomed_ct?.concept_id;
+    if (snomed) snomedOwners.set(snomed, [...(snomedOwners.get(snomed) || []), term.term_id]);
   }
   return {
     byId,
     idCount,
     nameOwners,
     synonymOwners,
+    cie11Owners,
+    snomedOwners,
+    sharedCodesAccepted: loadSharedCodesAccepted(),
     domainIds: new Set(domains.map(d => d.domain_id)),
     linkedFrom,
     vocab,
@@ -328,6 +354,28 @@ const RULES = [
       const ext = ctx.externalCodes[t.term_id];
       if (own && ext && own !== ext) return `el término dice ${own}; lexicon/mappings/ dice ${ext}`;
       if (!own && ext) return `sin código propio; lexicon/mappings/ propone ${ext}`;
+    }
+  },
+  {
+    id: "codigo-compartido",
+    severity: "aviso",
+    title: "Código CIE-11 o SNOMED compartido por varios términos",
+    check: (t, ctx) => {
+      const out = [];
+      // Los códigos CIE-11 residuales (…Y «otros especificados», …Z «no especificado»)
+      // están hechos para agrupar varios conceptos: compartirlos es correcto por diseño.
+      const cie = t.mappings?.cie11?.code;
+      if (cie && !/[YZ]$/.test(cie) && !ctx.sharedCodesAccepted.cie11[cie]) {
+        const otros = (ctx.cie11Owners.get(cie) || []).filter(id => id !== t.term_id);
+        if (otros.length) out.push(`CIE-11 ${cie} también en ${otros.join(", ")}`);
+      }
+      const snomed = t.mappings?.snomed_ct?.concept_id;
+      if (snomed && !ctx.sharedCodesAccepted.snomed[snomed]) {
+        const otros = (ctx.snomedOwners.get(snomed) || []).filter(id => id !== t.term_id);
+        if (otros.length) out.push(`SNOMED ${snomed} también en ${otros.join(", ")}`);
+      }
+      if (!out.length) return null;
+      return `${out.join("; ")} — si son el mismo concepto, sobra uno; si no lo son, uno de los dos códigos está mal. Para aceptar el código compartido, anótalo con su motivo en taxonomy/codigos_compartidos_aceptados.json`;
     }
   },
   {

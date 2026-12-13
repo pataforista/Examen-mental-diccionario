@@ -50,16 +50,18 @@ const TOPICS = [
   },
   {
     slug: "02-codificacion-cie11",
-    title: "Codificación CIE-11",
-    rules: ["cie11-conflicto"],
-    what: "Los códigos CIE-11 de cada término (`mappings.cie11.code`) frente a los de la carpeta heredada `lexicon/mappings/`, que la app no usa.",
-    why: "Dos fuentes con códigos distintos significan que al menos una está mal. Un código incorrecto en material docente se copia a notas clínicas y a trabajos.",
+    title: "Codificación CIE-11 y SNOMED",
+    rules: ["cie11-conflicto", "codigo-compartido"],
+    what: "Los códigos CIE-11 (`mappings.cie11.code`) y SNOMED CT (`mappings.snomed_ct.concept_id`) de cada término: si coinciden con los de la carpeta heredada `lexicon/mappings/` (que la app no usa) y si dos términos distintos llevan el mismo código.",
+    why: "Dos fuentes con códigos distintos significan que al menos una está mal. Y dos conceptos distintos con el mismo código significan que uno de los dos está mal codificado, o que la clasificación no los distingue. Un código incorrecto en material docente se copia a notas clínicas y a trabajos.",
     decide: [
-      "Verifica cada código en el navegador oficial de la CIE-11 (icd.who.int/browse) con la versión vigente.",
+      "Verifica cada código en el navegador oficial de la CIE-11 (icd.who.int/browse) con la versión vigente, y el de SNOMED en el navegador de SNOMED CT.",
       "Muchos síntomas no tienen un código propio en la CIE-11: en ese caso es preferible dejar el campo vacío que forzar un código genérico (`.Y`, `.Z`).",
+      "**Código compartido (`codigo-compartido`):** decide si los dos términos son realmente el mismo concepto (entonces sobra uno de los códigos) o si son distintos (entonces uno está mal). Si la clasificación simplemente no distingue los grados —por ejemplo la CIE-11 no tiene código propio para el sopor— anótalo con su motivo en `taxonomy/codigos_compartidos_aceptados.json` y el aviso desaparece.",
+      "Los códigos CIE-11 residuales (`.Y` «otros especificados», `.Z` «no especificado») no se revisan: están hechos para agrupar varios conceptos y la regla ya los excluye.",
       "Cuando todos los casos estén resueltos, la carpeta `lexicon/mappings/` se puede eliminar."
     ],
-    fix: "Edita `mappings.cie11.code` en el archivo del término. Anota en «Decisión» el código elegido y la fecha de consulta."
+    fix: "Edita `mappings.cie11.code` o `mappings.snomed_ct.concept_id` en el archivo del término y vuelve a firmarlo con `npm run term:review` (cambiar los mappings invalida la firma). Para aceptar un código compartido, anótalo en `taxonomy/codigos_compartidos_aceptados.json`. Anota en «Decisión» el código elegido y la fecha de consulta."
   },
   {
     slug: "03-dominios",

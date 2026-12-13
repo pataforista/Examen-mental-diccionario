@@ -7,7 +7,7 @@ Cada auditoría reúne un tipo de hallazgo que necesita **criterio clínico**: e
 | Auditoría | Pendientes | Con decisión anotada | Resueltos |
 |---|---:|---:|---:|
 | [Exclusiones (no confundir con)](01-exclusiones.md) | 0 | 0 | 20 |
-| [Codificación CIE-11](02-codificacion-cie11.md) | 0 | 0 | 22 |
+| [Codificación CIE-11 y SNOMED](02-codificacion-cie11.md) | 6 | 0 | 22 |
 | [Dominios y listas del Integrador](03-dominios.md) | 153 | 0 | 103 |
 | [Sinónimos](04-sinonimos.md) | 0 | 0 | 26 |
 | [Redacción clínica](05-redaccion.md) | 0 | 0 | 130 |

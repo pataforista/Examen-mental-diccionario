@@ -25,26 +25,26 @@
 
 | Pendiente original | Estado verificado | Bead |
 |---|---|---|
-| Recodificar DEL_009, MEM_025, PER_007, PER_015, PER_018, PER_022 | Cuatro recodificados; PER_015 y PER_022 sin CIE-11 pero con SNOMED correcto | `emd-scs` ✓ |
-| SER_001 / SNM_001 compartían `EH60` | Ya no: SER_001 `8D85`, SNM_001 `8A0Y` | `emd-scs` ✓ |
-| AFF_013 llevaba el código del síntoma (`MB24.5`) | AFF_013 ahora `6A70` *Single episode depressive disorder*; `MB24.5` queda en AFF_035 Ánimo depresivo, que es donde corresponde | `emd-scs` ✓ |
-| MEM_008 y MEM_009 compartían SNOMED | `17842005` queda solo en MEM_008; MEM_009 sin SNOMED | `emd-scs` ✓ |
-| ARC_009 enlazaba a trastorno histriónico | Enlace retirado (ARC_009 sin CIE-11 ni SNOMED) | `emd-scs` ✓ |
-| ARC_016 con `term_kind` «estado» siendo histórica | Corregido a `concepto_historico` | `emd-950` ✓ |
-| INS_010 «Noesis de recuperación» sin fuente | Renombrado a **«Depresión postpsicótica»**, que sí tiene literatura | `emd-wig` ✓ |
-| MEM_005, MEM_017, RSK_003, SOM_001, ARC_015, ARC_016, ARC_017 sin fuente | Verificados; MEM_017, RSK_003, SOM_001, ARC_015, ARC_016 y ARC_017 llevan `provenance` poblado | `emd-wig` ✓ |
-| OSCE_010 / 018 como síndrome ansioso-obsesivo | Ahora `sindrome_toxico_abstinencia` | `emd-8g4` ✓ |
-| OSCE_014 / 015 / 035 forzados en síndrome cognitivo | Ahora `sindrome_externalizante_impulsivo`; el motor ya tiene la categoría | `emd-8g4` ✓ |
-| OSCE_034 sin signos vitales ni descarte de catatonia maligna/SNM | Ambos figuran en `mandatory_checks` | `emd-8g4` ✓ |
-| Errata `urgencia_psiquiatricas` (plural) en OSCE_034 | Corregida a singular | `emd-8g4` ✓ |
-| 159 términos fuera de las listas de su dominio | Cerrado por decisión clínica: 6 enlaces reales ejecutados y los 153 restantes clasificados en `auditorias/03-dominios-gaps-aceptados.json` (0 `deuda_real`) | `emd-u7b`, `emd-ehs` ✓ |
+| Recodificar DEL_009, MEM_025, PER_007, PER_015, PER_018, PER_022 | Cuatro recodificados; PER_015 y PER_022 sin CIE-11 pero con SNOMED correcto | `emd-scs` (cerrado) |
+| SER_001 / SNM_001 compartían `EH60` | Ya no: SER_001 `8D85`, SNM_001 `8A0Y` | `emd-scs` (cerrado) |
+| AFF_013 llevaba el código del síntoma (`MB24.5`) | AFF_013 ahora `6A70` *Single episode depressive disorder*; `MB24.5` queda en AFF_035 Ánimo depresivo, que es donde corresponde | `emd-scs` (cerrado) |
+| MEM_008 y MEM_009 compartían SNOMED | `17842005` queda solo en MEM_008; MEM_009 sin SNOMED | `emd-scs` (cerrado) |
+| ARC_009 enlazaba a trastorno histriónico | Enlace retirado (ARC_009 sin CIE-11 ni SNOMED) | `emd-scs` (cerrado) |
+| ARC_016 con `term_kind` «estado» siendo histórica | Corregido a `concepto_historico` | `emd-950` (cerrado) |
+| INS_010 «Noesis de recuperación» sin fuente | Renombrado a **«Depresión postpsicótica»**, que sí tiene literatura | `emd-wig` (cerrado) |
+| MEM_005, MEM_017, RSK_003, SOM_001, ARC_015, ARC_016, ARC_017 sin fuente | Verificados; MEM_017, RSK_003, SOM_001, ARC_015, ARC_016 y ARC_017 llevan `provenance` poblado | `emd-wig` (cerrado) |
+| OSCE_010 / 018 como síndrome ansioso-obsesivo | Ahora `sindrome_toxico_abstinencia` | `emd-8g4` (cerrado) |
+| OSCE_014 / 015 / 035 forzados en síndrome cognitivo | Ahora `sindrome_externalizante_impulsivo`; el motor ya tiene la categoría | `emd-8g4` (cerrado) |
+| OSCE_034 sin signos vitales ni descarte de catatonia maligna/SNM | Ambos figuran en `mandatory_checks` | `emd-8g4` (cerrado) |
+| Errata `urgencia_psiquiatricas` (plural) en OSCE_034 | Corregida a singular | `emd-8g4` (cerrado) |
+| 159 términos fuera de las listas de su dominio | Cerrado por decisión clínica: 6 enlaces reales ejecutados y los 153 restantes clasificados en `auditorias/03-dominios-gaps-aceptados.json` (0 `deuda_real`) | `emd-u7b`, `emd-ehs` (cerrado) |
 
 **Sigue pendiente, con bead abierto.**
 
 | Pendiente | Detalle verificado | Bead |
 |---|---|---|
 | Texto de plantilla | `emd-ek8` corrigió 61 términos pero quedan **62** con texto idéntico repetido: 34 con `required_features` de relleno («consistencia fenomenológica durante la entrevista», «impacto clínico observable o referido»), 20 TALD con marcadores y nota genéricos, 12 con `cognitive_pitfalls` duplicados. Incluye inglés mezclado en `domains/*.json` | `emd-9x3` (P3) |
-| Vocabulario de relaciones de dominio | `relations.vocab.json` declara 5; el léxico usa **27**. La regla `vocabulario` consulta la clave `domain_relation`, que no existe en `controlled_vocabularies.json`, así que la comprobación está desactivada | `emd-3ly` (P2) |
+| ~~Vocabulario de relaciones de dominio~~ | **Diagnóstico erróneo, descartado.** La validación **sí** funciona: `controlled_vocabularies.json` → `controlled_vocabularies.domain_relation` lista exactamente las 27 relaciones en uso, y `lexicon_checks.js:106` extrae ese nivel. Comprobado empíricamente inyectando una relación falsa: el validador la rechaza. Lo único real es que `taxonomy/relations.vocab.json` (5 relaciones) está **huérfano**: no lo lee ningún código y contradice al vocabulario autoritativo | `emd-3ly` (cerrado: premisa falsa) |
 
 **Sigue pendiente, sin bead hasta el 2026-12-09.**
 
