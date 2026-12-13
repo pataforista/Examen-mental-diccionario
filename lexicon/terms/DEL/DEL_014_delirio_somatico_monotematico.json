@@ -32,8 +32,8 @@
     "required_features": [
       "Convicción de tener una enfermedad o defecto físico.",
       "Contenido monotemático (centrado en el cuerpo).",
-      "Convicción plena e irreductible.",
-      "Frecuente en esquizofrenia y trastorno delirante."
+      "Resistencia persistente a la tranquilización médica y a resultados normales.",
+      "Observado en trastorno delirante de tipo somático (6A24) y psicosis esquizofrénica."
     ],
     "behavioral_marker": "El paciente se queja de un 'dolor' o 'deformidad' persistente sin correlato médico y busca múltiples opiniones."
   },
@@ -89,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "e9b6ca7b6bc26463",
+    "date": "2026-12-13",
+    "content_hash": "b93cc74154109b92",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

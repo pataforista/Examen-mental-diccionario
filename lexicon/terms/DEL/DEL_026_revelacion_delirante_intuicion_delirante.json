@@ -31,9 +31,9 @@
     "pharmacological_link": false,
     "required_features": [
       "Convicción súbita e intuitiva de una 'verdad' revelada.",
-      "Convicción plena e irreductible.",
+      "Certeza intuitiva inmediata vivida como iluminación o revelación personal.",
       "Sin evidencia previa.",
-      "Frecuente en esquizofrenia y trastorno delirante."
+      "Manifestación primaria en esquizofrenia aguda y psicosis delirantes."
     ],
     "behavioral_marker": "El paciente afirma que 'de repente lo entendió todo' y que 'le fue revelada la verdad'."
   },
@@ -79,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "ece3a02a119a46b1",
+    "date": "2026-12-13",
+    "content_hash": "9bb4d3114642cb4b",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

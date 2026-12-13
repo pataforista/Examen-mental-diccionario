@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-09T01:04:18.816Z",
+  "generated_at": "2026-12-13T21:20:14.932Z",
   "total_terms": 285,
   "terms": [
     {
@@ -8047,7 +8047,7 @@
         "required_features": [
           "Convicción de capacidad, identidad o riqueza excepcionales.",
           "Desproporción respecto a la realidad.",
-          "Convicción plena e irreductible.",
+          "Sistematización progresiva de las ideas delirantes tras la fase de perplejidad.",
           "Frecuente en manía (6A60) y esquizofrenia (6A20)."
         ]
       },
@@ -8093,7 +8093,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -8583,9 +8583,9 @@
         "pharmacological_link": false,
         "required_features": [
           "Creencia nueva y autóctona (no derivada de otra).",
-          "Convicción plena e irreductible.",
+          "Aparición súbita con certeza inmediata no derivada de inferencias previas (Jaspers).",
           "Independiente del humor o de la cultura.",
-          "Frecuente en esquizofrenia (6A20)."
+          "Considerado clásicamente orientador hacia trastornos del espectro esquizofrénico (6A20)."
         ],
         "behavioral_marker": "El paciente expresa una convicción nueva y extraña ('me están controlando la mente') sin que se pueda reducir a otra idea."
       },
@@ -8631,7 +8631,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -8752,7 +8752,7 @@
         "required_features": [
           "Convicción de que estímulos neutros se refieren a uno mismo.",
           "Convicción plena.",
-          "Frecuente en esquizofrenia (6A20).",
+          "Presente en esquizofrenia (6A20), trastorno delirante y episodios maníacos.",
           "Puede acompañarse de apofanía."
         ],
         "behavioral_marker": "El paciente cree que la televisión, la radio o los comentarios de desconocidos 'le mandan mensajes'."
@@ -8815,7 +8815,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -8852,8 +8852,8 @@
         "required_features": [
           "Convicción de tener una enfermedad o defecto físico.",
           "Contenido monotemático (centrado en el cuerpo).",
-          "Convicción plena e irreductible.",
-          "Frecuente en esquizofrenia y trastorno delirante."
+          "Resistencia persistente a la tranquilización médica y a resultados normales.",
+          "Observado en trastorno delirante de tipo somático (6A24) y psicosis esquizofrénica."
         ],
         "behavioral_marker": "El paciente se queja de un 'dolor' o 'deformidad' persistente sin correlato médico y busca múltiples opiniones."
       },
@@ -8909,7 +8909,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -9029,7 +9029,7 @@
         "pharmacological_link": false,
         "required_features": [
           "Convicción de que otra persona (de estatus superior) está enamorada de él/ella.",
-          "Convicción plena e irreductible.",
+          "Certeza erotomaníaca mantenida pese a la ausencia de contacto o rechazo explícito.",
           "Conductas de acercamiento, vigilancia o acoso.",
           "Riesgo de violencia ante el rechazo."
         ],
@@ -9087,7 +9087,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -9539,7 +9539,7 @@
         "pharmacological_link": false,
         "required_features": [
           "Convicción de que personas conocidas han sido sustituidas por impostores.",
-          "Convicción plena e irreductible.",
+          "Certeza de transformación o intercambio físico/psicológico de personas conocidas.",
           "Frecuente en esquizofrenia y demencia.",
           "Puede acompañarse de Capgras o Fregoli."
         ],
@@ -9598,7 +9598,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -9634,8 +9634,8 @@
         "pharmacological_link": false,
         "required_features": [
           "Atribución de significado anómalo a un estímulo real.",
-          "Convicción plena e irreductible.",
-          "Frecuente en esquizofrenia y trastorno delirante.",
+          "Certeza interpretativa incorregible asignada a percepciones reales cotidianas.",
+          "Descrito en fases tempranas de esquizofrenia y en trastorno delirante.",
           "Puede ser autorreferencial o persecutorio."
         ],
         "behavioral_marker": "El paciente interpreta un comentario neutro como una 'amenaza' o una 'señal' dirigida a él."
@@ -9682,7 +9682,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -9802,9 +9802,9 @@
         "pharmacological_link": false,
         "required_features": [
           "Convicción súbita e intuitiva de una 'verdad' revelada.",
-          "Convicción plena e irreductible.",
+          "Certeza intuitiva inmediata vivida como iluminación o revelación personal.",
           "Sin evidencia previa.",
-          "Frecuente en esquizofrenia y trastorno delirante."
+          "Manifestación primaria en esquizofrenia aguda y psicosis delirantes."
         ],
         "behavioral_marker": "El paciente afirma que 'de repente lo entendió todo' y que 'le fue revelada la verdad'."
       },
@@ -9850,7 +9850,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -10127,7 +10127,7 @@
         "pharmacological_link": false,
         "required_features": [
           "Convicción de que personas diferentes son en realidad la misma persona.",
-          "Convicción plena e irreductible.",
+          "Certeza de identidad única bajo múltiples apariencias físicas distintas.",
           "Frecuente en esquizofrenia y demencia.",
           "Puede acompañarse de Capgras."
         ],
@@ -10186,7 +10186,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -12178,7 +12178,7 @@
       ],
       "cognitive_pitfalls": [
         "Confundir con somnolencia fisiológica.",
-        "No descartar causa orgánica."
+        "Atribuir a un cuadro psiquiátrico primario sin descartar hipoglucemia, hipoxia, sepsis o delirium."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -12196,7 +12196,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -12484,7 +12484,7 @@
       ],
       "cognitive_pitfalls": [
         "Confundir con simulación (no es voluntaria).",
-        "No descartar causa orgánica."
+        "Diagnosticar amnesia disociativa sin descartar traumatismo craneal, crisis epilépticas o amnesia global transitoria."
       ],
       "version": "1.1.0",
       "mappings": {
@@ -12519,7 +12519,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -13615,7 +13615,7 @@
       ],
       "cognitive_pitfalls": [
         "Confundir con 'no querer prestar atención'.",
-        "No descartar causa orgánica."
+        "Asumir TDAH o depresión sin descartar delirium hipoactivo, fármacos sedantes o alteración metabólica."
       ],
       "version": "1.0.0",
       "provenance": {
@@ -13633,7 +13633,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -14821,7 +14821,7 @@
         "required_features": [
           "Dificultad para copiar figuras geométricas.",
           "Dificultad para construir con bloques.",
-          "Sin déficit motor primario.",
+          "Preservación de la fuerza y coordinación elemental que no explica la desorganización visuoconstructiva.",
           "Frecuente en lesión parietal derecha."
         ]
       },
@@ -14864,7 +14864,7 @@
         "Diferencial: la apraxia constructiva es un déficit visuoespacial; el déficit motor afecta la ejecución."
       ],
       "cognitive_pitfalls": [
-        "Confundir con déficit motor.",
+        "Atribuir la copia deformada de figuras a paresia o temblor sin explorar la capacidad visuoespacial.",
         "No explorar la 'dificultad visuoespacial'."
       ],
       "examples": [
@@ -14889,7 +14889,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -14925,7 +14925,7 @@
         "pharmacological_link": false,
         "required_features": [
           "Dificultad para secuenciar actos complejos (vestirse, cocinar).",
-          "Sin déficit motor primario.",
+          "Fuerza, sensibilidad y comprensión preservadas pese al fallo en la secuencia global de la acción.",
           "Frecuente en lesión frontal o difusa.",
           "Puede acompañarse de apraxia ideomotora."
         ]
@@ -14964,7 +14964,7 @@
         "Diferencial: la apraxia ideacional afecta la secuencia; la ideomotora afecta la ejecución de un acto aislado."
       ],
       "cognitive_pitfalls": [
-        "Confundir con déficit motor.",
+        "Interpretar la pérdida del plan secuencial de uso de objetos como debilidad muscular o torpeza elemental.",
         "No explorar la 'secuenciación' de actos."
       ],
       "examples": [
@@ -14989,7 +14989,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -15025,7 +15025,7 @@
         "pharmacological_link": false,
         "required_features": [
           "Dificultad para ejecutar un acto aislado a la orden (saludar, adiós).",
-          "Sin déficit motor primario.",
+          "Motricidad elemental conservada en la extremidad evaluada al realizar gestos transitivos o intransitivos.",
           "Frecuente en lesión parietal izquierda.",
           "Puede mejorar con imitación."
         ]
@@ -15069,7 +15069,7 @@
         "Diferencial: la apraxia ideomotora mejora con imitación; el déficit motor no."
       ],
       "cognitive_pitfalls": [
-        "Confundir con déficit motor.",
+        "Confundir la incapacidad de ejecutar un gesto a la orden con paresia cuando el movimiento automático está conservado.",
         "No explorar la 'ejecución a la orden'."
       ],
       "examples": [
@@ -15094,7 +15094,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -17192,7 +17192,7 @@
         "pharmacological_link": false,
         "required_features": [
           "Percepción de sonido sin estímulo acústico.",
-          "Convicción de realidad.",
+          "Vivencia perceptiva de sonido elemental atribuida a una fuente real externa.",
           "No explicable por contexto cultural.",
           "Frecuente en esquizofrenia y delirium."
         ],
@@ -17252,7 +17252,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -17288,8 +17288,8 @@
         "pharmacological_link": false,
         "required_features": [
           "Voces que comentan los actos del paciente.",
-          "Convicción de realidad.",
-          "Frecuente en esquizofrenia (6A20).",
+          "Percepción de voces comentadoras experimentadas como reales e independientes de la voluntad.",
+          "Síntoma característico de esquizofrenia (6A20) dentro de los fenómenos schneiderianos.",
           "Puede ser imperativa."
         ],
         "behavioral_marker": "El paciente escucha voces que comentan lo que hace ('está lavándose las manos')."
@@ -17367,7 +17367,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -17403,8 +17403,8 @@
         "pharmacological_link": false,
         "required_features": [
           "Voces que dialogan entre sí.",
-          "Convicción de realidad.",
-          "Frecuente en esquizofrenia (6A20).",
+          "Audición de voces conversando entre sí vivida con plena objetividad sensorial.",
+          "Asociado clásicamente a esquizofrenia (6A20) en tercera persona.",
           "Puede ser angustiante."
         ],
         "behavioral_marker": "El paciente escucha dos o más voces que conversan entre ellas."
@@ -17463,7 +17463,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -17499,7 +17499,7 @@
         "pharmacological_link": false,
         "required_features": [
           "Sensación de alteración corporal sin estímulo.",
-          "Convicción de realidad.",
+          "Vivencia somática vívida e involuntaria experimentada en órganos o tejidos sin causa física.",
           "Frecuente en esquizofrenia y delirium.",
           "Puede ser dolorosa o extraña."
         ],
@@ -17553,7 +17553,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -18889,9 +18889,9 @@
         "pharmacological_link": false,
         "required_features": [
           "Percepción de objetos más grandes de lo real.",
-          "Convicción de realidad.",
-          "Frecuente en migraña, epilepsia y tóxico.",
-          "Puede ser transitoria."
+          "Experiencia visual involuntaria donde el aumento de tamaño se percibe como cualidad del entorno.",
+          "Descrita en aura migrañosa, crisis parciales occipitales/temporales e intoxicación por alucinógenos.",
+          "Duración habitualmente episódica (minutos en migraña o crisis focales) aunque puede recurrir."
         ],
         "behavioral_marker": "El paciente refiere que 'las cosas se ven gigantes'."
       },
@@ -18918,8 +18918,8 @@
         "Diferencial: la macropsia es una distorsión visual; la ilusión distorsiona un objeto real."
       ],
       "cognitive_pitfalls": [
-        "Confundir con ilusión visual.",
-        "No descartar causa neurológica."
+        "Descartar macropsia como simple ilusión afectiva sin indagar alteración del tamaño percibido.",
+        "Omitir estudio de migraña con aura, epilepsia occipitoparietal o lesión estructural ante macropsia."
       ],
       "examples": [
         {
@@ -18943,7 +18943,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -18979,9 +18979,9 @@
         "pharmacological_link": false,
         "required_features": [
           "Percepción de que los objetos cambian de forma o tamaño.",
-          "Convicción de realidad.",
-          "Frecuente en migraña, epilepsia y tóxico.",
-          "Puede ser transitoria."
+          "Distorsión geométrica percibida directamente sobre objetos reales del campo visual.",
+          "Asociada a patología retiniana/macular, migraña con aura, epilepsia focal y efectos tóxicos.",
+          "Curso transitorio en auras/crisis o persistente cuando obedece a lesión macular o estructural."
         ],
         "behavioral_marker": "El paciente refiere que 'las caras se deforman' o 'las cosas se tuercen'."
       },
@@ -19008,8 +19008,8 @@
         "Diferencial: la metamorfopsia es una distorsión visual; la ilusión distorsiona un objeto real."
       ],
       "cognitive_pitfalls": [
-        "Confundir con ilusión visual.",
-        "No descartar causa neurológica."
+        "Reducir la distorsión de contornos o caras (metamorfopsia) a una ilusión visual inespecífica.",
+        "No valorar patología oftalmológica (mácula/retina) ni lesión occipitoparietal ante metamorfopsia."
       ],
       "examples": [
         {
@@ -19033,7 +19033,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -19069,9 +19069,9 @@
         "pharmacological_link": false,
         "required_features": [
           "Percepción de objetos más pequeños de lo real.",
-          "Convicción de realidad.",
-          "Frecuente en migraña, epilepsia y tóxico.",
-          "Puede ser transitoria."
+          "Reducción aparente involuntaria del tamaño de objetos reales observados.",
+          "Presente en síndrome de Alicia en el País de las Maravillas, migraña, epilepsia temporal e intoxicación.",
+          "Aparición paroxística y reversible en episodios migrañosos, infecciosos o tóxicos."
         ],
         "behavioral_marker": "El paciente refiere que 'las cosas se ven diminutas'."
       },
@@ -19098,8 +19098,8 @@
         "Diferencial: la micropsia es una distorsión visual; la ilusión distorsiona un objeto real."
       ],
       "cognitive_pitfalls": [
-        "Confundir con ilusión visual.",
-        "No descartar causa neurológica."
+        "Interpretar la micropsia como mera ilusión por distancia o fatiga sin explorar dismegalopsia.",
+        "Asumir origen psiquiátrico sin descartar epilepsia temporal, aura migrañosa o encefalitis ante micropsia."
       ],
       "examples": [
         {
@@ -19135,7 +19135,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -19171,7 +19171,7 @@
         "pharmacological_link": false,
         "required_features": [
           "Persistencia de una imagen tras retirar el estímulo.",
-          "Convicción de realidad.",
+          "Percepción persistente o recurrente de la imagen visual tras cesar el estímulo real.",
           "Frecuente en lesión occipitoparietal, epilepsia y tóxico.",
           "Puede ser transitoria o persistente."
         ],
@@ -19201,7 +19201,7 @@
       ],
       "cognitive_pitfalls": [
         "Confundir con imagen consecutiva normal (fisiológica).",
-        "No descartar causa neurológica."
+        "Tratar la palinopsia persistente como fenómeno benigno sin descartar lesión occipital, crisis o HPPD."
       ],
       "examples": [
         {
@@ -19225,7 +19225,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -19586,7 +19586,7 @@
         "required_features": [
           "Percepción de los propios pensamientos como audibles.",
           "Convicción de que otros pueden oírlos.",
-          "Frecuente en esquizofrenia (6A20).",
+          "Descrito en esquizofrenia (6A20) como sonorización del propio pensar.",
           "Síntoma de primer rango."
         ],
         "behavioral_marker": "El paciente afirma que 'sus pensamientos se oyen' o que 'los demás escuchan lo que piensa'."
@@ -19650,7 +19650,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -23459,7 +23459,7 @@
       ],
       "cognitive_pitfalls": [
         "Confundir con 'no querer responder'.",
-        "No descartar causa orgánica."
+        "Atribuir la latencia verbal únicamente a depresión sin valorar parkinsonismo, hipotiroidismo o sedación farmacológica."
       ],
       "examples": [
         {
@@ -23483,7 +23483,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -24443,7 +24443,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_022 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Fenómeno subjetivo (a diferencia de la Ruptura del pensamiento TALD_024, que es observada): indagar si el paciente percibe que la mente se queda en blanco."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -24475,7 +24475,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-13"
       }
     },
     {
@@ -24537,7 +24537,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_021 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Evaluar con interpretación de proverbios o metáforas; distinguir de déficit intelectual premórbido o barrera idiomática/cultural."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -24569,7 +24569,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -24630,7 +24630,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_002 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Escuchar fragmentos de habla espontánea sin interrumpir; en el descarrilamiento las ideas se desvían oblicuamente manteniendo cierta relación asociativa."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -24662,7 +24662,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -24714,7 +24714,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_027 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Fenómeno subjetivo de dificultad para hallar palabras; diferenciar de afasia expresiva neurológica y de pobreza del habla objetiva (TALD_021)."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -24746,7 +24746,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-13"
       }
     },
     {
@@ -24798,7 +24798,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_026 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Indagar si el paciente requiere relectura o repetición para captar frases; descartar hipoacusia, afasia de Wernicke y déficit atencional por delirium."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -24830,7 +24830,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-13"
       }
     },
     {
@@ -24876,7 +24876,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_028 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Explorar vivencia de falta de impulso para iniciar pensamientos; diferenciar de apatía afectiva, depresión melancólica y bradipsiquia orgánica."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -24908,7 +24908,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-13"
       }
     },
     {
@@ -24970,7 +24970,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_004 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "En la disociación hay ruptura total entre frases consecutivas (más grave que el descarrilamiento); valorar grado de incoherencia."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25002,7 +25002,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25048,7 +25048,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_011 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Observar afectación artificial en léxico, sintaxis o prosodia; diferenciar de pedantería cultural, habla teatral histriónica o neologismos."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25080,7 +25080,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25132,7 +25132,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_029 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Distinguir pensamientos intrusivos egodistónicos (obsesiones) de inserción delirante del pensamiento (DEL_022) mediante el sentido de propiedad."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25164,7 +25164,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25210,7 +25210,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_014 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Confirmar que la palabra nueva no sea un modismo regional, jerga profesional ni error parafásico aislado (TALD_014/TALD_015)."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25246,7 +25246,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25303,7 +25303,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_013 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Anotar sustituciones u omisiones de fonemas; si aparecen de inicio agudo o con otros signos focales, descartar afasia de conducción o lesión vascular."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25335,7 +25335,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25387,7 +25387,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_012 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Observar sustituciones por palabras del mismo campo semántico; descartar afasia anómica/fluente o demencia semántica antes de atribuir a psicosis."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25419,7 +25419,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25471,7 +25471,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_025 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Experiencia subjetiva de pensar contra resistencia; diferenciar de latencia aumentada observable (SPE_004) y depresión inhibida."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25503,7 +25503,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25555,7 +25555,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_018 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Identificar fijación monotemática voluntaria o rígida; distinguir de perseveración orgánica (THO_009) y de idea sobrevalorada/delirante."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25587,7 +25587,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25643,7 +25643,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_017 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Medir densidad informativa del discurso: habla abundante pero vacía de contenido concreto (distinto de la brevedad de la pobreza del habla TALD_021)."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25675,7 +25675,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25732,7 +25732,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_024 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Experiencia subjetiva de estrechez imaginativa; diferenciar de pobreza de contenido observable (TALD_019) y anhedonia cognitiva."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25764,7 +25764,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25820,7 +25820,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_020 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Cuantificar respuestas monosilábicas o breves sin elaboración espontánea; diferenciar de mutismo selectivo, timidez y bradipsiquia."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25852,7 +25852,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25908,7 +25908,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_030 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Indagar sensación subjetiva de avalancha de ideas rápidas; distinguir de fuga de ideas observable (THO_006) y taquipsiquia ansiosa."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -25940,7 +25940,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-13"
       }
     },
     {
@@ -25986,7 +25986,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_023 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Explorar contenido repetitivo, desagradable y sin resolución; diferenciar de obsesiones (egodistónicas con compulsión) y preocupación ansiosa."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -26018,7 +26018,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-11-29"
+        "date": "2026-12-13"
       }
     },
     {
@@ -26075,7 +26075,7 @@
       ],
       "teaching_notes": [
         "Concepto TALD_008 de la escala TALD.",
-        "Registrar presencia/ausencia y severidad si es aplicable."
+        "Signo objetivo observado por el entrevistador (corte súbito del habla); diferenciar de crisis de ausencia, distracción externa o bloqueo subjetivo (TALD_001)."
       ],
       "cognitive_pitfalls": [],
       "mappings": {
@@ -26107,7 +26107,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-02"
+        "date": "2026-12-13"
       }
     },
     {
@@ -26923,7 +26923,7 @@
       ],
       "cognitive_pitfalls": [
         "Confundir con obsesión (egodistónica).",
-        "No descartar causa neurológica."
+        "Pasar por alto lesión frontal, demencia o estado postictal al observar perseveración verbal o motora."
       ],
       "examples": [
         {
@@ -26952,7 +26952,7 @@
       "review": {
         "status": "revisado",
         "reviewer": "Dr. Cesar Celada",
-        "date": "2026-12-08"
+        "date": "2026-12-13"
       }
     },
     {

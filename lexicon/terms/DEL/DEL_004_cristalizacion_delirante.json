@@ -32,7 +32,7 @@
     "required_features": [
       "Convicción de capacidad, identidad o riqueza excepcionales.",
       "Desproporción respecto a la realidad.",
-      "Convicción plena e irreductible.",
+      "Sistematización progresiva de las ideas delirantes tras la fase de perplejidad.",
       "Frecuente en manía (6A60) y esquizofrenia (6A20)."
     ]
   },
@@ -78,8 +78,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "37114e958272b0ee",
+    "date": "2026-12-13",
+    "content_hash": "9c6475eea7850e2b",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

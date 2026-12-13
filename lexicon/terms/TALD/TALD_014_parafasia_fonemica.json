@@ -52,7 +52,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_013 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Anotar sustituciones u omisiones de fonemas; si aparecen de inicio agudo o con otros signos focales, descartar afasia de conducción o lesión vascular."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -84,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "00054886a9ca60a8",
+    "date": "2026-12-13",
+    "content_hash": "d98d8b2905f2f7a6",
     "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

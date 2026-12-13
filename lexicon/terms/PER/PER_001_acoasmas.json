@@ -31,7 +31,7 @@
     "pharmacological_link": false,
     "required_features": [
       "Percepción de sonido sin estímulo acústico.",
-      "Convicción de realidad.",
+      "Vivencia perceptiva de sonido elemental atribuida a una fuente real externa.",
       "No explicable por contexto cultural.",
       "Frecuente en esquizofrenia y delirium."
     ],
@@ -91,8 +91,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "c032f50591a07527",
+    "date": "2026-12-13",
+    "content_hash": "dbbe5cbca3225c84",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

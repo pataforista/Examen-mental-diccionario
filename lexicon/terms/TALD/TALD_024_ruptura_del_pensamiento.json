@@ -52,7 +52,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_008 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Signo objetivo observado por el entrevistador (corte súbito del habla); diferenciar de crisis de ausencia, distracción externa o bloqueo subjetivo (TALD_001)."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -84,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "53b14d8fa5219f5d",
+    "date": "2026-12-13",
+    "content_hash": "bbaf11d030036338",
     "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

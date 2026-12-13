@@ -32,7 +32,7 @@
     "required_features": [
       "Percepción de los propios pensamientos como audibles.",
       "Convicción de que otros pueden oírlos.",
-      "Frecuente en esquizofrenia (6A20).",
+      "Descrito en esquizofrenia (6A20) como sonorización del propio pensar.",
       "Síntoma de primer rango."
     ],
     "behavioral_marker": "El paciente afirma que 'sus pensamientos se oyen' o que 'los demás escuchan lo que piensa'."
@@ -96,8 +96,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "01a2059e567d80f3",
+    "date": "2026-12-13",
+    "content_hash": "dc3b7ba7e55e1389",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

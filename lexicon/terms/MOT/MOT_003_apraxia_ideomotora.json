@@ -31,7 +31,7 @@
     "pharmacological_link": false,
     "required_features": [
       "Dificultad para ejecutar un acto aislado a la orden (saludar, adiós).",
-      "Sin déficit motor primario.",
+      "Motricidad elemental conservada en la extremidad evaluada al realizar gestos transitivos o intransitivos.",
       "Frecuente en lesión parietal izquierda.",
       "Puede mejorar con imitación."
     ]
@@ -75,7 +75,7 @@
     "Diferencial: la apraxia ideomotora mejora con imitación; el déficit motor no."
   ],
   "cognitive_pitfalls": [
-    "Confundir con déficit motor.",
+    "Confundir la incapacidad de ejecutar un gesto a la orden con paresia cuando el movimiento automático está conservado.",
     "No explorar la 'ejecución a la orden'."
   ],
   "examples": [
@@ -100,8 +100,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "1704e8bf5005c1fe",
+    "date": "2026-12-13",
+    "content_hash": "278c895ac8565efe",
     "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

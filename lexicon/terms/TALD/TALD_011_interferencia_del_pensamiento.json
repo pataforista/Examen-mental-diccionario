@@ -47,7 +47,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_029 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Distinguir pensamientos intrusivos egodistónicos (obsesiones) de inserción delirante del pensamiento (DEL_022) mediante el sentido de propiedad."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -79,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "624f36180d428cd5",
+    "date": "2026-12-13",
+    "content_hash": "e71ab8aa5f7ee4f4",
     "notes": "Lote 5B emd-y9e (TALD_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

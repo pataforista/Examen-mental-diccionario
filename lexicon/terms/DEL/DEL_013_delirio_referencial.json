@@ -32,7 +32,7 @@
     "required_features": [
       "Convicción de que estímulos neutros se refieren a uno mismo.",
       "Convicción plena.",
-      "Frecuente en esquizofrenia (6A20).",
+      "Presente en esquizofrenia (6A20), trastorno delirante y episodios maníacos.",
       "Puede acompañarse de apofanía."
     ],
     "behavioral_marker": "El paciente cree que la televisión, la radio o los comentarios de desconocidos 'le mandan mensajes'."
@@ -95,8 +95,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "f7c6e115b222403d",
+    "date": "2026-12-13",
+    "content_hash": "c12bee1180d9c2be",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

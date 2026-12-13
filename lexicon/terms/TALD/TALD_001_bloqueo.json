@@ -52,7 +52,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_022 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Fenómeno subjetivo (a diferencia de la Ruptura del pensamiento TALD_024, que es observada): indagar si el paciente percibe que la mente se queda en blanco."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -84,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "b94db22a8f7ef695",
+    "date": "2026-12-13",
+    "content_hash": "33974ee6b52bcb4b",
     "notes": "Lote 5B emd-y9e (TALD_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

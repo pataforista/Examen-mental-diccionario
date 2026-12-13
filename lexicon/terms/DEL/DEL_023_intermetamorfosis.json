@@ -31,7 +31,7 @@
     "pharmacological_link": false,
     "required_features": [
       "Convicción de que personas conocidas han sido sustituidas por impostores.",
-      "Convicción plena e irreductible.",
+      "Certeza de transformación o intercambio físico/psicológico de personas conocidas.",
       "Frecuente en esquizofrenia y demencia.",
       "Puede acompañarse de Capgras o Fregoli."
     ],
@@ -90,8 +90,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "15c1ffbf195a8c4c",
+    "date": "2026-12-13",
+    "content_hash": "8b879ca668d6222b",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

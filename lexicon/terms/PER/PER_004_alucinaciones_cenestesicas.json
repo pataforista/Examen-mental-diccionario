@@ -31,7 +31,7 @@
     "pharmacological_link": false,
     "required_features": [
       "Sensación de alteración corporal sin estímulo.",
-      "Convicción de realidad.",
+      "Vivencia somática vívida e involuntaria experimentada en órganos o tejidos sin causa física.",
       "Frecuente en esquizofrenia y delirium.",
       "Puede ser dolorosa o extraña."
     ],
@@ -85,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "c64a7bd46c7e3cbf",
+    "date": "2026-12-13",
+    "content_hash": "580877889a4654c9",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

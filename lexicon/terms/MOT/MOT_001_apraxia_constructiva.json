@@ -32,7 +32,7 @@
     "required_features": [
       "Dificultad para copiar figuras geométricas.",
       "Dificultad para construir con bloques.",
-      "Sin déficit motor primario.",
+      "Preservación de la fuerza y coordinación elemental que no explica la desorganización visuoconstructiva.",
       "Frecuente en lesión parietal derecha."
     ]
   },
@@ -75,7 +75,7 @@
     "Diferencial: la apraxia constructiva es un déficit visuoespacial; el déficit motor afecta la ejecución."
   ],
   "cognitive_pitfalls": [
-    "Confundir con déficit motor.",
+    "Atribuir la copia deformada de figuras a paresia o temblor sin explorar la capacidad visuoespacial.",
     "No explorar la 'dificultad visuoespacial'."
   ],
   "examples": [
@@ -100,8 +100,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "0a982f2d4c8984f7",
+    "date": "2026-12-13",
+    "content_hash": "96eb693016cdd7b6",
     "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

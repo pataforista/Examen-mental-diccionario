@@ -31,9 +31,9 @@
     "pharmacological_link": false,
     "required_features": [
       "Percepción de objetos más pequeños de lo real.",
-      "Convicción de realidad.",
-      "Frecuente en migraña, epilepsia y tóxico.",
-      "Puede ser transitoria."
+      "Reducción aparente involuntaria del tamaño de objetos reales observados.",
+      "Presente en síndrome de Alicia en el País de las Maravillas, migraña, epilepsia temporal e intoxicación.",
+      "Aparición paroxística y reversible en episodios migrañosos, infecciosos o tóxicos."
     ],
     "behavioral_marker": "El paciente refiere que 'las cosas se ven diminutas'."
   },
@@ -60,8 +60,8 @@
     "Diferencial: la micropsia es una distorsión visual; la ilusión distorsiona un objeto real."
   ],
   "cognitive_pitfalls": [
-    "Confundir con ilusión visual.",
-    "No descartar causa neurológica."
+    "Interpretar la micropsia como mera ilusión por distancia o fatiga sin explorar dismegalopsia.",
+    "Asumir origen psiquiátrico sin descartar epilepsia temporal, aura migrañosa o encefalitis ante micropsia."
   ],
   "examples": [
     {
@@ -97,8 +97,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "e376ad0112f1d5b1",
+    "date": "2026-12-13",
+    "content_hash": "b4a15c1f856953a3",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

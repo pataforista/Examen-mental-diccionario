@@ -47,7 +47,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_026 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Indagar si el paciente requiere relectura o repetición para captar frases; descartar hipoacusia, afasia de Wernicke y déficit atencional por delirium."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -79,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "764873f07b488326",
+    "date": "2026-12-13",
+    "content_hash": "b30a3432296c5e90",
     "notes": "Lote 5B emd-y9e (TALD_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

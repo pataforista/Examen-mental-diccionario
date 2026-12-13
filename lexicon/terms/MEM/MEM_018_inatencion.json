@@ -67,7 +67,7 @@
   ],
   "cognitive_pitfalls": [
     "Confundir con 'no querer prestar atención'.",
-    "No descartar causa orgánica."
+    "Asumir TDAH o depresión sin descartar delirium hipoactivo, fármacos sedantes o alteración metabólica."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -85,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "d8e7db2f6c72e82d",
+    "date": "2026-12-13",
+    "content_hash": "0728860a5bdf2e5c",
     "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
   }
 }

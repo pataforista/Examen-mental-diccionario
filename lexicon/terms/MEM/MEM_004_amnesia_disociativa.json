@@ -87,7 +87,7 @@
   ],
   "cognitive_pitfalls": [
     "Confundir con simulación (no es voluntaria).",
-    "No descartar causa orgánica."
+    "Diagnosticar amnesia disociativa sin descartar traumatismo craneal, crisis epilépticas o amnesia global transitoria."
   ],
   "version": "1.1.0",
   "mappings": {
@@ -122,8 +122,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "086edeab12ee9a33",
+    "date": "2026-12-13",
+    "content_hash": "93bcf23a0a8c6abc",
     "notes": "Lote 7B emd-y9e (MEM_*): revisados risk_weight, core, CIE-11, DOM-01, exclusions y alerts"
   }
 }

@@ -36,9 +36,9 @@
     "pharmacological_link": false,
     "required_features": [
       "Creencia nueva y autóctona (no derivada de otra).",
-      "Convicción plena e irreductible.",
+      "Aparición súbita con certeza inmediata no derivada de inferencias previas (Jaspers).",
       "Independiente del humor o de la cultura.",
-      "Frecuente en esquizofrenia (6A20)."
+      "Considerado clásicamente orientador hacia trastornos del espectro esquizofrénico (6A20)."
     ],
     "behavioral_marker": "El paciente expresa una convicción nueva y extraña ('me están controlando la mente') sin que se pueda reducir a otra idea."
   },
@@ -84,8 +84,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "5a402d4c5ccee923",
+    "date": "2026-12-13",
+    "content_hash": "a489486ec9251981",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

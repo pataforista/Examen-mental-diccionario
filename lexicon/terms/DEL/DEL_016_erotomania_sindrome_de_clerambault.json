@@ -31,7 +31,7 @@
     "pharmacological_link": false,
     "required_features": [
       "Convicción de que otra persona (de estatus superior) está enamorada de él/ella.",
-      "Convicción plena e irreductible.",
+      "Certeza erotomaníaca mantenida pese a la ausencia de contacto o rechazo explícito.",
       "Conductas de acercamiento, vigilancia o acoso.",
       "Riesgo de violencia ante el rechazo."
     ],
@@ -89,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "344f367db495d76f",
+    "date": "2026-12-13",
+    "content_hash": "9e2f2fcc2d5e90ce",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

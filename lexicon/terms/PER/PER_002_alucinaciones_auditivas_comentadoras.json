@@ -31,8 +31,8 @@
     "pharmacological_link": false,
     "required_features": [
       "Voces que comentan los actos del paciente.",
-      "Convicción de realidad.",
-      "Frecuente en esquizofrenia (6A20).",
+      "Percepción de voces comentadoras experimentadas como reales e independientes de la voluntad.",
+      "Síntoma característico de esquizofrenia (6A20) dentro de los fenómenos schneiderianos.",
       "Puede ser imperativa."
     ],
     "behavioral_marker": "El paciente escucha voces que comentan lo que hace ('está lavándose las manos')."
@@ -110,8 +110,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "5dbf65a2ace8ffc5",
+    "date": "2026-12-13",
+    "content_hash": "fcb4f14f77090dad",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

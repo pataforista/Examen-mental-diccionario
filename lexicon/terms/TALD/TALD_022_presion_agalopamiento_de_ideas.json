@@ -51,7 +51,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_030 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Indagar sensación subjetiva de avalancha de ideas rápidas; distinguir de fuga de ideas observable (THO_006) y taquipsiquia ansiosa."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -83,8 +83,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "bafb7d519277912b",
+    "date": "2026-12-13",
+    "content_hash": "e727ed2e59a52f58",
     "notes": "Lote 5B emd-y9e (TALD_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }
