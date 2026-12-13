@@ -43,20 +43,21 @@
 
 | Pendiente | Detalle verificado | Bead |
 |---|---|---|
-| Texto de plantilla | `emd-ek8` corrigió 61 términos pero quedan **62** con texto idéntico repetido: 34 con `required_features` de relleno («consistencia fenomenológica durante la entrevista», «impacto clínico observable o referido»), 20 TALD con marcadores y nota genéricos, 12 con `cognitive_pitfalls` duplicados. Incluye inglés mezclado en `domains/*.json` | `emd-9x3` (P3) |
+| Texto de plantilla (residuo) | Resuelto en 46 términos (20 TALD + 26 no-TALD) con 0 cadenas repetidas (`>=3` términos) e inglés residual traducido en `DOM-03` y `DOM-04` | `emd-9x3` (cerrado) |
 | ~~Vocabulario de relaciones de dominio~~ | **Diagnóstico erróneo, descartado.** La validación **sí** funciona: `controlled_vocabularies.json` → `controlled_vocabularies.domain_relation` lista exactamente las 27 relaciones en uso, y `lexicon_checks.js:106` extrae ese nivel. Comprobado empíricamente inyectando una relación falsa: el validador la rechaza. Lo único real es que `taxonomy/relations.vocab.json` (5 relaciones) está **huérfano**: no lo lee ningún código y contradice al vocabulario autoritativo | `emd-3ly` (cerrado: premisa falsa) |
 
 **Sigue pendiente, sin bead hasta el 2026-12-09.**
 
 | Pendiente | Detalle verificado |
 |---|---|
-| Nombre canónico de NEG_001 con inglés | Sigue siendo `"Aislamiento/retraimiento social (social withdrawal/asociality)"`. Cambiarlo afecta al emparejamiento por nombre de `enlace-sugerido` |
+| Nombre canónico de NEG_001 con inglés | **Resuelto (`emd-804`)**: renombrado a `"Aislamiento/retraimiento social"` y re-firmado; `"social withdrawal"` y `"asociality"` pasan a `synonyms_and_slang` |
 | `MB20.0` compartido por dos conceptos distintos | CNS_011 *Estupor orgánico* y MEM_025 *Sopor* llevan el mismo código específico. Efecto colateral de la recodificación de MEM_025 |
 | Otros mapeos compartidos | SNOMED `247859007` → AFF_032 Raptus / VOL_007 Impulsividad; SNOMED `416180004` → ARC_002 Amentia / MEM_022 Onirismo. Los otros 4 códigos CIE-11 compartidos son residuales (`.Y`/`.Z`), donde compartir es legítimo por diseño |
 | La auditoría no detecta códigos compartidos | `02-codificacion-cie11` solo aplica `cie11-conflicto` y reporta 0 pendientes con esos 5 códigos encima |
 | Política de mapping ausente sin ratificar | **205** términos sin CIE-11 y **190** sin SNOMED. Es consecuencia deliberada de retirar los vacíos, pero no hay criterio escrito que distinga «no tiene código en la clasificación» de «nadie lo buscó» |
-| Prefijo MEM en términos de conciencia | MEM_001 *Alteración de conciencia*, MEM_011 *Delirium* y MEM_025 *Sopor* siguen bajo MEM, no CNS. Renombrar IDs rompería todas las referencias cruzadas |
-| Escala de conciencia incompleta en el extremo leve | El descriptor `somnolencia` no tiene término, y `CNS_007 Letargo` no tiene descriptor (se decidió que no son equivalentes) |
+| Prefijo MEM en términos de conciencia | **Aceptado por decisión (`emd-804`)**: MEM_001 *Alteración de conciencia*, MEM_011 *Delirium* y MEM_025 *Sopor* conservan el prefijo `MEM` para no romper referencias cruzadas en exclusiones, `term_links`, casos OSCE y registro |
+| Escala de conciencia incompleta en el extremo leve | **Aceptado por decisión (`emd-804`)**: se mantiene la asimetría documentada entre el descriptor operativo `somnolencia` en `DOM-01.nivel_de_conciencia` y el término `CNS_007` *Letargo* (grados distintos sin equivalencia forzada) |
+| `frequent_misclassification` sin uso en `relations.vocab.json` | **Retirada (`emd-804`)** de `taxonomy/relations.vocab.json`; el vocabulario autoritativo es `taxonomy/controlled_vocabularies.json` |
 | `provenance` vacío en tres términos verificados | INS_010, MEM_024 y MEM_005 quedaron sin el campo poblado aunque `emd-wig` los dio por verificados en literatura |
 
 ## 1. Prioridad alta: errores que la ficha muestra hoy

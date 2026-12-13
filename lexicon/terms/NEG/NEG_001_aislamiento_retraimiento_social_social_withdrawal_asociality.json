@@ -1,6 +1,6 @@
 {
   "term_id": "NEG_001",
-  "canonical_name": "Aislamiento/retraimiento social (social withdrawal/asociality)",
+  "canonical_name": "Aislamiento/retraimiento social",
   "synonyms_and_slang": [
     {
       "term": "Asocialidad primaria patológica",
@@ -11,6 +11,16 @@
       "term": "anhedonia/apatía social combinada",
       "context": "clínico",
       "locale": "es"
+    },
+    {
+      "term": "social withdrawal",
+      "context": "clínico",
+      "locale": "en"
+    },
+    {
+      "term": "asociality",
+      "context": "clínico",
+      "locale": "en"
     }
   ],
   "term_kind": "síndrome",
@@ -66,8 +76,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "559ec63524a7e593",
+    "date": "2026-12-13",
+    "content_hash": "42446fa86415adf9",
     "notes": "Re-firmado por emd-43o (ARC_004/013 a concepto_historico / domain_links.context poblado). Contenido clinico nuclear sin cambios."
   },
   "differential_context": [
