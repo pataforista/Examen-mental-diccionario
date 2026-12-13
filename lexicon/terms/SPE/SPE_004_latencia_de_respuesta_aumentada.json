@@ -63,7 +63,7 @@
   ],
   "cognitive_pitfalls": [
     "Confundir con 'no querer responder'.",
-    "No descartar causa orgánica."
+    "Atribuir la latencia verbal únicamente a depresión sin valorar parkinsonismo, hipotiroidismo o sedación farmacológica."
   ],
   "examples": [
     {
@@ -87,8 +87,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "2eff2f8d99b51a4d",
+    "date": "2026-12-13",
+    "content_hash": "7beab4dac9cfc93a",
     "notes": "Re-firmado por emd-d4n (segunda teaching_note completada). Contenido clinico nuclear sin cambios."
   }
 }

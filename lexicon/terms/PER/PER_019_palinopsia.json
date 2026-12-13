@@ -31,7 +31,7 @@
     "pharmacological_link": false,
     "required_features": [
       "Persistencia de una imagen tras retirar el estímulo.",
-      "Convicción de realidad.",
+      "Percepción persistente o recurrente de la imagen visual tras cesar el estímulo real.",
       "Frecuente en lesión occipitoparietal, epilepsia y tóxico.",
       "Puede ser transitoria o persistente."
     ],
@@ -61,7 +61,7 @@
   ],
   "cognitive_pitfalls": [
     "Confundir con imagen consecutiva normal (fisiológica).",
-    "No descartar causa neurológica."
+    "Tratar la palinopsia persistente como fenómeno benigno sin descartar lesión occipital, crisis o HPPD."
   ],
   "examples": [
     {
@@ -85,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "b9100f4a77b6cbe2",
+    "date": "2026-12-13",
+    "content_hash": "7c73a86db35dc9ea",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

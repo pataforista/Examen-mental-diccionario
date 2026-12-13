@@ -51,7 +51,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_017 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Medir densidad informativa del discurso: habla abundante pero vacía de contenido concreto (distinto de la brevedad de la pobreza del habla TALD_021)."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -83,8 +83,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "23c9b47487ebf3cc",
+    "date": "2026-12-13",
+    "content_hash": "63ff627ff7bdac0b",
     "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

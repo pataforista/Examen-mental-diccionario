@@ -31,9 +31,9 @@
     "pharmacological_link": false,
     "required_features": [
       "Percepción de objetos más grandes de lo real.",
-      "Convicción de realidad.",
-      "Frecuente en migraña, epilepsia y tóxico.",
-      "Puede ser transitoria."
+      "Experiencia visual involuntaria donde el aumento de tamaño se percibe como cualidad del entorno.",
+      "Descrita en aura migrañosa, crisis parciales occipitales/temporales e intoxicación por alucinógenos.",
+      "Duración habitualmente episódica (minutos en migraña o crisis focales) aunque puede recurrir."
     ],
     "behavioral_marker": "El paciente refiere que 'las cosas se ven gigantes'."
   },
@@ -60,8 +60,8 @@
     "Diferencial: la macropsia es una distorsión visual; la ilusión distorsiona un objeto real."
   ],
   "cognitive_pitfalls": [
-    "Confundir con ilusión visual.",
-    "No descartar causa neurológica."
+    "Descartar macropsia como simple ilusión afectiva sin indagar alteración del tamaño percibido.",
+    "Omitir estudio de migraña con aura, epilepsia occipitoparietal o lesión estructural ante macropsia."
   ],
   "examples": [
     {
@@ -85,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "26ee613a4a06ff14",
+    "date": "2026-12-13",
+    "content_hash": "875c020d7f9b9c84",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

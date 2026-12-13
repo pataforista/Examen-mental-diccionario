@@ -31,7 +31,7 @@
     "pharmacological_link": false,
     "required_features": [
       "Dificultad para secuenciar actos complejos (vestirse, cocinar).",
-      "Sin déficit motor primario.",
+      "Fuerza, sensibilidad y comprensión preservadas pese al fallo en la secuencia global de la acción.",
       "Frecuente en lesión frontal o difusa.",
       "Puede acompañarse de apraxia ideomotora."
     ]
@@ -70,7 +70,7 @@
     "Diferencial: la apraxia ideacional afecta la secuencia; la ideomotora afecta la ejecución de un acto aislado."
   ],
   "cognitive_pitfalls": [
-    "Confundir con déficit motor.",
+    "Interpretar la pérdida del plan secuencial de uso de objetos como debilidad muscular o torpeza elemental.",
     "No explorar la 'secuenciación' de actos."
   ],
   "examples": [
@@ -95,8 +95,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "40275d3fb77769b3",
+    "date": "2026-12-13",
+    "content_hash": "7ed8e03cb8b0f060",
     "notes": "Lote 8 emd-y9e (AKT/CAT/MOT/NEG/VOL): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

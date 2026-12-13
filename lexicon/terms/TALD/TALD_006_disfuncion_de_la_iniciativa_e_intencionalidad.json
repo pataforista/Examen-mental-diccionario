@@ -41,7 +41,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_028 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Explorar vivencia de falta de impulso para iniciar pensamientos; diferenciar de apatía afectiva, depresión melancólica y bradipsiquia orgánica."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -73,8 +73,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-11-29",
-    "content_hash": "bd4b1084b2d02495",
+    "date": "2026-12-13",
+    "content_hash": "78226d6c1bfb6c8f",
     "notes": "Lote 5B emd-y9e (TALD_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

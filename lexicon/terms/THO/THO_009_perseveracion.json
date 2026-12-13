@@ -60,7 +60,7 @@
   ],
   "cognitive_pitfalls": [
     "Confundir con obsesión (egodistónica).",
-    "No descartar causa neurológica."
+    "Pasar por alto lesión frontal, demencia o estado postictal al observar perseveración verbal o motora."
   ],
   "examples": [
     {
@@ -89,8 +89,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "0ac13d1644e52da6",
+    "date": "2026-12-13",
+    "content_hash": "539b82922e3baa3e",
     "notes": "Lote 5A emd-y9e (THO_*): revisados risk_weight, core, CIE-11, exclusions y alerts"
   }
 }

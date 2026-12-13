@@ -65,7 +65,7 @@
   ],
   "cognitive_pitfalls": [
     "Confundir con somnolencia fisiológica.",
-    "No descartar causa orgánica."
+    "Atribuir a un cuadro psiquiátrico primario sin descartar hipoglucemia, hipoxia, sepsis o delirium."
   ],
   "version": "1.0.0",
   "provenance": {
@@ -83,8 +83,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "c383e0adfd7a0acb",
+    "date": "2026-12-13",
+    "content_hash": "2bbcd84c41087693",
     "notes": "Re-firmado por correccion de domain_links en Fase 2 de emd-l40; contenido clinico nuclear sin cambios."
   }
 }

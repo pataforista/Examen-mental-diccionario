@@ -31,7 +31,7 @@
     "pharmacological_link": false,
     "required_features": [
       "Convicción de que personas diferentes son en realidad la misma persona.",
-      "Convicción plena e irreductible.",
+      "Certeza de identidad única bajo múltiples apariencias físicas distintas.",
       "Frecuente en esquizofrenia y demencia.",
       "Puede acompañarse de Capgras."
     ],
@@ -90,8 +90,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "041c502069b94100",
+    "date": "2026-12-13",
+    "content_hash": "f88df42dd8b13116",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

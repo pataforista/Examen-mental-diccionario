@@ -31,9 +31,9 @@
     "pharmacological_link": false,
     "required_features": [
       "Percepción de que los objetos cambian de forma o tamaño.",
-      "Convicción de realidad.",
-      "Frecuente en migraña, epilepsia y tóxico.",
-      "Puede ser transitoria."
+      "Distorsión geométrica percibida directamente sobre objetos reales del campo visual.",
+      "Asociada a patología retiniana/macular, migraña con aura, epilepsia focal y efectos tóxicos.",
+      "Curso transitorio en auras/crisis o persistente cuando obedece a lesión macular o estructural."
     ],
     "behavioral_marker": "El paciente refiere que 'las caras se deforman' o 'las cosas se tuercen'."
   },
@@ -60,8 +60,8 @@
     "Diferencial: la metamorfopsia es una distorsión visual; la ilusión distorsiona un objeto real."
   ],
   "cognitive_pitfalls": [
-    "Confundir con ilusión visual.",
-    "No descartar causa neurológica."
+    "Reducir la distorsión de contornos o caras (metamorfopsia) a una ilusión visual inespecífica.",
+    "No valorar patología oftalmológica (mácula/retina) ni lesión occipitoparietal ante metamorfopsia."
   ],
   "examples": [
     {
@@ -85,8 +85,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "e2ab6f63caad45de",
+    "date": "2026-12-13",
+    "content_hash": "ad3dab50e305b386",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

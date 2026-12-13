@@ -31,8 +31,8 @@
     "pharmacological_link": false,
     "required_features": [
       "Voces que dialogan entre sí.",
-      "Convicción de realidad.",
-      "Frecuente en esquizofrenia (6A20).",
+      "Audición de voces conversando entre sí vivida con plena objetividad sensorial.",
+      "Asociado clásicamente a esquizofrenia (6A20) en tercera persona.",
       "Puede ser angustiante."
     ],
     "behavioral_marker": "El paciente escucha dos o más voces que conversan entre ellas."
@@ -91,8 +91,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "47307d9ff762a0a4",
+    "date": "2026-12-13",
+    "content_hash": "613157b6b04acae5",
     "notes": "Lote 3 emd-y9e (PER_*): revisados risk_weight, core, exclusions y alerts"
   }
 }

@@ -41,7 +41,7 @@
   ],
   "teaching_notes": [
     "Concepto TALD_014 de la escala TALD.",
-    "Registrar presencia/ausencia y severidad si es aplicable."
+    "Confirmar que la palabra nueva no sea un modismo regional, jerga profesional ni error parafásico aislado (TALD_014/TALD_015)."
   ],
   "cognitive_pitfalls": [],
   "mappings": {
@@ -77,8 +77,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-02",
-    "content_hash": "7d05c45628b60bd8",
+    "date": "2026-12-13",
+    "content_hash": "f8971268656e20b4",
     "notes": "Re-firmado por emd-o5d (reclasificacion term_kind / normalizacion de nombre). Contenido clinico nuclear sin cambios."
   }
 }

@@ -31,8 +31,8 @@
     "pharmacological_link": false,
     "required_features": [
       "Atribución de significado anómalo a un estímulo real.",
-      "Convicción plena e irreductible.",
-      "Frecuente en esquizofrenia y trastorno delirante.",
+      "Certeza interpretativa incorregible asignada a percepciones reales cotidianas.",
+      "Descrito en fases tempranas de esquizofrenia y en trastorno delirante.",
       "Puede ser autorreferencial o persecutorio."
     ],
     "behavioral_marker": "El paciente interpreta un comentario neutro como una 'amenaza' o una 'señal' dirigida a él."
@@ -79,8 +79,8 @@
   "review": {
     "status": "revisado",
     "reviewer": "Dr. Cesar Celada",
-    "date": "2026-12-08",
-    "content_hash": "1c2322547ecbd725",
+    "date": "2026-12-13",
+    "content_hash": "0cfaddca2749c67d",
     "notes": "Lote 2 emd-y9e (DEL_*): revisados risk_weight, core, exclusions y alerts"
   }
 }
