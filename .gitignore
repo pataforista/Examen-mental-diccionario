@@ -15,6 +15,7 @@ docs/planilla-terminos.csv
 node_modules/
 .DS_Store
 *.log
+.qwen/
 
 # Beads / Dolt files (added by bd init)
 .dolt/
