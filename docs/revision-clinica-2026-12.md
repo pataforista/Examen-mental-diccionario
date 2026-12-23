@@ -4,7 +4,7 @@
 >
 > Grado de certeza: lo marcado como **error** se apoya en una contradicción interna del propio léxico o en una fuente primaria conocida. Lo marcado como **verificar** es una sospecha razonable que conviene contrastar con la fuente (navegador CIE-11 de la OMS, SNOMED CT o el texto original).
 >
-> **Estado actualizado el 2026-12-09.** Las secciones 1 a 4 y el anexo son el **registro histórico** del hallazgo original y no se han reescrito: describen lo que se encontró el 2026-12-05 y la mayor parte ya está corregido. Antes de actuar sobre cualquier punto, consultar la **§ 0**, que es el único apartado con el estado vigente verificado término a término y el bead que lo rastrea.
+> **Estado actualizado el 2026-12-23.** Las secciones 1 a 4 y el anexo son el **registro histórico** del hallazgo original y no se han reescrito: describen lo que se encontró el 2026-12-05 y la mayor parte ya está corregido. Antes de actuar sobre cualquier punto, consultar la **§ 0**, que es el único apartado con el estado vigente verificado término a término y el bead que lo rastrea.
 
 ## 0. Correcciones aplicadas (2026-12-05) y pendientes
 
@@ -19,7 +19,7 @@
 - Códigos vacíos o «N/A» retirados: APP_005, ARC_004, CNS_011, INS_011, MEM_029, MEM_030, MOT_011, MOT_012 y NEU_008.
 - `scripts/test_lexicon_tools.mjs`: se actualizó la huella de MEM_011 en la instantánea de definiciones críticas (el cambio fue deliberado).
 
-### Estado de los pendientes — verificado término a término el 2026-12-09
+### Estado de los pendientes — verificado término a término el 2026-12-23
 
 **Resueltos: ya no requieren acción.**
 
@@ -38,27 +38,24 @@
 | OSCE_034 sin signos vitales ni descarte de catatonia maligna/SNM | Ambos figuran en `mandatory_checks` | `emd-8g4` (cerrado) |
 | Errata `urgencia_psiquiatricas` (plural) en OSCE_034 | Corregida a singular | `emd-8g4` (cerrado) |
 | 159 términos fuera de las listas de su dominio | Cerrado por decisión clínica: 6 enlaces reales ejecutados y los 153 restantes clasificados en `auditorias/03-dominios-gaps-aceptados.json` (0 `deuda_real`) | `emd-u7b`, `emd-ehs` (cerrado) |
-
-**Sigue pendiente, con bead abierto.**
-
-| Pendiente | Detalle verificado | Bead |
-|---|---|---|
 | Texto de plantilla (residuo) | Resuelto en 46 términos (20 TALD + 26 no-TALD) con 0 cadenas repetidas (`>=3` términos) e inglés residual traducido en `DOM-03` y `DOM-04` | `emd-9x3` (cerrado) |
-| ~~Vocabulario de relaciones de dominio~~ | **Diagnóstico erróneo, descartado.** La validación **sí** funciona: `controlled_vocabularies.json` → `controlled_vocabularies.domain_relation` lista exactamente las 27 relaciones en uso, y `lexicon_checks.js:106` extrae ese nivel. Comprobado empíricamente inyectando una relación falsa: el validador la rechaza. Lo único real es que `taxonomy/relations.vocab.json` (5 relaciones) está **huérfano**: no lo lee ningún código y contradice al vocabulario autoritativo | `emd-3ly` (cerrado: premisa falsa) |
+| ~~Vocabulario de relaciones de dominio~~ | **Diagnóstico erróneo, descartado.** La validación **sí** funciona: `controlled_vocabularies.json` → `controlled_vocabularies.domain_relation` lista exactamente las 27 relaciones en uso, y `lexicon_checks.js:106` extrae ese nivel. `frequent_misclassification` retirada de `taxonomy/relations.vocab.json` en `emd-804` | `emd-3ly` (cerrado: premisa falsa) |
+| Regla de auditoría para códigos compartidos | Implementada la regla `--regla codigo-compartido` en `scripts/lexicon_checks.js`, integrada en `02-codificacion-cie11` (excluye residuales `.Y`/`.Z`) y lista de excepciones en `taxonomy/codigos_compartidos_aceptados.json` (`b2532fc`) | `emd-5pa` (criterio 3 hecho) |
+| Nombre canónico de NEG_001 con inglés | Renombrado a `"Aislamiento/retraimiento social"` y re-firmado; `"social withdrawal"` y `"asociality"` pasan a `synonyms_and_slang` | `emd-804` (cerrado) |
+| Prefijo MEM en términos de conciencia | **Aceptado por decisión:** MEM_001 *Alteración de conciencia*, MEM_011 *Delirium* y MEM_025 *Sopor* conservan el prefijo `MEM` para no romper referencias cruzadas en exclusiones, `term_links`, casos OSCE y registro | `emd-804` (cerrado) |
+| Escala de conciencia incompleta en el extremo leve | **Aceptado por decisión:** se mantiene la asimetría documentada entre el descriptor operativo `somnolencia` en `DOM-01.nivel_de_conciencia` y el término `CNS_007` *Letargo* (grados distintos sin equivalencia forzada) | `emd-804` (cerrado) |
+| `frequent_misclassification` sin uso en `relations.vocab.json` | Retirada de `taxonomy/relations.vocab.json`; el vocabulario autoritativo es `taxonomy/controlled_vocabularies.json` | `emd-804` (cerrado) |
 
-**Sigue pendiente, sin bead hasta el 2026-12-09.**
+**Sigue pendiente (único bead activo: `emd-5pa`, P3 · `in_progress`).**
 
-| Pendiente | Detalle verificado |
-|---|---|
-| Nombre canónico de NEG_001 con inglés | **Resuelto (`emd-804`)**: renombrado a `"Aislamiento/retraimiento social"` y re-firmado; `"social withdrawal"` y `"asociality"` pasan a `synonyms_and_slang` |
-| `MB20.0` compartido por dos conceptos distintos | CNS_011 *Estupor orgánico* y MEM_025 *Sopor* llevan el mismo código específico. Efecto colateral de la recodificación de MEM_025 |
-| Otros mapeos compartidos | SNOMED `247859007` → AFF_032 Raptus / VOL_007 Impulsividad; SNOMED `416180004` → ARC_002 Amentia / MEM_022 Onirismo. Los otros 4 códigos CIE-11 compartidos son residuales (`.Y`/`.Z`), donde compartir es legítimo por diseño |
-| La auditoría no detecta códigos compartidos | `02-codificacion-cie11` solo aplica `cie11-conflicto` y reporta 0 pendientes con esos 5 códigos encima |
-| Política de mapping ausente sin ratificar | **205** términos sin CIE-11 y **190** sin SNOMED. Es consecuencia deliberada de retirar los vacíos, pero no hay criterio escrito que distinga «no tiene código en la clasificación» de «nadie lo buscó» |
-| Prefijo MEM en términos de conciencia | **Aceptado por decisión (`emd-804`)**: MEM_001 *Alteración de conciencia*, MEM_011 *Delirium* y MEM_025 *Sopor* conservan el prefijo `MEM` para no romper referencias cruzadas en exclusiones, `term_links`, casos OSCE y registro |
-| Escala de conciencia incompleta en el extremo leve | **Aceptado por decisión (`emd-804`)**: se mantiene la asimetría documentada entre el descriptor operativo `somnolencia` en `DOM-01.nivel_de_conciencia` y el término `CNS_007` *Letargo* (grados distintos sin equivalencia forzada) |
-| `frequent_misclassification` sin uso en `relations.vocab.json` | **Retirada (`emd-804`)** de `taxonomy/relations.vocab.json`; el vocabulario autoritativo es `taxonomy/controlled_vocabularies.json` |
-| `provenance` vacío en tres términos verificados | INS_010, MEM_024 y MEM_005 quedaron sin el campo poblado aunque `emd-wig` los dio por verificados en literatura |
+| Pendiente | Detalle verificado (2026-12-23) | Bead |
+|---|---|---|
+| SNOMED erróneos compartidos (4 términos) | `247859007` (*Fear of not waking from general anesthetic*) en `AFF_032` *Raptus* / `VOL_007` *Impulsividad* y `416180004` (*Hemoglobin SS disease without crisis*) en `ARC_002` *Amentia* / `MEM_022` *Onirismo*: **erróneos en ambos términos de cada par**; retirar o recodificar los cuatro | `emd-5pa` |
+| `MB20.0` compartido entre `CNS_011` y `MEM_025` | `MB20.0` (*Stupor*, que en CIE-11 v2026-01 agrupa *Semicoma* y no tiene código propio para sopor). Decidir si se acepta y anota en `taxonomy/codigos_compartidos_aceptados.json` o se retira de `MEM_025` | `emd-5pa` |
+| Política de mapping ausente sin ratificar | **205** términos sin CIE-11 (`80` con código) y **190** sin SNOMED (`95` con código). Falta criterio escrito que distinga «no existe código en la clasificación» de «pendiente de búsqueda» | `emd-5pa` |
+| `provenance` vacío en tres términos verificados | `INS_010`, `MEM_005` y `MEM_024` siguen sin campo `provenance` poblado pese a la verificación de `emd-wig` | `emd-5pa` |
+| Auditoría de códigos únicos | Limitación documentada: `--regla codigo-compartido` solo detecta códigos repetidos en ≥2 términos; conviene auditar los `80` CIE-11 y `95` SNOMED únicos contra los navegadores oficiales | `emd-5pa` (seguimiento) |
+| Prueba `npm run test:pwa` | Hueco conocido de entorno: requiere instalar `playwright` (`npm i -D playwright`) | Sin bead |
 
 ## 1. Prioridad alta: errores que la ficha muestra hoy
 
